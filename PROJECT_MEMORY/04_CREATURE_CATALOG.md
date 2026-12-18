@@ -10,7 +10,8 @@
 - **Hierarchy & Levels**: 132 total nodes — **15 Beginner / 43 Intermediate / 102 Advanced**.
 - **Missing / Limitations**: No circulatory peripheral vessels, peripheral nerves, or female reproductive tract; non-commercial clauses apply to select skeletal parts.
 - **Asset Quality**: High (CT/scan-derived, veterinary-verified registration).
-- **Verification Status**: Compiles & builds; FR/AR `anatomy.json` missing entries for ~85 newer Dog hierarchy IDs (pre-existing gap). Legacy lessons/quizzes preserved; live browser visual inspection pending in external browser.
+- **Educational Content & Localization**: **30 ordered adaptive lessons** (10 Beg / 10 Int / 10 Adv) + **30 multi-format adaptive questions** (10/10/10 across all 10 formats incl. separate `aorta`/`venae-cavae`/`pulmonary-trunk`/`pulmonary-veins`, `os-penis`, `prostate`, Cornell MRI brain, GDV scenario, `species-compare`, `short-answer`). **100% FR & AR JSON parity** (`anatomy.json` + `dog_learning.json`, 0 errors).
+- **Verification Status**: Compiles, lints, and passes `validate-content.mjs` (**0 errors**) + curriculum audit (**0 errors**). Live browser visual inspection pending in external browser.
 
 ## 2. Atlantic Salmon — *Salmo salar* (`salmon`)
 - **Common Names**: FR: Saumon atlantique | AR: السلمون الأطلسي
@@ -21,13 +22,14 @@
 - **External Body**: Lofted scale-textured head/body skin, eyes, lateral line canal (Advanced), median & paired rayed fins.
 - **Hierarchy & Levels**: 39 total nodes — **10 Beginner / 22 Intermediate / 33 Advanced**.
 - **Asset Quality**: Good educational-schematic procedural geometry (honestly marked `educational-schematic`).
-- **Verification Status**: Compiles & builds; some newer Salmon hierarchy IDs missing from FR/AR `anatomy.json` (pre-existing gap). Legacy lessons/quizzes preserved.
+- **Educational Content & Localization**: **30 ordered adaptive lessons** (10 Beg / 10 Int / 10 Adv) + **30 multi-format adaptive questions** (10/10/10 across all 10 formats incl. gills & countercurrent exchange, 2-chambered heart, physostome swim bladder, W-myomeres, red lateral aerobic muscle, otoliths, lateral line, adipose fin, countershading, `species-compare`, `short-answer`). **100% FR & AR JSON parity** (`anatomy.json` + `salmon_learning.json`, 0 errors).
+- **Verification Status**: Compiles, lints, and passes `validate-content.mjs` (**0 errors**) + curriculum audit (**0 errors**). Live browser visual inspection pending in external browser.
 
 ## 3. Domestic Cat — *Felis catus* (`cat`) — *Integrated, Heart Occlusion Fixed & Adaptive Learning Upgraded*
 - **Common Names**: FR: Chat domestique | AR: القط المنزلي
 - **Model Source**: Species-specific Meshopt GLBs downloaded from `Ketbome/vet-atlas` (`public/models/cat/*.glb`, 7.9 MiB total, 269 meshes).
 - **Hierarchy & Levels**: 134 total nodes (38 skeleton, 71 muscles, 21 organs, 4 skin; 106 mesh-mapped leaves + 28 parent groups) — **17 Beginner / 39 Intermediate / 106 Advanced** (Session 3 elevated `cat-org-stomach` to Beginner and `cat-musc-diaphragm` to Intermediate).
-- **Educational Content & Localization**: 6-step guided tour (`GUIDED_TOURS.cat`), **26 ordered adaptive learning-path modules** (8 Beginner / 9 Intermediate / 9 Advanced), **24 multi-format adaptive questions** (8/8/8 across all 8 types). **100% FR & AR JSON parity** (`anatomy.json` + `cat_learning.json`, 0 missing entries, 0 bad IDs).
+- **Educational Content & Localization**: 6-step guided tour (`GUIDED_TOURS.cat`), **30 ordered adaptive learning-path modules** (10 Beg / 10 Int / 10 Adv), **30 multi-format adaptive questions** (10/10/10 across all 10 types incl. `species-compare` & `short-answer`). **100% FR & AR JSON parity** (`anatomy.json` + `cat_learning.json`, 0 missing entries, 0 bad IDs).
 
 ### Complete Cat Anatomical Completeness Audit (Verified Against `cat_visceral.py` & GLB Meshes)
 
@@ -60,13 +62,13 @@
 | **Muscular** | 129 meshes (65 stems) with `_FIBRE` striations | **Real geometry** | *Feline Ecorche Dec* (CC BY 4.0, after Goldfinger) | Includes `caudofemoralis`, `brachioradialis`, `soleus`, `diaphragm`, etc. Minor deep muscles absent upstream. |
 | **External** | 5 meshes: skin, retractable claws L/R, eyes L/R | **Real geometry** | *Cat Model* by Lova Dahn (CC BY 4.0), TPS-warped | No whisker geometry. |
 
-- **Verification Status**: Automated checks ALL passed (0 integrity errors, 0 cat validator errors, 269/269 meshes mapped, `tsc --noEmit` pass, `vite build` pass with `dist/models/cat/*.glb` and `dist/assets/cat_anatomy_plate_*.jpg`). Live browser WebGL screenshot QA pending (no headless browser binary in container).
+- **Verification Status**: Automated checks ALL passed (0 integrity errors, 0 cat validator errors, 269/269 meshes mapped, 30 lessons / 30 quizzes, `tsc --noEmit` pass, `vite build` pass). Live browser WebGL screenshot QA pending (no headless browser binary in container).
 
 ## 4. Domestic Cow — *Bos taurus* (`cow`) — *Integrated & Verified (Session 4)*
 - **Common Names**: FR: Vache domestique | AR: البقرة الأهلية
 - **Model Source**: Species-specific Meshopt GLBs from `Ketbome/vet-atlas` (`public/models/cow/*.glb`, 6.7 MB total, 218 meshes, CC BY 4.0 / CC BY-SA 4.0).
 - **Hierarchy & Levels**: 104 total nodes — **22 Beginner / 52 Intermediate / 86 Advanced**.
-- **Educational Content & Localization**: 7-step guided tour (`GUIDED_TOURS.cow`), **29 ordered adaptive lessons** (9/10/10), **24 multi-format adaptive questions** (8/8/8). **100% FR & AR JSON parity** (`cow_learning.json` + `anatomy.json`, 0 errors).
+- **Educational Content & Localization**: 7-step guided tour (`GUIDED_TOURS.cow`), **30 ordered adaptive lessons** (10/10/10), **30 multi-format adaptive questions** (10/10/10 across all 10 types). **100% FR & AR JSON parity** (`cow_learning.json` + `anatomy.json`, 0 errors).
 
 | System | Structure | 3D Geometry Status | Provenance / Accuracy | Notes / Limitations |
 |---|---|---|---|---|
@@ -81,7 +83,7 @@
 - **Common Names**: FR: Cheval domestique | AR: الحصان
 - **Model Source**: Species-specific Meshopt GLBs from `Ketbome/vet-atlas` (`public/models/horse/*.glb`, 5.2 MB total, 249 meshes, CC BY 4.0 / CC BY-SA 4.0).
 - **Hierarchy & Levels**: 107 total nodes (38 skeleton, 44 muscles, 22 organs, 3 skin) — **18 Beginner / 53 Intermediate / 90 Advanced**.
-- **Educational Content & Localization**: 7-step guided tour (`GUIDED_TOURS.horse`), **29 ordered adaptive lessons** (9/10/10), **24 multi-format adaptive questions** (8/8/8). **100% FR & AR JSON parity** (`horse_learning.json` + `anatomy.json`, 0 errors).
+- **Educational Content & Localization**: 7-step guided tour (`GUIDED_TOURS.horse`), **30 ordered adaptive lessons** (10/10/10), **30 multi-format adaptive questions** (10/10/10 across all 10 types). **100% FR & AR JSON parity** (`horse_learning.json` + `anatomy.json`, 0 errors).
 
 | System | Structure | 3D Geometry Status | Provenance / Accuracy | Notes / Limitations |
 |---|---|---|---|---|

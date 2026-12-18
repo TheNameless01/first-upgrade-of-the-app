@@ -33,6 +33,7 @@ function AppShell() {
   const [learningLevel, setLearningLevel] = useState<LearningLevel>('beginner');
   const [quality, setQuality] = useState<QualityLevel>('medium');
   const [jumpStructureId, setJumpStructureId] = useState<string | null>(null);
+  const [learnSpeciesId, setLearnSpeciesId] = useState<string | undefined>(undefined);
   const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
 
   const handleOpenExplorer = useCallback(
@@ -94,6 +95,12 @@ function AppShell() {
     setProgress(resetAllProgress());
   }, []);
 
+  const handleGoToLearn = useCallback((speciesId: string, level: LearningLevel) => {
+    setLearnSpeciesId(speciesId);
+    setLearningLevel(level);
+    setSection('learn');
+  }, []);
+
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F8FA] text-slate-900">
       <TopBar activeSection={section} onNavigate={setSection} />
@@ -146,6 +153,7 @@ function AppShell() {
           <LearningCenterView
             learningLevel={learningLevel}
             completedLessons={progress.completedLessons}
+            initialSpeciesId={learnSpeciesId}
             onChangeLevel={setLearningLevel}
             onToggleLesson={handleToggleLesson}
             onStartQuiz={(lvl) => {
@@ -162,9 +170,11 @@ function AppShell() {
           <QuizzesView
             learningLevel={learningLevel}
             quality={quality}
+            questionAttempts={progress.questionAttempts}
             onChangeLevel={setLearningLevel}
             onRecordAttempt={handleRecordQuestionAttempt}
             onRecordScore={handleRecordQuizScore}
+            onGoToLearn={handleGoToLearn}
           />
         )}
 

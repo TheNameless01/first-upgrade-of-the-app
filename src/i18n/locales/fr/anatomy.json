@@ -4356,6 +4356,1403 @@
         "intermediate": "Yeux (Oculi). Organes de la vision à large champ latéral caractéristiques d'une espèce proie. Intégré dans le système « Enveloppe externe du cheval ».",
         "advanced": "Yeux — Oculi. Organes de la vision à large champ latéral caractéristiques d'une espèce proie. Statut de précision : veterinary-verified."
       }
+    },
+    "dog-skel-cranium": {
+      "name": "Crâne (boîte crânienne)",
+      "location": "Squelette canin (head-neck).",
+      "function": "Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Crâne (boîte crânienne) : Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien.",
+        "intermediate": "Crâne (boîte crânienne) (Cranium). Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien. Appartient à « Squelette canin ».",
+        "advanced": "Crâne (boîte crânienne) — Cranium. Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-mandible": {
+      "name": "Mandibule",
+      "location": "Squelette canin (head-neck).",
+      "function": "Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Mandibule : Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande.",
+        "intermediate": "Mandibule (Mandibula). Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande. Appartient à « Squelette canin ».",
+        "advanced": "Mandibule — Mandibula. Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-hyoid": {
+      "name": "Appareil hyoïdien",
+      "location": "Squelette canin (head-neck).",
+      "function": "Série d'osselets suspendant la langue et le larynx à la base du crâne.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Appareil hyoïdien : Série d'osselets suspendant la langue et le larynx à la base du crâne.",
+        "intermediate": "Appareil hyoïdien (Apparatus hyoideus). Série d'osselets suspendant la langue et le larynx à la base du crâne. Appartient à « Squelette canin ».",
+        "advanced": "Appareil hyoïdien — Apparatus hyoideus. Série d'osselets suspendant la langue et le larynx à la base du crâne. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-atlas": {
+      "name": "Atlas (C1)",
+      "location": "Squelette canin (head-neck).",
+      "function": "Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Atlas (C1) : Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête.",
+        "intermediate": "Atlas (C1) (Atlas (C1)). Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête. Appartient à « Squelette canin ».",
+        "advanced": "Atlas (C1) — Atlas (C1). Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-axis": {
+      "name": "Axis (C2)",
+      "location": "Squelette canin (head-neck).",
+      "function": "Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Axis (C2) : Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête.",
+        "intermediate": "Axis (C2) (Axis (C2)). Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête. Appartient à « Squelette canin ».",
+        "advanced": "Axis (C2) — Axis (C2). Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-vertebrae-cervical": {
+      "name": "Vertèbres cervicales (C3–C6)",
+      "location": "Squelette canin (head-neck).",
+      "function": "Segment mobile du cou portant la tête et les puissants muscles cervicaux.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Vertèbres cervicales (C3–C6) : Segment mobile du cou portant la tête et les puissants muscles cervicaux.",
+        "intermediate": "Vertèbres cervicales (C3–C6) (Vertebrae cervicales III–VI). Segment mobile du cou portant la tête et les puissants muscles cervicaux. Appartient à « Squelette canin ».",
+        "advanced": "Vertèbres cervicales (C3–C6) — Vertebrae cervicales III–VI. Segment mobile du cou portant la tête et les puissants muscles cervicaux. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-vertebra-c7": {
+      "name": "Vertèbre cervicale C7",
+      "location": "Squelette canin (head-neck).",
+      "function": "Vertèbre de transition reliant l'encolure mobile au thorax rigide.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Vertèbre cervicale C7 : Vertèbre de transition reliant l'encolure mobile au thorax rigide.",
+        "intermediate": "Vertèbre cervicale C7 (Vertebra cervicalis VII (C7)). Vertèbre de transition reliant l'encolure mobile au thorax rigide. Appartient à « Squelette canin ».",
+        "advanced": "Vertèbre cervicale C7 — Vertebra cervicalis VII (C7). Vertèbre de transition reliant l'encolure mobile au thorax rigide. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-thoracolumbar": {
+      "name": "Rachis thoracolombaire et sacrum",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Axe porteur central reliant le garrot au bassin et transmettant la propulsion.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Rachis thoracolombaire et sacrum : Axe porteur central reliant le garrot au bassin et transmettant la propulsion.",
+        "intermediate": "Rachis thoracolombaire et sacrum (Vertebrae thoracicae, lumbales et sacrum). Axe porteur central reliant le garrot au bassin et transmettant la propulsion. Appartient à « Squelette canin ».",
+        "advanced": "Rachis thoracolombaire et sacrum — Vertebrae thoracicae, lumbales et sacrum. Axe porteur central reliant le garrot au bassin et transmettant la propulsion. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-vertebrae-thoracic": {
+      "name": "Vertèbres thoraciques (T1–T13)",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Portent les 13 paires de côtes du chien et soutiennent la région du garrot.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Vertèbres thoraciques (T1–T13) : Portent les 13 paires de côtes du chien et soutiennent la région du garrot.",
+        "intermediate": "Vertèbres thoraciques (T1–T13) (Vertebrae thoracicae (T1–T13)). Portent les 13 paires de côtes du chien et soutiennent la région du garrot. Appartient à « Squelette canin ».",
+        "advanced": "Vertèbres thoraciques (T1–T13) — Vertebrae thoracicae (T1–T13). Portent les 13 paires de côtes du chien et soutiennent la région du garrot. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-vertebra-l1": {
+      "name": "Vertèbre lombaire L1",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Première vertèbre lombaire située juste en arrière de la dernière côte.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Vertèbre lombaire L1 : Première vertèbre lombaire située juste en arrière de la dernière côte.",
+        "intermediate": "Vertèbre lombaire L1 (Vertebra lumbalis I (L1)). Première vertèbre lombaire située juste en arrière de la dernière côte. Appartient à « Squelette canin ».",
+        "advanced": "Vertèbre lombaire L1 — Vertebra lumbalis I (L1). Première vertèbre lombaire située juste en arrière de la dernière côte. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-vertebrae-lumbar": {
+      "name": "Vertèbres lombaires (L2–L7)",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Vertèbres lombaires (L2–L7) : Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop.",
+        "intermediate": "Vertèbres lombaires (L2–L7) (Vertebrae lumbales II–VII). Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop. Appartient à « Squelette canin ».",
+        "advanced": "Vertèbres lombaires (L2–L7) — Vertebrae lumbales II–VII. Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-sacrum": {
+      "name": "Sacrum",
+      "location": "Squelette canin (tail-pelvic).",
+      "function": "Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal).",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Sacrum : Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal).",
+        "intermediate": "Sacrum (Os sacrum). Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal). Appartient à « Squelette canin ».",
+        "advanced": "Sacrum — Os sacrum. Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal). Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-ribs": {
+      "name": "Côtes (I–XIII)",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Côtes (I–XIII) : Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial.",
+        "intermediate": "Côtes (I–XIII) (Costae (I–XIII)). Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial. Appartient à « Squelette canin ».",
+        "advanced": "Côtes (I–XIII) — Costae (I–XIII). Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial. Précision : veterinary-verified."
+      }
+    },
+    "dog-skel-sternum-group": {
+      "name": "Sternum et manubrium",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Sternum et manubrium : Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux.",
+        "intermediate": "Sternum et manubrium (Sternum et manubrium). Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux. Appartient à « Squelette canin ».",
+        "advanced": "Sternum et manubrium — Sternum et manubrium. Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux. Précision : veterinary-verified."
+      }
+    },
+    "dog-skel-manubrium": {
+      "name": "Manubrium sternal",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Première sternèbre crâniale saillante à la pointe du poitrail.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Manubrium sternal : Première sternèbre crâniale saillante à la pointe du poitrail.",
+        "intermediate": "Manubrium sternal (Manubrium sterni). Première sternèbre crâniale saillante à la pointe du poitrail. Appartient à « Squelette canin ».",
+        "advanced": "Manubrium sternal — Manubrium sterni. Première sternèbre crâniale saillante à la pointe du poitrail. Précision : veterinary-verified."
+      }
+    },
+    "dog-skel-sternum": {
+      "name": "Corps du sternum et processus xiphoïde",
+      "location": "Squelette canin (trunk-axial).",
+      "function": "Alignement des sternèbres fermant ventralement la cage thoracique.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Corps du sternum et processus xiphoïde : Alignement des sternèbres fermant ventralement la cage thoracique.",
+        "intermediate": "Corps du sternum et processus xiphoïde (Corpus sterni et processus xiphoideus). Alignement des sternèbres fermant ventralement la cage thoracique. Appartient à « Squelette canin ».",
+        "advanced": "Corps du sternum et processus xiphoïde — Corpus sterni et processus xiphoideus. Alignement des sternèbres fermant ventralement la cage thoracique. Précision : veterinary-verified."
+      }
+    },
+    "dog-skel-os-coxae": {
+      "name": "Os coxal (bassin)",
+      "location": "Squelette canin (tail-pelvic).",
+      "function": "Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Os coxal (bassin) : Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum.",
+        "intermediate": "Os coxal (bassin) (Os coxae (Ilium, ischium et pubis)). Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum. Appartient à « Squelette canin ».",
+        "advanced": "Os coxal (bassin) — Os coxae (Ilium, ischium et pubis). Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-os-penis": {
+      "name": "Os pénien (baculum)",
+      "location": "Squelette canin (tail-pelvic).",
+      "function": "Os hétérotopique typique du chien mâle protégeant l'urètre distal.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Os pénien (baculum) : Os hétérotopique typique du chien mâle protégeant l'urètre distal.",
+        "intermediate": "Os pénien (baculum) (Os penis (Baculum)). Os hétérotopique typique du chien mâle protégeant l'urètre distal. Appartient à « Squelette canin ».",
+        "advanced": "Os pénien (baculum) — Os penis (Baculum). Os hétérotopique typique du chien mâle protégeant l'urètre distal. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-limbs": {
+      "name": "Os des membres",
+      "location": "Squelette canin (forelimb).",
+      "function": "Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade.",
+      "importance": "Structure de référence (beginner) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Os des membres : Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade.",
+        "intermediate": "Os des membres (Ossa membrorum (thoracici et pelvini)). Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade. Appartient à « Squelette canin ».",
+        "advanced": "Os des membres — Ossa membrorum (thoracici et pelvini). Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-humerus": {
+      "name": "Humérus",
+      "location": "Squelette canin (forelimb).",
+      "function": "Os long du bras articulant l'épaule au coude.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Humérus : Os long du bras articulant l'épaule au coude.",
+        "intermediate": "Humérus (Humerus). Os long du bras articulant l'épaule au coude. Appartient à « Squelette canin ».",
+        "advanced": "Humérus — Humerus. Os long du bras articulant l'épaule au coude. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-radius": {
+      "name": "Radius",
+      "location": "Squelette canin (forelimb).",
+      "function": "Principal os porteur de l'avant-bras canin.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Radius : Principal os porteur de l'avant-bras canin.",
+        "intermediate": "Radius (Radius). Principal os porteur de l'avant-bras canin. Appartient à « Squelette canin ».",
+        "advanced": "Radius — Radius. Principal os porteur de l'avant-bras canin. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-ulna": {
+      "name": "Ulna (cubitus)",
+      "location": "Squelette canin (forelimb).",
+      "function": "Os caudal de l'avant-bras ; son olécrane forme le levier du coude.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Ulna (cubitus) : Os caudal de l'avant-bras ; son olécrane forme le levier du coude.",
+        "intermediate": "Ulna (cubitus) (Ulna). Os caudal de l'avant-bras ; son olécrane forme le levier du coude. Appartient à « Squelette canin ».",
+        "advanced": "Ulna (cubitus) — Ulna. Os caudal de l'avant-bras ; son olécrane forme le levier du coude. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-forepaw": {
+      "name": "Os de la main (patte antérieure)",
+      "location": "Squelette canin (forelimb).",
+      "function": "Carpe, métacarpes et phalanges de la patte avant digitigrade du chien.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Os de la main (patte antérieure) : Carpe, métacarpes et phalanges de la patte avant digitigrade du chien.",
+        "intermediate": "Os de la main (patte antérieure) (Ossa manus (Carpus, metacarpus, phalanges)). Carpe, métacarpes et phalanges de la patte avant digitigrade du chien. Appartient à « Squelette canin ».",
+        "advanced": "Os de la main (patte antérieure) — Ossa manus (Carpus, metacarpus, phalanges). Carpe, métacarpes et phalanges de la patte avant digitigrade du chien. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-carpus": {
+      "name": "Carpe",
+      "location": "Squelette canin (forelimb).",
+      "function": "Sept os courts formant le poignet canin et amortissant l'impact au sol.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Carpe : Sept os courts formant le poignet canin et amortissant l'impact au sol.",
+        "intermediate": "Carpe (Ossa carpi). Sept os courts formant le poignet canin et amortissant l'impact au sol. Appartient à « Squelette canin ».",
+        "advanced": "Carpe — Ossa carpi. Sept os courts formant le poignet canin et amortissant l'impact au sol. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-metacarpus": {
+      "name": "Métacarpiens (I–V)",
+      "location": "Squelette canin (forelimb).",
+      "function": "Quatre rayons porteurs (II–V) plus le pouce réduit (ergot).",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Métacarpiens (I–V) : Quatre rayons porteurs (II–V) plus le pouce réduit (ergot).",
+        "intermediate": "Métacarpiens (I–V) (Ossa metacarpalia (I–V)). Quatre rayons porteurs (II–V) plus le pouce réduit (ergot). Appartient à « Squelette canin ».",
+        "advanced": "Métacarpiens (I–V) — Ossa metacarpalia (I–V). Quatre rayons porteurs (II–V) plus le pouce réduit (ergot). Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-phalanges-thoracic": {
+      "name": "Phalanges antérieures",
+      "location": "Squelette canin (forelimb).",
+      "function": "Os des doigts portant les coussinets et les griffes non rétractiles du chien.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Phalanges antérieures : Os des doigts portant les coussinets et les griffes non rétractiles du chien.",
+        "intermediate": "Phalanges antérieures (Ossa digitorum manus). Os des doigts portant les coussinets et les griffes non rétractiles du chien. Appartient à « Squelette canin ».",
+        "advanced": "Phalanges antérieures — Ossa digitorum manus. Os des doigts portant les coussinets et les griffes non rétractiles du chien. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-thigh": {
+      "name": "Fémur et rotule",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Bras de levier proximal du membre postérieur et sa poulie rotulienne.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fémur et rotule : Bras de levier proximal du membre postérieur et sa poulie rotulienne.",
+        "intermediate": "Fémur et rotule (Os femoris et patella). Bras de levier proximal du membre postérieur et sa poulie rotulienne. Appartient à « Squelette canin ».",
+        "advanced": "Fémur et rotule — Os femoris et patella. Bras de levier proximal du membre postérieur et sa poulie rotulienne. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-femur": {
+      "name": "Fémur",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Os le plus robuste du postérieur entre la hanche et le grasset.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fémur : Os le plus robuste du postérieur entre la hanche et le grasset.",
+        "intermediate": "Fémur (Os femoris). Os le plus robuste du postérieur entre la hanche et le grasset. Appartient à « Squelette canin ».",
+        "advanced": "Fémur — Os femoris. Os le plus robuste du postérieur entre la hanche et le grasset. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-patella": {
+      "name": "Patella (rotule)",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Patella (rotule) : Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset.",
+        "intermediate": "Patella (rotule) (Patella). Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset. Appartient à « Squelette canin ».",
+        "advanced": "Patella (rotule) — Patella. Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-crus": {
+      "name": "Tibia et fibula",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Squelette de la jambe entre le grasset et le jarret.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tibia et fibula : Squelette de la jambe entre le grasset et le jarret.",
+        "intermediate": "Tibia et fibula (Tibia et fibula). Squelette de la jambe entre le grasset et le jarret. Appartient à « Squelette canin ».",
+        "advanced": "Tibia et fibula — Tibia et fibula. Squelette de la jambe entre le grasset et le jarret. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-tibia": {
+      "name": "Tibia",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Principal os porteur de la jambe canine.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tibia : Principal os porteur de la jambe canine.",
+        "intermediate": "Tibia (Tibia). Principal os porteur de la jambe canine. Appartient à « Squelette canin ».",
+        "advanced": "Tibia — Tibia. Principal os porteur de la jambe canine. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-fibula": {
+      "name": "Fibula (péroné)",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Os fin latéral offrant des insertions musculaires et stabilisant le tarse.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fibula (péroné) : Os fin latéral offrant des insertions musculaires et stabilisant le tarse.",
+        "intermediate": "Fibula (péroné) (Fibula). Os fin latéral offrant des insertions musculaires et stabilisant le tarse. Appartient à « Squelette canin ».",
+        "advanced": "Fibula (péroné) — Fibula. Os fin latéral offrant des insertions musculaires et stabilisant le tarse. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-hindpaw": {
+      "name": "Os du pied (patte postérieure)",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Tarse, métatarses et phalanges propulsant le chien lors de la course.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Os du pied (patte postérieure) : Tarse, métatarses et phalanges propulsant le chien lors de la course.",
+        "intermediate": "Os du pied (patte postérieure) (Ossa pedis (Tarsus, metatarsus, phalanges)). Tarse, métatarses et phalanges propulsant le chien lors de la course. Appartient à « Squelette canin ».",
+        "advanced": "Os du pied (patte postérieure) — Ossa pedis (Tarsus, metatarsus, phalanges). Tarse, métatarses et phalanges propulsant le chien lors de la course. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-tarsus": {
+      "name": "Tarse (jarret)",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tarse (jarret) : Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille.",
+        "intermediate": "Tarse (jarret) (Ossa tarsi). Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille. Appartient à « Squelette canin ».",
+        "advanced": "Tarse (jarret) — Ossa tarsi. Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-metatarsus": {
+      "name": "Métatarsiens",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Os longs formant la partie verticale au-dessus des doigts postérieurs.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Métatarsiens : Os longs formant la partie verticale au-dessus des doigts postérieurs.",
+        "intermediate": "Métatarsiens (Ossa metatarsalia). Os longs formant la partie verticale au-dessus des doigts postérieurs. Appartient à « Squelette canin ».",
+        "advanced": "Métatarsiens — Ossa metatarsalia. Os longs formant la partie verticale au-dessus des doigts postérieurs. Précision : ct-reconstructed."
+      }
+    },
+    "dog-skel-phalanges-pelvic": {
+      "name": "Phalanges postérieures",
+      "location": "Squelette canin (hindlimb).",
+      "function": "Os des doigts postérieurs transmettant la poussée au sol.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Phalanges postérieures : Os des doigts postérieurs transmettant la poussée au sol.",
+        "intermediate": "Phalanges postérieures (Ossa digitorum pedis). Os des doigts postérieurs transmettant la poussée au sol. Appartient à « Squelette canin ».",
+        "advanced": "Phalanges postérieures — Ossa digitorum pedis. Os des doigts postérieurs transmettant la poussée au sol. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-trunk-group": {
+      "name": "Muscles de la tête, du cou et du tronc",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation.",
+      "importance": "Structure de référence (beginner) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles de la tête, du cou et du tronc : Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation.",
+        "intermediate": "Muscles de la tête, du cou et du tronc (Musculi capitis, colli et trunci). Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation. Appartient à « Musculature canine ».",
+        "advanced": "Muscles de la tête, du cou et du tronc — Musculi capitis, colli et trunci. Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-masseter": {
+      "name": "Muscle masséter",
+      "location": "Musculature canine (head-neck).",
+      "function": "Puissant muscle masticateur fermant la mâchoire sur la joue latérale.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle masséter : Puissant muscle masticateur fermant la mâchoire sur la joue latérale.",
+        "intermediate": "Muscle masséter (M. masseter). Puissant muscle masticateur fermant la mâchoire sur la joue latérale. Appartient à « Musculature canine ».",
+        "advanced": "Muscle masséter — M. masseter. Puissant muscle masticateur fermant la mâchoire sur la joue latérale. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-temporalis": {
+      "name": "Muscle temporal",
+      "location": "Musculature canine (head-neck).",
+      "function": "Plus volumineux muscle masticateur canin, comblant la fosse temporale.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle temporal : Plus volumineux muscle masticateur canin, comblant la fosse temporale.",
+        "intermediate": "Muscle temporal (M. temporalis). Plus volumineux muscle masticateur canin, comblant la fosse temporale. Appartient à « Musculature canine ».",
+        "advanced": "Muscle temporal — M. temporalis. Plus volumineux muscle masticateur canin, comblant la fosse temporale. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-brachiocephalicus": {
+      "name": "Muscle brachiocéphalique",
+      "location": "Musculature canine (head-neck).",
+      "function": "Avance le membre antérieur et fléchit latéralement l'encolure.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle brachiocéphalique : Avance le membre antérieur et fléchit latéralement l'encolure.",
+        "intermediate": "Muscle brachiocéphalique (M. brachiocephalicus). Avance le membre antérieur et fléchit latéralement l'encolure. Appartient à « Musculature canine ».",
+        "advanced": "Muscle brachiocéphalique — M. brachiocephalicus. Avance le membre antérieur et fléchit latéralement l'encolure. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-sternocephalicus": {
+      "name": "Muscle sternocéphalique",
+      "location": "Musculature canine (head-neck).",
+      "function": "Fléchit la tête et le cou vers le bas et le côté.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle sternocéphalique : Fléchit la tête et le cou vers le bas et le côté.",
+        "intermediate": "Muscle sternocéphalique (M. sternocephalicus). Fléchit la tête et le cou vers le bas et le côté. Appartient à « Musculature canine ».",
+        "advanced": "Muscle sternocéphalique — M. sternocephalicus. Fléchit la tête et le cou vers le bas et le côté. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-omotransversarius": {
+      "name": "Muscle omotransversaire",
+      "location": "Musculature canine (head-neck).",
+      "function": "Tire l'épaule vers l'avant lors du trot et du galop.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle omotransversaire : Tire l'épaule vers l'avant lors du trot et du galop.",
+        "intermediate": "Muscle omotransversaire (M. omotransversarius). Tire l'épaule vers l'avant lors du trot et du galop. Appartient à « Musculature canine ».",
+        "advanced": "Muscle omotransversaire — M. omotransversarius. Tire l'épaule vers l'avant lors du trot et du galop. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-trapezius": {
+      "name": "Muscle trapèze",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Élève et stabilise la scapula contre la ligne dorsale.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle trapèze : Élève et stabilise la scapula contre la ligne dorsale.",
+        "intermediate": "Muscle trapèze (M. trapezius). Élève et stabilise la scapula contre la ligne dorsale. Appartient à « Musculature canine ».",
+        "advanced": "Muscle trapèze — M. trapezius. Élève et stabilise la scapula contre la ligne dorsale. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-latissimus-dorsi": {
+      "name": "Muscle grand dorsal",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle grand dorsal : Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant.",
+        "intermediate": "Muscle grand dorsal (M. latissimus dorsi). Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant. Appartient à « Musculature canine ».",
+        "advanced": "Muscle grand dorsal — M. latissimus dorsi. Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-epaxial": {
+      "name": "Muscles épaxiaux",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Longent le rachis pour étendre le dos et absorber la torsion en virage.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles épaxiaux : Longent le rachis pour étendre le dos et absorber la torsion en virage.",
+        "intermediate": "Muscles épaxiaux (Musculi epaxiales (Iliocostalis, longissimus, transversospinalis)). Longent le rachis pour étendre le dos et absorber la torsion en virage. Appartient à « Musculature canine ».",
+        "advanced": "Muscles épaxiaux — Musculi epaxiales (Iliocostalis, longissimus, transversospinalis). Longent le rachis pour étendre le dos et absorber la torsion en virage. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-serratus-ventralis": {
+      "name": "Muscle dentelé ventral",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Principale sangle musculaire suspendant le thorax entre les scapulas.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle dentelé ventral : Principale sangle musculaire suspendant le thorax entre les scapulas.",
+        "intermediate": "Muscle dentelé ventral (M. serratus ventralis). Principale sangle musculaire suspendant le thorax entre les scapulas. Appartient à « Musculature canine ».",
+        "advanced": "Muscle dentelé ventral — M. serratus ventralis. Principale sangle musculaire suspendant le thorax entre les scapulas. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-obliquus-externus-abdominis": {
+      "name": "Muscle oblique externe",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Forme la paroi latérale abdominale et protège les viscères.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle oblique externe : Forme la paroi latérale abdominale et protège les viscères.",
+        "intermediate": "Muscle oblique externe (M. obliquus externus abdominis). Forme la paroi latérale abdominale et protège les viscères. Appartient à « Musculature canine ».",
+        "advanced": "Muscle oblique externe — M. obliquus externus abdominis. Forme la paroi latérale abdominale et protège les viscères. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-rectus-abdominis": {
+      "name": "Muscle droit de l'abdomen",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Soutient le plancher abdominal et fléchit le dos.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle droit de l'abdomen : Soutient le plancher abdominal et fléchit le dos.",
+        "intermediate": "Muscle droit de l'abdomen (M. rectus abdominis). Soutient le plancher abdominal et fléchit le dos. Appartient à « Musculature canine ».",
+        "advanced": "Muscle droit de l'abdomen — M. rectus abdominis. Soutient le plancher abdominal et fléchit le dos. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-diaphragm": {
+      "name": "Diaphragme",
+      "location": "Musculature canine (trunk-axial).",
+      "function": "Cloison musculotendineuse inspiratoire séparant thorax et abdomen.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Diaphragme : Cloison musculotendineuse inspiratoire séparant thorax et abdomen.",
+        "intermediate": "Diaphragme (Diaphragma). Cloison musculotendineuse inspiratoire séparant thorax et abdomen. Appartient à « Musculature canine ».",
+        "advanced": "Diaphragme — Diaphragma. Cloison musculotendineuse inspiratoire séparant thorax et abdomen. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-shoulder": {
+      "name": "Muscles de l'épaule",
+      "location": "Musculature canine (forelimb).",
+      "function": "Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles de l'épaule : Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète.",
+        "intermediate": "Muscles de l'épaule (Mm. deltoideus, supraspinatus et infraspinatus). Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète. Appartient à « Musculature canine ».",
+        "advanced": "Muscles de l'épaule — Mm. deltoideus, supraspinatus et infraspinatus. Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-deltoideus": {
+      "name": "Muscle deltoïde",
+      "location": "Musculature canine (forelimb).",
+      "function": "Fléchit l'épaule et porte le bras en abduction.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle deltoïde : Fléchit l'épaule et porte le bras en abduction.",
+        "intermediate": "Muscle deltoïde (M. deltoideus). Fléchit l'épaule et porte le bras en abduction. Appartient à « Musculature canine ».",
+        "advanced": "Muscle deltoïde — M. deltoideus. Fléchit l'épaule et porte le bras en abduction. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-supraspinatus": {
+      "name": "Muscle supra-épineux",
+      "location": "Musculature canine (forelimb).",
+      "function": "Étend l'épaule et la stabilise vers l'avant.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle supra-épineux : Étend l'épaule et la stabilise vers l'avant.",
+        "intermediate": "Muscle supra-épineux (M. supraspinatus). Étend l'épaule et la stabilise vers l'avant. Appartient à « Musculature canine ».",
+        "advanced": "Muscle supra-épineux — M. supraspinatus. Étend l'épaule et la stabilise vers l'avant. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-infraspinatus": {
+      "name": "Muscle infra-épineux",
+      "location": "Musculature canine (forelimb).",
+      "function": "Agit comme un ligament collatéral dynamique latéral de l'épaule.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle infra-épineux : Agit comme un ligament collatéral dynamique latéral de l'épaule.",
+        "intermediate": "Muscle infra-épineux (M. infraspinatus). Agit comme un ligament collatéral dynamique latéral de l'épaule. Appartient à « Musculature canine ».",
+        "advanced": "Muscle infra-épineux — M. infraspinatus. Agit comme un ligament collatéral dynamique latéral de l'épaule. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-arm-brachial": {
+      "name": "Muscles du bras",
+      "location": "Musculature canine (forelimb).",
+      "function": "Regroupent le triceps extenseur et les fléchisseurs du coude.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles du bras : Regroupent le triceps extenseur et les fléchisseurs du coude.",
+        "intermediate": "Muscles du bras (Mm. triceps brachii, biceps brachii et brachialis). Regroupent le triceps extenseur et les fléchisseurs du coude. Appartient à « Musculature canine ».",
+        "advanced": "Muscles du bras — Mm. triceps brachii, biceps brachii et brachialis. Regroupent le triceps extenseur et les fléchisseurs du coude. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-triceps-brachii": {
+      "name": "Muscle triceps brachial",
+      "location": "Musculature canine (forelimb).",
+      "function": "Puissant extenseur du coude maintenant le membre en appui.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle triceps brachial : Puissant extenseur du coude maintenant le membre en appui.",
+        "intermediate": "Muscle triceps brachial (M. triceps brachii). Puissant extenseur du coude maintenant le membre en appui. Appartient à « Musculature canine ».",
+        "advanced": "Muscle triceps brachial — M. triceps brachii. Puissant extenseur du coude maintenant le membre en appui. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-biceps-brachii": {
+      "name": "Muscle biceps brachial",
+      "location": "Musculature canine (forelimb).",
+      "function": "Fléchit le coude et étend l'épaule.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle biceps brachial : Fléchit le coude et étend l'épaule.",
+        "intermediate": "Muscle biceps brachial (M. biceps brachii). Fléchit le coude et étend l'épaule. Appartient à « Musculature canine ».",
+        "advanced": "Muscle biceps brachial — M. biceps brachii. Fléchit le coude et étend l'épaule. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-brachialis": {
+      "name": "Muscle brachial",
+      "location": "Musculature canine (forelimb).",
+      "function": "Fléchisseur pur du coude longeant la face latérale de l'humérus.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle brachial : Fléchisseur pur du coude longeant la face latérale de l'humérus.",
+        "intermediate": "Muscle brachial (M. brachialis). Fléchisseur pur du coude longeant la face latérale de l'humérus. Appartient à « Musculature canine ».",
+        "advanced": "Muscle brachial — M. brachialis. Fléchisseur pur du coude longeant la face latérale de l'humérus. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-forearm": {
+      "name": "Muscles de l'avant-bras",
+      "location": "Musculature canine (forelimb).",
+      "function": "Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles de l'avant-bras : Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure.",
+        "intermediate": "Muscles de l'avant-bras (Musculi antebrachii (Extensores et flexores)). Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure. Appartient à « Musculature canine ».",
+        "advanced": "Muscles de l'avant-bras — Musculi antebrachii (Extensores et flexores). Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-extensor-carpi-radialis": {
+      "name": "Extenseur radial du carpe",
+      "location": "Musculature canine (forelimb).",
+      "function": "Principal extenseur du poignet avant la pose de la patte.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Extenseur radial du carpe : Principal extenseur du poignet avant la pose de la patte.",
+        "intermediate": "Extenseur radial du carpe (M. extensor carpi radialis). Principal extenseur du poignet avant la pose de la patte. Appartient à « Musculature canine ».",
+        "advanced": "Extenseur radial du carpe — M. extensor carpi radialis. Principal extenseur du poignet avant la pose de la patte. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-extensor-digitorum-communis": {
+      "name": "Extenseur commun des doigts",
+      "location": "Musculature canine (forelimb).",
+      "function": "Étend les doigts II à V pendant la foulée.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Extenseur commun des doigts : Étend les doigts II à V pendant la foulée.",
+        "intermediate": "Extenseur commun des doigts (M. extensor digitorum communis). Étend les doigts II à V pendant la foulée. Appartient à « Musculature canine ».",
+        "advanced": "Extenseur commun des doigts — M. extensor digitorum communis. Étend les doigts II à V pendant la foulée. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-flexor-carpi-ulnaris": {
+      "name": "Fléchisseur ulnaire du carpe",
+      "location": "Musculature canine (forelimb).",
+      "function": "Fléchit le carpe lors du lever de la patte.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fléchisseur ulnaire du carpe : Fléchit le carpe lors du lever de la patte.",
+        "intermediate": "Fléchisseur ulnaire du carpe (M. flexor carpi ulnaris). Fléchit le carpe lors du lever de la patte. Appartient à « Musculature canine ».",
+        "advanced": "Fléchisseur ulnaire du carpe — M. flexor carpi ulnaris. Fléchit le carpe lors du lever de la patte. Précision : veterinary-verified."
+      }
+    },
+    "dog-musc-gluteal": {
+      "name": "Muscles fessiers et pelvitrochantériens",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Puissante masse motrice de la hanche chez les canidés.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles fessiers et pelvitrochantériens : Puissante masse motrice de la hanche chez les canidés.",
+        "intermediate": "Muscles fessiers et pelvitrochantériens (Mm. glutei et pelvitrochanterici). Puissante masse motrice de la hanche chez les canidés. Appartient à « Musculature canine ».",
+        "advanced": "Muscles fessiers et pelvitrochantériens — Mm. glutei et pelvitrochanterici. Puissante masse motrice de la hanche chez les canidés. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-gluteus-superficialis": {
+      "name": "Fessier superficiel",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend la hanche et porte le membre en abduction.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fessier superficiel : Étend la hanche et porte le membre en abduction.",
+        "intermediate": "Fessier superficiel (M. gluteus superficialis). Étend la hanche et porte le membre en abduction. Appartient à « Musculature canine ».",
+        "advanced": "Fessier superficiel — M. gluteus superficialis. Étend la hanche et porte le membre en abduction. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-gluteus-medius": {
+      "name": "Fessier moyen",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Principal extenseur de la hanche durant le galop.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fessier moyen : Principal extenseur de la hanche durant le galop.",
+        "intermediate": "Fessier moyen (M. gluteus medius). Principal extenseur de la hanche durant le galop. Appartient à « Musculature canine ».",
+        "advanced": "Fessier moyen — M. gluteus medius. Principal extenseur de la hanche durant le galop. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-gluteus-profundus": {
+      "name": "Fessier profond",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Stabilise la tête fémorale dans l'acétabulum.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fessier profond : Stabilise la tête fémorale dans l'acétabulum.",
+        "intermediate": "Fessier profond (M. gluteus profundus). Stabilise la tête fémorale dans l'acétabulum. Appartient à « Musculature canine ».",
+        "advanced": "Fessier profond — M. gluteus profundus. Stabilise la tête fémorale dans l'acétabulum. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-tensor-fasciae-latae": {
+      "name": "Tenseur du fascia lata",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fléchit la hanche et tend la fascia latérale de la cuisse.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tenseur du fascia lata : Fléchit la hanche et tend la fascia latérale de la cuisse.",
+        "intermediate": "Tenseur du fascia lata (M. tensor fasciae latae). Fléchit la hanche et tend la fascia latérale de la cuisse. Appartient à « Musculature canine ».",
+        "advanced": "Tenseur du fascia lata — M. tensor fasciae latae. Fléchit la hanche et tend la fascia latérale de la cuisse. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-iliopsoas": {
+      "name": "Muscle iliopsoas",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fléchisseur majeur de la hanche avançant la cuisse.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle iliopsoas : Fléchisseur majeur de la hanche avançant la cuisse.",
+        "intermediate": "Muscle iliopsoas (M. iliopsoas). Fléchisseur majeur de la hanche avançant la cuisse. Appartient à « Musculature canine ».",
+        "advanced": "Muscle iliopsoas — M. iliopsoas. Fléchisseur majeur de la hanche avançant la cuisse. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-obturator-externus": {
+      "name": "Obturateur externe",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Rotateur externe et stabilisateur profond de la hanche.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Obturateur externe : Rotateur externe et stabilisateur profond de la hanche.",
+        "intermediate": "Obturateur externe (M. obturatorius externus). Rotateur externe et stabilisateur profond de la hanche. Appartient à « Musculature canine ».",
+        "advanced": "Obturateur externe — M. obturatorius externus. Rotateur externe et stabilisateur profond de la hanche. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-obturator-internus": {
+      "name": "Obturateur interne",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Stabilise la face caudale de la hanche.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Obturateur interne : Stabilise la face caudale de la hanche.",
+        "intermediate": "Obturateur interne (M. obturatorius internus). Stabilise la face caudale de la hanche. Appartient à « Musculature canine ».",
+        "advanced": "Obturateur interne — M. obturatorius internus. Stabilise la face caudale de la hanche. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-gemelli": {
+      "name": "Muscles jumeaux",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Assistent la rotation latérale de la hanche avec l'obturateur interne.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles jumeaux : Assistent la rotation latérale de la hanche avec l'obturateur interne.",
+        "intermediate": "Muscles jumeaux (Mm. gemelli). Assistent la rotation latérale de la hanche avec l'obturateur interne. Appartient à « Musculature canine ».",
+        "advanced": "Muscles jumeaux — Mm. gemelli. Assistent la rotation latérale de la hanche avec l'obturateur interne. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-quadratus-femoris": {
+      "name": "Carré fémoral",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend et fait tourner latéralement le fémur.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Carré fémoral : Étend et fait tourner latéralement le fémur.",
+        "intermediate": "Carré fémoral (M. quadratus femoris). Étend et fait tourner latéralement le fémur. Appartient à « Musculature canine ».",
+        "advanced": "Carré fémoral — M. quadratus femoris. Étend et fait tourner latéralement le fémur. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-quadriceps-group": {
+      "name": "Groupe quadriceps et couturier",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Puissants extenseurs du grasset protégeant la rotule.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Groupe quadriceps et couturier : Puissants extenseurs du grasset protégeant la rotule.",
+        "intermediate": "Groupe quadriceps et couturier (Mm. quadriceps femoris et sartorius). Puissants extenseurs du grasset protégeant la rotule. Appartient à « Musculature canine ».",
+        "advanced": "Groupe quadriceps et couturier — Mm. quadriceps femoris et sartorius. Puissants extenseurs du grasset protégeant la rotule. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-quadriceps-femoris": {
+      "name": "Quadriceps fémoral (4 chefs)",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Principal extenseur du genou (grasset) via le ligament patellaire.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Quadriceps fémoral (4 chefs) : Principal extenseur du genou (grasset) via le ligament patellaire.",
+        "intermediate": "Quadriceps fémoral (4 chefs) (M. quadriceps femoris (4 chefs)). Principal extenseur du genou (grasset) via le ligament patellaire. Appartient à « Musculature canine ».",
+        "advanced": "Quadriceps fémoral (4 chefs) — M. quadriceps femoris (4 chefs). Principal extenseur du genou (grasset) via le ligament patellaire. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-sartorius": {
+      "name": "Muscle couturier (sartorius)",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fléchit la hanche et avance le membre postérieur.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle couturier (sartorius) : Fléchit la hanche et avance le membre postérieur.",
+        "intermediate": "Muscle couturier (sartorius) (M. sartorius). Fléchit la hanche et avance le membre postérieur. Appartient à « Musculature canine ».",
+        "advanced": "Muscle couturier (sartorius) — M. sartorius. Fléchit la hanche et avance le membre postérieur. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-hamstrings": {
+      "name": "Muscles ischio-jambiers et adducteurs",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fournissent la majeure partie de l'accélération au galop.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles ischio-jambiers et adducteurs : Fournissent la majeure partie de l'accélération au galop.",
+        "intermediate": "Muscles ischio-jambiers et adducteurs (Mm. biceps femoris, semitendinosus, semimembranosus, gracilis). Fournissent la majeure partie de l'accélération au galop. Appartient à « Musculature canine ».",
+        "advanced": "Muscles ischio-jambiers et adducteurs — Mm. biceps femoris, semitendinosus, semimembranosus, gracilis. Fournissent la majeure partie de l'accélération au galop. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-biceps-femoris": {
+      "name": "Biceps fémoral",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend hanche, grasset et jarret lors de la propulsion.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Biceps fémoral : Étend hanche, grasset et jarret lors de la propulsion.",
+        "intermediate": "Biceps fémoral (M. biceps femoris). Étend hanche, grasset et jarret lors de la propulsion. Appartient à « Musculature canine ».",
+        "advanced": "Biceps fémoral — M. biceps femoris. Étend hanche, grasset et jarret lors de la propulsion. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-semitendinosus": {
+      "name": "Semi-tendineux",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend la hanche et fléchit le grasset en course.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Semi-tendineux : Étend la hanche et fléchit le grasset en course.",
+        "intermediate": "Semi-tendineux (M. semitendinosus). Étend la hanche et fléchit le grasset en course. Appartient à « Musculature canine ».",
+        "advanced": "Semi-tendineux — M. semitendinosus. Étend la hanche et fléchit le grasset en course. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-semimembranosus": {
+      "name": "Semi-membraneux",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend puissamment la hanche et ramène le membre vers l'axe.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Semi-membraneux : Étend puissamment la hanche et ramène le membre vers l'axe.",
+        "intermediate": "Semi-membraneux (M. semimembranosus). Étend puissamment la hanche et ramène le membre vers l'axe. Appartient à « Musculature canine ».",
+        "advanced": "Semi-membraneux — M. semimembranosus. Étend puissamment la hanche et ramène le membre vers l'axe. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-gracilis": {
+      "name": "Gracile (droit interne)",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Principal adducteur plat de la face médiale de la cuisse.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Gracile (droit interne) : Principal adducteur plat de la face médiale de la cuisse.",
+        "intermediate": "Gracile (droit interne) (M. gracilis). Principal adducteur plat de la face médiale de la cuisse. Appartient à « Musculature canine ».",
+        "advanced": "Gracile (droit interne) — M. gracilis. Principal adducteur plat de la face médiale de la cuisse. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-adductor": {
+      "name": "Muscle adducteur",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Maintient le membre postérieur aligné sous le bassin.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle adducteur : Maintient le membre postérieur aligné sous le bassin.",
+        "intermediate": "Muscle adducteur (M. adductor). Maintient le membre postérieur aligné sous le bassin. Appartient à « Musculature canine ».",
+        "advanced": "Muscle adducteur — M. adductor. Maintient le membre postérieur aligné sous le bassin. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-pectineus": {
+      "name": "Muscle pectiné",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Petit adducteur et fléchisseur médial de la hanche.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle pectiné : Petit adducteur et fléchisseur médial de la hanche.",
+        "intermediate": "Muscle pectiné (M. pectineus). Petit adducteur et fléchisseur médial de la hanche. Appartient à « Musculature canine ».",
+        "advanced": "Muscle pectiné — M. pectineus. Petit adducteur et fléchisseur médial de la hanche. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-crus": {
+      "name": "Muscles de la jambe",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Actionnent le jarret (tarse) et les doigts postérieurs.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscles de la jambe : Actionnent le jarret (tarse) et les doigts postérieurs.",
+        "intermediate": "Muscles de la jambe (Musculi cruris (Gastrocnemius, tibialis, flexores/extensores)). Actionnent le jarret (tarse) et les doigts postérieurs. Appartient à « Musculature canine ».",
+        "advanced": "Muscles de la jambe — Musculi cruris (Gastrocnemius, tibialis, flexores/extensores). Actionnent le jarret (tarse) et les doigts postérieurs. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-gastrocnemius": {
+      "name": "Gastrocnémien",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend le jarret via le tendon calcanéen commun.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Gastrocnémien : Étend le jarret via le tendon calcanéen commun.",
+        "intermediate": "Gastrocnémien (M. gastrocnemius). Étend le jarret via le tendon calcanéen commun. Appartient à « Musculature canine ».",
+        "advanced": "Gastrocnémien — M. gastrocnemius. Étend le jarret via le tendon calcanéen commun. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-flexor-digitorum-superficialis-pelvic": {
+      "name": "Fléchisseur superficiel des doigts (postérieur)",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Traverse la pointe du jarret pour fléchir les doigts.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fléchisseur superficiel des doigts (postérieur) : Traverse la pointe du jarret pour fléchir les doigts.",
+        "intermediate": "Fléchisseur superficiel des doigts (postérieur) (M. flexor digitorum superficialis). Traverse la pointe du jarret pour fléchir les doigts. Appartient à « Musculature canine ».",
+        "advanced": "Fléchisseur superficiel des doigts (postérieur) — M. flexor digitorum superficialis. Traverse la pointe du jarret pour fléchir les doigts. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-flexor-digitorum-profundus-pelvic": {
+      "name": "Fléchisseur profond des doigts (postérieur)",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend le jarret et fléchit les phalanges distales.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Fléchisseur profond des doigts (postérieur) : Étend le jarret et fléchit les phalanges distales.",
+        "intermediate": "Fléchisseur profond des doigts (postérieur) (M. flexor digitorum profundus). Étend le jarret et fléchit les phalanges distales. Appartient à « Musculature canine ».",
+        "advanced": "Fléchisseur profond des doigts (postérieur) — M. flexor digitorum profundus. Étend le jarret et fléchit les phalanges distales. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-popliteus": {
+      "name": "Muscle poplité",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fléchit et fait tourner médialement le grasset.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Muscle poplité : Fléchit et fait tourner médialement le grasset.",
+        "intermediate": "Muscle poplité (M. popliteus). Fléchit et fait tourner médialement le grasset. Appartient à « Musculature canine ».",
+        "advanced": "Muscle poplité — M. popliteus. Fléchit et fait tourner médialement le grasset. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-tibialis-cranialis": {
+      "name": "Tibial crânial",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fléchit le jarret pendant la phase aérienne de la foulée.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tibial crânial : Fléchit le jarret pendant la phase aérienne de la foulée.",
+        "intermediate": "Tibial crânial (M. tibialis cranialis). Fléchit le jarret pendant la phase aérienne de la foulée. Appartient à « Musculature canine ».",
+        "advanced": "Tibial crânial — M. tibialis cranialis. Fléchit le jarret pendant la phase aérienne de la foulée. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-extensor-digitorum-longus": {
+      "name": "Long extenseur des doigts",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Étend les doigts et fléchit le jarret.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Long extenseur des doigts : Étend les doigts et fléchit le jarret.",
+        "intermediate": "Long extenseur des doigts (M. extensor digitorum longus). Étend les doigts et fléchit le jarret. Appartient à « Musculature canine ».",
+        "advanced": "Long extenseur des doigts — M. extensor digitorum longus. Étend les doigts et fléchit le jarret. Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-extensor-digitorum-lateralis": {
+      "name": "Extenseur latéral des doigts",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Assiste l'extension du doigt latéral (V).",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Extenseur latéral des doigts : Assiste l'extension du doigt latéral (V).",
+        "intermediate": "Extenseur latéral des doigts (M. extensor digitorum lateralis). Assiste l'extension du doigt latéral (V). Appartient à « Musculature canine ».",
+        "advanced": "Extenseur latéral des doigts — M. extensor digitorum lateralis. Assiste l'extension du doigt latéral (V). Précision : ct-reconstructed."
+      }
+    },
+    "dog-musc-fibularis-longus": {
+      "name": "Long fibulaire (péronier)",
+      "location": "Musculature canine (hindlimb).",
+      "function": "Fléchit le tarse et stabilise la face latérale du jarret.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Long fibulaire (péronier) : Fléchit le tarse et stabilise la face latérale du jarret.",
+        "intermediate": "Long fibulaire (péronier) (M. fibularis longus). Fléchit le tarse et stabilise la face latérale du jarret. Appartient à « Musculature canine ».",
+        "advanced": "Long fibulaire (péronier) — M. fibularis longus. Fléchit le tarse et stabilise la face latérale du jarret. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-brain-cerebrum": {
+      "name": "Télencéphale (cerveau)",
+      "location": "Viscères et système nerveux canins (nervous-sensory).",
+      "function": "Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell).",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Télencéphale (cerveau) : Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell).",
+        "intermediate": "Télencéphale (cerveau) (Telencephalon (Cerebrum)). Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell). Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Télencéphale (cerveau) — Telencephalon (Cerebrum). Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell). Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-brain-cerebellum": {
+      "name": "Cervelet",
+      "location": "Viscères et système nerveux canins (nervous-sensory).",
+      "function": "Coordonne la posture et la précision des mouvements à la course.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Cervelet : Coordonne la posture et la précision des mouvements à la course.",
+        "intermediate": "Cervelet (Cerebellum). Coordonne la posture et la précision des mouvements à la course. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Cervelet — Cerebellum. Coordonne la posture et la précision des mouvements à la course. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-brain-brainstem": {
+      "name": "Tronc cérébral",
+      "location": "Viscères et système nerveux canins (nervous-sensory).",
+      "function": "Assure les fonctions vitales automatiques (respiration, rythme cardiaque).",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tronc cérébral : Assure les fonctions vitales automatiques (respiration, rythme cardiaque).",
+        "intermediate": "Tronc cérébral (Truncus encephali). Assure les fonctions vitales automatiques (respiration, rythme cardiaque). Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Tronc cérébral — Truncus encephali. Assure les fonctions vitales automatiques (respiration, rythme cardiaque). Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-great-vessels": {
+      "name": "Gros vaisseaux thoraciques",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur.",
+      "importance": "Structure de référence (intermediate) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Gros vaisseaux thoraciques : Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur.",
+        "intermediate": "Gros vaisseaux thoraciques (Vasa majora (Aorta, venae cavae, vasa pulmonalia)). Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Gros vaisseaux thoraciques — Vasa majora (Aorta, venae cavae, vasa pulmonalia). Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-aorta": {
+      "name": "Aorte",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Artère principale distribuant le sang oxygéné à tout le corps.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Aorte : Artère principale distribuant le sang oxygéné à tout le corps.",
+        "intermediate": "Aorte (Aorta). Artère principale distribuant le sang oxygéné à tout le corps. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Aorte — Aorta. Artère principale distribuant le sang oxygéné à tout le corps. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-venae-cavae": {
+      "name": "Veines caves (crâniale et caudale)",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Ramènent le sang désoxygéné vers l'atrium droit du cœur.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Veines caves (crâniale et caudale) : Ramènent le sang désoxygéné vers l'atrium droit du cœur.",
+        "intermediate": "Veines caves (crâniale et caudale) (Venae cavae (cranialis et caudalis)). Ramènent le sang désoxygéné vers l'atrium droit du cœur. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Veines caves (crâniale et caudale) — Venae cavae (cranialis et caudalis). Ramènent le sang désoxygéné vers l'atrium droit du cœur. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-pulmonary-trunk": {
+      "name": "Tronc et artères pulmonaires",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Conduisent le sang pauvre en oxygène du ventricule droit aux poumons.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Tronc et artères pulmonaires : Conduisent le sang pauvre en oxygène du ventricule droit aux poumons.",
+        "intermediate": "Tronc et artères pulmonaires (Truncus pulmonalis et aa. pulmonales). Conduisent le sang pauvre en oxygène du ventricule droit aux poumons. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Tronc et artères pulmonaires — Truncus pulmonalis et aa. pulmonales. Conduisent le sang pauvre en oxygène du ventricule droit aux poumons. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-pulmonary-veins": {
+      "name": "Veines pulmonaires",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Rapportent le sang oxygéné des poumons vers l'atrium gauche.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Veines pulmonaires : Rapportent le sang oxygéné des poumons vers l'atrium gauche.",
+        "intermediate": "Veines pulmonaires (Venae pulmonales). Rapportent le sang oxygéné des poumons vers l'atrium gauche. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Veines pulmonaires — Venae pulmonales. Rapportent le sang oxygéné des poumons vers l'atrium gauche. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-trachea": {
+      "name": "Trachée",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Conduit cartilagineux dirigeant l'air vers les bronches et poumons.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Trachée : Conduit cartilagineux dirigeant l'air vers les bronches et poumons.",
+        "intermediate": "Trachée (Trachea). Conduit cartilagineux dirigeant l'air vers les bronches et poumons. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Trachée — Trachea. Conduit cartilagineux dirigeant l'air vers les bronches et poumons. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-thyroid": {
+      "name": "Glande thyroïde",
+      "location": "Viscères et système nerveux canins (cardiorespiratory).",
+      "function": "Glande endocrine bilobée réglant le métabolisme basal.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Glande thyroïde : Glande endocrine bilobée réglant le métabolisme basal.",
+        "intermediate": "Glande thyroïde (Glandula thyroidea). Glande endocrine bilobée réglant le métabolisme basal. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Glande thyroïde — Glandula thyroidea. Glande endocrine bilobée réglant le métabolisme basal. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-esophagus": {
+      "name": "Œsophage",
+      "location": "Viscères et système nerveux canins (digestive).",
+      "function": "Tube musculaire acheminant le bol alimentaire vers l'estomac.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Œsophage : Tube musculaire acheminant le bol alimentaire vers l'estomac.",
+        "intermediate": "Œsophage (Oesophagus). Tube musculaire acheminant le bol alimentaire vers l'estomac. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Œsophage — Oesophagus. Tube musculaire acheminant le bol alimentaire vers l'estomac. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-pancreas": {
+      "name": "Pancréas",
+      "location": "Viscères et système nerveux canins (digestive).",
+      "function": "Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine).",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Pancréas : Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine).",
+        "intermediate": "Pancréas (Pancreas). Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine). Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Pancréas — Pancreas. Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine). Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-small-intestine": {
+      "name": "Intestin grêle",
+      "location": "Viscères et système nerveux canins (digestive).",
+      "function": "Principal site d'absorption des nutriments (duodénum, jéjunum, iléon).",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Intestin grêle : Principal site d'absorption des nutriments (duodénum, jéjunum, iléon).",
+        "intermediate": "Intestin grêle (Intestinum tenue (Duodenum, jejunum, ileum)). Principal site d'absorption des nutriments (duodénum, jéjunum, iléon). Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Intestin grêle — Intestinum tenue (Duodenum, jejunum, ileum). Principal site d'absorption des nutriments (duodénum, jéjunum, iléon). Précision : veterinary-verified."
+      }
+    },
+    "dog-org-large-intestine": {
+      "name": "Gros intestin",
+      "location": "Viscères et système nerveux canins (digestive).",
+      "function": "Cæcum, côlon et rectum récupérant l'eau et stockant les selles.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Gros intestin : Cæcum, côlon et rectum récupérant l'eau et stockant les selles.",
+        "intermediate": "Gros intestin (Intestinum crassum (Caecum, colon, rectum)). Cæcum, côlon et rectum récupérant l'eau et stockant les selles. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Gros intestin — Intestinum crassum (Caecum, colon, rectum). Cæcum, côlon et rectum récupérant l'eau et stockant les selles. Précision : veterinary-verified."
+      }
+    },
+    "dog-org-urinary-bladder": {
+      "name": "Vessie urinaire",
+      "location": "Viscères et système nerveux canins (urogenital).",
+      "function": "Réservoir pelvien extensible stockant l'urine issue des reins.",
+      "importance": "Structure de référence (intermediate/advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Vessie urinaire : Réservoir pelvien extensible stockant l'urine issue des reins.",
+        "intermediate": "Vessie urinaire (Vesica urinaria). Réservoir pelvien extensible stockant l'urine issue des reins. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Vessie urinaire — Vesica urinaria. Réservoir pelvien extensible stockant l'urine issue des reins. Précision : ct-reconstructed."
+      }
+    },
+    "dog-org-prostate": {
+      "name": "Prostate",
+      "location": "Viscères et système nerveux canins (urogenital).",
+      "function": "Glande reproductrice mâle entourant l'urètre proximal.",
+      "importance": "Structure de référence (advanced) chez Canis lupus familiaris.",
+      "levels": {
+        "beginner": "Prostate : Glande reproductrice mâle entourant l'urètre proximal.",
+        "intermediate": "Prostate (Prostata). Glande reproductrice mâle entourant l'urètre proximal. Appartient à « Viscères et système nerveux canins ».",
+        "advanced": "Prostate — Prostata. Glande reproductrice mâle entourant l'urètre proximal. Précision : ct-reconstructed."
+      }
+    },
+    "fish-skel-neurocranium": {
+      "name": "Neurocrâne et anneaux orbitaires",
+      "location": "Squelette du saumon (head-neck).",
+      "function": "Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon.",
+      "importance": "Structure de référence (intermediate/advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Neurocrâne et anneaux orbitaires : Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon.",
+        "intermediate": "Neurocrâne et anneaux orbitaires (Neurocranium et annuli orbitales). Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon. Appartient à « Squelette du saumon ».",
+        "advanced": "Neurocrâne et anneaux orbitaires — Neurocranium et annuli orbitales. Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon. Précision : educational-schematic."
+      }
+    },
+    "fish-skel-jaws": {
+      "name": "Mâchoires (prémaxillaire, maxillaire, dentaire)",
+      "location": "Squelette du saumon (head-neck).",
+      "function": "Structure mobile adaptée à la capture des proies aquatiques.",
+      "importance": "Structure de référence (intermediate/advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Mâchoires (prémaxillaire, maxillaire, dentaire) : Structure mobile adaptée à la capture des proies aquatiques.",
+        "intermediate": "Mâchoires (prémaxillaire, maxillaire, dentaire) (Praemaxilla, maxilla et dentale). Structure mobile adaptée à la capture des proies aquatiques. Appartient à « Squelette du saumon ».",
+        "advanced": "Mâchoires (prémaxillaire, maxillaire, dentaire) — Praemaxilla, maxilla et dentale. Structure mobile adaptée à la capture des proies aquatiques. Précision : educational-schematic."
+      }
+    },
+    "fish-skel-spine-group": {
+      "name": "Colonne vertébrale complète",
+      "location": "Squelette du saumon (trunk-axial).",
+      "function": "Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale.",
+      "importance": "Structure de référence (intermediate) chez Salmo salar.",
+      "levels": {
+        "beginner": "Colonne vertébrale complète : Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale.",
+        "intermediate": "Colonne vertébrale complète (Columna vertebralis (Vertebrae abdominales et caudales)). Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale. Appartient à « Squelette du saumon ».",
+        "advanced": "Colonne vertébrale complète — Columna vertebralis (Vertebrae abdominales et caudales). Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale. Précision : educational-schematic."
+      }
+    },
+    "fish-skel-spine-trunk": {
+      "name": "Vertèbres abdominales (tronc)",
+      "location": "Squelette du saumon (trunk-axial).",
+      "function": "Portent les côtes protégeant les viscères dans la cavité abdominale.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Vertèbres abdominales (tronc) : Portent les côtes protégeant les viscères dans la cavité abdominale.",
+        "intermediate": "Vertèbres abdominales (tronc) (Vertebrae abdominales (Praecaudales)). Portent les côtes protégeant les viscères dans la cavité abdominale. Appartient à « Squelette du saumon ».",
+        "advanced": "Vertèbres abdominales (tronc) — Vertebrae abdominales (Praecaudales). Portent les côtes protégeant les viscères dans la cavité abdominale. Précision : educational-schematic."
+      }
+    },
+    "fish-skel-spine-caudal": {
+      "name": "Vertèbres caudales et urostyl",
+      "location": "Squelette du saumon (tail-pelvic).",
+      "function": "Soutiennent la nageoire caudale propulsive (homocerque).",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Vertèbres caudales et urostyl : Soutiennent la nageoire caudale propulsive (homocerque).",
+        "intermediate": "Vertèbres caudales et urostyl (Vertebrae caudales, urostylum et hypuralia). Soutiennent la nageoire caudale propulsive (homocerque). Appartient à « Squelette du saumon ».",
+        "advanced": "Vertèbres caudales et urostyl — Vertebrae caudales, urostylum et hypuralia. Soutiennent la nageoire caudale propulsive (homocerque). Précision : educational-schematic."
+      }
+    },
+    "fish-skel-pterygiophores": {
+      "name": "Ptérygiophores (radiaux)",
+      "location": "Squelette du saumon (fins-propulsion).",
+      "function": "Os internes ancrant les rayons des nageoires dorsale et anale.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Ptérygiophores (radiaux) : Os internes ancrant les rayons des nageoires dorsale et anale.",
+        "intermediate": "Ptérygiophores (radiaux) (Pterygiophora (Radiaux dorsaux et anaux)). Os internes ancrant les rayons des nageoires dorsale et anale. Appartient à « Squelette du saumon ».",
+        "advanced": "Ptérygiophores (radiaux) — Pterygiophora (Radiaux dorsaux et anaux). Os internes ancrant les rayons des nageoires dorsale et anale. Précision : educational-schematic."
+      }
+    },
+    "fish-skel-pelvic": {
+      "name": "Ceinture pelvienne (basiptérygium)",
+      "location": "Squelette du saumon (hindlimb).",
+      "function": "Os interne soutenant les nageoires pelviennes stabilisatrices.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Ceinture pelvienne (basiptérygium) : Os interne soutenant les nageoires pelviennes stabilisatrices.",
+        "intermediate": "Ceinture pelvienne (basiptérygium) (Cingulum pelvicum (Basipterygium)). Os interne soutenant les nageoires pelviennes stabilisatrices. Appartient à « Squelette du saumon ».",
+        "advanced": "Ceinture pelvienne (basiptérygium) — Cingulum pelvicum (Basipterygium). Os interne soutenant les nageoires pelviennes stabilisatrices. Précision : educational-schematic."
+      }
+    },
+    "fish-musc-body": {
+      "name": "Musculature du tronc (myomères)",
+      "location": "Musculature myomérique du saumon (trunk-axial).",
+      "function": "Blocs musculaires en W assurant la propulsion ondulatoire.",
+      "importance": "Structure de référence (beginner) chez Salmo salar.",
+      "levels": {
+        "beginner": "Musculature du tronc (myomères) : Blocs musculaires en W assurant la propulsion ondulatoire.",
+        "intermediate": "Musculature du tronc (myomères) (Musculatura trunci (Myomera)). Blocs musculaires en W assurant la propulsion ondulatoire. Appartient à « Musculature myomérique du saumon ».",
+        "advanced": "Musculature du tronc (myomères) — Musculatura trunci (Myomera). Blocs musculaires en W assurant la propulsion ondulatoire. Précision : educational-schematic."
+      }
+    },
+    "fish-musc-red-lateral": {
+      "name": "Muscle rouge latéral aérobie",
+      "location": "Musculature myomérique du saumon (trunk-axial).",
+      "function": "Bande superficielle riche en myoglobine pour la nage d'endurance et la migration.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Muscle rouge latéral aérobie : Bande superficielle riche en myoglobine pour la nage d'endurance et la migration.",
+        "intermediate": "Muscle rouge latéral aérobie (M. lateralis superficialis (Musculature rouge aérobie)). Bande superficielle riche en myoglobine pour la nage d'endurance et la migration. Appartient à « Musculature myomérique du saumon ».",
+        "advanced": "Muscle rouge latéral aérobie — M. lateralis superficialis (Musculature rouge aérobie). Bande superficielle riche en myoglobine pour la nage d'endurance et la migration. Précision : educational-schematic."
+      }
+    },
+    "fish-org-spinal-cord": {
+      "name": "Moelle épinière",
+      "location": "Viscères et organes sensoriels du saumon (nervous-sensory).",
+      "function": "Cordon nerveux dorsal logé dans le canal neural vertébral.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Moelle épinière : Cordon nerveux dorsal logé dans le canal neural vertébral.",
+        "intermediate": "Moelle épinière (Medulla spinalis). Cordon nerveux dorsal logé dans le canal neural vertébral. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Moelle épinière — Medulla spinalis. Cordon nerveux dorsal logé dans le canal neural vertébral. Précision : educational-schematic."
+      }
+    },
+    "fish-org-otoliths": {
+      "name": "Otolithes (oreille interne)",
+      "location": "Viscères et organes sensoriels du saumon (nervous-sensory).",
+      "function": "Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Otolithes (oreille interne) : Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon.",
+        "intermediate": "Otolithes (oreille interne) (Otolithi (Sagitta, lapillus, asteriscus)). Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Otolithes (oreille interne) — Otolithi (Sagitta, lapillus, asteriscus). Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon. Précision : educational-schematic."
+      }
+    },
+    "fish-org-liver": {
+      "name": "Foie et vésicule biliaire",
+      "location": "Viscères et organes sensoriels du saumon (digestive).",
+      "function": "Métabolisme énergétique et production de bile pour la digestion lipidique.",
+      "importance": "Structure de référence (intermediate/advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Foie et vésicule biliaire : Métabolisme énergétique et production de bile pour la digestion lipidique.",
+        "intermediate": "Foie et vésicule biliaire (Hepar et vesica biliaris). Métabolisme énergétique et production de bile pour la digestion lipidique. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Foie et vésicule biliaire — Hepar et vesica biliaris. Métabolisme énergétique et production de bile pour la digestion lipidique. Précision : educational-schematic."
+      }
+    },
+    "fish-org-stomach": {
+      "name": "Œsophage, estomac et cæca pyloriques",
+      "location": "Viscères et organes sensoriels du saumon (digestive).",
+      "function": "Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption.",
+      "importance": "Structure de référence (intermediate/advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Œsophage, estomac et cæca pyloriques : Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption.",
+        "intermediate": "Œsophage, estomac et cæca pyloriques (Oesophagus, gaster et caeca pylorica). Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Œsophage, estomac et cæca pyloriques — Oesophagus, gaster et caeca pylorica. Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption. Précision : educational-schematic."
+      }
+    },
+    "fish-org-intestine": {
+      "name": "Intestin",
+      "location": "Viscères et organes sensoriels du saumon (digestive).",
+      "function": "Assure l'absorption finale des nutriments.",
+      "importance": "Structure de référence (intermediate/advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Intestin : Assure l'absorption finale des nutriments.",
+        "intermediate": "Intestin (Intestinum). Assure l'absorption finale des nutriments. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Intestin — Intestinum. Assure l'absorption finale des nutriments. Précision : educational-schematic."
+      }
+    },
+    "fish-org-spleen": {
+      "name": "Rate",
+      "location": "Viscères et organes sensoriels du saumon (digestive).",
+      "function": "Organe hématopoïétique et immunitaire majeur chez les poissons osseux.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Rate : Organe hématopoïétique et immunitaire majeur chez les poissons osseux.",
+        "intermediate": "Rate (Lien (Splen)). Organe hématopoïétique et immunitaire majeur chez les poissons osseux. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Rate — Lien (Splen). Organe hématopoïétique et immunitaire majeur chez les poissons osseux. Précision : educational-schematic."
+      }
+    },
+    "fish-org-gonads": {
+      "name": "Gonades (ovaires / testicules)",
+      "location": "Viscères et organes sensoriels du saumon (urogenital).",
+      "function": "Produisent les œufs ou la laitance lors du retour en eau douce.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Gonades (ovaires / testicules) : Produisent les œufs ou la laitance lors du retour en eau douce.",
+        "intermediate": "Gonades (ovaires / testicules) (Gonades (Ovaria / Testes)). Produisent les œufs ou la laitance lors du retour en eau douce. Appartient à « Viscères et organes sensoriels du saumon ».",
+        "advanced": "Gonades (ovaires / testicules) — Gonades (Ovaria / Testes). Produisent les œufs ou la laitance lors du retour en eau douce. Précision : educational-schematic."
+      }
+    },
+    "fish-skin-eyes": {
+      "name": "Yeux et cristallin sphérique",
+      "location": "Peau, ligne latérale et nageoires du saumon (nervous-sensory).",
+      "function": "Vision aquatique adaptée à la réfraction de l'eau.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Yeux et cristallin sphérique : Vision aquatique adaptée à la réfraction de l'eau.",
+        "intermediate": "Yeux et cristallin sphérique (Bulbus oculi et lens sphaerica). Vision aquatique adaptée à la réfraction de l'eau. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
+        "advanced": "Yeux et cristallin sphérique — Bulbus oculi et lens sphaerica. Vision aquatique adaptée à la réfraction de l'eau. Précision : educational-schematic."
+      }
+    },
+    "fish-skin-lateral-line": {
+      "name": "Ligne latérale (neuromastes)",
+      "location": "Peau, ligne latérale et nageoires du saumon (nervous-sensory).",
+      "function": "Organe mécanosensoriel détectant les vibrations et courants aquatiques.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Ligne latérale (neuromastes) : Organe mécanosensoriel détectant les vibrations et courants aquatiques.",
+        "intermediate": "Ligne latérale (neuromastes) (Canalis lineae lateralis (Neuromastes)). Organe mécanosensoriel détectant les vibrations et courants aquatiques. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
+        "advanced": "Ligne latérale (neuromastes) — Canalis lineae lateralis (Neuromastes). Organe mécanosensoriel détectant les vibrations et courants aquatiques. Précision : educational-schematic."
+      }
+    },
+    "fish-skin-fins-group": {
+      "name": "Nageoires (membranes et rayons)",
+      "location": "Peau, ligne latérale et nageoires du saumon (fins-propulsion).",
+      "function": "Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson.",
+      "importance": "Structure de référence (intermediate) chez Salmo salar.",
+      "levels": {
+        "beginner": "Nageoires (membranes et rayons) : Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson.",
+        "intermediate": "Nageoires (membranes et rayons) (Pinnae (Membranae pinnarum)). Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
+        "advanced": "Nageoires (membranes et rayons) — Pinnae (Membranae pinnarum). Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson. Précision : educational-schematic."
+      }
+    },
+    "fish-skin-fins-median": {
+      "name": "Nageoires impaires (dorsale, adipeuse, anale, caudale)",
+      "location": "Peau, ligne latérale et nageoires du saumon (fins-propulsion).",
+      "function": "Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés).",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Nageoires impaires (dorsale, adipeuse, anale, caudale) : Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés).",
+        "intermediate": "Nageoires impaires (dorsale, adipeuse, anale, caudale) (Pinnae dorsalis, adiposa, analis et caudalis). Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés). Appartient à « Peau, ligne latérale et nageoires du saumon ».",
+        "advanced": "Nageoires impaires (dorsale, adipeuse, anale, caudale) — Pinnae dorsalis, adiposa, analis et caudalis. Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés). Précision : educational-schematic."
+      }
+    },
+    "fish-skin-fins-paired": {
+      "name": "Nageoires paires (pectorales et pelviennes)",
+      "location": "Peau, ligne latérale et nageoires du saumon (fins-propulsion).",
+      "function": "Contrôlent le freinage, le virage et le maintien vertical.",
+      "importance": "Structure de référence (advanced) chez Salmo salar.",
+      "levels": {
+        "beginner": "Nageoires paires (pectorales et pelviennes) : Contrôlent le freinage, le virage et le maintien vertical.",
+        "intermediate": "Nageoires paires (pectorales et pelviennes) (Pinnae pectorales et pelvicae). Contrôlent le freinage, le virage et le maintien vertical. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
+        "advanced": "Nageoires paires (pectorales et pelviennes) — Pinnae pectorales et pelvicae. Contrôlent le freinage, le virage et le maintien vertical. Précision : educational-schematic."
+      }
     }
   }
 }

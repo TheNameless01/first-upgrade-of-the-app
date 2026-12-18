@@ -197,7 +197,13 @@
     "limitationLabel": "Portée du modèle 3D",
     "challengeBadge": "Défi de synthèse",
     "pathProgress": "Progression du parcours",
-    "takeLevelQuiz": "Passer au quiz du niveau"
+    "takeLevelQuiz": "Passer au quiz du niveau",
+    "allSystems": "Tous les systèmes",
+    "speciesFactLabel": "Fait propre à l'espèce",
+    "misconceptionLabel": "Idée reçue à éviter",
+    "activityLabel": "Activité d'exploration 3D",
+    "summaryLabel": "À retenir",
+    "referencesLabel": "Références"
   },
   "quizzes": {
     "title": "Quiz et défis anatomiques",
@@ -218,6 +224,18 @@
     "sequenceReset": "Réinitialiser l'ordre",
     "submitAnswer": "Valider ma réponse",
     "selectedOrder": "Ordre sélectionné",
+    "shortAnswerPlaceholder": "Saisissez votre réponse anatomique...",
+    "sampleAnswerLabel": "Réponse attendue",
+    "modeLevel": "Par niveau",
+    "modeCumulative": "Examen cumulatif",
+    "modeReviewWrong": "Réviser les erreurs",
+    "allSystems": "Tous systèmes",
+    "noWrongQuestions": "Aucune erreur enregistrée pour cette espèce !",
+    "topicBreakdown": "Performance par thème",
+    "strengthsLabel": "Points forts",
+    "needsRevisionLabel": "À réviser",
+    "recommendedLessons": "Leçons recommandées",
+    "revisitHint": "Revoir la leçon associée",
     "types": {
       "identify-3d": "Identification 3D",
       "multiple-choice": "Choix multiple",
@@ -226,7 +244,20 @@
       "sequence-order": "Ordre physiologique",
       "fill-term": "Terme à compléter",
       "relationship": "Relation anatomique",
-      "scenario": "Scénario clinique"
+      "scenario": "Scénario clinique",
+      "species-compare": "Comparaison d'espèces",
+      "short-answer": "Réponse courte"
+    },
+    "topics": {
+      "body": "Organisation du corps",
+      "heart": "Système cardiovasculaire",
+      "respiratory": "Système respiratoire",
+      "digestive": "Système digestif",
+      "urinary": "Système urinaire",
+      "sensory": "Système nerveux et sensoriel",
+      "skeleton": "Système squelettique",
+      "muscles": "Système musculaire",
+      "integration": "Synthèse et intégration"
     }
   },
   "progress": {

@@ -1,20 +1,54 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Info, RotateCcw, X } from 'lucide-react';
+import {
+  BookOpen,
+  Check,
+  CheckCircle2,
+  Info,
+  RotateCcw,
+  Target,
+  X,
+} from 'lucide-react';
 import { getStructureById } from '../anatomy/structures';
 import { CREATURES } from '../creatures/registry';
-import { QUIZZES } from '../education/curriculum';
-import { useI18n } from '../i18n/I18nProvider';
+import { LESSONS, QUIZZES } from '../education/curriculum';
+import { normalizeSearchText, useI18n } from '../i18n/I18nProvider';
 import type {
   AdaptiveTopicId,
+  AnatomicalSystemId,
   LayerState,
   LearningLevel,
   QualityLevel,
+  QuestionAttemptRecord,
 } from '../types/anatomy';
 import { AnatomyViewport, type AnatomyViewportHandle } from './AnatomyViewport';
+
+type QuizMode = 'level' | 'cumulative' | 'review-wrong';
+
+interface SessionResultItem {
+  questionId: string;
+  topic: AdaptiveTopicId;
+  level: LearningLevel;
+  isCorrect: boolean;
+}
+
+const LEVEL_RANK: Record<LearningLevel, number> = {
+  beginner: 0,
+  intermediate: 1,
+  advanced: 2,
+};
+
+const SYSTEM_FILTER_OPTIONS: ('all' | AnatomicalSystemId)[] = [
+  'all',
+  'skeleton',
+  'muscles',
+  'organs',
+  'skin',
+];
 
 interface QuizzesViewProps {
   learningLevel: LearningLevel;
   quality: QualityLevel;
+  questionAttempts?: Record<string, QuestionAttemptRecord>;
   onChangeLevel: (level: LearningLevel) => void;
   onRecordAttempt?: (
     speciesId: string,
@@ -29,20 +63,24 @@ interface QuizzesViewProps {
     total: number,
     level?: LearningLevel,
   ) => void;
+  onGoToLearn?: (speciesId: string, level: LearningLevel) => void;
 }
 
 export const QuizzesView: React.FC<QuizzesViewProps> = ({
   learningLevel,
   quality,
+  questionAttempts,
   onChangeLevel,
   onRecordAttempt,
   onRecordScore,
+  onGoToLearn,
 }) => {
   const {
     t,
     getCreatureText,
     getQuizPrompt,
     getAdaptiveQuiz,
+    getAdaptiveLesson,
     getStructureText,
   } = useI18n();
   const viewportRef = useRef<AnatomyViewportHandle | null>(null);
@@ -53,12 +91,17 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
   );
 
   const [speciesId, setSpeciesId] = useState<string>('cat');
+  const [quizMode, setQuizMode] = useState<QuizMode>('level');
+  const [systemFilter, setSystemFilter] = useState<'all' | AnatomicalSystemId>(
+    'all',
+  );
   const [questionIdx, setQuestionIdx] = useState(0);
   const [answered, setAnswered] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
   const [chosenKey, setChosenKey] = useState<string | null>(null);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [sessionResults, setSessionResults] = useState<SessionResultItem[]>([]);
 
   // Interactive state for match-pairs
   const [activeLeftPair, setActiveLeftPair] = useState<string | null>(null);
@@ -67,33 +110,90 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
   // Interactive state for sequence-order
   const [selectedOrder, setSelectedOrder] = useState<string[]>([]);
 
-  const speciesQuizzes = useMemo(() => {
-    const list = QUIZZES.filter(
+  // Interactive state for short-answer
+  const [shortAnswerInput, setShortAnswerInput] = useState('');
+
+  // Snapshot the wrong question IDs when entering review-wrong mode or changing species,
+  // so answering correctly mid-session doesn't shift the array indices underneath the user.
+  const [wrongSnapshotIds, setWrongSnapshotIds] = useState<string[]>([]);
+
+  const computeWrongIds = (spId: string) =>
+    QUIZZES.filter(
+      (q) => q.speciesId === spId && questionAttempts?.[q.id]?.correct === false,
+    ).map((q) => q.id);
+
+  const wrongCountForSpecies = useMemo(
+    () =>
+      QUIZZES.filter(
+        (q) =>
+          q.speciesId === speciesId &&
+          questionAttempts?.[q.id]?.correct === false,
+      ).length,
+    [speciesId, questionAttempts],
+  );
+
+  const baseSpeciesQuizzes = useMemo(() => {
+    if (quizMode === 'cumulative') {
+      return QUIZZES.filter((q) => q.speciesId === speciesId).sort((a, b) => {
+        const lvlDiff = LEVEL_RANK[a.level] - LEVEL_RANK[b.level];
+        if (lvlDiff !== 0) return lvlDiff;
+        return (a.difficulty ?? 1) - (b.difficulty ?? 1);
+      });
+    }
+    if (quizMode === 'review-wrong') {
+      const idSet = new Set(wrongSnapshotIds);
+      return QUIZZES.filter(
+        (q) => q.speciesId === speciesId && idSet.has(q.id),
+      ).sort((a, b) => {
+        const lvlDiff = LEVEL_RANK[a.level] - LEVEL_RANK[b.level];
+        if (lvlDiff !== 0) return lvlDiff;
+        return (a.difficulty ?? 1) - (b.difficulty ?? 1);
+      });
+    }
+    return QUIZZES.filter(
       (q) => q.speciesId === speciesId && q.level === learningLevel,
-    );
-    return [...list].sort((a, b) => (a.difficulty ?? 1) - (b.difficulty ?? 1));
-  }, [speciesId, learningLevel]);
+    ).sort((a, b) => (a.difficulty ?? 1) - (b.difficulty ?? 1));
+  }, [speciesId, learningLevel, quizMode, wrongSnapshotIds]);
+
+  const speciesQuizzes = useMemo(() => {
+    if (systemFilter === 'all') return baseSpeciesQuizzes;
+    return baseSpeciesQuizzes.filter((q) => {
+      const sys = q.focusSystem ?? getStructureById(q.targetStructureId)?.system;
+      return sys === systemFilter;
+    });
+  }, [baseSpeciesQuizzes, systemFilter]);
 
   const activeQuestion = speciesQuizzes[questionIdx];
+  const activeLevel: LearningLevel = activeQuestion?.level ?? learningLevel;
   const adaptive = activeQuestion ? getAdaptiveQuiz(activeQuestion.id) : null;
   const targetMeta = activeQuestion
     ? getStructureById(activeQuestion.targetStructureId)
     : null;
 
-  // Deterministic shuffled order for pairs/sequences per question ID
+  // Deterministic shuffled order for pairs preserving ALL keys
   const shuffledRightPairs = useMemo(() => {
     const keys = [...(activeQuestion?.pairKeys ?? [])];
     if (keys.length <= 1) return keys;
     return [...keys].reverse().map((_, i, arr) =>
-      i % 2 === 0 && i + 1 < arr.length ? arr[i + 1] : i % 2 === 1 ? arr[i - 1] : arr[i],
+      i % 2 === 0 && i + 1 < arr.length
+        ? arr[i + 1]
+        : i % 2 === 1
+          ? arr[i - 1]
+          : arr[i],
     );
   }, [activeQuestion?.id, activeQuestion?.pairKeys]);
 
+  // Deterministic permutation for sequences preserving ALL elements (including 6+ step pathways)
   const shuffledSequenceKeys = useMemo(() => {
     const keys = [...(activeQuestion?.sequenceKeys ?? [])];
-    if (keys.length <= 2) return keys.reverse();
-    // Deterministic reorder so learners must arrange the real pathway
-    return [keys[2], keys[0], keys[4], keys[1], keys[3]].filter(Boolean);
+    if (keys.length <= 1) return keys;
+    if (keys.length === 2) return [...keys].reverse();
+    const odd = keys.filter((_, i) => i % 2 === 1);
+    const even = keys.filter((_, i) => i % 2 === 0);
+    const permuted = [...odd, ...even];
+    return permuted.every((k, i) => k === keys[i])
+      ? [...keys].reverse()
+      : permuted;
   }, [activeQuestion?.id, activeQuestion?.sequenceKeys]);
 
   // Configure 3D layers so deep targets (e.g., heart, diaphragm, clavicle) are clearly visible
@@ -122,6 +222,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
     setActiveLeftPair(null);
     setMatchedPairs({});
     setSelectedOrder([]);
+    setShortAnswerInput('');
   };
 
   // Focus 3D camera automatically when configured for the question
@@ -133,7 +234,11 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
       }, 280);
       return () => window.clearTimeout(id);
     }
-  }, [activeQuestion?.id, activeQuestion?.autoFocus, activeQuestion?.targetStructureId]);
+  }, [
+    activeQuestion?.id,
+    activeQuestion?.autoFocus,
+    activeQuestion?.targetStructureId,
+  ]);
 
   const finalizeAnswer = (correct: boolean, key: string | null) => {
     if (answered || !activeQuestion) return;
@@ -141,10 +246,19 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
     setIsCorrect(correct);
     setChosenKey(key);
     if (correct) setScore((s) => s + 1);
+    setSessionResults((prev) => [
+      ...prev,
+      {
+        questionId: activeQuestion.id,
+        topic: activeQuestion.topic ?? 'integration',
+        level: activeQuestion.level,
+        isCorrect: correct,
+      },
+    ]);
     onRecordAttempt?.(
       speciesId,
       activeQuestion.id,
-      learningLevel,
+      activeQuestion.level,
       correct,
       activeQuestion.topic,
     );
@@ -177,23 +291,56 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
     finalizeAnswer(allCorrect, 'sequence-order');
   };
 
+  const handleSubmitShortAnswer = (e?: React.FormEvent) => {
+    if (e) e.preventDefault();
+    if (answered || !activeQuestion) return;
+    const normInput = normalizeSearchText(shortAnswerInput);
+    if (!normInput) return;
+    const candidates = [
+      ...(adaptive?.acceptedKeywords ?? []),
+      ...(activeQuestion.acceptedAnswers ?? []),
+    ]
+      .map((kw) => normalizeSearchText(kw))
+      .filter((kw) => kw.length > 0);
+    const matched = candidates.some((kw) => normInput.includes(kw));
+    finalizeAnswer(matched, 'short-answer');
+  };
+
   const handleNext = () => {
     if (questionIdx + 1 >= speciesQuizzes.length) {
       setFinished(true);
-      onRecordScore(speciesId, score, speciesQuizzes.length, learningLevel);
+      onRecordScore(
+        speciesId,
+        score,
+        speciesQuizzes.length,
+        quizMode === 'level' ? learningLevel : undefined,
+      );
     } else {
       setQuestionIdx((i) => i + 1);
       resetQuestionState();
     }
   };
 
-  const restartQuiz = (newSpeciesId?: string, newLevel?: LearningLevel) => {
-    if (newSpeciesId) setSpeciesId(newSpeciesId);
-    if (newLevel) onChangeLevel(newLevel);
+  const restartQuiz = (opts?: {
+    speciesId?: string;
+    level?: LearningLevel;
+    mode?: QuizMode;
+    system?: 'all' | AnatomicalSystemId;
+  }) => {
+    const nextSpecies = opts?.speciesId ?? speciesId;
+    const nextMode = opts?.mode ?? quizMode;
+    if (opts?.speciesId) setSpeciesId(opts.speciesId);
+    if (opts?.level) onChangeLevel(opts.level);
+    if (opts?.mode) setQuizMode(opts.mode);
+    if (opts?.system) setSystemFilter(opts.system);
+    if (nextMode === 'review-wrong') {
+      setWrongSnapshotIds(computeWrongIds(nextSpecies));
+    }
     setQuestionIdx(0);
     resetQuestionState();
     setScore(0);
     setFinished(false);
+    setSessionResults([]);
   };
 
   const highlightId = answered
@@ -219,6 +366,50 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
       ? Math.round((score / speciesQuizzes.length) * 100)
       : 0;
 
+  // Session summary breakdown by topic
+  const topicBreakdown = useMemo(() => {
+    const map = new Map<
+      AdaptiveTopicId,
+      { topic: AdaptiveTopicId; correct: number; total: number }
+    >();
+    for (const r of sessionResults) {
+      const entry = map.get(r.topic) ?? { topic: r.topic, correct: 0, total: 0 };
+      entry.total += 1;
+      if (r.isCorrect) entry.correct += 1;
+      map.set(r.topic, entry);
+    }
+    return Array.from(map.values())
+      .map((item) => ({
+        ...item,
+        pct: Math.round((item.correct / item.total) * 100),
+      }))
+      .sort((a, b) => a.pct - b.pct);
+  }, [sessionResults]);
+
+  const strengths = useMemo(
+    () => topicBreakdown.filter((b) => b.pct >= 80),
+    [topicBreakdown],
+  );
+  const needsRevision = useMemo(
+    () => topicBreakdown.filter((b) => b.pct < 80),
+    [topicBreakdown],
+  );
+
+  const recommendedLessons = useMemo(() => {
+    if (needsRevision.length === 0) return [];
+    const weakTopics = new Set(needsRevision.map((b) => b.topic));
+    return LESSONS.filter(
+      (l) => l.speciesId === speciesId && l.topic && weakTopics.has(l.topic),
+    )
+      .sort((a, b) => {
+        const aExact = a.level === learningLevel ? 0 : 1;
+        const bExact = b.level === learningLevel ? 0 : 1;
+        if (aExact !== bExact) return aExact - bExact;
+        return (a.order ?? 0) - (b.order ?? 0);
+      })
+      .slice(0, 4);
+  }, [needsRevision, speciesId, learningLevel]);
+
   return (
     <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-10 space-y-6">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -230,33 +421,35 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
         </div>
 
         <div className="flex flex-wrap items-center gap-3 self-start">
-          {/* Level Selector */}
-          <div className="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
-            {(['beginner', 'intermediate', 'advanced'] as LearningLevel[]).map(
-              (lvl) => (
-                <button
-                  key={lvl}
-                  type="button"
-                  onClick={() => restartQuiz(undefined, lvl)}
-                  className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                    learningLevel === lvl
-                      ? 'bg-white text-slate-900 shadow-sm'
-                      : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  {t(`levels.${lvl}`)}
-                </button>
-              ),
-            )}
-          </div>
+          {/* Level Selector (active in level mode) */}
+          {quizMode === 'level' && (
+            <div className="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
+              {(['beginner', 'intermediate', 'advanced'] as LearningLevel[]).map(
+                (lvl) => (
+                  <button
+                    key={lvl}
+                    type="button"
+                    onClick={() => restartQuiz({ level: lvl })}
+                    className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                      learningLevel === lvl
+                        ? 'bg-white text-slate-900 shadow-sm'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {t(`levels.${lvl}`)}
+                  </button>
+                ),
+              )}
+            </div>
+          )}
 
           {/* Species Selector */}
-          <div className="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
             {readySpecies.map((c) => (
               <button
                 key={c.id}
                 type="button"
-                onClick={() => restartQuiz(c.id)}
+                onClick={() => restartQuiz({ speciesId: c.id })}
                 className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   speciesId === c.id
                     ? 'bg-white text-slate-900 shadow-sm'
@@ -270,24 +463,229 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
         </div>
       </div>
 
+      {/* Mode & System Filter Controls */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          {(
+            [
+              { id: 'level', label: t('quizzes.modeLevel') },
+              { id: 'cumulative', label: t('quizzes.modeCumulative') },
+              {
+                id: 'review-wrong',
+                label: `${t('quizzes.modeReviewWrong')}${wrongCountForSpecies > 0 ? ` (${wrongCountForSpecies})` : ''}`,
+              },
+            ] as const
+          ).map((mode) => (
+            <button
+              key={mode.id}
+              type="button"
+              onClick={() => restartQuiz({ mode: mode.id })}
+              className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                quizMode === mode.id
+                  ? 'bg-white text-teal-800 shadow-sm font-semibold'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              {mode.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          {SYSTEM_FILTER_OPTIONS.map((sys) => {
+            const count =
+              sys === 'all'
+                ? baseSpeciesQuizzes.length
+                : baseSpeciesQuizzes.filter((q) => {
+                    const qSys =
+                      q.focusSystem ?? getStructureById(q.targetStructureId)?.system;
+                    return qSys === sys;
+                  }).length;
+            return (
+              <button
+                key={sys}
+                type="button"
+                onClick={() => restartQuiz({ system: sys })}
+                className={`px-2.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 ${
+                  systemFilter === sys
+                    ? 'bg-white text-slate-900 shadow-sm'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <span>
+                  {sys === 'all' ? t('quizzes.allSystems') : t(`systems.${sys}`)}
+                </span>
+                <span className="font-mono-tabular text-[11px] text-slate-400">
+                  {count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       {finished ? (
-        <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center space-y-4">
-          <h2 className="text-xl font-bold text-slate-900">
-            {t('quizzes.finishedTitle')} · {t(`levels.${learningLevel}`)}
-          </h2>
-          <p className="text-3xl font-bold text-teal-700 font-mono-tabular">
-            {score} / {speciesQuizzes.length} ({accuracyPct}%)
-          </p>
-          <p className="text-xs text-slate-500 max-w-md mx-auto">
-            {t('progress.masteryNote')}
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+          <div className="text-center space-y-2">
+            <h2 className="text-xl font-bold text-slate-900">
+              {t('quizzes.finishedTitle')} ·{' '}
+              {quizMode === 'level'
+                ? t(`levels.${learningLevel}`)
+                : quizMode === 'cumulative'
+                  ? t('quizzes.modeCumulative')
+                  : t('quizzes.modeReviewWrong')}
+            </h2>
+            <p className="text-3xl font-bold text-teal-700 font-mono-tabular">
+              {score} / {speciesQuizzes.length} ({accuracyPct}%)
+            </p>
+            <p className="text-xs text-slate-500 max-w-md mx-auto">
+              {t('progress.masteryNote')}
+            </p>
+          </div>
+
+          {topicBreakdown.length > 0 && (
+            <div className="grid md:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
+              {/* Per-topic accuracy bars */}
+              <div className="space-y-3">
+                <h3 className="text-sm font-semibold text-slate-900">
+                  {t('quizzes.topicBreakdown')}
+                </h3>
+                <div className="space-y-2.5">
+                  {topicBreakdown.map((item) => (
+                    <div key={item.topic} className="space-y-1">
+                      <div className="flex items-center justify-between text-xs">
+                        <span className="font-medium text-slate-700">
+                          {t(`quizzes.topics.${item.topic}`)}
+                        </span>
+                        <span
+                          className={`font-mono-tabular font-semibold ${
+                            item.pct >= 80 ? 'text-emerald-700' : 'text-amber-700'
+                          }`}
+                        >
+                          {item.correct}/{item.total} ({item.pct}%)
+                        </span>
+                      </div>
+                      <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                        <div
+                          className={`h-full transition-all ${
+                            item.pct >= 80 ? 'bg-emerald-600' : 'bg-amber-500'
+                          }`}
+                          style={{ width: `${item.pct}%` }}
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Strengths, Needs Revision & Recommended Lessons */}
+              <div className="space-y-4">
+                {strengths.length > 0 && (
+                  <div className="space-y-1.5">
+                    <h3 className="text-xs font-semibold text-emerald-800 flex items-center gap-1.5">
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                      <span>{t('quizzes.strengthsLabel')}</span>
+                    </h3>
+                    <div className="flex flex-wrap gap-1.5">
+                      {strengths.map((s) => (
+                        <span
+                          key={s.topic}
+                          className="px-2.5 py-1 text-xs font-medium bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-lg"
+                        >
+                          {t(`quizzes.topics.${s.topic}`)}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {needsRevision.length > 0 && (
+                  <div className="space-y-1.5">
+                    <h3 className="text-xs font-semibold text-amber-800 flex items-center gap-1.5">
+                      <Target className="w-3.5 h-3.5" />
+                      <span>{t('quizzes.needsRevisionLabel')}</span>
+                    </h3>
+                    <div className="flex flex-wrap gap-1.5">
+                      {needsRevision.map((r) => (
+                        <span
+                          key={r.topic}
+                          className="px-2.5 py-1 text-xs font-medium bg-amber-50 border border-amber-200 text-amber-900 rounded-lg"
+                        >
+                          {t(`quizzes.topics.${r.topic}`)}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {recommendedLessons.length > 0 && (
+                  <div className="space-y-2 pt-1">
+                    <h3 className="text-xs font-semibold text-slate-800 flex items-center gap-1.5">
+                      <BookOpen className="w-3.5 h-3.5 text-teal-700" />
+                      <span>{t('quizzes.recommendedLessons')}</span>
+                    </h3>
+                    <div className="space-y-1.5">
+                      {recommendedLessons.map((lesson) => {
+                        const title =
+                          getAdaptiveLesson(lesson.id)?.title ?? lesson.id;
+                        return (
+                          <button
+                            key={lesson.id}
+                            type="button"
+                            onClick={() => onGoToLearn?.(speciesId, lesson.level)}
+                            className="w-full text-start px-3 py-2 text-xs bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-teal-300 rounded-xl transition-colors flex items-center justify-between gap-2 cursor-pointer"
+                          >
+                            <span className="font-medium text-slate-800">
+                              {title}
+                            </span>
+                            <span className="text-[11px] text-teal-700 shrink-0">
+                              {t(`levels.${lesson.level}`)}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <button
+              type="button"
+              onClick={() => restartQuiz()}
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer"
+            >
+              <RotateCcw className="w-4 h-4" />
+              <span>{t('actions.retry')}</span>
+            </button>
+            {quizMode !== 'review-wrong' && wrongCountForSpecies > 0 && (
+              <button
+                type="button"
+                onClick={() => restartQuiz({ mode: 'review-wrong', system: 'all' })}
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 text-sm font-semibold rounded-lg transition-colors cursor-pointer"
+              >
+                <span>
+                  {t('quizzes.modeReviewWrong')} ({wrongCountForSpecies})
+                </span>
+              </button>
+            )}
+          </div>
+        </div>
+      ) : speciesQuizzes.length === 0 ? (
+        <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center space-y-3">
+          <p className="text-sm font-medium text-slate-700">
+            {quizMode === 'review-wrong'
+              ? t('quizzes.noWrongQuestions')
+              : t('library.empty')}
           </p>
           <button
             type="button"
-            onClick={() => restartQuiz()}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer"
+            onClick={() => restartQuiz({ mode: 'level', system: 'all' })}
+            className="inline-flex items-center gap-2 px-4 py-2 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
           >
-            <RotateCcw className="w-4 h-4" />
-            <span>{t('actions.retry')}</span>
+            <span>{t('quizzes.modeLevel')}</span>
           </button>
         </div>
       ) : activeQuestion ? (
@@ -310,7 +708,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               thoracicWindow={true}
               explodeFactor={0}
               quality={quality}
-              learningLevel={learningLevel}
+              learningLevel={activeLevel}
               onSelectStructure={(id) => {
                 if (activeQuestion.type === 'identify-3d' && id && !answered) {
                   finalizeAnswer(id === activeQuestion.targetStructureId, id);
@@ -325,7 +723,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
                 <span className="tabular-nums font-medium">
                   {t('quizzes.questionProgress')} {questionIdx + 1} /{' '}
-                  {speciesQuizzes.length} · {t(`levels.${learningLevel}`)}
+                  {speciesQuizzes.length} · {t(`levels.${activeLevel}`)}
                 </span>
                 <span className="font-mono-tabular font-semibold text-teal-700">
                   {t('quizzes.score')}: {score}
@@ -391,11 +789,12 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 </div>
               )}
 
-              {/* 2. MULTIPLE CHOICE / RELATIONSHIP / SCENARIO / FILL TERM */}
+              {/* 2. MULTIPLE CHOICE / RELATIONSHIP / SCENARIO / FILL TERM / SPECIES COMPARE */}
               {(activeQuestion.type === 'multiple-choice' ||
                 activeQuestion.type === 'relationship' ||
                 activeQuestion.type === 'scenario' ||
-                activeQuestion.type === 'fill-term') && (
+                activeQuestion.type === 'fill-term' ||
+                activeQuestion.type === 'species-compare') && (
                 <div className="space-y-2">
                   {(activeQuestion.optionKeys ?? []).map((key) => {
                     const label = adaptive?.options?.[key] ?? key;
@@ -481,8 +880,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                         {activeQuestion.pairKeys.map((pk) => {
                           const isMatched = Boolean(matchedPairs[pk]);
                           const isSelectedLeft = activeLeftPair === pk;
-                          const pairOk =
-                            answered && matchedPairs[pk] === pk;
+                          const pairOk = answered && matchedPairs[pk] === pk;
                           return (
                             <button
                               key={pk}
@@ -591,6 +989,37 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                     )}
                   </div>
                 )}
+
+              {/* 6. SHORT ANSWER */}
+              {activeQuestion.type === 'short-answer' && (
+                <form onSubmit={handleSubmitShortAnswer} className="space-y-3">
+                  <input
+                    type="text"
+                    value={shortAnswerInput}
+                    disabled={answered}
+                    onChange={(e) => setShortAnswerInput(e.target.value)}
+                    placeholder={t('quizzes.shortAnswerPlaceholder')}
+                    className="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-teal-600 focus:bg-white disabled:opacity-70"
+                  />
+                  {!answered && (
+                    <button
+                      type="submit"
+                      disabled={!shortAnswerInput.trim()}
+                      className="w-full py-2 text-xs font-semibold bg-teal-700 disabled:bg-slate-300 hover:bg-teal-800 text-white rounded-lg transition-colors cursor-pointer"
+                    >
+                      {t('quizzes.submitAnswer')}
+                    </button>
+                  )}
+                  {answered && adaptive?.sampleAnswer && (
+                    <div className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700">
+                      <span className="font-semibold text-slate-900">
+                        {t('quizzes.sampleAnswerLabel')}:{' '}
+                      </span>
+                      <span>{adaptive.sampleAnswer}</span>
+                    </div>
+                  )}
+                </form>
+              )}
 
               {/* Rich Feedback */}
               {answered && (

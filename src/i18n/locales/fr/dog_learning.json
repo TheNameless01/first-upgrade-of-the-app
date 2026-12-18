@@ -1,0 +1,286 @@
+{
+  "lessons": {
+    "dog-beg-discover": {
+      "title": "Découvrir le chien domestique",
+      "objective": "Reconnaître la morphologie externe du chien (Canis lupus familiaris) et son adaptation à la course d'endurance.",
+      "prerequisite": "Aucune connaissance préalable requise.",
+      "explanation": "Le chien est un carnivore digitigrade bâti pour la course soutenue : poitrail profond, taille affinée, griffes non rétractiles faisant crampons au sol et coussinets plantaires amortissants.",
+      "terminology": [{ "term": "Canis lupus familiaris", "definition": "Nom scientifique du chien domestique." }, { "term": "Digitigrade", "definition": "Animal qui marche sur ses doigts plutôt que sur toute la plante." }],
+      "example": "Observez l'appui vertical des doigts antérieurs et postérieurs sur le sol.",
+      "speciesFact": "Contrairement au chat qui rétracte ses griffes, le chien garde ses griffes sorties en permanence pour une meilleure traction au sol.",
+      "misconception": "Le chien ne marche pas sur la paume : son « genou avant » est en réalité le poignet (carpe).",
+      "activityPrompt": "Faites pivoter le modèle en vue de profil et observez la profondeur du thorax par rapport à l'abdomen.",
+      "summary": "La silhouette canine reflète un coureur d'endurance digitigrade à thorax profond."
+    },
+    "dog-beg-skeleton": {
+      "title": "Introduction au squelette canin",
+      "objective": "Repérer les cinq grands ensembles osseux : crâne, colonne, cage thoracique, bassin et membres.",
+      "prerequisite": "Découvrir le chien domestique.",
+      "explanation": "Le squelette du chien compte environ 320 os (selon la longueur de la queue). Il forme une charpente légère mais résistante reliant les organes vitaux à de longs bras de levier locomoteurs.",
+      "terminology": [{ "term": "Squelette axial", "definition": "Crâne, colonne vertébrale, côtes et sternum." }, { "term": "Squelette appendiculaire", "definition": "Os des membres antérieurs et postérieurs." }],
+      "example": "Cliquez successivement sur la cage thoracique puis le bassin pour comparer leur rôle de protection et d'ancrage.",
+      "speciesFact": "Le chien possède 13 paires de côtes comme le chat, contre 18 chez le cheval.",
+      "activityPrompt": "Activez le mode Éclaté légèrement pour distinguer chaque grand groupe osseux."
+    },
+    "dog-beg-skull-jaw": {
+      "title": "Le crâne et la mâchoire du chien",
+      "objective": "Comprendre comment le crâne protège le cerveau et soutient l'odorat et la dentition canine.",
+      "prerequisite": "Introduction au squelette canin.",
+      "explanation": "Le crâne canin abrite des cavités nasales très vastes garnies de cornets olfactifs complexes, ainsi qu'une mâchoire puissante équipée de dents carnassières pour cisailler.",
+      "terminology": [{ "term": "Dents carnassières", "definition": "Molaires tranchantes typiques des carnivores." }],
+      "example": "Passez la couche os en Fantôme pour voir le cerveau logé dans la boîte crânienne.",
+      "speciesFact": "Selon la race (dolichocéphale, mésocéphale, brachycéphale), la longueur du museau varie fortement sans changer l'organisation de base des os."
+    },
+    "dog-beg-muscles": {
+      "title": "Les grands groupes musculaires",
+      "objective": "Identifier les masses musculaires du tronc, des membres antérieurs et des membres postérieurs.",
+      "prerequisite": "Introduction au squelette canin.",
+      "explanation": "Les muscles du chien tirent sur les os pour créer le trot et le galop. Les membres postérieurs fournissent la propulsion principale, tandis que les membres antérieurs absorbent les impacts et dirigent.",
+      "terminology": [{ "term": "Propulsion", "definition": "Poussée générée surtout par la croupe et les cuisses." }],
+      "example": "Comparez le volume des muscles des membres postérieurs à celui de l'épaule.",
+      "misconception": "Les muscles ne poussent jamais un os : ils se contractent toujours en tirant."
+    },
+    "dog-beg-organs-overview": {
+      "title": "Panorama des organes internes",
+      "objective": "Situer le cœur, les poumons, le foie, l'estomac et les intestins dans le thorax et l'abdomen.",
+      "prerequisite": "Les grands groupes musculaires.",
+      "explanation": "La cavité interne est divisée par le diaphragme : en avant se trouvent cœur et poumons ; en arrière se logent le foie, l'estomac et les intestins.",
+      "terminology": [{ "term": "Cavité thoracique", "definition": "Espace antérieur protégé par les côtes." }, { "term": "Cavité abdominale", "definition": "Espace postérieur abritant les viscères digestifs." }],
+      "example": "Masquez le squelette et les muscles pour admirer la disposition réelle des organes issus du CT."
+    },
+    "dog-beg-heart": {
+      "title": "Le cœur et la circulation sanguine",
+      "objective": "Localiser le cœur du chien entre les poumons et expliquer son rôle de pompe.",
+      "prerequisite": "Panorama des organes internes.",
+      "explanation": "Le cœur canin comporte quatre cavités et propulse en continu le sang vers les poumons (oxygénation) puis vers tout le corps. Contrairement au chat ou à la vache, les poumons du chien laissent naturellement apparaître le cœur sur le flanc gauche.",
+      "terminology": [{ "term": "Cor", "definition": "Organe musculaire central pompant le sang." }],
+      "example": "Pivotez sur le côté gauche pour repérer l'échancrure cardiaque entre les lobes pulmonaires.",
+      "speciesFact": "Chez un chien moyen au repos, le cœur bat entre 60 et 120 fois par minute."
+    },
+    "dog-beg-lungs": {
+      "title": "Les poumons et la respiration",
+      "objective": "Repérer les poumons gauche et droit et comprendre leur échange d'oxygène et de CO₂.",
+      "prerequisite": "Le cœur et la circulation sanguine.",
+      "explanation": "Les poumons absorbent l'oxygène de l'air inspiré pour nourrir les muscles et éliminent le dioxyde de carbone. Chez le chien, la respiration s'accélère (halètement) pour réguler la chaleur corporelle.",
+      "terminology": [{ "term": "Halètement", "definition": "Refroidissement évaporatif par la langue et les voies aériennes supérieures." }],
+      "example": "Observez le volume des lobes pulmonaires autour du cœur."
+    },
+    "dog-beg-digestion": {
+      "title": "L'estomac simple et les intestins",
+      "objective": "Comprendre l'organisation simple du tube digestif du chien omnivore-carnivore.",
+      "prerequisite": "Panorama des organes internes.",
+      "explanation": "Le chien possède un estomac simple à paroi acide qui prédigère les protéines, suivi d'un foie volumineux et d'un intestin relativement court comparé aux herbivores.",
+      "terminology": [{ "term": "Estomac simple", "definition": "Estomac unique à digestion acide et enzymatique." }],
+      "example": "Comparez visuellement la taille de l'estomac canin à l'immense rumen de la vache."
+    },
+    "dog-beg-brain": {
+      "title": "Le cerveau canin",
+      "objective": "Localiser l'encéphale dans la boîte crânienne et comprendre son rôle de commande.",
+      "prerequisite": "Le crâne et la mâchoire du chien.",
+      "explanation": "Le cerveau du chien (issue d'un atlas IRM de Cornell) contrôle les sens, la coordination motrice, la mémoire et les comportements sociaux.",
+      "terminology": [{ "term": "Encéphale", "definition": "Centre nerveux principal protégé par le crâne." }],
+      "example": "Cliquez sur le cerveau en vue supérieure avec le crâne en transparence."
+    },
+    "dog-beg-review": {
+      "title": "Défi synthèse — Niveau Débutant",
+      "objective": "Retrouver cœur, poumons, estomac, cerveau et membres dans une vue complète.",
+      "prerequisite": "Tous les modules Débutant du chien.",
+      "explanation": "Vérifiez votre maîtrise des grands repères externes et internes du chien avant de passer aux subdivisions intermédiaires.",
+      "terminology": [{ "term": "Intégration", "definition": "Relier chaque organe à son système et à sa position dans le corps." }],
+      "example": "Passez en revue chaque organe clé puis lancez le quiz Débutant."
+    },
+    "dog-int-cranium-spine": {
+      "title": "Crâne, mandibule et régions vertébrales",
+      "objective": "Distinguer crâne, mandibule, région cervicale, rachis thoracolombaire et queue.",
+      "prerequisite": "Niveau Débutant validé.",
+      "explanation": "Le rachis canin se divise en segments spécialisés : cervical très mobile, thoracique portant les côtes, lombaire souple permettant la double suspension du galop, et caudal pour l'équilibre.",
+      "terminology": [{ "term": "Mandibula", "definition": "Mâchoire inférieure mobile." }, { "term": "Rachis thoracolombaire", "definition": "Segments T1–T13 et L1–L7." }],
+      "example": "Cliquez sur chaque région vertébrale pour observer le changement de forme des vertèbres."
+    },
+    "dog-int-thoracic-cage": {
+      "title": "Côtes, sternum et scapula",
+      "objective": "Relier les côtes, le sternum et l'omoplate dans la protection thoracique.",
+      "prerequisite": "Crâne, mandibule et régions vertébrales.",
+      "explanation": "Le chien n'a pas de clavicule osseuse complète : sa scapula est suspendue au thorax par une sangle musculaire qui absorbe les chocs à chaque foulée.",
+      "terminology": [{ "term": "Scapula", "definition": "Os plat triangulaire de l'épaule." }],
+      "example": "Observez l'espace libre entre la scapula et le sternum en vue frontale."
+    },
+    "dog-int-paws-limbs": {
+      "title": "Anatomie des membres et des pattes",
+      "objective": "Identifier les segments du membre antérieur (patte, griffes) et postérieur (cuisse, jambe, pied).",
+      "prerequisite": "Côtes, sternum et scapula.",
+      "explanation": "Les pattes canines reposent sur quatre doigts porteurs (II à V) munis de coussinets et de griffes non rétractiles. Le doigt I (ergot) est réduit ou absent au postérieur.",
+      "terminology": [{ "term": "Ergot", "definition": "Vestige du pouce situé sur la face interne du métacarpe." }],
+      "example": "Zoomez sur la main (patte antérieure) pour observer l'alignement des métacarpiens."
+    },
+    "dog-int-muscles-locomotion": {
+      "title": "Muscles de la propulsion canine",
+      "objective": "Localiser dos, épaule, fessiers, quadriceps et ischio-jambiers.",
+      "prerequisite": "Anatomie des membres et des pattes.",
+      "explanation": "La coordination entre les muscles dorsaux flexibles, les fessiers, les ischio-jambiers et le quadriceps permet au chien des accélérations rapides et des virages serrés.",
+      "terminology": [{ "term": "Ischio-jambiers", "definition": "Groupe caudal de la cuisse (biceps fémoral, semi-tendineux, semi-membraneux)." }],
+      "example": "Isolez le groupe quadriceps puis comparez-le aux ischio-jambiers."
+    },
+    "dog-int-heart-vessels": {
+      "title": "Cœur et gros vaisseaux",
+      "objective": "Visualiser la jonction entre le cœur canin et ses grands axes vasculaires.",
+      "prerequisite": "Muscles de la propulsion canine.",
+      "explanation": "À la base du cœur émergent l'aorte, les veines caves et les vaisseaux pulmonaires reliant la circulation systémique et la circulation pulmonaire.",
+      "terminology": [{ "term": "Vasa majora", "definition": "Ensemble des grands vaisseaux quittant ou rejoignant le cœur." }],
+      "example": "Observez le cœur et les gros vaisseaux en vue dorsale et latérale droite."
+    },
+    "dog-int-respiratory": {
+      "title": "Trachée et arbre respiratoire",
+      "objective": "Relier la trachée aux deux poumons dans la ventilation.",
+      "prerequisite": "Cœur et gros vaisseaux.",
+      "explanation": "La trachée est un conduit renforcé par des anneaux cartilagineux incomplets en C permettant sa flexibilité lorsque le cou tourne.",
+      "terminology": [{ "term": "Trachea", "definition": "Voie aérienne principale entre larynx et bronches." }],
+      "example": "Suivez le trajet de la trachée depuis l'encolure jusqu'à l'entrée du thorax."
+    },
+    "dog-int-digestive-upper": {
+      "title": "Œsophage, estomac, foie et pancréas",
+      "objective": "Expliquer le rôle conjoint des organes digestifs antérieurs.",
+      "prerequisite": "Trachée et arbre respiratoire.",
+      "explanation": "Après le passage rapide dans l'œsophage, les aliments sont brassés dans l'estomac acide. Le foie produit la bile et le pancréas sécrète enzymes digestives et insuline.",
+      "terminology": [{ "term": "Pancréas", "definition": "Glande mixte exocrine et endocrine." }],
+      "example": "Repérez le pancréas niché à proximité immédiate de l'estomac et du duodénum."
+    },
+    "dog-int-digestive-lower": {
+      "title": "Intestin grêle, gros intestin et rate",
+      "objective": "Distinguer l'absorption des nutriments, la récupération d'eau et le rôle de la rate.",
+      "prerequisite": "Œsophage, estomac, foie et pancréas.",
+      "explanation": "L'intestin grêle absorbe l'essentiel des nutriments ; le gros intestin récupère l'eau. La rate, allongée à gauche, filtre le sang et stocke des globules rouges.",
+      "terminology": [{ "term": "Lien (rate)", "definition": "Organe lymphoïde et réservoir sanguin." }],
+      "example": "Observez la forme aplatie en langue de la rate canine sur le flanc gauche."
+    },
+    "dog-int-urinary-sensory": {
+      "title": "Reins, vessie et vision canine",
+      "objective": "Localiser l'appareil urinaire et observer la position fronto-latérale des yeux.",
+      "prerequisite": "Intestin grêle, gros intestin et rate.",
+      "explanation": "Les reins filtrent le sang en continu et acheminent l'urine vers la vessie pelvienne. Les yeux du chien offrent une bonne vision binoculaire frontale et une excellente détection du mouvement.",
+      "terminology": [{ "term": "Renes", "definition": "Organes épurateurs du sang produisant l'urine." }],
+      "example": "Notez que le rein droit est placé légèrement plus en avant que le rein gauche."
+    },
+    "dog-int-integration": {
+      "title": "Défi clinique — Niveau Intermédiaire",
+      "objective": "Relier voies respiratoires, circulation, digestion et pattes canines.",
+      "prerequisite": "Tous les modules Intermédiaire du chien.",
+      "explanation": "Consolidez votre compréhension des liens anatomiques inter-systèmes avant d'aborder l'anatomie fine du niveau Avancé.",
+      "terminology": [{ "term": "Homéostasie", "definition": "Équilibre dynamique assuré par la coopération de tous les systèmes." }],
+      "example": "Parcourez cœur → gros vaisseaux → trachée → estomac en mode Éclaté."
+    },
+    "dog-adv-axial-detail": {
+      "title": "Ostéologie axiale détaillée",
+      "objective": "Différencier atlas, axis, hyoïde, C7, L1 et sacrum.",
+      "prerequisite": "Niveau Intermédiaire validé.",
+      "explanation": "L'articulation atlanto-occipitale permet le « oui » et l'atlanto-axiale le « non ». L'appareil hyoïdien suspend la langue et le larynx, essentiels à la déglutition et à l'aboiement.",
+      "terminology": [{ "term": "Apparatus hyoideus", "definition": "Chaîne d'osselets suspendant langue et larynx." }, { "term": "Os sacrum", "definition": "Soudure des trois vertèbres sacrées." }],
+      "example": "Isolez C1 (atlas) et C2 (axis) à la base du crâne."
+    },
+    "dog-adv-appendicular-detail": {
+      "title": "Ostéologie détaillée des membres",
+      "objective": "Identifier humérus, radius, ulna, carpe, métacarpe, fibula et tarse.",
+      "prerequisite": "Ostéologie axiale détaillée.",
+      "explanation": "Contrairement au cheval qui perd la fibula et réduit ses doigts à un seul rayon III, le chien conserve une ulna et une fibula distinctes ainsi que quatre doigts porteurs complets.",
+      "terminology": [{ "term": "Radius / Ulna", "definition": "Deux os distincts permettant une légère pronation/supination." }],
+      "example": "Comparez le métacarpe canin (rayons I–V) au métacarpe III unique du cheval."
+    },
+    "dog-adv-mastication-neck": {
+      "title": "Muscles masticateurs et sangle thoracique",
+      "objective": "Analyser le rôle du temporal, du masséter, du brachiocéphalique et du dentelé ventral.",
+      "prerequisite": "Ostéologie détaillée des membres.",
+      "explanation": "Le muscle temporal est remarquablement massif chez les carnivores pour renforcer la morsure. Le dentelé ventral forme un hamac suspendant le thorax entre les deux scapulas.",
+      "terminology": [{ "term": "M. temporalis", "definition": "Principal fermeur de la mâchoire canine." }, { "term": "M. serratus ventralis", "definition": "Sangle musculaire porteuse du tronc." }],
+      "example": "Comparez l'épaisseur du temporal canin à celle des herbivores brouteurs."
+    },
+    "dog-adv-pelvic-biomechanics": {
+      "title": "Biomécanique pelvienne et course",
+      "objective": "Relier fessier moyen, iliopsoas, quadriceps, biceps fémoral et gastrocnémien.",
+      "prerequisite": "Muscles masticateurs et sangle thoracique.",
+      "explanation": "La synergie entre flexion puissante (iliopsoas) et extension explosive (fessier moyen, biceps fémoral, quadriceps, gastrocnémien) maximise la longueur de foulée et la vitesse de pointe.",
+      "terminology": [{ "term": "M. iliopsoas", "definition": "Fléchisseur profond majeur de la hanche." }],
+      "example": "Affichez en même temps quadriceps et biceps fémoral pour visualiser leur action antagoniste."
+    },
+    "dog-adv-great-vessels": {
+      "title": "Les quatre grands vaisseaux du cœur canin",
+      "objective": "Identifier séparément aorte, veines caves, tronc pulmonaire et veines pulmonaires.",
+      "prerequisite": "Biomécanique pelvienne et course.",
+      "explanation": "Le chien est l'espèce de notre atlas où les quatre axes majeurs autour du cœur sont séparés en maillages distincts : trajet veineux (veines caves → cœur droit → tronc pulmonaire → poumons) et trajet oxygéné (veines pulmonaires → cœur gauche → aorte).",
+      "terminology": [{ "term": "Truncus pulmonalis", "definition": "Conduit le sang veineux vers les poumons." }, { "term": "Aorta", "definition": "Distribue le sang oxygéné à tout l'organisme." }],
+      "example": "Isolez tour à tour chacun des quatre vaisseaux pour suivre la double circulation."
+    },
+    "dog-adv-ventilation-diaphragm": {
+      "title": "Mécanique ventilatoire et diaphragme",
+      "objective": "Expliquer le couplage entre diaphragme, muscles abdominaux et cage thoracique.",
+      "prerequisite": "Les quatre grands vaisseaux du cœur canin.",
+      "explanation": "La contraction inspiratoire du diaphragme abaisse la pression thoracique et attire l'air via la trachée. Les muscles abdominaux (oblique externe) assistent l'expiration active.",
+      "terminology": [{ "term": "Diaphragma", "definition": "Muscle inspiratoire principal." }],
+      "example": "Repérez la séparation exacte formée par le diaphragme entre poumons et foie."
+    },
+    "dog-adv-digestive-gdv": {
+      "title": "Topographie gastrique et torsion (SDTE)",
+      "objective": "Comprendre les rapports œsophage–estomac–rate impliqués dans le syndrome de dilatation-torsion.",
+      "prerequisite": "Mécanique ventilatoire et diaphragme.",
+      "explanation": "Chez les chiens à thorax profond, une distension gazeuse importante peut faire basculer l'estomac sur son axe, entraînant la rate et comprimant la veine cave caudale.",
+      "terminology": [{ "term": "SDTE (GDV)", "definition": "Syndrome de dilatation-torsion de l'estomac, urgence vétérinaire majeure." }],
+      "example": "Observez le contact direct entre la grande courbure de l'estomac et la rate."
+    },
+    "dog-adv-brain-mri": {
+      "title": "Neuroanatomie IRM et thyroïde",
+      "objective": "Distinguer télencéphale, cervelet, tronc cérébral et glande thyroïde.",
+      "prerequisite": "Topographie gastrique et torsion (SDTE).",
+      "explanation": "Issu de l'atlas IRM canin de Cornell, ce modèle montre les trois grandes subdivisions encéphaliques : cortex cérébral, cervelet (équilibre) et tronc cérébral (fonctions vitales).",
+      "terminology": [{ "term": "Cerebellum", "definition": "Coordination fine motrice et posturale." }],
+      "example": "Cachez le crâne et examinez la position caudale du cervelet sous le cerveau.",
+      "limitationNote": "Les nerfs crâniens individuels ne sont pas modélisés dans ce GLB."
+    },
+    "dog-adv-urogenital-male": {
+      "title": "Appareil urogénital mâle (prostate et os pénien)",
+      "objective": "Localiser reins, vessie, prostate et os pénien (baculum).",
+      "prerequisite": "Neuroanatomie IRM et thyroïde.",
+      "explanation": "Particularité des carnivores mâles, le chien possède une prostate entourant l'urètre proximal ainsi qu'un os pénien (baculum) soutenant le gland et protégeant l'urètre distal.",
+      "terminology": [{ "term": "Baculum (os penis)", "definition": "Os présent chez le chien mâle, absent chez le cheval et le taureau." }],
+      "example": "Comparez le bassin canin mâle avec celui des autres espèces de l'atlas."
+    },
+    "dog-adv-comparative-synthesis": {
+      "title": "Synthèse comparative — Niveau Avancé",
+      "objective": "Comparer les adaptations canines (baculum, griffes non rétractiles, double circulation) aux autres espèces.",
+      "prerequisite": "Tous les modules Avancé du chien.",
+      "explanation": "Ce module clôture le parcours canin en comparant la morphologie du coureur omnivore-carnivore à celles du chat, de la vache, du cheval et du saumon.",
+      "terminology": [{ "term": "Anatomie comparée", "definition": "Étude des ressemblances et adaptations entre espèces vertébrées." }],
+      "example": "Lancez l'examen cumulatif pour évaluer votre maîtrise sur les trois niveaux."
+    }
+  },
+  "quizzes": {
+    "dog-b-q1": { "prompt": "Cliquez sur la cage thoracique qui protège le cœur et les poumons.", "correctFeedback": "Exact ! Les 13 paires de côtes forment une armure souple autour du thorax.", "genericWrongFeedback": "Cherchez la grille osseuse derrière les épaules." },
+    "dog-b-q2": { "prompt": "Cliquez sur les muscles du membre postérieur (moteur de la course).", "correctFeedback": "Bravo ! C'est la principale source de propulsion du chien.", "genericWrongFeedback": "Sélectionnez les grandes masses musculaires des pattes arrière." },
+    "dog-b-q3": { "prompt": "Cliquez sur le cœur du chien entre les poumons.", "correctFeedback": "Parfait ! Chez le chien, l'échancrure cardiaque laisse voir directement le cœur.", "genericWrongFeedback": "Regardez dans le thorax sur le flanc gauche." },
+    "dog-b-q4": { "prompt": "Vrai ou faux : les poumons du chien échangent l'oxygène et le CO₂ et participent à la régulation thermique.", "correctFeedback": "Vrai ! Le halètement évacue la chaleur chez le chien.", "genericWrongFeedback": "Le chien transpire très peu par la peau et s'appuie sur le halètement." },
+    "dog-b-q5": { "prompt": "Comment qualifie-t-on la démarche du chien reposant sur ses doigts ?", "options": { "digitigrade": "Digitigrade (sur les doigts)", "unguligrade": "Unguligrade (sur un sabot)", "plantigrade": "Plantigrade (sur toute la plante)", "aquatic": "Nage ondulative" }, "correctFeedback": "Exact ! Le chien et le chat sont digitigrades.", "wrongFeedback": { "unguligrade": "Propre aux ongulés comme le cheval et la vache.", "plantigrade": "Propre à l'homme et à l'ours.", "aquatic": "Propre aux poissons comme le saumon." } },
+    "dog-b-q6": { "prompt": "Associez chaque organe canin à son rôle principal.", "pairs": { "heart": { "left": "Cœur", "right": "Pomper le sang" }, "lungs": { "left": "Poumons", "right": "Échanger O₂ et CO₂" }, "liver": { "left": "Foie", "right": "Produire la bile et métaboliser" }, "brain": { "left": "Cerveau", "right": "Commander sens et mouvements" } }, "correctFeedback": "Parfait ! Toutes les associations sont justes." },
+    "dog-b-q7": { "prompt": "Classez le trajet digestif de base du chien dans l'ordre.", "sequence": { "mouth": "Bouche et œsophage", "stomach": "Estomac simple", "intestines": "Intestins" }, "correctFeedback": "Bravo ! Bouche → Estomac → Intestins." },
+    "dog-b-q8": { "prompt": "Cliquez sur le cerveau du chien à l'intérieur du crâne.", "correctFeedback": "Exact ! Ce modèle provient de l'atlas IRM de Cornell.", "genericWrongFeedback": "Regardez tout en avant dans la boîte crânienne." },
+    "dog-b-q9": { "prompt": "Comparaison : quel type d'estomac possède le chien par rapport à la vache ?", "options": { "singleSimple": "Un seul estomac simple (vs 4 chez la vache)", "fourChambers": "Quatre poches gastriques", "noStomach": "Aucun estomac", "swimBladder": "Une vessie natatoire" }, "correctFeedback": "Exact ! Le chien est monogastrique, tandis que la vache est un ruminant.", "wrongFeedback": { "fourChambers": "C'est la vache qui possède rumen, réticulum, omasum et abomasum.", "noStomach": "Inexact.", "swimBladder": "Propre aux poissons osseux." } },
+    "dog-b-q10": { "prompt": "Quel organe double situé dans le thorax assure l'oxygénation du sang ?", "options": { "lungs": "Poumons", "liver": "Foie", "stomach": "Estomac", "pelvis": "Bassin" }, "correctFeedback": "Parfait ! Les poumons oxygènent le sang à chaque inspiration." },
+    "dog-i-q1": { "prompt": "Cliquez sur le foie dans l'abdomen antérieur du chien.", "correctFeedback": "Exact ! Le foie canin est grand et situé juste derrière le diaphragme.", "genericWrongFeedback": "Cherchez le grand organe brun-rouge en avant de l'estomac." },
+    "dog-i-q2": { "prompt": "Cliquez sur la scapula (omoplate) du membre antérieur.", "correctFeedback": "Bravo ! Elle s'attache au tronc uniquement par des muscles.", "genericWrongFeedback": "Sélectionnez l'os plat triangulaire à la hauteur de l'épaule." },
+    "dog-i-q3": { "prompt": "Cliquez sur le groupe quadriceps fémoral (extenseur du grasset).", "correctFeedback": "Parfait ! Le quadriceps est situé sur la face avant de la cuisse.", "genericWrongFeedback": "Regardez la face antérieure de la cuisse au-dessus de la rotule." },
+    "dog-i-q4": { "prompt": "Quelle est la double fonction majeure du pancréas ?", "options": { "enzymesInsulin": "Enzymes digestives et insuline", "urineFilter": "Filtration de l'urine", "oxygenPump": "Pompage du sang oxygéné", "bileStorageOnly": "Stockage exclusif de la bile" }, "correctFeedback": "Exact ! Le pancréas est une glande mixte exocrine et endocrine.", "wrongFeedback": { "urineFilter": "C'est le rôle des reins.", "oxygenPump": "C'est le rôle du cœur.", "bileStorageOnly": "C'est le rôle de la vésicule biliaire." } },
+    "dog-i-q5": { "prompt": "À quel organe vital sont directement raccordés les gros vaisseaux thoraciques ?", "options": { "heart": "Au cœur", "spleen": "À la rate", "kidneys": "Aux reins", "tail": "À la queue" }, "correctFeedback": "Exact ! Aorte, veines caves et vaisseaux pulmonaires partent ou arrivent au cœur." },
+    "dog-i-q6": { "prompt": "Associez chaque segment digestif du chien à son rôle dominant.", "pairs": { "esophagus": { "left": "Œsophage", "right": "Conduit le bol vers l'estomac" }, "stomach": { "left": "Estomac", "right": "Digestion acide des protéines" }, "smallIntestine": { "left": "Intestin grêle", "right": "Absorption majeure des nutriments" }, "largeIntestine": { "left": "Gros intestin", "right": "Réabsorption d'eau" } }, "correctFeedback": "Parfait ! Séquence digestive parfaitement maîtrisée." },
+    "dog-i-q7": { "prompt": "Quel tube renforcé d'anneaux cartilagineux mène l'air aux poumons ?", "options": { "trachea": "Trachée", "esophagus": "Œsophage", "aorta": "Aorte", "ulna": "Ulna" }, "correctFeedback": "Bravo ! La trachée reste ouverte grâce à ses anneaux cartilagineux en C." },
+    "dog-i-q8": { "prompt": "Comparaison : qu'est-ce qui distingue les griffes du chien de celles du chat ?", "options": { "nonRetractile": "Non rétractiles (traction au sol)", "fullyRetractile": "Entièrement rétractiles", "singleHoof": "Un seul sabot corné", "splitHooves": "Deux onglons fendus" }, "correctFeedback": "Exact ! Les griffes du chien restent sorties comme des crampons.", "wrongFeedback": { "fullyRetractile": "C'est une caractéristique du chat.", "singleHoof": "C'est propre au cheval.", "splitHooves": "C'est propre à la vache." } },
+    "dog-i-q9": { "prompt": "Si les deux reins cessent brutalement de fonctionner, quelle fonction vitale s'arrête immédiatement ?", "options": { "filtration": "La filtration des déchets sanguins et l'équilibre hydrique", "fermentation": "La fermentation des fibres végétales", "hoofGrowth": "La croissance du sabot", "buoyancy": "La flottabilité hydrostatique" }, "correctFeedback": "Exact ! L'insuffisance rénale aiguë entraîne l'accumulation rapide de toxines dans le sang." },
+    "dog-i-q10": { "prompt": "Ordonnez le trajet de l'air inspiré chez le chien.", "sequence": { "nasal": "Cavités nasales", "trachea": "Trachée", "bronchi": "Bronches", "lungs": "Poumons" }, "correctFeedback": "Parfait ! Cavités nasales → Trachée → Bronches → Poumons." },
+    "dog-a-q1": { "prompt": "Cliquez sur l'atlas (C1), la première vertèbre cervicale.", "correctFeedback": "Exact ! L'atlas s'articule directement avec l'occipital du crâne.", "genericWrongFeedback": "Cherchez la toute première vertèbre juste derrière le crâne." },
+    "dog-a-q2": { "prompt": "Cliquez sur le diaphragme séparant le thorax de l'abdomen.", "correctFeedback": "Bravo ! Sa contraction provoque l'inspiration.", "genericWrongFeedback": "Regardez la cloison musculaire en dôme entre les poumons et le foie." },
+    "dog-a-q3": { "prompt": "Cliquez sur le cervelet à l'arrière de l'encéphale canin.", "correctFeedback": "Parfait ! Le cervelet coordonne la posture et l'équilibre.", "genericWrongFeedback": "Cherchez la petite structure striée sous l'arrière du cerveau." },
+    "dog-a-q4": { "prompt": "Cliquez sur l'aorte émergeant du cœur gauche.", "correctFeedback": "Exact ! L'aorte est la plus grande artère systémique du chien.", "genericWrongFeedback": "Observez le grand arc vasculaire dorsal au cœur." },
+    "dog-a-q5": { "prompt": "Ordonnez le cycle complet de la double circulation canine.", "sequence": { "venaeCavae": "Veines caves", "rightHeart": "Cœur droit", "pulmonaryTrunk": "Tronc pulmonaire", "lungs": "Poumons", "pulmonaryVeins": "Veines pulmonaires", "aorta": "Aorte" }, "correctFeedback": "Excellent ! Vous maîtrisez toute la circulation cardiopulmonaire." },
+    "dog-a-q6": { "prompt": "Comparaison : chez quelle espèce de l'atlas trouve-t-on normalement un os pénien (baculum) ?", "options": { "presentDog": "Chez le chien mâle", "presentHorse": "Chez le cheval mâle", "presentCow": "Chez le taureau", "presentSalmon": "Chez le saumon" }, "correctFeedback": "Exact ! Le baculum est présent chez le chien mâle (Canis lupus familiaris)." },
+    "dog-a-q7": { "prompt": "Quel conduit anatomique la prostate entoure-t-elle chez le chien mâle ?", "options": { "urethra": "L'urètre proximal", "esophagus": "L'œsophage", "trachea": "La trachée", "scapulohumeral": "L'articulation de l'épaule" }, "correctFeedback": "Exact ! D'où les troubles urinaires lors d'hypertrophie prostatique." },
+    "dog-a-q8": { "prompt": "Un grand chien à thorax profond présente un abdomen tympanique brutal après le repas et un choc circulatoire. Quel diagnostic évoquer ?", "options": { "gdv": "Syndrome de dilatation-torsion de l'estomac (SDTE/GDV)", "lda": "Déplacement de la caillette à gauche", "colicImpaction": "Impaction du grand côlon", "gillHypoxia": "Hypoxie branchiale" }, "correctFeedback": "Exact ! Le SDTE est une urgence chirurgicale majeure chez le chien à thorax profond." },
+    "dog-a-q9": { "prompt": "Écrivez le nom de la plus grande artère du chien quittant le ventricule gauche.", "acceptedKeywords": ["aorte", "aorta"], "sampleAnswer": "Aorte (Aorta)", "correctFeedback": "Bravo ! L'aorte distribue le sang oxygéné à tout l'organisme." },
+    "dog-a-q10": { "prompt": "Quel muscle en dôme constitue le moteur principal de l'inspiration canine ?", "acceptedKeywords": ["diaphragme", "diaphragm"], "sampleAnswer": "Diaphragme (Diaphragma)", "correctFeedback": "Exact ! Le diaphragme sépare thorax et abdomen et assure l'inspiration." }
+  }
+}

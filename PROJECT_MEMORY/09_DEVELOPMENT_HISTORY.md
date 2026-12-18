@@ -52,3 +52,17 @@
   - Adaptive FR/AR integrity: Cat (26/24), Cow (29/24), Horse (29/24) — **0 errors each**.
   - `validate-content.mjs`: 452 structures checked | 254 pre-existing Dog/Salmon errors | 2 Human/Frog warnings | **0 Cat/Cow/Horse errors**.
   - `compile_applet` (`vite build`) **PASS** + `lint_applet` (`tsc --noEmit`) **PASS**; verified `dist/models/{dog,cat,cow,horse}/*.glb` and all 5 `dist/assets/*_plate_*.jpg`. Disclosed no headless Chromium/Playwright binary available for automated WebGL screenshot capture.
+
+## 2026-12-18 (Session 5 — Major Educational Content Expansion & Zero-Error Validation)
+- **Closed ALL 254 Pre-Existing Dog & Salmon FR/AR Errors**: Added authentic FR & AR entries (`name`, `location`, `function`, `importance`, `levels`) for all 106 Dog and 21 Salmon missing structures in `src/i18n/locales/{fr,ar}/anatomy.json`. `node scripts/validate-content.mjs` dropped from **254 errors → 0 errors | 2 warnings**.
+- **Expanded Types & i18n Schema**: Added `'species-compare'` and `'short-answer'` quiz formats, `'sensory'` topic, optional `acceptedAnswers`, rich lesson fields (`speciesFact`, `misconception`, `activityPrompt`, `summary`, `references`), quiz review/breakdown labels, and localized `quizzes.topics` in FR & AR `common.json`.
+- **Full 30/30 Adaptive Courses for ALL 5 Species (150 Lessons / 150 Quizzes)**:
+  - Authored `dogLearningPath.ts` + `{fr,ar}/dog_learning.json` (30 lessons 10/10/10, 30 quizzes 10/10/10).
+  - Authored `salmonLearningPath.ts` + `{fr,ar}/salmon_learning.json` (30 lessons 10/10/10, 30 quizzes 10/10/10).
+  - Expanded Cat (26/24 → 30/30), Cow (29/24 → 30/30), and Horse (29/24 → 30/30) with species-specific lessons, `species-compare`, and `short-answer` questions.
+  - Replaced legacy Dog/Salmon entries in `src/education/curriculum.ts` and registered all 5 bundles in `I18nProvider.tsx`.
+- **Upgraded Learning Center & Quizzes Views**:
+  - `LearningCenterView.tsx`: added system filter (`all | skeleton | muscles | organs | skin`), `initialSpeciesId` sync, and rendered rich optional lesson cards (`speciesFact`, `misconception`, `activityPrompt`, `summary`, `references`).
+  - `QuizzesView.tsx`: **fixed 6-item sequence-order truncation bug** (`dog-a-q5`, `cow-a-q4`, `horse-a-q4`), added `species-compare` & normalized `short-answer` grading (FR/AR/Latin via `normalizeSearchText`), quiz mode tabs (`modeLevel`, `modeCumulative`, `modeReviewWrong` with snapshot IDs), system filter, per-topic session breakdown (`strengths` ≥ 80%, `needsRevision` < 80%), and clickable recommended lessons wired through `App.tsx`.
+- **Verification**: `validate-content.mjs` **0 errors | 2 warnings**; 5-species curriculum/i18n audit **150 lessons / 150 quizzes / 10 formats / 0 audit errors**; `compile_applet` (`vite build`) **PASS**; `lint_applet` (`tsc --noEmit`) **PASS**.
+

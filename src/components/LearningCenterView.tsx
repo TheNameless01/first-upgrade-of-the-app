@@ -1,20 +1,25 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
+  AlertTriangle,
   ArrowRight,
   BookOpen,
   CheckCircle2,
   Compass,
   Info,
+  Lightbulb,
+  MousePointerClick,
+  Sparkles,
   Target,
 } from 'lucide-react';
 import { CREATURES } from '../creatures/registry';
 import { LESSONS } from '../education/curriculum';
 import { useI18n } from '../i18n/I18nProvider';
-import type { LearningLevel } from '../types/anatomy';
+import type { AnatomicalSystemId, LearningLevel } from '../types/anatomy';
 
 interface LearningCenterViewProps {
   learningLevel: LearningLevel;
   completedLessons: string[];
+  initialSpeciesId?: string;
   onChangeLevel: (level: LearningLevel) => void;
   onToggleLesson: (lessonId: string) => void;
   onStartQuiz?: (level: LearningLevel) => void;
@@ -25,9 +30,18 @@ interface LearningCenterViewProps {
   ) => void;
 }
 
+const SYSTEM_FILTER_OPTIONS: ('all' | AnatomicalSystemId)[] = [
+  'all',
+  'skeleton',
+  'muscles',
+  'organs',
+  'skin',
+];
+
 export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
   learningLevel,
   completedLessons,
+  initialSpeciesId,
   onChangeLevel,
   onToggleLesson,
   onStartQuiz,
@@ -45,12 +59,23 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
     () => CREATURES.filter((c) => c.availability === 'available'),
     [],
   );
-  const [speciesFilter, setSpeciesFilter] = useState<string>('cat');
+  const [speciesFilter, setSpeciesFilter] = useState<string>(
+    initialSpeciesId ?? 'cat',
+  );
+  const [systemFilter, setSystemFilter] = useState<'all' | AnatomicalSystemId>(
+    'all',
+  );
 
-  const visibleLessons = useMemo(() => {
+  useEffect(() => {
+    if (initialSpeciesId) {
+      setSpeciesFilter(initialSpeciesId);
+      setSystemFilter('all');
+    }
+  }, [initialSpeciesId]);
+
+  const levelLessons = useMemo(() => {
     const forSpecies = LESSONS.filter((l) => l.speciesId === speciesFilter);
     const levelSpecific = forSpecies.filter((l) => l.order !== undefined);
-    // Species with full structured learning paths (e.g., Cat) show ONLY the active level's ordered path.
     if (levelSpecific.length > 0) {
       return forSpecies
         .filter((l) => l.level === learningLevel)
@@ -58,6 +83,11 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
     }
     return forSpecies;
   }, [speciesFilter, learningLevel]);
+
+  const visibleLessons = useMemo(() => {
+    if (systemFilter === 'all') return levelLessons;
+    return levelLessons.filter((l) => l.system === systemFilter);
+  }, [levelLessons, systemFilter]);
 
   const completedInPath = visibleLessons.filter((l) =>
     completedLessons.includes(l.id),
@@ -101,7 +131,7 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
           </div>
 
           {/* Species Selector */}
-          <div className="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
             {readySpecies.map((c) => (
               <button
                 key={c.id}
@@ -117,6 +147,37 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
               </button>
             ))}
           </div>
+        </div>
+      </div>
+
+      {/* System Filter Bar */}
+      <div className="flex flex-wrap items-center gap-2">
+        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          {SYSTEM_FILTER_OPTIONS.map((sys) => {
+            const count =
+              sys === 'all'
+                ? levelLessons.length
+                : levelLessons.filter((l) => l.system === sys).length;
+            return (
+              <button
+                key={sys}
+                type="button"
+                onClick={() => setSystemFilter(sys)}
+                className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 ${
+                  systemFilter === sys
+                    ? 'bg-white text-slate-900 shadow-sm'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <span>
+                  {sys === 'all' ? t('learn.allSystems') : t(`systems.${sys}`)}
+                </span>
+                <span className="font-mono-tabular text-[11px] text-slate-400">
+                  {count}
+                </span>
+              </button>
+            );
+          })}
         </div>
       </div>
 
@@ -287,6 +348,70 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
                       )}
                     </div>
                   </div>
+
+                  {(adaptive.speciesFact ||
+                    adaptive.misconception ||
+                    adaptive.activityPrompt ||
+                    adaptive.summary) && (
+                    <div className="grid sm:grid-cols-2 gap-3 text-xs">
+                      {adaptive.speciesFact && (
+                        <div className="bg-cyan-50/70 border border-cyan-200/80 rounded-xl p-3.5 space-y-1">
+                          <p className="font-semibold text-cyan-900 flex items-center gap-1.5">
+                            <Sparkles className="w-3.5 h-3.5 shrink-0 text-cyan-700" />
+                            <span>{t('learn.speciesFactLabel')}</span>
+                          </p>
+                          <p className="text-cyan-950/90 leading-relaxed">
+                            {adaptive.speciesFact}
+                          </p>
+                        </div>
+                      )}
+
+                      {adaptive.misconception && (
+                        <div className="bg-rose-50/60 border border-rose-200/80 rounded-xl p-3.5 space-y-1">
+                          <p className="font-semibold text-rose-900 flex items-center gap-1.5">
+                            <AlertTriangle className="w-3.5 h-3.5 shrink-0 text-rose-700" />
+                            <span>{t('learn.misconceptionLabel')}</span>
+                          </p>
+                          <p className="text-rose-950/90 leading-relaxed">
+                            {adaptive.misconception}
+                          </p>
+                        </div>
+                      )}
+
+                      {adaptive.activityPrompt && (
+                        <div className="bg-teal-50/60 border border-teal-200/80 rounded-xl p-3.5 space-y-1">
+                          <p className="font-semibold text-teal-900 flex items-center gap-1.5">
+                            <MousePointerClick className="w-3.5 h-3.5 shrink-0 text-teal-700" />
+                            <span>{t('learn.activityLabel')}</span>
+                          </p>
+                          <p className="text-teal-950/90 leading-relaxed">
+                            {adaptive.activityPrompt}
+                          </p>
+                        </div>
+                      )}
+
+                      {adaptive.summary && (
+                        <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1">
+                          <p className="font-semibold text-slate-800 flex items-center gap-1.5">
+                            <Lightbulb className="w-3.5 h-3.5 shrink-0 text-amber-600" />
+                            <span>{t('learn.summaryLabel')}</span>
+                          </p>
+                          <p className="text-slate-700 leading-relaxed">
+                            {adaptive.summary}
+                          </p>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {adaptive.references && adaptive.references.length > 0 && (
+                    <div className="text-[11px] text-slate-500 pt-1">
+                      <span className="font-semibold text-slate-600">
+                        {t('learn.referencesLabel')}:{' '}
+                      </span>
+                      <span>{adaptive.references.join(' · ')}</span>
+                    </div>
+                  )}
                 </div>
               ) : (
                 <p className="text-sm text-slate-700 leading-relaxed bg-slate-50 border border-slate-100 rounded-xl p-4">

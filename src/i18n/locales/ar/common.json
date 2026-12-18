@@ -197,7 +197,13 @@
     "limitationLabel": "نطاق النموذج ثلاثي الأبعاد",
     "challengeBadge": "تحدي تركيبي",
     "pathProgress": "تقدّم المسار",
-    "takeLevelQuiz": "ابدأ اختبار المستوى"
+    "takeLevelQuiz": "ابدأ اختبار المستوى",
+    "allSystems": "جميع الأجهزة",
+    "speciesFactLabel": "حقيقة خاصة بالنوع",
+    "misconceptionLabel": "خطأ شائع يجب تجنبه",
+    "activityLabel": "نشاط استكشاف ثلاثي الأبعاد",
+    "summaryLabel": "الخلاصة",
+    "referencesLabel": "المراجع"
   },
   "quizzes": {
     "title": "الاختبارات والتحديات التشريحية",
@@ -218,6 +224,18 @@
     "sequenceReset": "إعادة الترتيب",
     "submitAnswer": "تحقّق من الإجابة",
     "selectedOrder": "الترتيب المختار",
+    "shortAnswerPlaceholder": "اكتب إجابتك التشريحية...",
+    "sampleAnswerLabel": "الإجابة النموذجية",
+    "modeLevel": "حسب المستوى",
+    "modeCumulative": "اختبار شامل",
+    "modeReviewWrong": "مراجعة الأخطاء",
+    "allSystems": "كل الأجهزة",
+    "noWrongQuestions": "لا توجد أخطاء مسجلة لهذا الكائن!",
+    "topicBreakdown": "الأداء حسب الموضوع",
+    "strengthsLabel": "نقاط القوة",
+    "needsRevisionLabel": "يحتاج مراجعة",
+    "recommendedLessons": "دروس موصى بها",
+    "revisitHint": "مراجعة الدرس المرتبط",
     "types": {
       "identify-3d": "تحديد ثلاثي الأبعاد",
       "multiple-choice": "اختيار من متعدد",
@@ -226,7 +244,20 @@
       "sequence-order": "ترتيب المسار",
       "fill-term": "إكمال المصطلح",
       "relationship": "علاقة تشريحية",
-      "scenario": "سيناريو سريري"
+      "scenario": "سيناريو سريري",
+      "species-compare": "مقارنة الأنواع",
+      "short-answer": "إجابة قصيرة"
+    },
+    "topics": {
+      "body": "تنظيم الجسم",
+      "heart": "الجهاز القلبي الوعائي",
+      "respiratory": "الجهاز التنفسي",
+      "digestive": "الجهاز الهضمي",
+      "urinary": "الجهاز البولي",
+      "sensory": "الجهاز العصبي والحسي",
+      "skeleton": "الجهاز الهيكلي",
+      "muscles": "الجهاز العضلي",
+      "integration": "التكامل والتوليف"
     }
   },
   "progress": {

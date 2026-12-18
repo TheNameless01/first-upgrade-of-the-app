@@ -451,6 +451,24 @@
         }
       ],
       "example": "Terminez le quiz Avancé pour valider votre maîtrise bovine."
+    },
+    "cow-beg-udder-hooves": {
+      "title": "Le pis, les cornes et les sabots fendus",
+      "objective": "Identifier les caractères externes typiques de la vache laitière (Bos taurus).",
+      "prerequisite": "Découvrir la vache domestique.",
+      "explanation": "Le pis ventral produit le lait grâce à quatre quartiers mammaires. Les pieds reposent sur deux onglons cornés soutenant un poids élevé.",
+      "terminology": [
+        {
+          "term": "Pis",
+          "definition": "Glande mammaire ventrale de la vache."
+        },
+        {
+          "term": "Onglons fendus",
+          "definition": "Deux doigts porteurs (III et IV) typiques des artiodactyles."
+        }
+      ],
+      "example": "Observez le pis et les sabots sur le modèle externe.",
+      "limitationNote": "Dans le GLB source Thunk3D, les onglons ne sont pas fendus individuellement."
     }
   },
   "quizzes": {
@@ -707,6 +725,64 @@
         "fracture": "Il s'agit d'un trouble viscéral abdominal, pas osseux.",
         "arrhythmia": "Le glissement gazeux concerne l'estomac glandulaire, pas le cœur."
       }
+    },
+    "cow-b-q9": {
+      "prompt": "Comparaison : combien de compartiments gastriques possède la vache par rapport au cheval et au chien ?",
+      "options": {
+        "cowFour": "Quatre compartiments (rumen, réticulum, omasum, abomasum)",
+        "horseSimple": "Un petit estomac simple + grand côlon",
+        "dogSimple": "Un seul estomac simple carnivore",
+        "salmonPyloric": "Cæca pyloriques"
+      },
+      "correctFeedback": "Exact ! La vache est un ruminant à estomac tétraloculaire."
+    },
+    "cow-b-q10": {
+      "prompt": "Comparaison : quel type de pied caractérise la vache ?",
+      "options": {
+        "clovenTwo": "Sabots fendus à deux doigts porteurs (artiodactyle)",
+        "singleHoof": "Un seul sabot rond",
+        "retractileClaw": "Griffes rétractiles",
+        "pairedFin": "Nageoires paires"
+      },
+      "correctFeedback": "Exact !"
+    },
+    "cow-i-q9": {
+      "prompt": "Comparaison : où se déroule la fermentation majeure des fibres chez la vache (vs cheval) ?",
+      "options": {
+        "foregutRuminant": "En amont, dans le rumen et le réticulum",
+        "hindgutHorse": "En aval, dans le cæcum et le grand côlon",
+        "carnivoreCat": "Aucune fermentation fibreuse",
+        "fishSalmon": "Dans la vessie natatoire"
+      },
+      "correctFeedback": "Exact !"
+    },
+    "cow-i-q10": {
+      "prompt": "Quel est le nom du plus grand compartiment fermentaire de l'estomac bovin ?",
+      "acceptedKeywords": [
+        "rumen",
+        "panse"
+      ],
+      "sampleAnswer": "Rumen (panse)",
+      "correctFeedback": "Bravo !"
+    },
+    "cow-a-q9": {
+      "prompt": "Comparaison : structure de l'os canon de la vache vs du cheval ?",
+      "options": {
+        "cowFused34": "Fusion des métacarpiens III et IV",
+        "horseSingle3": "Un seul métacarpien III",
+        "dogFourDigits": "Quatre rayons distincts II–V",
+        "salmonPterygiophore": "Ptérygiophores"
+      },
+      "correctFeedback": "Exact !"
+    },
+    "cow-a-q10": {
+      "prompt": "Comment appelle-t-on le véritable estomac glandulaire acide de la vache ?",
+      "acceptedKeywords": [
+        "abomasum",
+        "caillette"
+      ],
+      "sampleAnswer": "Abomasum (caillette)",
+      "correctFeedback": "Parfait !"
     }
   }
 }

@@ -137,7 +137,9 @@ export type QuizQuestionType =
   | 'sequence-order'
   | 'fill-term'
   | 'relationship'
-  | 'scenario';
+  | 'scenario'
+  | 'species-compare'
+  | 'short-answer';
 
 export type AdaptiveTopicId =
   | 'body'
@@ -145,6 +147,7 @@ export type AdaptiveTopicId =
   | 'respiratory'
   | 'digestive'
   | 'urinary'
+  | 'sensory'
   | 'skeleton'
   | 'muscles'
   | 'integration';
@@ -159,7 +162,7 @@ export interface QuizQuestion {
   topic?: AdaptiveTopicId;
   /** Structure IDs to show in 3D options for identify-3d questions. */
   options?: string[];
-  /** Text option keys inside cat_learning.json (for MCQ, relationship, scenario, fill-term). */
+  /** Text option keys inside *_learning.json (for MCQ, relationship, scenario, fill-term, species-compare). */
   optionKeys?: string[];
   correctKey?: string;
   correctBool?: boolean;
@@ -167,6 +170,8 @@ export interface QuizQuestion {
   pairKeys?: string[];
   /** Ordered step IDs in the TRUE biological sequence for sequence-order questions. */
   sequenceKeys?: string[];
+  /** Optional accepted bilingual keyword roots for short-answer questions (supplements locale acceptedKeywords). */
+  acceptedAnswers?: string[];
   /** Structure IDs to ghost automatically so deep targets like the heart are clearly visible. */
   ghostStructureIds?: string[];
   /** Optional anatomical system override for 3D framing. */

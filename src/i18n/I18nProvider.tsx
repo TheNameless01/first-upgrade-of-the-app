@@ -11,14 +11,20 @@ import frCatLearning from './locales/fr/cat_learning.json';
 import arCatLearning from './locales/ar/cat_learning.json';
 import frCowLearning from './locales/fr/cow_learning.json';
 import arCowLearning from './locales/ar/cow_learning.json';
+import frDogLearning from './locales/fr/dog_learning.json';
+import arDogLearning from './locales/ar/dog_learning.json';
 import frHorseLearning from './locales/fr/horse_learning.json';
 import arHorseLearning from './locales/ar/horse_learning.json';
+import frSalmonLearning from './locales/fr/salmon_learning.json';
+import arSalmonLearning from './locales/ar/salmon_learning.json';
 
 export const LOCALE_BUNDLES = {
   fr: {
     common: frCommon,
     anatomy: frAnatomy,
     education: frEducation,
+    dogLearning: frDogLearning,
+    salmonLearning: frSalmonLearning,
     catLearning: frCatLearning,
     cowLearning: frCowLearning,
     horseLearning: frHorseLearning,
@@ -27,6 +33,8 @@ export const LOCALE_BUNDLES = {
     common: arCommon,
     anatomy: arAnatomy,
     education: arEducation,
+    dogLearning: arDogLearning,
+    salmonLearning: arSalmonLearning,
     catLearning: arCatLearning,
     cowLearning: arCowLearning,
     horseLearning: arHorseLearning,
@@ -80,6 +88,11 @@ export interface AdaptiveLessonTranslation {
   terminology: { term: string; definition: string }[];
   example: string;
   limitationNote?: string;
+  speciesFact?: string;
+  misconception?: string;
+  activityPrompt?: string;
+  summary?: string;
+  references?: string[];
 }
 
 export interface AdaptiveQuizTranslation {
@@ -87,6 +100,8 @@ export interface AdaptiveQuizTranslation {
   options?: Record<string, string>;
   pairs?: Record<string, { left: string; right: string }>;
   sequence?: Record<string, string>;
+  acceptedKeywords?: string[];
+  sampleAnswer?: string;
   correctFeedback: string;
   wrongFeedback?: Record<string, string>;
   genericWrongFeedback?: string;
@@ -210,36 +225,50 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const getAdaptiveLesson = useCallback(
     (lessonId: string): AdaptiveLessonTranslation | null => {
-      const catLessons = bundle.catLearning.lessons as Record<string, AdaptiveLessonTranslation>;
-      if (catLessons[lessonId]) return catLessons[lessonId];
-      const cowLessons = bundle.cowLearning.lessons as Record<string, AdaptiveLessonTranslation>;
-      if (cowLessons[lessonId]) return cowLessons[lessonId];
-      const horseLessons = bundle.horseLearning.lessons as Record<string, AdaptiveLessonTranslation>;
-      return horseLessons[lessonId] ?? null;
+      const pools = [
+        bundle.dogLearning.lessons,
+        bundle.salmonLearning.lessons,
+        bundle.catLearning.lessons,
+        bundle.cowLearning.lessons,
+        bundle.horseLearning.lessons,
+      ] as Record<string, AdaptiveLessonTranslation>[];
+      for (const pool of pools) {
+        if (pool[lessonId]) return pool[lessonId];
+      }
+      return null;
     },
     [bundle],
   );
 
   const getAdaptiveQuiz = useCallback(
     (quizId: string): AdaptiveQuizTranslation | null => {
-      const catQuizzes = bundle.catLearning.quizzes as Record<string, AdaptiveQuizTranslation>;
-      if (catQuizzes[quizId]) return catQuizzes[quizId];
-      const cowQuizzes = bundle.cowLearning.quizzes as Record<string, AdaptiveQuizTranslation>;
-      if (cowQuizzes[quizId]) return cowQuizzes[quizId];
-      const horseQuizzes = bundle.horseLearning.quizzes as Record<string, AdaptiveQuizTranslation>;
-      return horseQuizzes[quizId] ?? null;
+      const pools = [
+        bundle.dogLearning.quizzes,
+        bundle.salmonLearning.quizzes,
+        bundle.catLearning.quizzes,
+        bundle.cowLearning.quizzes,
+        bundle.horseLearning.quizzes,
+      ] as Record<string, AdaptiveQuizTranslation>[];
+      for (const pool of pools) {
+        if (pool[quizId]) return pool[quizId];
+      }
+      return null;
     },
     [bundle],
   );
 
   const getQuizPrompt = useCallback(
     (quizId: string) => {
-      const catAdaptive = (bundle.catLearning.quizzes as Record<string, AdaptiveQuizTranslation>)[quizId];
-      if (catAdaptive?.prompt) return catAdaptive.prompt;
-      const cowAdaptive = (bundle.cowLearning.quizzes as Record<string, AdaptiveQuizTranslation>)[quizId];
-      if (cowAdaptive?.prompt) return cowAdaptive.prompt;
-      const horseAdaptive = (bundle.horseLearning.quizzes as Record<string, AdaptiveQuizTranslation>)[quizId];
-      if (horseAdaptive?.prompt) return horseAdaptive.prompt;
+      const pools = [
+        bundle.dogLearning.quizzes,
+        bundle.salmonLearning.quizzes,
+        bundle.catLearning.quizzes,
+        bundle.cowLearning.quizzes,
+        bundle.horseLearning.quizzes,
+      ] as Record<string, AdaptiveQuizTranslation>[];
+      for (const pool of pools) {
+        if (pool[quizId]?.prompt) return pool[quizId].prompt;
+      }
       const quizzes = bundle.education.quizzes as Record<string, { prompt: string }>;
       return quizzes[quizId]?.prompt ?? quizId;
     },
