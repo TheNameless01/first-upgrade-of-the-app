@@ -1,0 +1,54 @@
+# Development History
+
+## Prior Session (Pre-Import Baseline)
+- Built **Anatomia Atlas** SPA with 8 views, decoupled Three.js `AnatomyViewerEngine`, local Draco + Meshopt `glbLoader`, GLSL `_fibre` tissue shader (`materials.ts`), FR/AR RTL localization, quizzes, lessons, progress tracking (`localStorage`), and Tauri packaging notes.
+- Integrated **Domestic Dog** (`public/models/dog/*.glb`, 9.1 MB, 132 hierarchy nodes) and **Atlantic Salmon** (`salmonBuilder.ts` + lazy `salmonAdvancedBuilder.ts`, 39 hierarchy nodes).
+- Wired `human` and `frog` placeholder slots (`awaiting-assets`).
+
+## 2026-12-18 (Session 1 — AI Studio Migration & Verification)
+- Removed `bun.lock`; normalized dependencies with npm.
+- Added `host: '0.0.0.0'`, `port: 3000`, `allowedHosts: true as const` to `vite.config.ts`.
+- Added `.env.example` (`GEMINI_API_KEY=`).
+- Fixed runtime `ReferenceError` in `src/components/HomeView.tsx` (imported `getStructuresForLevel`).
+- Fixed TypeScript signature mismatch in `src/components/LearningCenterView.tsx` (`onViewStructureIn3D` optional `LearningLevel`).
+- Verified `compile_applet` and `lint_applet` pass cleanly.
+
+## 2026-12-18 (Session 2 — Project Memory, Skills, Repo Audit & Domestic Cat Integration)
+- Audited entire codebase, asset sizes, `validate-content.mjs` baseline (254 pre-existing Dog/Salmon translation errors), and all 4 external repositories via GitHub API.
+- Created persistent `PROJECT_MEMORY/` (12 files) and atomic `PROJECT_SKILLS/` (13 files).
+- Downloaded 4 real **Domestic Cat (*Felis catus*)** Meshopt GLBs from `Ketbome/vet-atlas` into `public/models/cat/` (7.9 MB total, 269 meshes).
+- Generated editorial cat anatomical plate (`src/assets/images/cat_anatomy_plate_1797615742975.jpg`).
+- Built `src/anatomy/catAssetMapping.ts`, `src/anatomy/catHierarchy.ts` (134 nodes), updated `structures.ts`, `registry.ts`, `manifest.ts`, `curriculum.ts`, `validate-content.mjs`, and generalized `AnatomyViewerEngine.ts`.
+
+## 2026-12-18 (Session 3 — Cat Heart Fix, Anatomical Audit & 3-Level Adaptive Learning Upgrade)
+- **Investigated missing visible cat heart**: Decoded `visceral.glb` via Node + Meshopt and ran 3D triangle raycast visibility checks. Proved `cat_visceral_heart` (5,002 verts / 10,000 tris) existed and was mapped accurately, but opaque illustrative lungs completely enclosed it (`0% L/R/Back/Top, 3% Front, 7% Bottom` visibility vs Dog's `43% L / 8% R / 63% F / 73% B`).
+- **Audited upstream provenance**: Fetched `Ketbome/vet-atlas/scripts/ct/cat_visceral.py` and documented exact CT vs MRI vs illustrative vs missing sub-mesh status for every cat organ system.
+- **Fixed heart visibility & provenance**:
+  - Added default **Cardiac Window** translucency (`thoracicWindow = true`, `setThoracicWindow()`) in `AnatomyViewerEngine.ts` + `AnatomyViewport.tsx` + Explorer toggle (`explorer.cardiacWindow`) in `ExplorerView.tsx`.
+  - Elevated `cat-org-stomach` to Beginner (`17` Beg) and `cat-musc-diaphragm` to Intermediate (`39` Int); corrected `cat-org-great-vessels` `accuracyStatus` to `'educational-schematic'`.
+- **Fixed static plate bundling**: Converted all 3 `plateImage` fields in `src/creatures/registry.ts` to static ES imports so `dog`, `cat`, and `salmon` `.jpg` plates emit into `dist/assets/`.
+- **Built genuine 3-level adaptive learning system for Cat**:
+  - Extended `src/types/anatomy.ts` (`QuizQuestionType` with 8 formats, `AdaptiveTopicId`, `QuestionAttemptRecord`, `LevelProgressStats`).
+  - Upgraded `src/services/progressService.ts` with backward-compatible `recordQuestionAttempt()`, level-aware `recordQuizScore()`, and `>= 80%` topic mastery tracking.
+  - Authored `src/education/catLearningPath.ts` (**26 ordered learning-path modules**: 8/9/9; **24 distinct adaptive questions**: 8/8/8 across all 8 types with auto `ghostStructureIds: ['cat-org-lungs']`). Fixed `cat-a-q1` option `cat-skel-manubrium` -> `cat-skel-sternum`.
+  - Created `src/i18n/locales/{fr,ar}/cat_learning.json` (100% key parity) and extended `common.json`, `education.json` (`topic-mastery` achievement), and `I18nProvider.tsx`.
+  - Upgraded `LearningCenterView.tsx`, `QuizzesView.tsx`, `ProgressView.tsx`, and `App.tsx` (preserving Dog & Salmon legacy paths).
+- **Added 8 atomic reusable skills** in `PROJECT_SKILLS/` (`14_*.md`–`21_*.md`).
+- **Verification**: Cat integrity check **0 errors** (26 lessons, 24 quizzes, 100% FR/AR parity); `validate-content.mjs` **0 cat errors** (254 pre-existing Dog/Salmon errors, 2 warnings); `tsc --noEmit` **PASS**; `vite build` **PASS** with `dist/models/cat/*.glb`, `dist/models/dog/*.glb`, and all 3 `dist/assets/*_plate_*.jpg` confirmed. No headless browser binary available for screenshot capture.
+
+## 2026-12-18 (Session 4 — Domestic Cow & Domestic Horse Integration + 5-Creature Regression)
+- **External Repository Research**: Audited `Ketbome/vet-atlas`, `elvarofficial/teardown`, `nqwrc/3d-anatomy`, and `majidmanzarpour/threejs-procedural-animals` via GitHub API; sourced all Cow & Horse GLBs strictly from `Ketbome/vet-atlas` (CC BY 4.0 / CC BY-SA 4.0, commercial-friendly).
+- **Phase 1 — Domestic Cow (*Bos taurus*)** (verified green BEFORE starting Horse):
+  - Downloaded 4 GLBs (`public/models/cow/`, `6.7 MB`, 218 meshes) incl. real OVCanatomy 4-compartment stomach (`rumen`, `reticulum`, `omasum`, `abomasum`) and real Visible Heart Lab heart (`29,952` tris).
+  - Generated 4:3 editorial plate (`src/assets/images/cow_anatomy_plate_1797617189138.jpg`) and statically imported into `registry.ts`.
+  - Generalized `isCardiacWindowLung` (`AnatomyViewerEngine.ts`) and Explorer toggle (`ExplorerView.tsx`) to `['cat', 'cow', 'horse']` after proving cow heart was 100% occluded (`0%` all 6 sides).
+  - Created `cowAssetMapping.ts`, `cowHierarchy.ts` (104 nodes: 22/52/86), `cowLearningPath.ts` (29 lessons, 24 quizzes), `{fr,ar}/cow_learning.json`, and merged all cow structures + guided tour into FR/AR `anatomy.json` & `education.json`.
+- **Phase 2 — Domestic Horse (*Equus caballus*)**:
+  - Downloaded 4 GLBs (`public/models/horse/`, `5.2 MB`, 249 meshes) incl. Edinburgh CT skull, UNSA-VF plastinated heart (`30,000` tris), OVCanatomy large colon (`39,750` tris), shiftstudio simple stomach (`12,000` tris), illustrative cecum/small colon, single-toed Mc/Mt III limbs & hooves, and stay-apparatus tendons.
+  - Generated 4:3 editorial plate (`src/assets/images/horse_anatomy_plate_1797617488120.jpg`) and statically imported into `registry.ts`.
+  - Wired `horseAssetMapping.ts` (249/249 mapped), `horseHierarchy.ts` (107 nodes: 18/53/90), `structures.ts`, `registry.ts`, `manifest.ts`, `AnatomyViewerEngine.ts`, `validate-content.mjs`, `horseLearningPath.ts` (29 lessons, 24 quizzes), `{fr,ar}/horse_learning.json`, `curriculum.ts`, `I18nProvider.tsx`, and merged all 107 horse structures + guided tour into FR/AR `anatomy.json` & `education.json`.
+- **Phase 3 — 5-Creature Regression & Verification**:
+  - Dog (259 meshes, 132 nodes), Cat (269 meshes, 134 nodes), Cow (218 meshes, 104 nodes), Horse (249 meshes, 107 nodes), Salmon (procedural, 39 nodes) — **0 unmapped meshes, 0 bad targets, 0 bad parents, 0 bad level resolutions**.
+  - Adaptive FR/AR integrity: Cat (26/24), Cow (29/24), Horse (29/24) — **0 errors each**.
+  - `validate-content.mjs`: 452 structures checked | 254 pre-existing Dog/Salmon errors | 2 Human/Frog warnings | **0 Cat/Cow/Horse errors**.
+  - `compile_applet` (`vite build`) **PASS** + `lint_applet` (`tsc --noEmit`) **PASS**; verified `dist/models/{dog,cat,cow,horse}/*.glb` and all 5 `dist/assets/*_plate_*.jpg`. Disclosed no headless Chromium/Playwright binary available for automated WebGL screenshot capture.

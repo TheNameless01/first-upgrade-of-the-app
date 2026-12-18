@@ -1,0 +1,558 @@
+{
+  "lessons": {
+    "cat-beg-body": {
+      "title": "Découvrir le corps du chat",
+      "objective": "Reconnaître les grandes régions externes du chat et comprendre le rôle protecteur de la peau et du pelage.",
+      "prerequisite": "Aucune connaissance préalable requise.",
+      "explanation": "Le corps du chat (Felis catus) est conçu pour la souplesse et l'agilité : une tête courte avec de grands yeux, un dos très flexible, quatre membres musclés et une longue queue d'équilibre. Sa peau et son pelage protègent les tissus internes du froid et des chocs.",
+      "terminology": [
+        { "term": "Tégument", "definition": "L'enveloppe externe du corps : peau, poils et griffes." },
+        { "term": "Tronc", "definition": "La partie centrale qui contient la poitrine et le ventre." }
+      ],
+      "example": "Comme un manteau souple qui épouse les mouvements, le pelage protège le chat sans jamais gêner ses sauts.",
+      "limitationNote": "Les moustaches (vibrisses) et les coussinets ne sont pas séparés en maillages distincts dans le modèle."
+    },
+    "cat-beg-skeleton": {
+      "title": "Introduction au squelette",
+      "objective": "Identifier le crâne, la colonne vertébrale, la cage thoracique, le bassin et les membres.",
+      "prerequisite": "Leçon 1 : Découvrir le corps du chat.",
+      "explanation": "Le squelette forme la charpente solide du chat. Il le maintient debout, sert d'attache aux muscles et protège les organes fragiles : le crâne entoure le cerveau et la cage thoracique forme un bouclier autour du cœur et des poumons.",
+      "terminology": [
+        { "term": "Colonne vertébrale", "definition": "La suite d'os (vertèbres) qui parcourt le dos de la tête à la queue." },
+        { "term": "Cage thoracique", "definition": "Les côtes et le sternum qui protègent le cœur et les poumons." }
+      ],
+      "example": "Pensez aux côtes comme à un panier de protection souple qui se soulève légèrement quand le chat respire.",
+      "limitationNote": "Le squelette du chat est issu d'un modèle félin réaliste combinant des scans de crâne et une reconstitution anatomique."
+    },
+    "cat-beg-muscles": {
+      "title": "Introduction aux muscles",
+      "objective": "Comprendre que les muscles tirent sur les os pour permettre la marche, le saut et la posture.",
+      "prerequisite": "Leçon 2 : Introduction au squelette.",
+      "explanation": "Les muscles sont des bandes de tissu capables de se raccourcir (se contracter). Fixés aux os, ils font bouger les pattes, la tête et le dos. Les muscles des pattes arrière agissent comme de puissants ressorts pour bondir.",
+      "terminology": [
+        { "term": "Contraction", "definition": "Action d'un muscle qui se raccourcit pour tirer sur un os." },
+        { "term": "Membres postérieurs", "definition": "Les deux pattes arrière qui propulsent le chat." }
+      ],
+      "example": "Comme des élastiques solides qui tirent une charnière, les muscles travaillent toujours par paires pour plier puis étendre une patte.",
+      "limitationNote": "Au niveau débutant, les petits muscles sont regroupés en grandes régions lisibles."
+    },
+    "cat-beg-organs": {
+      "title": "Découvrir les organes internes",
+      "objective": "Situer le cerveau, le cœur, les poumons, le foie, l'estomac et le système urinaire dans le corps du chat.",
+      "prerequisite": "Leçon 2 : Introduction au squelette.",
+      "explanation": "À l'intérieur du chat travaillent des organes vitaux qui assurent la vie chaque seconde. Le cerveau commande, le cœur fait circuler le sang, les poumons apportent l'air, le foie et l'estomac transforment la nourriture et les reins nettoient le sang.",
+      "terminology": [
+        { "term": "Organe vital", "definition": "Organe indispensable à la survie immédiate du corps." },
+        { "term": "Thorax / Abdomen", "definition": "Les deux cavités internes : la poitrine (cœur, poumons) et le ventre (estomac, foie, intestins)." }
+      ],
+      "example": "En mode Fenêtre cardiaque, les poumons deviennent transparents pour montrer clairement le cœur caché entre eux.",
+      "limitationNote": "Dans le modèle GLB félin, les poumons enveloppent entièrement le cœur : la fenêtre cardiaque est activée par défaut pour rendre le cœur visible et cliquable."
+    },
+    "cat-beg-heart": {
+      "title": "Le cœur et la circulation du sang",
+      "objective": "Savoir ce qu'est le cœur, où il se trouve, ce qu'il fait et pourquoi il est essentiel.",
+      "prerequisite": "Leçon 4 : Découvrir les organes internes.",
+      "explanation": "Le cœur est un organe musculaire de la taille d'une petite prune, situé dans la poitrine (le thorax), bien protégé par la cage thoracique entre les deux poumons. Il bat sans arrêt pour pomper le sang et transporter l'oxygène et l'énergie vers tout le corps.",
+      "terminology": [
+        { "term": "Cœur (Cor)", "definition": "La pompe musculaire qui fait circuler le sang dans tout le corps." },
+        { "term": "Circulation sanguine", "definition": "Le trajet continu du sang qui distribue l'oxygène et les nutriments." }
+      ],
+      "example": "Imaginez une pompe silencieuse et infatigable : à chaque battement, elle pousse le sang jusqu'au bout des oreilles et des pattes.",
+      "limitationNote": "Le cœur est un maillage réel unique positionné entre les côtes 3 à 6 ; ses cavités internes sont expliquées pédagogiquement à partir du niveau intermédiaire."
+    },
+    "cat-beg-lungs": {
+      "title": "La respiration et les poumons",
+      "objective": "Comprendre comment les poumons captent l'oxygène de l'air et rejettent le dioxyde de carbone.",
+      "prerequisite": "Leçon 4 : Découvrir les organes internes.",
+      "explanation": "Les deux poumons occupent la majeure partie de la poitrine autour du cœur. Lorsque le chat inspire, l'air entre dans les poumons pour apporter de l'oxygène au sang. Lorsque le chat expire, l'air usé ressort.",
+      "terminology": [
+        { "term": "Oxygène", "definition": "Gaz vital présent dans l'air dont les organes ont besoin pour fonctionner." },
+        { "term": "Inspiration / Expiration", "definition": "Faire entrer l'air frais puis rejeter l'air chargé en déchets." }
+      ],
+      "example": "Les poumons ressemblent à deux éponges roses très légères qui se gonflent d'air à chaque respiration.",
+      "limitationNote": "Les poumons sont présentés en translucidité quand on explore le thorax afin de garder le cœur visible."
+    },
+    "cat-beg-digestion": {
+      "title": "La digestion",
+      "objective": "Repérer l'estomac, le foie et l'ensemble des intestins et expliquer leur rôle simple.",
+      "prerequisite": "Leçon 4 : Découvrir les organes internes.",
+      "explanation": "Après le repas, la nourriture descend dans l'estomac où elle est brassée et ramollie. Elle passe ensuite dans les intestins qui absorbent les nutriments utiles. Le foie, grand organe brun rougeâtre juste derrière les poumons, aide à digérer et filtre le sang.",
+      "terminology": [
+        { "term": "Estomac", "definition": "Poche musculaire qui mélange et commence à digérer les aliments." },
+        { "term": "Nutriments", "definition": "Éléments nourrissants extraits des repas pour donner de l'énergie." }
+      ],
+      "example": "L'estomac agit comme un mélangeur qui prépare la nourriture avant que les intestins n'en tirent l'énergie.",
+      "limitationNote": "La cavité buccale, la langue et la vésicule biliaire séparée ne possèdent pas de maillages distincts dans le modèle."
+    },
+    "cat-beg-review": {
+      "title": "Défi de révision — Débutant",
+      "objective": "Vérifier votre maîtrise des grands systèmes, du cœur, des poumons et de la digestion du chat.",
+      "prerequisite": "Leçons 1 à 7 du parcours Débutant.",
+      "explanation": "Revenez sur les organes essentiels en 3D : cliquez sur le cœur entre les poumons translucides, comparez la cage thoracique protectrice à la puissance des membres postérieurs, puis lancez le quiz Débutant pour valider votre progression.",
+      "terminology": [
+        { "term": "Maîtrise", "definition": "Compréhension démontrée par des réponses justes, et pas seulement par la visite d'une page." }
+      ],
+      "example": "Repérez en une seule rotation le cerveau, le cœur, les poumons, l'estomac et la colonne vertébrale.",
+      "limitationNote": "Utilisez le bouton Quiz & Défis au niveau Débutant pour enregistrer vos résultats par thème."
+    },
+
+    "cat-int-skeleton": {
+      "title": "Divisions du squelette félin",
+      "objective": "Distinguer crâne, mandibule, régions vertébrales (cervicale, thoracolombaire, queue), côtes et sternum.",
+      "prerequisite": "Parcours Débutant terminé ou bases acquises.",
+      "explanation": "Le squelette du chat se divise en deux grands ensembles : le squelette axial (crâne, rachis, côtes, sternum) et le squelette appendiculaire (ceintures et membres). La colonne vertébrale associe un cou mobile, un dos souple et 17 vertèbres caudales pour l'équilibre.",
+      "terminology": [
+        { "term": "Squelette axial", "definition": "Axe central : crâne, colonne vertébrale, côtes et sternum." },
+        { "term": "Mandibule", "definition": "Mâchoire inférieure mobile articulée sur le crâne." }
+      ],
+      "example": "Lors d'une course, la région lombaire se fléchit puis s'étend comme un ressort pour allonger chaque foulée.",
+      "limitationNote": "Le modèle comporte les vertèbres C1–C7, T1–T13, L1–L7, le sacrum et Cd1–Cd17."
+    },
+    "cat-int-muscles": {
+      "title": "Grands groupes musculaires",
+      "objective": "Relier les groupes musculaires de l'épaule, du bras, de l'avant-bras, de la cuisse et de la jambe au mouvement.",
+      "prerequisite": "Leçon 1 : Divisions du squelette félin.",
+      "explanation": "Chaque région articulaire est entourée de groupes musculaires antagonistes : les fléchisseurs plient l'articulation et les extenseurs l'ouvrent. Dans le membre antérieur, l'épaule et le bras absorbent la réception du saut.",
+      "terminology": [
+        { "term": "Muscles antagonistes", "definition": "Groupes qui produisent des mouvements opposés (flexion / extension)." },
+        { "term": "Antébrachium", "definition": "Région de l'avant-bras contenant le radius et l'ulna." }
+      ],
+      "example": "À l'atterrissage, les extenseurs du membre antérieur freinent la descente progressivement pour protéger les articulations.",
+      "limitationNote": "Les muscles individuels profonds se débloquent au niveau Avancé."
+    },
+    "cat-int-organs": {
+      "title": "Organisation des organes internes",
+      "objective": "Identifier les organes individuels du thorax et de l'abdomen et comprendre leur voisinage.",
+      "prerequisite": "Connaissance de base des grandes régions du corps.",
+      "explanation": "Les organes s'organisent dans deux cavités séparées par le diaphragme : le thorax loge le cœur, les gros vaisseaux, la trachée et les poumons ; l'abdomen loge le foie, l'estomac, la rate, le pancréas, les intestins et les reins.",
+      "terminology": [
+        { "term": "Diaphragme", "definition": "Cloison musculaire séparant le thorax de l'abdomen et moteur principal de la respiration." },
+        { "term": "Rate (Lien)", "definition": "Organe lymphoïde allongé situé à gauche, le long de l'estomac." }
+      ],
+      "example": "Remarquez que le foie se place juste derrière le diaphragme, en contact avec l'estomac.",
+      "limitationNote": "Le lobe droit du pancréas et le rectum sont modélisés de façon illustrative en complément du scan TDM."
+    },
+    "cat-int-heart": {
+      "title": "Cavités cardiaques et circulation",
+      "objective": "Nommer les 4 cavités du cœur et expliquer la différence entre petite circulation (pulmonaire) et grande circulation (systémique).",
+      "prerequisite": "Connaître la position du cœur et des poumons.",
+      "explanation": "Le cœur comprend quatre cavités : deux oreillettes (atrium droit et gauche) qui reçoivent le sang, et deux ventricules (droit et gauche) qui le propulsent. Le côté droit envoie le sang pauvre en oxygène vers les poumons (circulation pulmonaire). Le côté gauche propulse le sang riche en oxygène vers tout le corps (circulation systémique).",
+      "terminology": [
+        { "term": "Atrium (oreillette)", "definition": "Cavité supérieure qui accueille le sang arrivant au cœur." },
+        { "term": "Ventricule", "definition": "Cavité inférieure à paroi musculaire épaisse qui expulse le sang." },
+        { "term": "Circulation pulmonaire", "definition": "Boucle courte cœur droit → poumons → cœur gauche pour oxygéner le sang." }
+      ],
+      "example": "Le ventricule gauche a la paroi la plus épaisse car il doit envoyer le sang jusqu'à l'ensemble de l'organisme.",
+      "limitationNote": "Limitation 3D documentée : le maillage du cœur est un volume externe unique. Les 4 cavités et valves ne sont pas encore subdivisées en maillages séparés."
+    },
+    "cat-int-respiratory": {
+      "title": "Anatomie respiratoire et diaphragme",
+      "objective": "Relier trachée, poumons et diaphragme dans le mécanisme mécanique de la ventilation.",
+      "prerequisite": "Leçon 3 : Organisation des organes internes.",
+      "explanation": "L'air suit la trachée, maintenue ouverte par des anneaux cartilagineux, jusqu'aux poumons. Lorsque le diaphragme se contracte et s'aplatit vers l'arrière, le volume du thorax augmente, la pression baisse et l'air entre passivement dans les poumons.",
+      "terminology": [
+        { "term": "Trachée", "definition": "Conduit aérien renforcé de cartilage menant l'air vers les bronches." },
+        { "term": "Pression négative", "definition": "Dépression créée dans le thorax lorsque le diaphragme s'abaisse." }
+      ],
+      "example": "Comme le piston d'une seringue qu'on tire, le diaphragme aspire l'air frais à l'intérieur des poumons.",
+      "limitationNote": "Les cavités nasales, le pharynx, le larynx et les bronches séparées ne sont pas isolés en maillages individuels."
+    },
+    "cat-int-digestive": {
+      "title": "Anatomie digestive détaillée",
+      "objective": "Distinguer œsophage, estomac, foie, pancréas, intestin grêle et gros intestin.",
+      "prerequisite": "Leçon 3 : Organisation des organes internes.",
+      "explanation": "L'œsophage conduit les aliments de la gorge jusqu'à l'estomac. Le pancréas sécrète des enzymes digestives et régule la glycémie. L'intestin grêle absorbe la majorité des nutriments, puis le gros intestin (côlon) récupère l'eau.",
+      "terminology": [
+        { "term": "Pancréas", "definition": "Glande digestive et endocrine logée près de l'estomac et du duodénum." },
+        { "term": "Intestin grêle", "definition": "Long tube replié où s'effectue l'essentiel de l'absorption." }
+      ],
+      "example": "La rate, située juste à côté de l'estomac à gauche, n'est pas digestive mais immunitaire et sanguine.",
+      "limitationNote": "La vésicule biliaire est incluse dans le volume du foie TDM ; le cæcum et le rectum ne sont pas isolés."
+    },
+    "cat-int-urinary": {
+      "title": "Anatomie urinaire",
+      "objective": "Comprendre le lien entre les reins, la filtration sanguine et le stockage dans la vessie.",
+      "prerequisite": "Leçon 3 : Organisation des organes internes.",
+      "explanation": "Les deux reins (le rein droit légèrement plus crânial que le gauche) filtrent le sang en continu pour éliminer les déchets sous forme d'urine. L'urine est acheminée vers la vessie, poche extensible protégée près du bassin, avant d'être évacuée.",
+      "terminology": [
+        { "term": "Reins (Renes)", "definition": "Organes en forme de haricot qui filtrent le sang et équilibrent l'eau." },
+        { "term": "Vessie (Vesica urinaria)", "definition": "Réservoir musculaire qui stocke temporairement l'urine." }
+      ],
+      "example": "Les chats domestiques concentrent particulièrement bien leur urine, ce qui reflète leur adaptation ancestrale au milieu sec.",
+      "limitationNote": "Les uretères et l'urètre ne sont pas présents en tant que maillages séparés cliquables."
+    },
+    "cat-int-systems": {
+      "title": "Relations entre les systèmes",
+      "objective": "Expliquer comment squelette, muscles, diaphragme, cœur et poumons coopèrent en permanence.",
+      "prerequisite": "Leçons 1 à 7 du parcours Intermédiaire.",
+      "explanation": "Aucun système ne fonctionne isolément : la cage thoracique osseuse protège le cœur et les poumons, le diaphragme musculaire anime la respiration, le cœur propulse le sang oxygéné vers les muscles actifs et les reins épurent les déchets métaboliques.",
+      "terminology": [
+        { "term": "Homéostasie", "definition": "Maintien d'un équilibre interne stable grâce à la coopération des organes." }
+      ],
+      "example": "Lors d'une course, la demande en oxygène des muscles déclenche une hausse simultanée des fréquences cardiaque et respiratoire.",
+      "limitationNote": "Le système nerveux périphérique et les artères distales ne sont pas modélisés."
+    },
+    "cat-int-review": {
+      "title": "Défi de synthèse — Intermédiaire",
+      "objective": "Mobiliser vos connaissances sur les 4 cavités cardiaques, les gros vaisseaux, le diaphragme et les viscères.",
+      "prerequisite": "Leçons 1 à 8 du parcours Intermédiaire.",
+      "explanation": "Testez votre compréhension fonctionnelle en ordonnant le trajet du sang, en associant les organes à leurs rôles et en localisant les gros vaisseaux, les reins et la scapula en 3D.",
+      "terminology": [
+        { "term": "Gros vaisseaux", "definition": "Ensemble regroupant l'aorte et les veines caves autour du cœur." }
+      ],
+      "example": "Comparez les fonctions de l'œsophage (tube digestif) et de la trachée (tube aérien) côte à côte dans le cou.",
+      "limitationNote": "Les résultats du quiz Intermédiaire sont suivis séparément de votre exploration libre."
+    },
+
+    "cat-adv-skeleton": {
+      "title": "Ostéologie féline détaillée",
+      "objective": "Identifier la clavicule vestigiale, l'hyoïde, l'atlas (C1), l'axis (C2), le sacrum et les sternèbres.",
+      "prerequisite": "Niveau Intermédiaire ou notions d'anatomie vétérinaire.",
+      "explanation": "Chez Felis catus, la clavicule est vestigiale, flottante dans la musculature et non articulée au sternum — ce qui autorise le passage dans des ouvertures étroites. L'atlas et l'axis assurent les mouvements de flexion et de rotation de la tête.",
+      "terminology": [
+        { "term": "Clavicule vestigiale", "definition": "Petit os flottant logé dans le muscle brachio-céphalique, présent chez le chat." },
+        { "term": "Atlas (C1) / Axis (C2)", "definition": "Deux premières vertèbres cervicales formant le pivot crânio-cervical." }
+      ],
+      "example": "À la différence du chien (qui possède souvent un os pénien), le squelette du chat mâle ne comporte généralement pas de baculum développé.",
+      "limitationNote": "La clavicule et l'hyoïde du GLB sont modélisés de façon illustrative (RISD scan pour le crâne et la mandibule)."
+    },
+    "cat-adv-muscles": {
+      "title": "Myologie féline spécialisée",
+      "objective": "Reconnaître les muscles distinctifs félins tels que le caudofemoralis, le brachioradialis, le soléaire et l'anconé.",
+      "prerequisite": "Leçon 1 : Ostéologie féline détaillée.",
+      "explanation": "La musculature féline reflète une locomotion souple de prédateur d'embuscade : le muscle caudofemoralis relie la base de la queue au membre pelvien, le brachioradialis participe à la supination de l'avant-bras (utile pour agripper), et le soléaire stabilise la cheville.",
+      "terminology": [
+        { "term": "M. caudofemoralis", "definition": "Muscle extenseur de la hanche et abducteur reliant la queue/sacrum au fémur." },
+        { "term": "Supination", "definition": "Rotation de l'avant-bras orientant la face palmaire médialement/dorsalement." }
+      ],
+      "example": "La combinaison clavicule flottante + brachioradialis + griffes rétractiles explique la précision des membres antérieurs du chat.",
+      "limitationNote": "Les origines et insertions ne sont affichées dans les fiches que lorsqu'elles sont documentées ; quelques muscles profonds mineurs sont absents de l'écorché."
+    },
+    "cat-adv-thorax": {
+      "title": "Anatomie topographique du thorax",
+      "objective": "Analyser les rapports exacts entre cœur, poumons, médiastin, trachée, diaphragme, côtes et sternum.",
+      "prerequisite": "Parcours Intermédiaire complété.",
+      "explanation": "Le cœur du chat occupe le médiastin moyen et ventral, son grand axe incliné caudo-ventralement : sa base se situe ventralement à la bifurcation trachéale (T4–T5) et son apex repose près de la 6e jonction chondro-sternale, légèrement à gauche du plan médian.",
+      "terminology": [
+        { "term": "Médiastin", "definition": "Espace central du thorax séparant les deux cavités pleurales." },
+        { "term": "Incisure cardiaque", "definition": "Échancrure pulmonaire laissant normalement le cœur proche de la paroi thoracique ventrale." }
+      ],
+      "example": "En clinique, l'auscultation cardiaque féline se réalise autour des 4e à 6e espaces intercostaux.",
+      "limitationNote": "La translucidité par défaut des poumons compense l'absence d'incisure cardiaque large sur le maillage pulmonaire Vet Atlas."
+    },
+    "cat-adv-cardio": {
+      "title": "Anatomie cardiovasculaire et grands vaisseaux",
+      "objective": "Maîtriser le trajet complet du sang à travers la circulation pulmonaire et systémique et les connexions vasculaires.",
+      "prerequisite": "Leçon 3 : Anatomie topographique du thorax.",
+      "explanation": "Le sang désoxygéné revient au cœur droit par les veines caves crâniale et caudale, passe dans l'atrium puis le ventricule droit, gagne les poumons via le tronc et les artères pulmonaires, revient oxygéné par les veines pulmonaires dans l'atrium gauche, puis est éjecté dans l'aorte par le ventricule gauche.",
+      "terminology": [
+        { "term": "Artères pulmonaires", "definition": "Vaisseaux transportant le sang pauvre en O₂ du ventricule droit vers les poumons." },
+        { "term": "Aorte", "definition": "Plus grosse artère systémique partant du ventricule gauche." }
+      ],
+      "example": "Contrairement aux artères systémiques, l'artère pulmonaire transporte du sang désoxygéné.",
+      "limitationNote": "Limitation importante : l'aorte, les veines caves et les vaisseaux abdominaux sont réunis en un seul maillage (cat_visceral_great-vessels) ; les valves cardiaques et les cavités internes ne sont pas séparées en 3D."
+    },
+    "cat-adv-respiratory": {
+      "title": "Rapports respiratoires et cervicaux",
+      "objective": "Étudier la continuité trachée–thyroïde–œsophage–poumons–diaphragme.",
+      "prerequisite": "Leçon 3 : Anatomie topographique du thorax.",
+      "explanation": "Dans la région cervicale ventrale, les deux lobes de la glande thyroïde flanquent la trachée juste caudalement au larynx. L'œsophage longe dorsalement puis latéralement la trachée avant de traverser le hiatus œsophagien du diaphragme.",
+      "terminology": [
+        { "term": "Glande thyroïde", "definition": "Glande endocrine bilobée régulant le métabolisme, plaquée contre la trachée." },
+        { "term": "Hiatus œsophagien", "definition": "Ouverture du diaphragme laissant passer l'œsophage vers l'estomac." }
+      ],
+      "example": "Une hernie diaphragmatique déplace des viscères abdominaux (foie, estomac) dans le thorax et comprime directement les poumons.",
+      "limitationNote": "Les lobes thyroïdiens et la trachée/bronches principales sont modélisés de façon illustrative selon les repères squelettiques."
+    },
+    "cat-adv-digestive": {
+      "title": "Topographie digestive abdominale",
+      "objective": "Relier foie, estomac, pancréas, rate, intestin grêle et gros intestin dans leur géométrie issue du TDM.",
+      "prerequisite": "Leçons Intermédiaires digestives.",
+      "explanation": "L'abdomen félin conserve la topographie TDM corrigée : le foie occupe l'hypochondre derrière le diaphragme ; l'estomac et la rate se placent majoritairement à gauche ; le pancréas court le long du pylore vers le rein gauche ; l'intestin grêle occupe le centre et le côlon descend à gauche.",
+      "terminology": [
+        { "term": "Pylore", "definition": "Sortie musculeuse de l'estomac s'ouvrant sur le duodénum." },
+        { "term": "Rate (Lien)", "definition": "Organe étroit en forme de langue accolé à la grande courbure de l'estomac." }
+      ],
+      "example": "La source TDM initiale contenait une inversion de libellés rate/pancréas/estomac, corrigée en amont lors de la reconstruction Vet Atlas.",
+      "limitationNote": "Le lobe droit du pancréas et le rectum sont modélisés de façon illustrative ; la vésicule biliaire n'est pas extraite du foie."
+    },
+    "cat-adv-urogenital": {
+      "title": "Anatomie urogénitale",
+      "objective": "Situations anatomiques comparées des reins, de la vessie et de la prostate chez le chat mâle.",
+      "prerequisite": "Leçon 6 : Topographie digestive abdominale.",
+      "explanation": "Les reins sont rétropéritonéaux, plaqués sous les vertèbres lombaires, le rein droit généralement plus crânial. La vessie se situe ventralement près du bord pelvien ; la prostate entoure la portion proximale de l'urètre.",
+      "terminology": [
+        { "term": "Rétropéritonéal", "definition": "Situé dorsalement au péritoine, contre la paroi lombaire." },
+        { "term": "Prostate", "definition": "Glande sexuelle accessoire entourant le col vésical chez le mâle." }
+      ],
+      "example": "Le repérage des reins par rapport aux vertèbres lombaires est essentiel pour l'imagerie abdominale féline.",
+      "limitationNote": "Glandes surrénales, uretères séparés et appareil reproducteur femelle ne figurent pas dans les GLB actuels."
+    },
+    "cat-adv-orientation": {
+      "title": "Orientation encéphalique et comparée",
+      "objective": "Identifier cerebrum, cerebellum et tronc cérébral issus de l'atlas IRM félin et les traits évolutifs du chat.",
+      "prerequisite": "Leçons 1 à 7 du parcours Avancé.",
+      "explanation": "L'encéphale du chat provient d'un atlas IRM de référence (Cornell, CC0) ajusté à la cavité crânienne : le cervelet (cerebellum) coordonne l'équilibre du réflexe de redressement aérien avec les yeux et l'oreille interne.",
+      "terminology": [
+        { "term": "Cerebellum", "definition": "Structure dorsocaudale orchestrant l'équilibre et la précision motrice." },
+        { "term": "Truncus encephali", "definition": "Tronc cérébral assurant les fonctions vitales automatiques (respiration, rythme cardiaque)." }
+      ],
+      "example": "Griffes rétractiles + clavicule vestigiale + cervelet spécialisé illustrent l'adaptation arboricole et prédatrice du chat.",
+      "limitationNote": "Le système nerveux périphérique n'est pas modélisé."
+    },
+    "cat-adv-challenge": {
+      "title": "Défi intégré d'anatomie féline — Avancé",
+      "objective": "Résoudre des scénarios cliniques, des parcours hémodynamiques et des identifications précises en 3D.",
+      "prerequisite": "Leçons 1 à 8 du parcours Avancé.",
+      "explanation": "Ce module rassemble l'ostéologie, la myologie, la vascularisation cardiopulmonaire et les corrélations cliniques vétérinaires. Pour démontrer votre maîtrise, obtenez au moins 80 % sur les questions du thème.",
+      "terminology": [
+        { "term": "Maîtrise démontrée", "definition": "Évaluée par la précision des réponses et des identifications 3D, indépendamment du mode sélectionné." }
+      ],
+      "example": "Expliquez pourquoi une lésion diaphragmatique perturbe immédiatement les échanges gazeux pulmonaires.",
+      "limitationNote": "Consultez le panneau de provenance pour vérifier la source exacte de chaque organe avant toute interprétation clinique."
+    }
+  },
+  "quizzes": {
+    "cat-b-q1": {
+      "prompt": "Quel organe pompe le sang pour le faire circuler dans tout le corps du chat ?",
+      "options": {
+        "heart": "Le cœur",
+        "lungs": "Les poumons",
+        "stomach": "L'estomac",
+        "liver": "Le foie"
+      },
+      "correctFeedback": "Exact ! Le cœur est la pompe musculaire qui pousse le sang riche en oxygène et en nutriments dans tout le corps.",
+      "wrongFeedback": {
+        "lungs": "Les poumons font entrer l'oxygène dans le sang, mais c'est le cœur qui pompe le sang.",
+        "stomach": "L'estomac digère la nourriture ; il ne fait pas circuler le sang.",
+        "liver": "Le foie aide à digérer et filtre le sang, mais il ne le pompe pas."
+      }
+    },
+    "cat-b-q2": {
+      "prompt": "Cliquez sur le cœur du chat dans le modèle 3D (les poumons sont rendus transparents pour le voir clairement).",
+      "correctFeedback": "Bravo ! Vous avez repéré le cœur dans la cage thoracique, entre les deux poumons.",
+      "genericWrongFeedback": "Le cœur se trouve au centre de la poitrine, entre les deux poumons translucides, juste en avant du foie."
+    },
+    "cat-b-q3": {
+      "prompt": "Vrai ou faux : les poumons aident le chat à respirer en captant l'oxygène de l'air.",
+      "correctFeedback": "Vrai ! À chaque inspiration, l'air entre dans les poumons pour apporter de l'oxygène au sang.",
+      "genericWrongFeedback": "C'est en fait vrai : les deux poumons assurent les échanges d'oxygène indispensables à la vie."
+    },
+    "cat-b-q4": {
+      "prompt": "Sélectionnez le crâne du chat sur le modèle 3D.",
+      "correctFeedback": "Bien vu ! Le crâne protège le cerveau et porte les mâchoires et les organes des sens.",
+      "genericWrongFeedback": "Le crâne est la boîte osseuse située à l'avant du corps, à l'extrémité de la colonne vertébrale."
+    },
+    "cat-b-q5": {
+      "prompt": "Sélectionnez l'estomac sur le modèle 3D.",
+      "correctFeedback": "Exact ! L'estomac est une poche située juste derrière le foie qui prépare les aliments avant l'intestin.",
+      "genericWrongFeedback": "Cherchez la poche digestive arrondie située à gauche, immédiatement en arrière du grand foie brun rougeâtre."
+    },
+    "cat-b-q6": {
+      "prompt": "Où est situé le cœur du chat, et quelle structure osseuse le protège ?",
+      "options": {
+        "ribcage": "Dans la poitrine, protégé par la cage thoracique",
+        "skull": "Dans la tête, protégé par le crâne",
+        "pelvis": "Dans le bassin, protégé par les hanches",
+        "tail": "Dans la queue, protégé par les vertèbres caudales"
+      },
+      "correctFeedback": "Exact ! Les côtes et le sternum forment un bouclier autour du cœur et des poumons.",
+      "wrongFeedback": {
+        "skull": "Le crâne protège le cerveau, pas le cœur.",
+        "pelvis": "Le bassin protège surtout la vessie et la fin du tube digestif.",
+        "tail": "La queue sert à l'équilibre et ne contient aucun organe vital."
+      }
+    },
+    "cat-b-q7": {
+      "prompt": "Associez chaque organe du chat à son rôle principal.",
+      "pairs": {
+        "heart": { "left": "Cœur", "right": "Pomper le sang dans tout le corps" },
+        "lungs": { "left": "Poumons", "right": "Capter l'oxygène de l'air" },
+        "stomach": { "left": "Estomac", "right": "Brasser et commencer à digérer la nourriture" },
+        "brain": { "left": "Cerveau", "right": "Commander les mouvements et les sens" }
+      },
+      "correctFeedback": "Parfait ! Chaque organe vital remplit un rôle précis et complémentaire.",
+      "genericWrongFeedback": "Vérifiez bien la fonction principale de chaque organe (pompe, respiration, digestion, commande)."
+    },
+    "cat-b-q8": {
+      "prompt": "Cliquez sur les poumons dans le modèle 3D.",
+      "correctFeedback": "Bravo ! Les deux poumons entourent le cœur et remplissent la poitrine.",
+      "genericWrongFeedback": "Les poumons sont les deux grandes structures roses translucides qui encadrent le cœur."
+    },
+
+    "cat-i-q1": {
+      "prompt": "Combien de cavités possède le cœur d'un chat (mammifère) ?",
+      "options": {
+        "four": "4 cavités (2 atriums et 2 ventricules)",
+        "two": "2 cavités (1 atrium et 1 ventricule)",
+        "three": "3 cavités (2 atriums et 1 ventricule)",
+        "five": "5 cavités distinctes"
+      },
+      "correctFeedback": "Exact ! Comme tous les mammifères, le chat a un cœur à 4 cavités séparant complètement sang oxygéné et désoxygéné.",
+      "wrongFeedback": {
+        "two": "Un cœur à 2 cavités est typique des poissons comme le saumon, pas des mammifères.",
+        "three": "Un cœur à 3 cavités est typique de nombreux amphibiens et reptiles.",
+        "five": "Le cœur des mammifères comporte toujours exactement 4 cavités."
+      },
+      "limitationNote": "Les 4 cavités sont enseignées conceptuellement ; le maillage 3D du cœur est un volume externe unique."
+    },
+    "cat-i-q2": {
+      "prompt": "Cliquez sur les gros vaisseaux (aorte et veines caves) reliés au cœur.",
+      "correctFeedback": "Excellent ! Ces gros vaisseaux distribuent le sang depuis le cœur et l'y ramènent depuis l'abdomen.",
+      "genericWrongFeedback": "Repérez le faisceau rouge longitudinal qui émerge dorsalement au cœur et longe la colonne vertébrale."
+    },
+    "cat-i-q3": {
+      "prompt": "Ordonnez le trajet du sang à travers le cœur et les poumons, en partant du retour veineux du corps.",
+      "sequence": {
+        "right-atrium": "Atrium (oreillette) droit",
+        "right-ventricle": "Ventricule droit",
+        "lungs": "Poumons (oxygénation)",
+        "left-atrium": "Atrium (oreillette) gauche",
+        "left-ventricle": "Ventricule gauche (vers le corps)"
+      },
+      "correctFeedback": "Parfait ! C'est exactement la double circulation pulmonaire puis systémique.",
+      "genericWrongFeedback": "Astuce : le sang arrive toujours dans un atrium avant son ventricule ; il passe par les poumons entre le côté droit et le côté gauche.",
+      "limitationNote": "Le trajet intracardiaque est schématisé pédagogiquement ; le GLB représente l'enveloppe externe du cœur."
+    },
+    "cat-i-q4": {
+      "prompt": "Comment le diaphragme permet-il l'entrée d'air dans les poumons lors de l'inspiration ?",
+      "options": {
+        "pressure-drop": "Il se contracte et s'aplatit, augmentant le volume thoracique et créant une dépression",
+        "blood-pump": "Il pompe directement le sang vers la trachée",
+        "bile-secretion": "Il libère de la bile pour ouvrir les bronches",
+        "bone-mineral": "Il rigidifie définitivement la cage thoracique"
+      },
+      "correctFeedback": "Exact ! La baisse de pression intrathoracique aspire l'air frais vers les poumons.",
+      "wrongFeedback": {
+        "blood-pump": "Le diaphragme est un muscle respiratoire, pas une pompe sanguine.",
+        "bile-secretion": "La bile est produite par le foie pour digérer les graisses.",
+        "bone-mineral": "Au contraire, la ventilation exige une cage thoracique souple."
+      }
+    },
+    "cat-i-q5": {
+      "prompt": "Complétez : l'os plat en haut de l'épaule qui relie le membre antérieur aux muscles du tronc est la ________.",
+      "options": {
+        "scapula": "scapula (omoplate)",
+        "femur": "fémur",
+        "tibia": "tibia",
+        "sacrum": "sacrum"
+      },
+      "correctFeedback": "Exact ! La scapula porte l'articulation de l'épaule avec l'humérus.",
+      "wrongFeedback": {
+        "femur": "Le fémur est l'os de la cuisse (membre postérieur).",
+        "tibia": "Le tibia se trouve dans la jambe (membre postérieur).",
+        "sacrum": "Le sacrum relie la colonne vertébrale au bassin."
+      }
+    },
+    "cat-i-q6": {
+      "prompt": "Cliquez sur les reins du chat dans le modèle 3D.",
+      "correctFeedback": "Bravo ! Les deux reins sont placés dorsalement dans l'abdomen, sous la région lombaire.",
+      "genericWrongFeedback": "Cherchez la paire d'organes bruns en forme de haricot situés haut contre le dos, de part et d'autre de la colonne."
+    },
+    "cat-i-q7": {
+      "prompt": "Associez chaque structure abdominale ou pelvienne à sa fonction.",
+      "pairs": {
+        "esophagus": { "left": "Œsophage", "right": "Conduire les aliments vers l'estomac" },
+        "pancreas": { "left": "Pancréas", "right": "Sécréter les enzymes digestives et réguler le sucre" },
+        "spleen": { "left": "Rate", "right": "Filtrer le sang et participer à l'immunité" },
+        "bladder": { "left": "Vessie", "right": "Stocker l'urine produite par les reins" }
+      },
+      "correctFeedback": "Excellent ! Vous reliez avec précision anatomie et physiologie.",
+      "genericWrongFeedback": "Distinguez bien le rôle immunitaire de la rate, le rôle enzymatique du pancréas et le rôle urinaire de la vessie."
+    },
+    "cat-i-q8": {
+      "prompt": "Cliquez sur la scapula (omoplate) dans le squelette 3D.",
+      "correctFeedback": "Bien vu ! Elle forme la base mobile du membre thoracique.",
+      "genericWrongFeedback": "La scapula est le grand os plat triangulaire placé sur le côté de la cage thoracique, au-dessus de l'humérus."
+    },
+
+    "cat-a-q1": {
+      "prompt": "Identifiez en 3D la clavicule vestigiale du chat (trait squelettique caractéristique des félins).",
+      "correctFeedback": "Excellent ! Ce petit os flottant réduit permet au chat d'amortir les sauts et de passer par d'étroites ouvertures.",
+      "genericWrongFeedback": "Zoomez sur l'avant du thorax, juste en avant de l'articulation scapulo-humérale."
+    },
+    "cat-a-q2": {
+      "prompt": "Identifiez le muscle caudofemoralis dans la musculature 3D du chat.",
+      "correctFeedback": "Parfait ! Ce muscle typiquement développé chez le chat participe à l'extension de la hanche et à l'abduction de la cuisse.",
+      "genericWrongFeedback": "Le caudofemoralis se situe entre la base de la queue/sacrum et la face latérale du membre pelvien."
+    },
+    "cat-a-q3": {
+      "prompt": "Ordonnez la séquence hémodynamique complète (de la circulation veineuse systémique jusqu'à l'éjection aortique).",
+      "sequence": {
+        "venae-cavae": "Veines caves (crâniale et caudale)",
+        "right-chambers": "Cœur droit (atrium → ventricule droit)",
+        "pulmonary-circuit": "Artères pulmonaires → poumons → veines pulmonaires",
+        "left-chambers": "Cœur gauche (atrium → ventricule gauche)",
+        "aorta": "Aorte et circulation systémique"
+      },
+      "correctFeedback": "Maîtrise complète ! Vous distinguez nettement le retour cave, la boucle pulmonaire et l'éjection systémique.",
+      "genericWrongFeedback": "Rappelez-vous : les veines caves alimentent le cœur droit, qui envoie vers la boucle pulmonaire avant le cœur gauche et l'aorte.",
+      "limitationNote": "Les valves et cavités cardiaques internes ne sont pas encore modélisées séparément dans le GLB."
+    },
+    "cat-a-q4": {
+      "prompt": "Scénario clinique : lors d'une hernie diaphragmatique post-traumatique chez le chat, quelle conséquence mécanique survient en premier ?",
+      "options": {
+        "hernia-compression": "Des viscères abdominaux pénètrent dans le thorax, comprimant les poumons et empêchant la dépression inspiratoire",
+        "hyper-flexion": "Une flexion permanente de la mandibule bloque la mastication",
+        "renal-block": "Les reins migrent dans la cavité crânienne",
+        "jaw-dislocation": "L'articulation atlanto-axiale se soude immédiatement"
+      },
+      "correctFeedback": "Exact ! La rupture de l'étanchéité diaphragmatique supprime la pression négative pleurale et provoque une détresse respiratoire aiguë.",
+      "wrongFeedback": {
+        "hyper-flexion": "La mandibule n'est pas reliée mécaniquement au diaphragme.",
+        "renal-block": "Les reins sont rétropéritonéaux et ne peuvent atteindre le crâne.",
+        "jaw-dislocation": "L'atlas et l'axis sont sans lien avec une rupture diaphragmatique."
+      }
+    },
+    "cat-a-q5": {
+      "prompt": "Quelle combinaison anatomique distingue fidèlement le chat domestique (Felis catus) du chien (Canis lupus familiaris) ?",
+      "options": {
+        "feline-set": "Clavicule vestigiale présente, griffes rétractiles et absence d'os pénien développé",
+        "canine-os-penis": "Présence systématique d'un os pénien développé et griffes non rétractiles",
+        "solid-clavicle": "Clavicule massive soudée au sternum comme chez l'humain",
+        "fixed-claws": "Absence totale de muscles fléchisseurs dans l'avant-bras"
+      },
+      "correctFeedback": "Exact ! Ces traits ostéologiques et tégumentaires sont clairement vérifiables entre nos modèles Chien et Chat.",
+      "wrongFeedback": {
+        "canine-os-penis": "C'est précisément le profil du chien, pas du chat.",
+        "solid-clavicle": "La clavicule du chat est vestigiale et flottante, jamais soudée au sternum.",
+        "fixed-claws": "Le chat possède au contraire des fléchisseurs antébrachiaux très spécialisés."
+      }
+    },
+    "cat-a-q6": {
+      "prompt": "Complétez : le vaisseau qui quitte le ventricule droit pour transporter du sang pauvre en oxygène vers les poumons est le tronc / l'________.",
+      "options": {
+        "pulmonary-artery": "artère pulmonaire",
+        "carotid-artery": "artère carotide",
+        "hepatic-vein": "veine hépatique",
+        "tracheal-ring": "anneau trachéal"
+      },
+      "correctFeedback": "Exact ! On appelle « artère » tout vaisseau quittant un ventricule, même si le sang y est pauvre en O₂.",
+      "wrongFeedback": {
+        "carotid-artery": "La carotide transporte du sang riche en O₂ vers la tête depuis l'aorte.",
+        "hepatic-vein": "La veine hépatique draine le foie vers la veine cave caudale.",
+        "tracheal-ring": "La trachée transporte de l'air, pas du sang."
+      }
+    },
+    "cat-a-q7": {
+      "prompt": "Identifiez le diaphragme dans le modèle musculaire 3D du chat.",
+      "correctFeedback": "Exact ! Cette coupole musculo-tendineuse sépare hermétiquement thorax et abdomen.",
+      "genericWrongFeedback": "Cherchez la cloison musculaire en dôme située entre les poumons/cœur en avant et le foie en arrière."
+    },
+    "cat-a-q8": {
+      "prompt": "Vérification topographique : parmi ces affirmations, laquelle est anatomiquement CORRECTE dans le modèle TDM du chat ?",
+      "options": {
+        "spleen-left": "La rate se trouve à gauche, le long de la grande courbure de l'estomac",
+        "liver-pelvic": "Le foie est logé entièrement dans le bassin derrière la vessie",
+        "heart-abdominal": "Le cœur est situé caudalement aux reins dans l'abdomen",
+        "kidneys-thoracic": "Les reins se placent devant le cœur sous la clavicule"
+      },
+      "correctFeedback": "Exact ! Cette position TDM a été vérifiée et corrigée lors de la construction du GLB viscéral du chat.",
+      "wrongFeedback": {
+        "liver-pelvic": "Le foie occupe l'abdomen crânial juste derrière le diaphragme.",
+        "heart-abdominal": "Le cœur est strictement thoracique (côtes 3 à 6).",
+        "kidneys-thoracic": "Les reins sont rétropéritonéaux lombaires, bien en arrière du cœur."
+      }
+    }
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "lessons": {
+    "cow-beg-discover": {
+      "title": "Découvrir la vache domestique",
+      "objective": "Reconnaître la morphologie externe de la vache (Bos taurus) et ses caractéristiques bovines : cornes, pis et sabots fendus.",
+      "prerequisite": "Aucune connaissance préalable requise.",
+      "explanation": "La vache domestique est un grand mammifère herbivore ruminant au tronc large conçu pour loger un estomac à quatre compartiments. Sa peau protège un squelette robuste, tandis que ses sabots bi-ongulés supportent un poids important sur le sol.",
+      "terminology": [
+        {
+          "term": "Bos taurus",
+          "definition": "Nom scientifique de la vache domestique."
+        },
+        {
+          "term": "Ruminant",
+          "definition": "Herbivore qui rumine et digère les fibres végétales grâce à un estomac à quatre poches."
+        }
+      ],
+      "example": "Observez le profil externe : le pis ventral et les sabots doubles permettent de reconnaître immédiatement un bovin laitier."
+    },
+    "cow-beg-skeleton": {
+      "title": "Introduction au squelette bovin",
+      "objective": "Repérer les cinq grands ensembles osseux de la vache : crâne, colonne, cage thoracique, membres antérieurs et bassin.",
+      "prerequisite": "Découvrir la vache domestique.",
+      "explanation": "Le squelette de la vache supporte le poids du corps et de l'immense rumen abdominal. Les membres se terminent par des os longs fusionnés appelés canons qui renforcent la solidité verticale.",
+      "terminology": [
+        {
+          "term": "Columna vertebralis",
+          "definition": "Axe osseux souple mais solide qui protège la moelle épinière."
+        },
+        {
+          "term": "Cage thoracique",
+          "definition": "Enceinte de 13 paires de côtes protégeant le cœur et les poumons."
+        }
+      ],
+      "example": "Cliquez sur les côtes pour visualiser comment elles s'étendent vers le bas afin de soutenir le thorax profond."
+    },
+    "cow-beg-muscles": {
+      "title": "Les grands groupes musculaires",
+      "objective": "Identifier les masses musculaires principales de l'encolure, du tronc et des membres.",
+      "prerequisite": "Introduction au squelette bovin.",
+      "explanation": "Chez la vache, les muscles de l'encolure soutiennent la tête lourde, les muscles abdominaux portent le poids des réservoirs digestifs et les muscles postérieurs assurent la poussée pendant la marche.",
+      "terminology": [
+        {
+          "term": "Musculature du tronc",
+          "definition": "Nappes musculaires qui gainent le thorax et la paroi abdominale."
+        },
+        {
+          "term": "Diaphragme",
+          "definition": "Cloison musculaire séparant le thorax de l'abdomen."
+        }
+      ],
+      "example": "Comparez le volume des muscles de la cuisse à ceux de l'épaule.",
+      "limitationNote": "Les muscles 3D sont modélisés de façon schématique sur les repères osseux bovins."
+    },
+    "cow-beg-organs": {
+      "title": "Découvrir les organes internes",
+      "objective": "Localiser le cœur, les poumons, le foie, le rumen et les intestins dans le corps de la vache.",
+      "prerequisite": "Les grands groupes musculaires.",
+      "explanation": "En masquant les os et les muscles, on découvre le thorax (cœur et poumons) à l'avant et l'abdomen (estomac à 4 poches, foie et intestins) à l'arrière.",
+      "terminology": [
+        {
+          "term": "Thorax",
+          "definition": "Cavité avant protégée par les côtes."
+        },
+        {
+          "term": "Abdomen",
+          "definition": "Grande cavité arrière abritant les organes digestifs."
+        }
+      ],
+      "example": "Notez la taille impressionnante du rumen qui occupe la majorité du côté gauche de l'abdomen."
+    },
+    "cow-beg-heart": {
+      "title": "Le cœur et la circulation",
+      "objective": "Repérer le cœur de la vache entre les poumons et comprendre son rôle de pompe sanguine.",
+      "prerequisite": "Découvrir les organes internes.",
+      "explanation": "Le cœur est un muscle puissant situé entre les deux poumons. Ce modèle intègre un vrai scan 3D d'un cœur bovin fixé (Visible Heart Lab) afin de montrer son volume et son orientation réels dans le thorax.",
+      "terminology": [
+        {
+          "term": "Cor",
+          "definition": "Organe musculaire central assurant la circulation du sang."
+        },
+        {
+          "term": "Fenêtre cardiaque",
+          "definition": "Affichage translucide des poumons permettant d'observer le cœur en place."
+        }
+      ],
+      "example": "Activez ou désactivez la fenêtre cardiaque dans le panneau Organes pour voir comment les poumons entourent le cœur.",
+      "limitationNote": "Le cœur est un scan externe unique (29 952 triangles) ; les cavités internes et valves ne sont pas séparées."
+    },
+    "cow-beg-lungs": {
+      "title": "Respirer avec les poumons",
+      "objective": "Situer les poumons gauche et droit autour du cœur et comprendre l'échange d'oxygène.",
+      "prerequisite": "Le cœur et la circulation.",
+      "explanation": "Les poumons absorbent l'oxygène de l'air inspiré et rejettent le dioxyde de carbone. Chez la vache, les poumons enveloppent étroitement le cœur dans la cavité thoracique.",
+      "terminology": [
+        {
+          "term": "Pulmones",
+          "definition": "Organes pairs chargés des échanges gazeux respiratoires."
+        }
+      ],
+      "example": "Sélectionnez les poumons dans le modèle 3D pour les rendre opaques et observer leur volume total."
+    },
+    "cow-beg-four-stomachs": {
+      "title": "Découvrir les quatre compartiments gastriques",
+      "objective": "Distinguer visuellement le rumen, le réseau, le feuillet et la caillette.",
+      "prerequisite": "Découvrir les organes internes.",
+      "explanation": "Contrairement au chien ou au chat qui ont un seul estomac simple, la vache possède quatre compartiments distincts reconstruits à partir d'un véritable spécimen anatomique (OVCanatomy) : le rumen, le réticulum, l'omasum et l'abomasum.",
+      "terminology": [
+        {
+          "term": "Rumen (panse)",
+          "definition": "Le plus grand réservoir, siège de la fermentation microbienne des herbes."
+        },
+        {
+          "term": "Réticulum (réseau)",
+          "definition": "Poche avant en alvéoles triant les particules."
+        },
+        {
+          "term": "Omasum (feuillet)",
+          "definition": "Compartiment à feuillets absorbant l'eau."
+        },
+        {
+          "term": "Abomasum (caillette)",
+          "definition": "Le vrai estomac acide et enzymatique."
+        }
+      ],
+      "example": "Faites pivoter la vache à gauche pour voir le rumen et le réseau, puis à droite pour observer l'omasum et l'abomasum."
+    },
+    "cow-beg-digestion": {
+      "title": "Introduction à la digestion",
+      "objective": "Suivre le trajet simple des aliments de l'estomac vers le foie et les intestins.",
+      "prerequisite": "Découvrir les quatre compartiments gastriques.",
+      "explanation": "L'herbe est d'abord fermentée dans le rumen, régurgitée pour être remâchée (rumination), filtrée dans l'omasum puis digérée chimiquement dans l'abomasum avant l'absorption dans les intestins.",
+      "terminology": [
+        {
+          "term": "Rumination",
+          "definition": "Retour des aliments en bouche pour une seconde mastication fine."
+        }
+      ],
+      "example": "Observez le lien spatial entre la caillette et l'intestin grêle sur le flanc droit."
+    },
+    "cow-beg-review": {
+      "title": "Défi de révision — Débutant",
+      "objective": "Vérifier que vous reconnaissez les organes vitaux, les quatre poches gastriques et les sabots bovins.",
+      "prerequisite": "Avoir parcouru les leçons Débutant.",
+      "explanation": "Vous savez maintenant différencier la vache grâce à son cœur thoracique, ses poumons, son estomac ruminant à quatre compartiments, son pis et ses sabots fendus.",
+      "terminology": [
+        {
+          "term": "Anatomie comparée",
+          "definition": "Étude des ressemblances et différences entre espèces."
+        }
+      ],
+      "example": "Lancez le quiz Débutant pour valider vos connaissances."
+    },
+    "cow-int-skeletal": {
+      "title": "Anatomie du squelette bovin",
+      "objective": "Identifier les subdivisions du crâne, des régions vertébrales et de l'extrémité antérieure.",
+      "prerequisite": "Introduction au squelette bovin.",
+      "explanation": "La colonne bovine comprend 7 cervicales, 13 thoraciques, 6 lombaires, un sacrum soudé et des vertèbres caudales. Le carpe et le métacarpe fusionné forment une colonne rigide au-dessus des onglons.",
+      "terminology": [
+        {
+          "term": "Formule vertébrale",
+          "definition": "C7 – T13 – L6 – S5 – Cd18–20 chez les bovins."
+        },
+        {
+          "term": "Manus",
+          "definition": "Ensemble carpe + métacarpe + phalanges du membre antérieur."
+        }
+      ],
+      "example": "Comparez le nombre de vertèbres lombaires (6) avec celui du chien et du chat (7)."
+    },
+    "cow-int-muscular": {
+      "title": "Anatomie musculaire régionale",
+      "objective": "Relier les principaux muscles superficiels (masséter, trapèze, grand dorsal, fessier moyen, quadriceps) à leur action.",
+      "prerequisite": "Les grands groupes musculaires.",
+      "explanation": "Le muscle masséter développe la puissance nécessaire aux longues heures de mastication latérale des fibres végétales. Le quadriceps et le fessier moyen propulsent les membres pelviens.",
+      "terminology": [
+        {
+          "term": "M. masseter",
+          "definition": "Puissant muscle masticateur de la joue."
+        },
+        {
+          "term": "M. gluteus medius",
+          "definition": "Extenseur majeur de la hanche."
+        }
+      ],
+      "example": "Sélectionnez le masséter sur la mandibule pour apprécier son étendue."
+    },
+    "cow-int-cardiovascular": {
+      "title": "Anatomie cardiovasculaire",
+      "objective": "Relier le cœur bovin aux gros vaisseaux thoraciques et abdominaux.",
+      "prerequisite": "Le cœur et la circulation.",
+      "explanation": "Le cœur propulse le sang dans les gros vaisseaux (aorte et veines caves) qui irriguent le thorax, l'abdomen et la mamelle à fort débit sanguin.",
+      "terminology": [
+        {
+          "term": "Vasa magna",
+          "definition": "Aorte et veines caves assurant le transport sanguin central."
+        }
+      ],
+      "example": "Observez la sortie dorsale des gros vaisseaux juste au-dessus de la base du cœur.",
+      "limitationNote": "Les gros vaisseaux forment un maillage unique schématique ; artères pulmonaires et aorte ne sont pas séparées."
+    },
+    "cow-int-respiratory": {
+      "title": "Anatomie respiratoire et diaphragme",
+      "objective": "Comprendre l'axe trachée → poumons et le rôle moteur du diaphragme.",
+      "prerequisite": "Respirer avec les poumons.",
+      "explanation": "L'air descend par la trachée vers les poumons. En se contractant vers l'arrière, le diaphragme augmente le volume thoracique et provoque l'inspiration, malgré la pression exercée par le rumen.",
+      "terminology": [
+        {
+          "term": "Trachea",
+          "definition": "Conduit aérien renforcé d'anneaux cartilagineux."
+        },
+        {
+          "term": "Diaphragma",
+          "definition": "Muscle respiratoire en dôme entre thorax et abdomen."
+        }
+      ],
+      "example": "Localisez le diaphragme entre les poumons en avant et le foie/réticulum en arrière.",
+      "limitationNote": "Les cavités nasales, le pharynx, le larynx et les bronches individuelles ne sont pas des maillages séparés."
+    },
+    "cow-int-digestive-overview": {
+      "title": "Vue d'ensemble digestive ruminante",
+      "objective": "Connecter l'œsophage, le complexe gastrique, le foie et le pancréas.",
+      "prerequisite": "Découvrir les quatre compartiments gastriques.",
+      "explanation": "L'œsophage achemine le bol alimentaire vers le rumen et le réticulum. Le foie et le pancréas complètent ensuite la digestion enzymatique dans l'intestin grêle.",
+      "terminology": [
+        {
+          "term": "Oesophagus",
+          "definition": "Conduit musculaire reliant le pharynx aux pré-estomacs."
+        }
+      ],
+      "example": "Observez la position du foie à droite des pré-estomacs."
+    },
+    "cow-int-stomach-compartments": {
+      "title": "Les quatre compartiments en détail",
+      "objective": "Identifier individuellement rumen, réticulum, omasum et abomasum et leurs rôles complémentaires.",
+      "prerequisite": "Vue d'ensemble digestive ruminante.",
+      "explanation": "Les trois premiers compartiments (rumen, réticulum, omasum) sont des pré-estomacs agastriques dédiés à la fermentation, au tri mécanique et à l'absorption d'eau. L'abomasum est le seul estomac sécrétoire acide.",
+      "terminology": [
+        {
+          "term": "Pré-estomacs",
+          "definition": "Ensemble rumen + réticulum + omasum sans glandes acides."
+        },
+        {
+          "term": "Abomasum",
+          "definition": "Estomac glandulaire homologue de l'estomac des monogastriques."
+        }
+      ],
+      "example": "Cliquez successivement sur chaque compartiment pour voir son exposition anatomique gauche/droite."
+    },
+    "cow-int-intestines": {
+      "title": "Anatomie intestinale",
+      "objective": "Distinguer l'intestin grêle du gros intestin et le rôle du pancréas.",
+      "prerequisite": "Les quatre compartiments en détail.",
+      "explanation": "Après la caillette, les nutriments passent dans l'intestin grêle où agissent les enzymes pancréatiques et biliaires. Le gros intestin récupère l'eau résiduelle et assure une fermentation secondaire.",
+      "terminology": [
+        {
+          "term": "Intestinum tenue",
+          "definition": "Site principal d'absorption des nutriments."
+        },
+        {
+          "term": "Intestinum crassum",
+          "definition": "Cæcum, côlon et rectum."
+        }
+      ],
+      "example": "Repérez les intestins regroupés sur le côté droit de l'abdomen, déplacés par le rumen gauche.",
+      "limitationNote": "Cæcum et rectum ne sont pas découpés en maillages indépendants du gros intestin."
+    },
+    "cow-int-urinary": {
+      "title": "Appareil urinaire",
+      "objective": "Repérer les reins lombaires et la vessie pelvienne.",
+      "prerequisite": "Vue d'ensemble digestive ruminante.",
+      "explanation": "Les reins filtrent le sang en région dorsolombaire et envoient l'urine vers la vessie située dans le bassin.",
+      "terminology": [
+        {
+          "term": "Renes",
+          "definition": "Organes pairs filtrant le plasma sanguin."
+        },
+        {
+          "term": "Vesica urinaria",
+          "definition": "Réservoir musculaire pelvien de l'urine."
+        }
+      ],
+      "example": "Cachez les intestins pour exposer les deux reins plaqués sous les vertèbres lombaires.",
+      "limitationNote": "Les uretères et l'urètre ne sont pas modélisés en maillages séparés."
+    },
+    "cow-int-relationships": {
+      "title": "Relations anatomiques thorax–abdomen",
+      "objective": "Expliquer la proximité critique entre réticulum, diaphragme, cœur et rate.",
+      "prerequisite": "Anatomie respiratoire et diaphragme.",
+      "explanation": "Le réticulum repose juste contre le diaphragme, directement en face du cœur. Cette proximité explique un risque clinique majeur : la réticulopéritonite traumatique par corps étranger métallique.",
+      "terminology": [
+        {
+          "term": "Topographie thoraco-abdominale",
+          "definition": "Rapports spatiaux immédiats de part et d'autre du diaphragme."
+        }
+      ],
+      "example": "Avec les poumons en translucide, tracez la ligne droite reliant réticulum, diaphragme et cœur."
+    },
+    "cow-int-review": {
+      "title": "Défi de révision — Intermédiaire",
+      "objective": "Consolider la reconnaissance individuelle des pré-estomacs, de l'utérus et des rapports viscéraux.",
+      "prerequisite": "Avoir parcouru les leçons Intermédiaire.",
+      "explanation": "Vous maîtrisez désormais la géographie complète des organes bovins et leurs interconnexions thoraco-abdominales.",
+      "terminology": [
+        {
+          "term": "Uterus",
+          "definition": "Organe reproducteur femelle logé dorsalement à la vessie."
+        }
+      ],
+      "example": "Passez au quiz Intermédiaire pour tester vos réflexes topographiques."
+    },
+    "cow-adv-skeletal": {
+      "title": "Ostéologie bovine avancée",
+      "objective": "Analyser la fusion des métapodes (canon III–IV), la formule carpienne et le rachis T13–L6.",
+      "prerequisite": "Anatomie du squelette bovin.",
+      "explanation": "Les bovins (artiodactyles) portent leur poids sur deux doigts (III et IV) dont les métacarpiens et métatarsiens sont fusionnés en un seul os canon robuste. Le squelette réel provient d'une génisse de 1,07 m au garrot.",
+      "terminology": [
+        {
+          "term": "Os metacarpale III et IV",
+          "definition": "Os canon antérieur fusionné issu de deux rayons digitaux."
+        },
+        {
+          "term": "Ossa carpi",
+          "definition": "Six os du carpe en deux rangées (formule ruminante)."
+        }
+      ],
+      "example": "Comparez le métacarpe antérieur (scan de bœuf adulte) et le métatarse postérieur.",
+      "limitationNote": "Certaines côtes (1–3, 10–13), caudales (3–18) et sternèbres (6–7) sont modélisées pour compléter la monture muséale ; le carpe provient de scans de wapiti (même formule ruminante)."
+    },
+    "cow-adv-muscular": {
+      "title": "Myologie bovine avancée",
+      "objective": "Examiner la musculature pelvienne et scapulaire et reconnaître les limites schématiques du modèle.",
+      "prerequisite": "Anatomie musculaire régionale.",
+      "explanation": "Chez les ruminants vivants, les muscles fessier superficiel et biceps fémoral fusionnent partiellement pour former le puissant muscle glutéobiceps. L'oblique externe assure le soutien latéral du rumen.",
+      "terminology": [
+        {
+          "term": "M. gluteobiceps",
+          "definition": "Fusion anatomique du fessier superficiel et du biceps fémoral chez les bovins."
+        }
+      ],
+      "example": "Sélectionnez successivement le fessier superficiel et le biceps fémoral.",
+      "limitationNote": "Dans le GLB source Vet Atlas, biceps fémoral et fessier superficiel restent deux maillages distincts."
+    },
+    "cow-adv-thoracic": {
+      "title": "Anatomie thoracique et cage costale",
+      "objective": "Analyser la mécanique entre côtes sternales (I–VII), sternum, diaphragme, cœur et poumons.",
+      "prerequisite": "Anatomie respiratoire et diaphragme.",
+      "explanation": "Les 7 premières paires de côtes s'articulent directement au sternum. La cage thoracique protège le cœur bovin très massif placé ventralement derrière le coude.",
+      "terminology": [
+        {
+          "term": "Costae verae",
+          "definition": "Côtes sternales reliées directement au sternum."
+        }
+      ],
+      "example": "Isolez le sternum et le cœur pour apprécier leur alignement sagittal."
+    },
+    "cow-adv-cardiovascular": {
+      "title": "Hémodynamique et cœur bovin",
+      "objective": "Étudier l'orientation crânio-ventrale du cœur (base sous T4) et son rapport aux gros vaisseaux.",
+      "prerequisite": "Anatomie cardiovasculaire.",
+      "explanation": "Le cœur scanné (Visible Heart Lab) repose avec sa base ventralement à T4 et son apex dirigé vers le sternum entre les côtes 3 et 6, légèrement à gauche.",
+      "terminology": [
+        {
+          "term": "Basis et apex cordis",
+          "definition": "Orientation oblique dorsale-crâniale vers ventrale-caudale."
+        }
+      ],
+      "example": "Observez le cœur sous l'angle gauche puis ventral avec la fenêtre cardiaque active.",
+      "limitationNote": "Modèle externe uniquement : oreillettes, ventricules et valves ne sont pas segmentés individuellement."
+    },
+    "cow-adv-ruminant-system": {
+      "title": "Physiologie du système ruminant",
+      "objective": "Maîtriser le cycle fermentation → rumination → transit des quatre compartiments.",
+      "prerequisite": "Les quatre compartiments en détail.",
+      "explanation": "Les micro-organismes du rumen fermentent la cellulose en acides gras volatils (AGV), principale source d'énergie de la vache. La salive alcaline tamponne constamment le pH ruminal.",
+      "terminology": [
+        {
+          "term": "Acides gras volatils (AGV)",
+          "definition": "Acétate, propionate et butyrate produits par fermentation."
+        }
+      ],
+      "example": "Reliez le volume du rumen au flux constant vers l'omasum puis la caillette."
+    },
+    "cow-adv-stomach-detailed": {
+      "title": "Anatomie détaillée des 4 poches",
+      "objective": "Maîtriser la morphologie externe et les fenêtres de dissection OVCanatomy des quatre poches.",
+      "prerequisite": "Physiologie du système ruminant.",
+      "explanation": "Le modèle OVCanatomy provient d'un estomac bovin fixé avec fenêtres anatomiques permettant d'apprécier les sillons séparant rumen, réticulum, omasum et abomasum.",
+      "terminology": [
+        {
+          "term": "Sillon rumino-réticulaire",
+          "definition": "Frontière fonctionnelle et anatomique entre rumen et réseau."
+        }
+      ],
+      "example": "Isolez chaque compartiment un par un pour étudier sa courbure exacte."
+    },
+    "cow-adv-intestines": {
+      "title": "Dynamique intestinale et hépato-pancréatique",
+      "objective": "Intégrer l'arrivée du chyme acide abomasal dans l'intestin grêle et le rôle du foie et du pancréas.",
+      "prerequisite": "Anatomie intestinale.",
+      "explanation": "Le foie neutralise l'acidité via la bile et synthétise les précurseurs métaboliques ; le pancréas apporte les enzymes nécessaires à la digestion des protéines microbiennes.",
+      "terminology": [
+        {
+          "term": "Chyme abomasal",
+          "definition": "Contenu digestif acide passant de la caillette au duodénum."
+        }
+      ],
+      "example": "Affichez foie, pancréas, abomasum et intestin grêle ensemble pour suivre le carrefour duodénal.",
+      "limitationNote": "Vésicule biliaire, cæcum et rectum ne sont pas des maillages séparés."
+    },
+    "cow-adv-urinary-repro": {
+      "title": "Appareils urinaire, reproducteur et mammaire",
+      "objective": "Relier anatomiquement reins, vessie, utérus, ovaires et mamelle.",
+      "prerequisite": "Appareil urinaire.",
+      "explanation": "Ce spécimen femelle intègre un utérus et deux ovaires en cavité pelvo-abdominale ainsi qu'un pis externe. L'irrigation intense de la mamelle soutient la lactation.",
+      "terminology": [
+        {
+          "term": "Ovaria",
+          "definition": "Gonades femelles produisant les ovocytes et les hormones."
+        },
+        {
+          "term": "Uber",
+          "definition": "Glande mammaire bovine composée de quatre quartiers."
+        }
+      ],
+      "example": "Activez la peau en fantôme pour aligner visuellement utérus, ovaires et pis.",
+      "limitationNote": "Uretères, urètre, glandes surrénales et tractus mâle ne sont pas présents."
+    },
+    "cow-adv-relationships": {
+      "title": "Synthèse topographique fonctionnelle",
+      "objective": "Analyser les interactions spatiales entre rumen, rate, diaphragme, cœur et foie.",
+      "prerequisite": "Relations anatomiques thorax–abdomen.",
+      "explanation": "La rate bovine longe le bord crânial gauche du rumen ; le foie se situe à droite contre le diaphragme ; le réticulum fait directement face au péricarde.",
+      "terminology": [
+        {
+          "term": "Asymétrie abdominale bovine",
+          "definition": "Rumen occupant la gauche, foie et intestins repoussés à droite."
+        }
+      ],
+      "example": "Basculez entre les vues gauche et droite pour mémoriser instantanément cette asymétrie."
+    },
+    "cow-adv-challenge": {
+      "title": "Défi avancé — Vétérinaire",
+      "objective": "Mobiliser l'ensemble des connaissances ruminantes et ostéologiques dans des cas cliniques.",
+      "prerequisite": "Avoir parcouru les leçons Avancé.",
+      "explanation": "Vous êtes prêt à aborder les scénarios avancés : déplacement de la caillette à gauche, réticulopéritonite traumatique et biomécanique de l'os canon.",
+      "terminology": [
+        {
+          "term": "DCG",
+          "definition": "Déplacement de la caillette à gauche, affection fréquente de la vache laitière."
+        }
+      ],
+      "example": "Terminez le quiz Avancé pour valider votre maîtrise bovine."
+    }
+  },
+  "quizzes": {
+    "cow-b-q1": {
+      "prompt": "Quel organe pompe le sang dans tout le corps de la vache ?",
+      "options": {
+        "heart": "Le cœur",
+        "lungs": "Les poumons",
+        "rumen": "Le rumen",
+        "liver": "Le foie"
+      },
+      "correctFeedback": "Exact ! Le cœur bovin propulse le sang oxygéné vers tous les organes, y compris la mamelle.",
+      "wrongFeedback": {
+        "lungs": "Les poumons oxygènent le sang mais ne sont pas la pompe circulatoire.",
+        "rumen": "Le rumen fermente l'herbe et n'intervient pas dans la circulation sanguine.",
+        "liver": "Le foie filtre et transforme les nutriments mais ne pompe pas le sang."
+      }
+    },
+    "cow-b-q2": {
+      "prompt": "Cliquez sur le cœur dans le modèle 3D de la vache.",
+      "correctFeedback": "Bravo ! Vous avez repéré le cœur réel (scan Visible Heart Lab) à l'intérieur de la fenêtre cardiaque.",
+      "genericWrongFeedback": "Regardez au centre-bas du thorax, entre les deux poumons translucides.",
+      "limitationNote": "Les poumons sont affichés translucides automatiquement car ils entourent complètement le cœur dans le GLB source."
+    },
+    "cow-b-q3": {
+      "prompt": "Cliquez sur le rumen (panse), le plus grand des quatre compartiments gastriques.",
+      "correctFeedback": "Parfait ! Le rumen occupe la plus grande partie du côté gauche de l'abdomen.",
+      "genericWrongFeedback": "Cherchez le très grand réservoir brun-ocre situé du côté gauche de l'abdomen."
+    },
+    "cow-b-q4": {
+      "prompt": "Vrai ou faux : la vache possède un estomac ruminant composé de quatre compartiments distincts.",
+      "options": {
+        "true": "Vrai",
+        "false": "Faux"
+      },
+      "correctFeedback": "Vrai ! Le rumen, le réticulum, l'omasum et l'abomasum forment les quatre compartiments ruminants.",
+      "wrongFeedback": {
+        "false": "Contrairement au chien ou au chat, la vache est un ruminant équipé de quatre compartiments."
+      }
+    },
+    "cow-b-q5": {
+      "prompt": "Cliquez sur les poumons de la vache.",
+      "correctFeedback": "Exact ! Les poumons occupent le thorax autour du cœur.",
+      "genericWrongFeedback": "Les poumons sont les deux grands organes rosés situés dans la cage thoracique."
+    },
+    "cow-b-q6": {
+      "prompt": "Associez chaque structure bovine à son rôle principal.",
+      "pairs": {
+        "heart": {
+          "left": "Cœur",
+          "right": "Pomper le sang"
+        },
+        "rumen": {
+          "left": "Rumen",
+          "right": "Fermenter les fibres végétales"
+        },
+        "lungs": {
+          "left": "Poumons",
+          "right": "Échanger l'oxygène et le CO₂"
+        },
+        "udder": {
+          "left": "Pis",
+          "right": "Produire le lait"
+        }
+      },
+      "correctFeedback": "Toutes les associations sont exactes !"
+    },
+    "cow-b-q7": {
+      "prompt": "Classez les quatre compartiments de l'estomac bovin dans l'ordre anatomique classique de transit.",
+      "sequence": {
+        "rumen": "Rumen (panse)",
+        "reticulum": "Réticulum (réseau)",
+        "omasum": "Omasum (feuillet)",
+        "abomasum": "Abomasum (caillette)"
+      },
+      "correctFeedback": "Bravo ! Rumen → Réticulum → Omasum → Abomasum."
+    },
+    "cow-b-q8": {
+      "prompt": "Cliquez sur le crâne de la vache dans le squelette.",
+      "correctFeedback": "Parfait ! Le crâne et la mandibule protègent le cerveau et portent les dents masticatrices.",
+      "genericWrongFeedback": "Sélectionnez la tête osseuse à l'extrémité avant du squelette."
+    },
+    "cow-i-q1": {
+      "prompt": "Cliquez sur le réticulum (réseau), la poche située juste devant le rumen contre le diaphragme.",
+      "correctFeedback": "Exact ! Le réticulum se trouve immédiatement derrière le diaphragme, en regard du cœur.",
+      "genericWrongFeedback": "Cherchez le compartiment antérieur situé entre le rumen et le thorax."
+    },
+    "cow-i-q2": {
+      "prompt": "Cliquez sur l'omasum (feuillet), reconnaissable à sa forme sphérique du côté droit.",
+      "correctFeedback": "Bravo ! L'omasum se trouve sur le flanc droit, entre réticulum et abomasum.",
+      "genericWrongFeedback": "Pivotez vers la droite de l'abdomen pour repérer la poche arrondie juste sous le foie."
+    },
+    "cow-i-q3": {
+      "prompt": "Lequel des quatre compartiments est le véritable estomac glandulaire acide ?",
+      "options": {
+        "rumen": "Le rumen",
+        "reticulum": "Le réticulum",
+        "omasum": "L'omasum",
+        "abomasum": "L'abomasum (caillette)"
+      },
+      "correctFeedback": "Exact ! L'abomasum sécrète l'acide chlorhydrique et les enzymes digestives.",
+      "wrongFeedback": {
+        "rumen": "Le rumen est une cuve de fermentation microbienne sans glandes acides.",
+        "reticulum": "Le réticulum trie les particules et assiste la rumination.",
+        "omasum": "L'omasum absorbe l'eau et les électrolytes grâce à ses feuillets."
+      }
+    },
+    "cow-i-q4": {
+      "prompt": "Quelle cloison musculaire sépare directement le réticulum (abdomen) du cœur (thorax) ?",
+      "options": {
+        "diaphragm": "Le diaphragme",
+        "spleen": "La rate",
+        "pancreas": "Le pancréas",
+        "uterus": "L'utérus"
+      },
+      "correctFeedback": "Exact ! Le diaphragme forme la frontière directe entre le thorax et le réticulum.",
+      "wrongFeedback": {
+        "spleen": "La rate longe le côté gauche du rumen, elle ne sépare pas thorax et abdomen.",
+        "pancreas": "Le pancréas est une glande digestive abdominale plus postérieure.",
+        "uterus": "L'utérus se trouve très en arrière, dans la région pelvienne."
+      }
+    },
+    "cow-i-q5": {
+      "prompt": "Comment appelle-t-on le compartiment alvéolé situé devant le rumen ? (nom français ou latin)",
+      "correctFeedback": "Bravo ! C'est le réticulum (ou réseau).",
+      "options": {
+        "reticulum": "Réticulum (réseau)",
+        "rumen": "Rumen (panse)",
+        "omasum": "Omasum (feuillet)",
+        "abomasum": "Abomasum (caillette)"
+      }
+    },
+    "cow-i-q6": {
+      "prompt": "Associez chaque poche gastrique bovine à sa fonction dominante.",
+      "pairs": {
+        "rumen": {
+          "left": "Rumen",
+          "right": "Fermentation microbienne massive"
+        },
+        "reticulum": {
+          "left": "Réticulum",
+          "right": "Tri des particules et rumination"
+        },
+        "omasum": {
+          "left": "Omasum",
+          "right": "Absorption d'eau entre feuillets"
+        },
+        "abomasum": {
+          "left": "Abomasum",
+          "right": "Digestion acide et enzymatique"
+        }
+      },
+      "correctFeedback": "Excellent ! Vous maîtrisez les fonctions des quatre compartiments."
+    },
+    "cow-i-q7": {
+      "prompt": "Cliquez sur l'utérus dans le bassin de la vache.",
+      "correctFeedback": "Exact ! L'utérus est logé dorsalement à la vessie dans la cavité pelvienne.",
+      "genericWrongFeedback": "Regardez dans la partie postérieure du tronc, au-dessus de la vessie."
+    },
+    "cow-i-q8": {
+      "prompt": "Une vache avale un fil de fer qui se loge dans le réticulum et traverse vers le cœur. De quelle pathologie bovine classique s'agit-il ?",
+      "options": {
+        "trp": "Réticulopéritonite traumatique (corps étranger)",
+        "bloat": "Météorisation spumeuse",
+        "laminitis": "Fourbure bovine",
+        "mastitis": "Mammite"
+      },
+      "correctFeedback": "Exact ! La proximité immédiate réticulum–diaphragme–péricarde expose directement le cœur aux corps étrangers métalliques.",
+      "wrongFeedback": {
+        "bloat": "La météorisation est due à une accumulation de gaz dans le rumen.",
+        "laminitis": "La fourbure touche la vascularisation des onglons.",
+        "mastitis": "La mammite est une inflammation du pis."
+      }
+    },
+    "cow-a-q1": {
+      "prompt": "Cliquez sur le métacarpe fusionné (os canon antérieur) de la vache.",
+      "correctFeedback": "Parfait ! L'os canon antérieur fusionne les métacarpiens III et IV.",
+      "genericWrongFeedback": "Cherchez l'os long droit situé sous le carpe dans le membre antérieur."
+    },
+    "cow-a-q2": {
+      "prompt": "Cliquez sur l'abomasum (caillette) dans la vue organes.",
+      "correctFeedback": "Exact ! L'abomasum est situé ventralement sur la droite et mène à l'intestin grêle.",
+      "genericWrongFeedback": "Regardez sous l'omasum sur la face droite de l'abdomen."
+    },
+    "cow-a-q3": {
+      "prompt": "Quelle est la particularité ostéologique de l'os canon (métacarpe) des bovins ?",
+      "options": {
+        "fused34": "Fusion des métacarpiens III et IV",
+        "fiveDigits": "Cinq doigts fonctionnels complets",
+        "single3": "Un seul rayon III fonctionnel (comme le cheval)",
+        "fused12": "Fusion des métacarpiens I et II"
+      },
+      "correctFeedback": "Exact ! Comme artiodactyle ruminant, la vache fusionne les rayons III et IV en un canon robuste supportant deux onglons.",
+      "wrongFeedback": {
+        "fiveDigits": "La pentadactylie complète ne correspond pas aux bovins.",
+        "single3": "Le rayon unique III est caractéristique du cheval (périssodactyle), pas de la vache.",
+        "fused12": "Les rayons I et II sont absents chez les bovins."
+      }
+    },
+    "cow-a-q4": {
+      "prompt": "Ordonnez le trajet digestif complet depuis l'œsophage jusqu'à l'intestin grêle.",
+      "sequence": {
+        "esophagus": "Œsophage",
+        "rumen": "Rumen",
+        "reticulum": "Réticulum",
+        "omasum": "Omasum",
+        "abomasum": "Abomasum",
+        "smallIntestine": "Intestin grêle"
+      },
+      "correctFeedback": "Parfait ! Vous maîtrisez la séquence complète du transit ruminant."
+    },
+    "cow-a-q5": {
+      "prompt": "Où se situe anatomiquement la rate chez la vache ?",
+      "options": {
+        "leftRumen": "Contre le bord crânial gauche du rumen",
+        "rightLiver": "Sous le lobe droit du foie",
+        "pelvicCavity": "Dans le bassin derrière la vessie",
+        "cranialThorax": "Dans le thorax devant le cœur"
+      },
+      "correctFeedback": "Exact ! Contrairement aux carnivores, la rate bovine est fixée étroitement au sac dorsal gauche du rumen.",
+      "wrongFeedback": {
+        "rightLiver": "Le foie occupe le côté droit mais la rate reste à gauche contre le rumen.",
+        "pelvicCavity": "La rate est crâniale dans l'abdomen, loin du bassin.",
+        "cranialThorax": "La rate est un organe abdominal situé derrière le diaphragme."
+      }
+    },
+    "cow-a-q6": {
+      "prompt": "Quel est le nom latin du troisième compartiment (feuillet) absorbant l'eau ?",
+      "correctFeedback": "Exact ! L'omasum (psalterium / feuillet).",
+      "options": {
+        "omasum": "Omasum (feuillet)",
+        "rumen": "Rumen (panse)",
+        "reticulum": "Réticulum (réseau)",
+        "abomasum": "Abomasum (caillette)"
+      }
+    },
+    "cow-a-q7": {
+      "prompt": "Cliquez sur le muscle fessier superficiel (partie du glutéobiceps chez le bovin vivant).",
+      "correctFeedback": "Bravo ! Notez que chez les bovins vivants, ce muscle fusionne avec le biceps fémoral pour former le glutéobiceps.",
+      "genericWrongFeedback": "Regardez dans la région latérale de la hanche et de la croupe.",
+      "limitationNote": "Biceps fémoral et fessier superficiel sont deux maillages distincts dans le GLB source Vet Atlas."
+    },
+    "cow-a-q8": {
+      "prompt": "Après le vêlage, une distension gazeuse fait glisser la caillette ventralement vers la gauche sous le rumen. Quel est le diagnostic ?",
+      "options": {
+        "lda": "Déplacement de la caillette à gauche (DCG)",
+        "colic": "Colique du grand côlon",
+        "fracture": "Fracture de l'os canon",
+        "arrhythmia": "Arythmie ventriculaire"
+      },
+      "correctFeedback": "Exact ! Le déplacement de la caillette à gauche est une urgence digestive bovine classique.",
+      "wrongFeedback": {
+        "colic": "La torsion du grand côlon est une affection typique du cheval, pas de la caillette bovine.",
+        "fracture": "Il s'agit d'un trouble viscéral abdominal, pas osseux.",
+        "arrhythmia": "Le glissement gazeux concerne l'estomac glandulaire, pas le cœur."
+      }
+    }
+  }
+}

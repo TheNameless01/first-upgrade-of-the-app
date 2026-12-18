@@ -1,0 +1,306 @@
+{
+  "guided": {
+    "dog": {
+      "1": {
+        "title": "Étape 1 : La charpente osseuse (Squelette)",
+        "summary": "Observez le crâne, la colonne vertébrale souple, la cage thoracique protectrice et les quatre membres articulés.",
+        "hint": "Cliquez sur un os pour découvrir comment il soutient le corps et protège les organes."
+      },
+      "2": {
+        "title": "Étape 2 : Le moteur du mouvement (Muscles)",
+        "summary": "Les muscles s'attachent sur les os visibles par transparence pour tirer les leviers squelettiques.",
+        "hint": "Comparez les puissants muscles des cuisses aux muscles masticateurs de la tête."
+      },
+      "3": {
+        "title": "Étape 3 : Les systèmes vitaux (Organes internes)",
+        "summary": "Sous la cage thoracique et dans l'abdomen fonctionnent le cœur, les poumons, le foie, l'estomac, les reins et le cerveau.",
+        "hint": "Sélectionnez un organe pour comprendre son rôle vital et ses connexions."
+      },
+      "4": {
+        "title": "Étape 4 : L'enveloppe protectrice (Peau et pelage)",
+        "summary": "Le pelage, la truffe humide et les coussinets recouvrent et protègent l'ensemble des systèmes internes.",
+        "hint": "Passez la peau en transparence ou revenez aux étapes précédentes pour voir la cohérence du corps complet."
+      }
+    },
+    "salmon": {
+      "1": {
+        "title": "Étape 1 : Le squelette hydrodynamique",
+        "summary": "Découvrez l'axe vertébral léger, les arcs branchiaux et les rayons qui tendent les nageoires.",
+        "hint": "Remarquez l'absence de sternum ventral fermé sous les côtes pleurales."
+      },
+      "2": {
+        "title": "Étape 2 : La musculature en chevrons",
+        "summary": "Les muscles épaxiaux et hypaxiaux entourent la colonne pour générer les ondulations latérales de nage.",
+        "hint": "Cliquez sur le pédoncule caudal qui concentre toute l'énergie vers la queue."
+      },
+      "3": {
+        "title": "Étape 3 : Respiration aquatique et flottabilité",
+        "summary": "Les branchies captent l'oxygène de l'eau tandis que la vessie natatoire ajuste la flottabilité.",
+        "hint": "Observez le cœur situé juste derrière les branchies et le long rein dorsal."
+      },
+      "4": {
+        "title": "Étape 4 : Écailles et ligne latérale",
+        "summary": "Le corps fuselé couvert d'écailles et de mucus glisse dans l'eau tout en détectant les vibrations.",
+        "hint": "Activez le mode Fantôme sur la peau pour relier les nageoires à leur charpente."
+      }
+    },
+    "cat": {
+      "1": {
+        "title": "Squelette félin",
+        "summary": "Observez le crâne court, la colonne vertébrale souple, la clavicule vestigiale et les membres digitigrades.",
+        "hint": "Faites pivoter la vue vers l'avant pour repérer la clavicule en mode Avancé."
+      },
+      "2": {
+        "title": "Système musculaire",
+        "summary": "Ajoutez les muscles striés félins, notamment les puissants propulseurs des membres postérieurs et le caudo-fémoral.",
+        "hint": "Comparez le développement de la cuisse avec la finesse du tronc."
+      },
+      "3": {
+        "title": "Organes internes",
+        "summary": "Découvrez le cœur, les poumons, le foie, le tube digestif carnivore et le cerveau félin issu d'IRM.",
+        "hint": "Masquez ou rendez transparent le squelette pour inspecter l'abdomen."
+      },
+      "4": {
+        "title": "Enveloppe et griffes",
+        "summary": "Superposez le corps externe, les yeux frontaux et les griffes rétractiles du chat domestique.",
+        "hint": "Passez la peau en mode fantôme pour visualiser les couches profondes alignées."
+      }
+    },
+    "cow": {
+      "1": {
+        "title": "Squelette bovin",
+        "summary": "Explorez le crâne à cornes, le rachis T13–L6, les 13 paires de côtes et les os canons fusionnés.",
+        "hint": "Zoomez sur le membre antérieur pour observer la fusion des métacarpiens III et IV."
+      },
+      "2": {
+        "title": "Système musculaire",
+        "summary": "Observez la sangle abdominale portant le rumen, le diaphragme et la musculature puissante des membres.",
+        "hint": "Passez en mode Avancé pour distinguer les 34 groupes musculaires."
+      },
+      "3": {
+        "title": "Organes internes",
+        "summary": "Découvrez le cœur scanné (fenêtre cardiaque active) et les quatre compartiments réels de l’estomac ruminant.",
+        "hint": "Tournez à gauche pour le rumen et le réticulum, à droite pour l’omasum et l’abomasum."
+      },
+      "4": {
+        "title": "Corps externe",
+        "summary": "Affichez la peau, les cornes, le pis ventral et les sabots alignés sur le squelette.",
+        "hint": "Utilisez le mode fantôme pour aligner les organes sous la peau."
+      }
+    },
+    "horse": {
+      "1": {
+        "title": "Étape 1 — Squelette monodactyle",
+        "summary": "Observez le crâne CT, les 18 paires de côtes, le garrot élevé et les os canons uniques Mc/Mt III.",
+        "hint": "Comparez le métacarpe III du cheval avec le canon fusionné (III+IV) de la vache."
+      },
+      "2": {
+        "title": "Étape 2 — Muscles et appareil de soutien",
+        "summary": "Découvrez la musculature propulsive et les tendons de soutien (suspenseur, check ligaments, peroneus tertius).",
+        "hint": "Examinez l'arrière du canon antérieur pour repérer les tendons fléchisseurs et le ligament suspenseur."
+      },
+      "3": {
+        "title": "Étape 3 — Cœur et fermentation postérieure",
+        "summary": "Explorez le cœur scanné réel à travers la fenêtre cardiaque ainsi que l'estomac simple, le cæcum et le grand côlon.",
+        "hint": "Pivotez vers le flanc droit pour le cæcum et vers le bas pour le grand côlon."
+      },
+      "4": {
+        "title": "Étape 4 — Enveloppe externe et sabots",
+        "summary": "Superposez la robe et les quatre sabots cornés uniques au-dessus des couches internes translucides.",
+        "hint": "Activez le mode Fantôme pour aligner les os distaux à l'intérieur des sabots."
+      }
+    }
+  },
+  "lessons": {
+    "dog-locomotion": {
+      "title": "Comment le chien court : squelette et propulsion",
+      "summary": "Comprenez la synergie entre les os des membres, la souplesse du rachis et les grands muscles propulseurs.",
+      "content": {
+        "beginner": "Pour courir vite, le chien s'appuie sur ses doigts et utilise ses pattes arrière comme des ressorts poussés par les muscles des cuisses. Son dos se plie et se déplie à chaque bond.",
+        "intermediate": "La locomotion digitigrade allonge le membre efficace. Les membres postérieurs génèrent la poussée transmise par le bassin et la colonne lombaire, tandis que les scapulas mobiles amortissent l'atterrissage.",
+        "advanced": "La mécanique du galop rotatoire canin associe une articulation scapulo-thoracique en synsarcose (sans clavicule), une flexion-extension lombaire centrée autour de la vertèbre anticlinale T11 et un couple élevé des extenseurs coxo-fémoraux."
+      }
+    },
+    "dog-cardiorespiratory": {
+      "title": "Cœur, grands vaisseaux et poumons thoraciques",
+      "summary": "Explorez comment la cage thoracique protège les échanges gazeux, la trachée et la double circulation sanguine.",
+      "content": {
+        "beginner": "La cage thoracique forme un bouclier autour du cœur et des poumons. L'air descend par la trachée jusque dans les poumons et le cœur distribue l'oxygène dans tout le corps.",
+        "intermediate": "Les 13 paires de côtes protègent le médiastin. Le cœur à quatre cavités relie l'aorte, les veines caves et les vaisseaux pulmonaires aux lobes pulmonaires droite et gauche.",
+        "advanced": "Le médiastin loge le cœur entre la 3e et la 6e côte, connecté au tronc pulmonaire, aux veines pulmonaires, aux veines caves crâniale/caudale et à l'aorte. Le diaphragme génère la dépression pleurale inspiratoire."
+      }
+    },
+    "dog-neuro-biomechanics": {
+      "title": "Contrôle nerveux, atlas-axis et biomécanique avancée",
+      "summary": "Analysez l'encéphale subdivisé, l'articulation crânio-cervicale et la mécanique musculaire profonde.",
+      "content": {
+        "beginner": "Le cerveau commande les mouvements précis de la tête, du diaphragme et des pattes grâce aux nerfs qui parcourent le cou et le dos.",
+        "intermediate": "Le cervelet coordonne l'équilibre pendant la course, tandis que l'atlas (C1) et l'axis (C2) orientent la tête et que le triceps brachial verrouille le coude à la réception.",
+        "advanced": "Le télencéphale planifie la motricité, le cervelet module le tonus postural et le tronc cérébral régule le nerf phrénique (C5–C7) activant le diaphragme et le nerf radial commandant l'extension du coude."
+      }
+    },
+    "salmon-buoyancy": {
+      "title": "Respirer et flotter dans l'eau",
+      "summary": "Découvrez l'ingénierie biologique des branchies à contre-courant et de la vessie natatoire.",
+      "content": {
+        "beginner": "Le saumon respire en faisant passer l'eau sur ses branchies rouges cachées sous les opercules. Sa vessie natatoire agit comme un petit ballon pour ne pas couler.",
+        "intermediate": "Le cœur propulse le sang vers quatre paires d'arcs branchiaux où l'oxygène passe de l'eau au sang. Sous la colonne, la vessie natatoire régule le volume gazeux pour rester à bonne profondeur.",
+        "advanced": "L'échangeur branchial à contre-courant maximise le gradient d'oxygène entre l'eau et les lamelles secondaires. La vessie physostome communique avec l'œsophage par le canal pneumatique."
+      }
+    },
+    "salmon-swimming-muscles": {
+      "title": "Myomères et propulsion hydrodynamique",
+      "summary": "Observez la séparation entre muscles épaxiaux, hypaxiaux et pédoncule caudal autour de la colonne.",
+      "content": {
+        "beginner": "Les muscles en chevrons sur les côtés du saumon se contractent à gauche puis à droite pour faire onduler la queue dans l'eau.",
+        "intermediate": "Le septum horizontal sépare la masse épaxiale dorsale et la masse hypaxiale ventrale, qui transmettent l'onde mécanique vers le pédoncule caudal et les rayons des nageoires.",
+        "advanced": "Les myomères en cônes emboîtés optimisent l'angle de raccourcissement des fibres blanches rapides lors des pointes de vitesse et transmettent la force aux tendons caudaux."
+      }
+    },
+    "salmon-sensory-advanced": {
+      "title": "Ligne latérale, otolithes et endurance migratoire",
+      "summary": "Explorez les capteurs sensoriels subtils, le muscle rouge aérobie et les organes profonds du saumon.",
+      "content": {
+        "beginner": "Le saumon possède une ligne sensible sur les flancs pour sentir les courants et un muscle foncé qui l'aide à nager longtemps en rivière.",
+        "intermediate": "La ligne latérale détecte les variations de pression, tandis que les organes internes et le rein dorsal préparent le poisson à la migration entre rivière et océan.",
+        "advanced": "Le canal de la ligne latérale abrite des neuromastes reliés au nerf latéral, les otolithes calcifiés assurent l'équilibre gravito-inertiel dans l'oreille interne, et le muscle latéral rouge aérobie soutient la nage continue."
+      }
+    },
+    "cat-agility": {
+      "title": "Agilité et colonne vertébrale féline",
+      "summary": "Comment le squelette du chat optimise la souplesse, le saut et le réflexe de redressement.",
+      "content": {
+        "beginner": "Le chat possède un dos très souple et de longues pattes arrière qui lui permettent de bondir haut et d'atterrir en douceur.",
+        "intermediate": "Ses 13 vertèbres thoraciques, 7 lombaires flexibles et ses membres postérieurs angulés agissent comme un ressort puissant complété par l'équilibre de la queue.",
+        "advanced": "L'articulation atlanto-axiale mobile, la région anticlinale (T10–T11), la fusion sacrée et les muscles épaxiaux/sacro-caudaux coordonnent la rotation axiale en chute libre et la détente verticale."
+      }
+    },
+    "cat-clavicle-forelimb": {
+      "title": "Clavicule libre et dextérité antérieure",
+      "summary": "L'anatomie unique de l'épaule, de l'avant-bras et des griffes rétractiles du chat.",
+      "content": {
+        "beginner": "Les épaules du chat bougent librement et ses pattes avant s'ouvrent avec des griffes qui se rentrent pour marcher sans bruit.",
+        "intermediate": "La scapula est fixée au thorax surtout par des muscles et l'avant-bras peut pivoter pour saisir des proies ou grimper, tandis que les griffes restent protégées dans des gaines.",
+        "advanced": "La clavicule vestigiale flottante au sein du M. brachiocephalicus, la présence du M. brachioradialis et du M. pronator teres ainsi que les ligaments élastiques dorsaux des phalanges P3 distinguent nettement Felis catus de Canis lupus familiaris."
+      }
+    },
+    "cat-feline-specializations": {
+      "title": "Spécialisations anatomiques félines",
+      "summary": "Exploration avancée de la clavicule, du caudo-fémoral, du cervelet et du métabolisme rénal.",
+      "content": {
+        "beginner": "Le chat possède des organes internes parfaitement adaptés à la chasse et à l'équilibre.",
+        "intermediate": "Le cervelet assure une coordination motrice fine et les reins concentrent fortement l'urine pour économiser l'eau.",
+        "advanced": "Cette leçon rassemble des structures clés en mode Avancé : clavicula vestigialis, M. caudofemoralis, M. brachioradialis, cerebellum issu de l'atlas IRM de Cornell (CC0) et renes rétropéritonéaux."
+      }
+    }
+  },
+  "quizzes": {
+    "dog-b-q1": {
+      "prompt": "Quelle structure osseuse protège directement le cœur et les poumons du chien ?"
+    },
+    "dog-b-q2": {
+      "prompt": "Localisez les grands muscles des membres arrière qui propulsent le chien vers l'avant."
+    },
+    "dog-b-q3": {
+      "prompt": "Cliquez sur l'organe musculaire qui pompe le sang dans tout le corps du chien."
+    },
+    "dog-i-q1": {
+      "prompt": "Quel grand organe situé juste derrière le diaphragme filtre le sang et produit la bile ?"
+    },
+    "dog-i-q2": {
+      "prompt": "Identifiez l'os plat et mobile de l'épaule qui relie le membre avant au tronc par des muscles."
+    },
+    "dog-i-q3": {
+      "prompt": "Localisez le groupe musculaire à l'avant de la cuisse qui étend le genou (grasset)."
+    },
+    "dog-a-q1": {
+      "prompt": "Cliquez sur la première vertèbre cervicale (C1) articulée directement avec l'occiput du crâne."
+    },
+    "dog-a-q2": {
+      "prompt": "Identifiez la coupole musculo-tendineuse qui sépare le thorax de l'abdomen et assure l'inspiration."
+    },
+    "dog-a-q3": {
+      "prompt": "Localisez la subdivision postérieure de l'encéphale responsable de l'équilibre et de la coordination motrice."
+    },
+    "salmon-b-q1": {
+      "prompt": "Quelle poche interne remplie de gaz permet au saumon de régler sa flottabilité ?"
+    },
+    "salmon-b-q2": {
+      "prompt": "Localisez l'ensemble des muscles du tronc qui font onduler le saumon pour nager."
+    },
+    "salmon-b-q3": {
+      "prompt": "Cliquez sur les organes respiratoires rouges situés sous les opercules."
+    },
+    "salmon-i-q1": {
+      "prompt": "Identifiez l'appareil osseux latéral (opercule et arcs) qui soutient et ventile les branchies."
+    },
+    "salmon-i-q2": {
+      "prompt": "Localisez la masse musculaire dorsale située au-dessus du septum horizontal."
+    },
+    "salmon-i-q3": {
+      "prompt": "Cliquez sur le long organe foncé collé sous la colonne vertébrale qui assure l'osmorégulation."
+    },
+    "salmon-a-q1": {
+      "prompt": "Identifiez les concrétions calcaires de l'oreille interne détectant les accélérations et l'équilibre."
+    },
+    "salmon-a-q2": {
+      "prompt": "Localisez la bande superficielle de fibres musculaires rouges aérobies spécialisée dans la nage d'endurance."
+    },
+    "salmon-a-q3": {
+      "prompt": "Cliquez sur les pièces osseuses internes (radiaux) qui ancrent les nageoires dorsale et anale dans le tronc."
+    },
+    "cat-b-q1": {
+      "prompt": "Identifiez la colonne vertébrale qui donne au chat son incroyable souplesse."
+    },
+    "cat-b-q2": {
+      "prompt": "Sélectionnez les muscles des membres postérieurs moteurs du bond."
+    },
+    "cat-b-q3": {
+      "prompt": "Localisez le cœur à l'intérieur de la cage thoracique du chat."
+    },
+    "cat-i-q1": {
+      "prompt": "Trouvez les griffes rétractiles à l'extrémité des doigts."
+    },
+    "cat-i-q2": {
+      "prompt": "Identifiez les vertèbres caudales formant la queue équilibrante."
+    },
+    "cat-i-q3": {
+      "prompt": "Repérez la rate allongée le long de l'estomac."
+    },
+    "cat-a-q1": {
+      "prompt": "Localisez la clavicule vestigiale propre aux félins."
+    },
+    "cat-a-q2": {
+      "prompt": "Sélectionnez le muscle caudo-fémoral (M. caudofemoralis)."
+    },
+    "cat-a-q3": {
+      "prompt": "Identifiez le cervelet (Cerebellum) issu de l'IRM féline."
+    }
+  },
+  "achievements": {
+    "first-discovery": {
+      "title": "Premier observateur",
+      "description": "Explorer 5 structures anatomiques différentes."
+    },
+    "anatomist-15": {
+      "title": "Anatomiste curieux",
+      "description": "Explorer 15 structures anatomiques."
+    },
+    "master-builder": {
+      "title": "Constructeur complet",
+      "description": "Valider les 4 étapes de construction guidée sur une créature."
+    },
+    "quiz-champion": {
+      "title": "Défi relevé",
+      "description": "Réussir un quiz anatomique."
+    },
+    "comparative-explorer": {
+      "title": "Biologie comparée",
+      "description": "Explorer au moins une structure chez 2 espèces différentes."
+    },
+    "topic-mastery": {
+      "title": "Maîtrise thématique",
+      "description": "Atteindre au moins 80 % de précision sur 3 thèmes anatomiques."
+    }
+  }
+}
