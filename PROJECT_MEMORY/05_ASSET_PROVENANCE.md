@@ -74,4 +74,15 @@ All three plates are now emitted with content hashes into `dist/assets/` during 
 - `muscular.glb` (1.1M, 99 meshes): Vet Atlas procedural equine musculature incl. stay-apparatus tendons (`CC BY-SA 4.0`, `educational-schematic`).
 - `visceral.glb` (1.9M, 24 meshes): UNSA-VF plastinated heart (`30,000` tris, `CC BY 4.0`) + OVCanatomy large colon (`39,750` tris, `CC BY 4.0`) + shiftstudio simple stomach (`12,000` tris, `CC BY 4.0`) + illustrative cecum/small colon & remaining viscera (`CC BY-SA 4.0`).
 - `integumentary.glb` (585K, 7 meshes): Lova Dahn Friesian equine model (`CC BY 4.0`).
-- Plate: `src/assets/images/horse_anatomy_plate_1797617488120.jpg` (static ES import).
+## Common Frog (*Rana temporaria*) — `src/viewer/frogBuilder.ts` (`procedural-ts`, MIT)
+- **External Repository Audit (2026-12-18)**: `Ketbome/vet-atlas` (0 frog GLBs), `elvarofficial/teardown` (0 3D models), `nqwrc/3d-anatomy` (7 human GLBs only), `majidmanzarpour/threejs-procedural-animals` (**MIT License**, 8 procedural ranid frog JS files in `src/species/frog/`). Unlicensed `srmk/frog-anatomy` (`NO_LIC`) rejected.
+- **Implementation**: Built multi-layer TypeScript procedural model (`src/viewer/frogBuilder.ts`, `format: 'procedural-ts'`, `accuracyStatus: 'educational-schematic'`, `sourceRefIds: ['ref-procedural']`) adapted from the MIT ranid rig morphometrics (`180°` Y-rotated into Anatomia Atlas `-Z` forward frame, `S = 6.5x`). 257 meshes, 62 sculpted leaf `structureId`s, 30,220 / 42,540 / 68,748 tris (`low` / `medium` / `high`).
+- **Plate**: `src/assets/images/frog_anatomy_plate_1797618859005.jpg` (586 KB bundled into `dist/assets/` via static ES import).
+
+## All 6 Bundled Editorial Plates (`dist/assets/`)
+- `dog_anatomy_plate_1797608773605.jpg` (818 KB)
+- `salmon_anatomy_plate_1797608772675.jpg` (701 KB)
+- `cat_anatomy_plate_1797615742975.jpg` (491 KB)
+- `cow_anatomy_plate_1797617189138.jpg` (649 KB)
+- `horse_anatomy_plate_1797617488120.jpg` (559 KB)
+- `frog_anatomy_plate_1797618859005.jpg` (586 KB)

@@ -1,13 +1,16 @@
 # Known Problems and Things the User Dislikes
 
-## Resolved in Session 3 (2026-12-18)
-- **Cat Missing Visible Heart (RESOLVED)**: Root cause proven via Node Meshopt decode + 3D triangle raycasting — `cat_visceral_heart` (5,002 verts / 10,000 tris) **was present and properly mapped** in `visceral.glb`, but unlike Dog lungs (43% L / 8% R / 63% F / 73% B open), Cat illustrative lungs completely enclose the heart (**0% L, 0% R, 3% Front, 0% Back, 7% Bottom, 0% Top** raycast visibility when opaque). Fixed via default **Cardiac Window** translucent lungs (`opacity: 0.24`/`0.22`, `depthWrite: false`), an Explorer toggle inside the Organs panel, raycast click-through selection, and automatic `ghostStructureIds: ['cat-org-lungs']` in cardiac/thoracic lessons and quizzes.
-- **Editorial Plate Static Bundling (RESOLVED)**: Converted raw string paths `/src/assets/images/*.jpg` in `src/creatures/registry.ts` to static ES imports; all 3 plates now emit into `dist/assets/` during `vite build`.
-- **Cat `great-vessels` Provenance Mislabeling (RESOLVED)**: Corrected `accuracyStatus` from `'ct-reconstructed'` to `'educational-schematic'` because thoracic arch/cava are illustrative while only abdominal `Object_15` is CT-segmented.
+## Resolved in Sessions 3–7 (2026-12-18 to 2026-12-19)
+- **Cat Missing Visible Heart (RESOLVED — Session 3)**: Root cause proven via Node Meshopt decode + 3D triangle raycasting — `cat_visceral_heart` (5,002 verts / 10,000 tris) **was present and properly mapped** in `visceral.glb`, but opaque lungs occluded it. Fixed via default **Cardiac Window** translucent lungs (`opacity: 0.24`/`0.22`, `depthWrite: false`), toggle, click-through, and lesson/quiz `ghostStructureIds`.
+- **Editorial Plate Static Bundling (RESOLVED — Session 3)**: Converted `/src/assets/images/*.jpg` paths in `src/creatures/registry.ts` to static ES imports emitted into `dist/assets/`.
+- **Cat `great-vessels` Provenance Mislabeling (RESOLVED — Session 3)**: Corrected `accuracyStatus` to `'educational-schematic'`.
+- **FR/AR Missing Keys (RESOLVED — Session 6)**: `scripts/validate-content.mjs` now passes with **0 errors** across all 526 mesh-mapped structures (`Dog`, `Salmon`, `Cat`, `Cow`, `Horse`, `Frog`).
+- **`ResizeObserver loop completed with undelivered notifications.` (RESOLVED — Session 7)**: Coalesced `ResizeObserver` callbacks in `src/viewer/AnatomyViewerEngine.ts` inside `requestAnimationFrame` (`resizeRafId`), gated unchanged/non-positive dimensions, used `renderer.setSize(width, height, false)`, and canceled pending RAF on `dispose()`.
+- **Primitive Educational-Schematic Frog Appearance (RESOLVED — Session 7)**: Replaced the 257-mesh sphere/box/cylinder frog in `frogBuilder.ts` with 95 continuous sculpted meshes across `frogSculpt.ts`, `frogLandmarks.ts`, `frogSkeleton.ts`, `frogMuscles.ts`, `frogOrgans.ts`, `frogBuilder.ts`, plus deterministic `DataTexture` dermal/iris/organ surface maps in `materials.ts`.
 
-## Pre-Existing Unresolved Issues (Verified 2026-12-18)
-1. **Missing FR/AR Translations for Dog & Salmon Sub-Structures**: `scripts/validate-content.mjs` reports **254 errors / 2 warnings** (all 254 are pre-existing Dog/Salmon entries missing from `src/i18n/locales/{fr,ar}/anatomy.json`). Cat contributes **0** errors.
-2. **Missing External GLBs for Human & Frog**: `manifest.ts` references `/models/humans/human-anatomy.glb` and `/models/amphibians/frog-anatomy.glb`, which are not yet bundled (`2 warnings`).
+## Current Unresolved / Environment Limitations (Verified 2026-12-19)
+1. **No Downloadable Open-License *Rana* GLB Found**: Verified external repositories directly: Sketchfab (`/download` HTTP `401`), MorphoSource (Anubis JS challenge), NIH/Thingiverse/Poly.pizza (`403`/Cloudflare), Zenodo `10951411` (morphologically incompatible *Xenopus laevis* CT STLs). Frog remains `format: 'procedural-ts'` (`educational-schematic`).
+2. **Missing External GLB for Human**: `manifest.ts` declares `/models/humans/human-anatomy.glb` (`awaiting-assets`, **1 expected validator warning**).
 3. **No Headless Browser in This Container**: `chromium`, `google-chrome`, and `playwright` are not installed. Visual WebGL screenshot capture cannot be automated in this container and must be verified in a real browser.
 4. **Unused `@google/genai` Dependency**: Present in `package.json` from the template; unused by the app.
 5. **Tauri Desktop Not Initialized**: Packaging is documented (`docs/TAURI_AND_TESTING.md`), `src-tauri/` absent.

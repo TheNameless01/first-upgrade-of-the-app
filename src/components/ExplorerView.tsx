@@ -643,7 +643,10 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                         </button>
                       ))}
                     </div>
-                    {(speciesId === 'cat' || speciesId === 'cow' || speciesId === 'horse') &&
+                    {(speciesId === 'cat' ||
+                      speciesId === 'cow' ||
+                      speciesId === 'horse' ||
+                      speciesId === 'frog') &&
                       sys === 'organs' &&
                       layerState.organs === 'visible' && (
                       <button

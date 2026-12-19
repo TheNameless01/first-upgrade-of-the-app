@@ -17,8 +17,8 @@
     },
     "frog": {
       "name": "Grenouille rousse",
-      "description": "Amphibien adapté à la vie aquatique et terrestre. Architecture prête pour intégrer un modèle ostéologique et viscéral vérifié.",
-      "missingNote": "Aucun modèle GLB multi-couches vérifié n'est encore fourni dans /public/models/amphibians/."
+      "description": "Amphibien anoure (Rana temporaria) modélisé en 3D multi-couches (schéma éducatif morphométrique MIT) : cœur à 3 chambres distinctes (deux oreillettes, ventricule unique, cône artériel, sinus veineux), poumons sacculaires et respiration cutanée, squelette sauteur sans vraies côtes avec urostyle et tarse allongé, cloaque, organes reproducteurs mâles et femelles distingués, et métamorphose.",
+      "missingNote": ""
     },
     "cat": {
       "name": "Chat domestique",
@@ -5752,6 +5752,820 @@
         "beginner": "Nageoires paires (pectorales et pelviennes) : Contrôlent le freinage, le virage et le maintien vertical.",
         "intermediate": "Nageoires paires (pectorales et pelviennes) (Pinnae pectorales et pelvicae). Contrôlent le freinage, le virage et le maintien vertical. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
         "advanced": "Nageoires paires (pectorales et pelviennes) — Pinnae pectorales et pelvicae. Contrôlent le freinage, le virage et le maintien vertical. Précision : educational-schematic."
+      }
+    },
+    "frog-skel-skull-group": {
+      "name": "Crâne et mâchoires",
+      "location": "Tête, extrémité antérieure du corps.",
+      "function": "Protège le cerveau et les yeux, et soutient la bouche et la langue protractile.",
+      "importance": "Forme plate et légère adaptée à la capture rapide des proies et au saut.",
+      "levels": {
+        "beginner": "Ensemble des os de la tête formant une boîte aplatie et large qui protège le cerveau et encadre les grands yeux.",
+        "intermediate": "Complexe cranio-mandibulaire réunissant le crâne aplati, la mâchoire inférieure sans dents et l’appareil hyoïdien de la gorge.",
+        "advanced": "Ensemble Cranium et mandibula large et fenestré (orbites confluentes), réduisant la masse crânienne. Modèle procédural éducatif (educational-schematic)."
+      }
+    },
+    "frog-skel-skull": {
+      "name": "Crâne (voûte et maxillaires)",
+      "location": "Partie supérieure et latérale de la tête.",
+      "function": "Abrite l’encéphale, les grandes orbites et les capsules nasales ; porte de fines dents maxillaires et vomériennes.",
+      "importance": "Deux condyles occipitaux articulent le crâne à l’atlas pour stabiliser le choc de l’atterrissage.",
+      "levels": {
+        "beginner": "Boîte osseuse large et plate avec de très grandes cavités pour les yeux.",
+        "intermediate": "Comprend le frontopariétal, les prémaxillaires et les maxillaires munis de petites dents servant à retenir la proie, ainsi que de larges orbites.",
+        "advanced": "Cranium dicondylique (frontoparietale, maxilla, praemaxilla) à palais largement fenestré permettant la rétraction des globes oculaires lors de la déglutition. Schéma éducatif."
+      }
+    },
+    "frog-skel-mandible": {
+      "name": "Mandibule (mâchoire inférieure)",
+      "location": "Plancher de la tête, sous les maxillaires.",
+      "function": "Ferme la bouche, ancre la langue à son bord antérieur et soutient le plancher buccal.",
+      "importance": "Dépourvue de dents chez la grenouille rousse, elle travaille par serrage et non par mastication.",
+      "levels": {
+        "beginner": "Arc osseux inférieur formant la mâchoire basse où s’attache le bout avant de la langue.",
+        "intermediate": "Arc mandibulaire édenté s’articulant avec l’os carré ; il supporte les muscles mylohyoïdiens qui pompent l’air vers les poumons.",
+        "advanced": "Mandibula edentula (dentosplénial et angulosplénial) formant le levier inférieur de la pompe buccale et de l’eversion linguale rapide. Schéma éducatif."
+      }
+    },
+    "frog-skel-hyoid": {
+      "name": "Appareil hyoïdien",
+      "location": "Plancher profond de la gorge, entre les branches de la mandibule.",
+      "function": "Soutient la base de la langue et le larynx, et transmet la pression de la pompe buccale.",
+      "importance": "Indispensable à la ventilation pulmonaire par pression positive et à la vocalisation.",
+      "levels": {
+        "beginner": "Petite plaque de cartilage et d’os située sous la gorge qui aide à respirer et à avaler.",
+        "intermediate": "Plaque hyoïdienne cartilagineuse portant deux paires de cornes ; son abaissement aspire l’air par les narines dans la cavité buccale.",
+        "advanced": "Apparatus hyoideus (corpus hyoidei, cornes antérieures et postéromédianes ossifiées) actionnant la pompe buccopharyngienne et la mécanique glottique. Schéma éducatif."
+      }
+    },
+    "frog-skel-spine-group": {
+      "name": "Colonne vertébrale et urostyle",
+      "location": "Axe dorsal central, de l’arrière du crâne au bassin.",
+      "function": "Protège la moelle épinière et transmet la poussée des pattes arrière vers le tronc.",
+      "importance": "Très courte et sans côtes, elle agit comme une poutre rigide pendant le saut.",
+      "levels": {
+        "beginner": "Série courte d’os dans le dos prolongée par une baguette osseuse rigide appelée urostyle.",
+        "intermediate": "Comporte 9 vertèbres (atlas, 7 vertèbres du tronc sans côtes, vertèbre sacrée) suivies de l’urostyle fusionné à l’arrière.",
+        "advanced": "Columna vertebralis rigidifiée des Anoures (9 vertèbres pré-urostyliennes, acoste) transmettant l’impulsion saltatoire de la ceinture pelvienne. Schéma éducatif."
+      }
+    },
+    "frog-skel-atlas": {
+      "name": "Atlas (1re vertèbre)",
+      "location": "Jonction entre l’arrière du crâne et le dos.",
+      "function": "S’articule avec les deux condyles occipitaux du crâne et limite la torsion du cou.",
+      "importance": "La grenouille n’a qu’une seule vertèbre cervicale : elle ne peut presque pas tourner la tête.",
+      "levels": {
+        "beginner": "Première petite vertèbre du dos qui relie directement la tête au tronc.",
+        "intermediate": "Unique vertèbre cervicale dépourvue d’apophyses transverses ; ses deux facettes concaves reçoivent les condyles du crâne.",
+        "advanced": "Vertebra cervicalis I (atlas) à double facette condylienne limitant les rotations latérales et stabilisant la colonne lors des impacts. Schéma éducatif."
+      }
+    },
+    "frog-skel-vertebrae": {
+      "name": "Vertèbres du tronc (II–VIII)",
+      "location": "Centre du dos, entre l’atlas et le sacrum.",
+      "function": "Protègent la moelle épinière et offrent des points d’ancrage aux muscles dorsaux.",
+      "importance": "Sans côtes ni cage thoracique : la grenouille ne peut pas gonfler le thorax pour respirer.",
+      "levels": {
+        "beginner": "Sept os du dos alignés qui protègent le nerf dorsal, sans aucune côte attachée.",
+        "intermediate": "Vertèbres II à VIII aux longues apophyses transverses mais dépourvues de côtes libres, ce qui explique la respiration par pompe buccale.",
+        "advanced": "Vertebrae trunci procœles/diplasiocœles (II–VIII, sine costis), réduites en nombre chez les Anoures pour rigidifier l’axe axial lors du saut. Schéma éducatif."
+      }
+    },
+    "frog-skel-sacrum": {
+      "name": "Vertèbre sacrée (IX)",
+      "location": "Extrémité arrière du dos, au point d’attache du bassin.",
+      "function": "Relie solidement la colonne vertébrale aux deux longs os iliaques du bassin.",
+      "importance": "Sert de charnière mécanique clé au moment de la propulsion des membres postérieurs.",
+      "levels": {
+        "beginner": "Vertèbre large en bout de dos qui s’unit aux os du bassin.",
+        "intermediate": "Neuvième vertèbre dotée de larges apophyses transverses formant les articulations sacro-iliaques avec les ailes iliaques.",
+        "advanced": "Vertebra sacralis (IX) à diapophyses cylindriques/légèrement dilatées transférant les forces de réaction des membres postérieurs vers l’axe dorsal. Schéma éducatif."
+      }
+    },
+    "frog-skel-urostyle": {
+      "name": "Urostyle",
+      "location": "Ligne médiane postérieure, entre les deux os du bassin.",
+      "function": "Rigidifie l’arrière du tronc et protège la fin du canal rachidien.",
+      "importance": "Vestige fusionné des vertèbres de la queue du têtard après la métamorphose.",
+      "levels": {
+        "beginner": "Longue baguette osseuse dans le bas du dos issue de la fusion des os de la queue du têtard.",
+        "intermediate": "Os caudal fusionné s’articulant en avant avec le sacrum et flanqué latéralement par les deux os iliaques allongés.",
+        "advanced": "Urostylus (Os coccygis) issu de la fusion post-métamorphique des vertèbres caudales, ancrant les muscles coccygio-iliaques et stabilisant le bassin. Schéma éducatif."
+      }
+    },
+    "frog-skel-forelimb-group": {
+      "name": "Ceinture pectorale et membre antérieur",
+      "location": "Poitrine et pattes avant.",
+      "function": "Protège le cœur et absorbe l’impact lorsque la grenouille retombe après un saut.",
+      "importance": "Pattes courtes et robustes à 4 doigts servant d’amortisseurs à l’atterrissage.",
+      "levels": {
+        "beginner": "Os des épaules et des pattes avant qui protègent le cœur et amortissent les sauts.",
+        "intermediate": "Réunit la ceinture pectorale, l’humérus, la radio-ulna fusionnée et la main tétradactyle (4 doigts).",
+        "advanced": "Cingulum pectorale (type firmisterne chez Rana) et membre antérieur raccourci dissipant l’énergie cinétique d’atterrissage. Schéma éducatif."
+      }
+    },
+    "frog-skel-pectoral": {
+      "name": "Ceinture pectorale",
+      "location": "Région thoracique ventrale et dorsolatérale, devant le cœur.",
+      "function": "Soutient les pattes avant et forme un bouclier osseux ventral autour du cœur.",
+      "importance": "De type firmisterne (coracoïdes soudés) chez les Ranidés, ce qui offre une forte rigidité.",
+      "levels": {
+        "beginner": "Ensemble d’os plats de l’épaule et de la poitrine qui protège le cœur.",
+        "intermediate": "Comprend les suprascapulas, scapulas, clavicules, coracoïdes et le sternum médian entourant le cœur tricaméral.",
+        "advanced": "Cingulum pectorale firmisterne de Rana temporaria (fusion des épicoracoïdes), spécialisé dans l’absorption des chocs frontaux. Schéma éducatif."
+      }
+    },
+    "frog-skel-humerus": {
+      "name": "Humérus",
+      "location": "Bras (segment supérieur de la patte avant).",
+      "function": "Relie la cavité glénoïde de l’épaule à l’avant-bras et porte les muscles fléchisseurs.",
+      "importance": "Plus massif avec une crête deltoïdienne marquée chez les mâles pour l’amplexus.",
+      "levels": {
+        "beginner": "Os unique du haut de la patte avant reliant l’épaule au coude.",
+        "intermediate": "Os long et robuste muni d’une crête deltoïdienne saillante qui ancre les muscles pectoraux et du bras.",
+        "advanced": "Humerus présentant un dimorphisme sexuel discret (crête médiale renforcée chez le mâle) favorisant la prise dorsale lors de l’amplexus. Schéma éducatif."
+      }
+    },
+    "frog-skel-radio-ulna": {
+      "name": "Radio-ulna",
+      "location": "Avant-bras, entre le coude et le poignet.",
+      "function": "Transmet l’impact de la main vers l’épaule sans rotation excessive.",
+      "importance": "Fusion du radius et du cubitus (ulna) en un seul os solide.",
+      "levels": {
+        "beginner": "Os unique de l’avant-bras formé par la soudure de deux os.",
+        "intermediate": "Résulte de la fusion complète du radius et de l’ulna, un sillon longitudinal marquant leur limite embryonnaire.",
+        "advanced": "Radioulna fusionnée réduisant le jeu pronation-supination et maximisant la résistance axiale à la réception des sauts. Schéma éducatif."
+      }
+    },
+    "frog-skel-manus": {
+      "name": "Main (carpe et 4 doigts)",
+      "location": "Extrémité distale de la patte avant.",
+      "function": "Assure l’appui au sol lors de l’atterrissage et la prise lors de l’amplexus.",
+      "importance": "Ne compte que 4 doigts fonctionnels (II–V) avec un rudiment de pouce (prépollex).",
+      "levels": {
+        "beginner": "Patte avant se terminant par quatre doigts bien écartés sans palmure importante.",
+        "intermediate": "Composée des petits os du carpe, de quatre métacarpiens et des phalanges des doigts fonctionnels.",
+        "advanced": "Manus tétradactyle (carpus, métacarpes, phalanges et prépollex médial supportant le callus nuptial chez le mâle). Schéma éducatif."
+      }
+    },
+    "frog-skel-hindlimb-group": {
+      "name": "Bassin et membre postérieur",
+      "location": "Arrière du corps et longues pattes arrière.",
+      "function": "Fournit la puissance explosive du saut et de la nage.",
+      "importance": "Mesure souvent plus de deux fois la longueur du corps grâce à ses segments allongés.",
+      "levels": {
+        "beginner": "Os très longs des pattes arrière repliés en Z qui propulsent la grenouille.",
+        "intermediate": "Regroupe le bassin allongé, le fémur, la tibiofibula, les os du tarse allongés et le pied à 5 orteils.",
+        "advanced": "Cingulum pelvicum et membre postérieur hyper-allongé (4 segments de levier) optimisé pour l’accélération saltatoire et la nage synchronisée. Schéma éducatif."
+      }
+    },
+    "frog-skel-pelvis": {
+      "name": "Bassin (os iliaques)",
+      "location": "De la vertèbre sacrée jusqu’aux hanches.",
+      "function": "Sert de bras de levier antérieur transférant la poussée des jambes au reste du corps.",
+      "importance": "Ses deux os iliaques très longs encadrent l’urostyle comme une fourche.",
+      "levels": {
+        "beginner": "Os en forme de V allongé qui relie le dos aux articulations des cuisses.",
+        "intermediate": "Formé des longs os iliaques dirigés vers l’avant, de l’ischion et du pubis réunis autour de l’acétabulum (hanche).",
+        "advanced": "Cingulum pelvicum (os ilii elongatum, ischium, pubis cartilagineux) créant une articulation sacro-iliaque mobile permettant la flexion pelvienne au décollage. Schéma éducatif."
+      }
+    },
+    "frog-skel-femur": {
+      "name": "Fémur",
+      "location": "Cuisse, entre la hanche et le genou.",
+      "function": "Transmet la force des puissants muscles de la cuisse vers le tibia.",
+      "importance": "Os long et légèrement incurvé portant des muscles extenseurs très développés.",
+      "levels": {
+        "beginner": "Grand os de la cuisse reliant la hanche au genou.",
+        "intermediate": "Os long légèrement sigmoïde articulé dans l’acétabulum et soutenant les muscles triceps femoris et semimembranosus.",
+        "advanced": "Femur servant de premier levier proximal du système saltatoire ; son alignement en Z maximise le moment des extenseurs de hanche. Schéma éducatif."
+      }
+    },
+    "frog-skel-tibiofibula": {
+      "name": "Tibiofibula",
+      "location": "Jambe inférieure, entre le genou et la cheville.",
+      "function": "Supporte le muscle gastrocnémien et prolonge le levier de propulsion.",
+      "importance": "Fusion du tibia et du péroné (fibula) pour plus de solidité à moindre poids.",
+      "levels": {
+        "beginner": "Os long et fin de la partie basse de la jambe, né de la fusion de deux os.",
+        "intermediate": "Tibia et fibula soudés sur toute leur longueur, marqués par une fine ligne de fusion longitudinale et des foramens nourriciers.",
+        "advanced": "Tibiofibula allongée résistant aux fortes contraintes de flexion imposées par la détente du tendon d’Achille. Schéma éducatif."
+      }
+    },
+    "frog-skel-tarsals": {
+      "name": "Tarse allongé (astragale et calcanéum)",
+      "location": "Segment supplémentaire entre la cheville et le pied.",
+      "function": "Ajoute un levier de propulsion supplémentaire unique aux grenouilles et crapauds.",
+      "importance": "Donne à la patte arrière son aspect plié en Z caractéristique.",
+      "levels": {
+        "beginner": "Deux os parallèles très allongés qui ajoutent une articulation de saut au-dessus du pied.",
+        "intermediate": "Astragale (tibial) et calcanéum (fibulaire) considérablement allongés et fusionnés aux extrémités.",
+        "advanced": "Astragalus et calcaneus hypertrophiés créant un segment propulsif additionnel (4e segment libre) amplifiant l’amplitude du saut et de la poussée aquatique. Schéma éducatif."
+      }
+    },
+    "frog-skel-pes": {
+      "name": "Pied (métatarse et 5 orteils)",
+      "location": "Extrémité distale de la patte arrière.",
+      "function": "Soutient la large membrane interdigitale palmée pour la nage et l’appui.",
+      "importance": "Cinq longs orteils (I–V) dont le 4e est nettement le plus grand.",
+      "levels": {
+        "beginner": "Long squelette de cinq orteils fins sur lesquels se tend la peau palmée.",
+        "intermediate": "Cinq métatarsiens et phalanges grêles (le 4e rayon est le plus long), avec un petit préhallux interne.",
+        "advanced": "Pes pentadactyle asymétrique maximisant la surface hydrodynamique de la palmure et l’appui terminal lors de la détente saltatoire. Schéma éducatif."
+      }
+    },
+    "frog-musc-head-group": {
+      "name": "Muscles de la tête et du plancher buccal",
+      "location": "Région des mâchoires et sous la gorge.",
+      "function": "Ferment la bouche et actionnent le mouvement de pompage d’air sous la gorge.",
+      "importance": "Essentiels pour se nourrir et pour renouveler l’air dans les poumons sans côtes.",
+      "levels": {
+        "beginner": "Muscles des joues et de la gorge qui font bouger la mâchoire et gonfler la gorge pour respirer.",
+        "intermediate": "Inclut les muscles masticateurs latéraux qui ferment la mandibule et le large muscle mylohyoïdien du plancher buccal.",
+        "advanced": "Groupe cranial associant adducteurs/dépresseurs mandibulaires et musculature ventilatoire submandibulaire à contraction rythmique. Schéma éducatif."
+      }
+    },
+    "frog-musc-masticatory": {
+      "name": "Muscles des mâchoires",
+      "location": "Côtés de la tête, derrière les yeux et près du tympan.",
+      "function": "Ouvrent rapidement la bouche pour projeter la langue et maintiennent la proie.",
+      "importance": "Permettent un claquement rapide de la mâchoire lors de la capture d’insectes.",
+      "levels": {
+        "beginner": "Muscles situés sur les côtés de la tête qui ouvrent et ferment la bouche.",
+        "intermediate": "Regroupe le depressor mandibulae (ouverture rapide) et le levator mandibulae (fermeture ferme contre la proie).",
+        "advanced": "Complexe masticateur (M. depressor et levator mandibulae) couplé à la rétraction oculaire pour aider à engager la proie vers l’œsophage. Schéma éducatif."
+      }
+    },
+    "frog-musc-buccal": {
+      "name": "Muscle mylohyoïdien (pompe buccale)",
+      "location": "Plancher ventral souple de la bouche, sous la gorge.",
+      "function": "Fait monter et descendre la gorge pour aspirer l’air et le pousser dans les poumons.",
+      "importance": "Remplace le diaphragme des mammifères absent chez les amphibiens.",
+      "levels": {
+        "beginner": "Muscle plat sous la gorge qu’on voit battre régulièrement quand la grenouille respire.",
+        "intermediate": "Le muscle mylohyoïdien (submandibularis) abaisse le plancher buccal pour aspirer l’air par les narines, puis le soulève pour forcer l’air vers la glotte.",
+        "advanced": "M. mylohyoideus assurant la ventilation pulmonaire par pression positive en deux temps (oscillation gulaire et compression pulmonaire). Schéma éducatif."
+      }
+    },
+    "frog-musc-trunk-group": {
+      "name": "Muscles du tronc",
+      "location": "Dos, flancs, ventre et poitrine.",
+      "function": "Stabilisent la colonne vertébrale, protègent les organes internes et aident à expirer.",
+      "importance": "Maintiennent une posture rigide pendant la propulsion des pattes arrière.",
+      "levels": {
+        "beginner": "Ensemble des muscles du dos, du ventre et de la poitrine qui gainent le corps.",
+        "intermediate": "Réunit les muscles dorsaux stabilisateurs, la paroi abdominale contenant les viscères et les muscles pectoraux sous les épaules.",
+        "advanced": "Musculature axiale et pectorale transmettant la poussée saltatoire et comprimant la cavité cœlomique lors de l’expiration et de l’appel vocal. Schéma éducatif."
+      }
+    },
+    "frog-musc-dorsal": {
+      "name": "Muscles dorsaux",
+      "location": "De chaque côté de la colonne vertébrale, dans le dos.",
+      "function": "Maintiennent la rigidité du dos et relèvent légèrement la tête.",
+      "importance": "Évitent le fléchissement de l’axe dorsal lors du décollage du saut.",
+      "levels": {
+        "beginner": "Bandes musculaires situées le long du dos qui le tiennent solide.",
+        "intermediate": "Le longissimus dorsi longe la colonne et relie le bassin au crâne, assisté du dorsalis scapulae près des épaules.",
+        "advanced": "M. longissimus dorsi et dorsalis scapulae contrôlant l’extension vertébrale et la transmission des forces du sacrum vers la ceinture pectorale. Schéma éducatif."
+      }
+    },
+    "frog-musc-abdominal": {
+      "name": "Muscles abdominaux",
+      "location": "Paroi ventrale et latérale du ventre.",
+      "function": "Soutiennent les viscères digestifs et compriment l’abdomen pour expulser l’air.",
+      "importance": "Jouent aussi un rôle essentiel pour expulser l’air vers le sac vocal lors du coassement.",
+      "levels": {
+        "beginner": "Paroi musculaire souple du ventre qui protège les organes internes.",
+        "intermediate": "Composée du rectus abdominis (bandes ventrales) et de l’obliquus externus (flancs) qui compriment les poumons à l’expiration.",
+        "advanced": "M. rectus abdominis et obliquus externus assurant la continence viscérale et générant la surpression pulmonaire requise pour la phonation. Schéma éducatif."
+      }
+    },
+    "frog-musc-pectoral": {
+      "name": "Muscles pectoraux",
+      "location": "Poitrine, entre le sternum et les bras.",
+      "function": "Tirent les pattes avant vers l’intérieur pour amortir la chute et enserrer la femelle.",
+      "importance": "Particulièrement robustes chez le mâle pendant la saison de reproduction.",
+      "levels": {
+        "beginner": "Muscles larges de la poitrine reliés aux pattes avant.",
+        "intermediate": "Le pectoralis et le deltoideus stabilisent la ceinture pectorale lors de l’atterrissage et serrent les bras durant l’amplexus.",
+        "advanced": "M. pectoralis et deltoideus s’insérant sur la crête deltoïdienne de l’humérus ; hypertrophie saisonnière testostérone-dépendante chez le mâle. Schéma éducatif."
+      }
+    },
+    "frog-musc-forelimb-group": {
+      "name": "Muscles du membre antérieur",
+      "location": "Bras et avant-bras.",
+      "function": "Tendent et plient les pattes avant pour atterrir et marcher.",
+      "importance": "Absorbent une grande part du choc lorsque la grenouille retombe au sol.",
+      "levels": {
+        "beginner": "Muscles des pattes avant qui permettent de se stabiliser à l’atterrissage.",
+        "intermediate": "Comprend les extenseurs du bras (triceps brachii) et les fléchisseurs de l’avant-bras agissant sur la radio-ulna.",
+        "advanced": "Musculature brachiale et antébrachiale assurant l’amortissement excentrique à l’impact et le maintien prolongé en amplexus. Schéma éducatif."
+      }
+    },
+    "frog-musc-forelimb": {
+      "name": "Triceps brachial et fléchisseurs",
+      "location": "Autour de l’humérus et de la radio-ulna.",
+      "function": "Extendent le coude avant le contact au sol et fléchissent les doigts.",
+      "importance": "Évitent que le museau ne heurte le sol après un grand bond.",
+      "levels": {
+        "beginner": "Principal muscle du bras qui déplie et replie la patte avant.",
+        "intermediate": "Le triceps brachii déplie le coude à l’atterrissage tandis que les fléchisseurs replient l’avant-bras et les quatre doigts.",
+        "advanced": "M. triceps brachii et flexores antebrachii générant la raideur articulaire contrôlée lors de la phase de réception. Schéma éducatif."
+      }
+    },
+    "frog-musc-hindlimb-group": {
+      "name": "Muscles sauteurs du membre postérieur",
+      "location": "Cuisses et mollets des pattes arrière.",
+      "function": "Stockent et libèrent une énergie considérable pour bondir et nager.",
+      "importance": "Représentent une très grande part de la masse musculaire totale de la grenouille.",
+      "levels": {
+        "beginner": "Gros muscles puissants des cuisses et des mollets qui propulsent le saut.",
+        "intermediate": "Associe les grandes masses de la cuisse, le mollet (gastrocnémien) relié au tendon d’Achille et le muscle tibial antérieur.",
+        "advanced": "Système musculaire saltatoire utilisant l’étirement-raccourcissement et le stockage d’énergie élastique tendineux pour amplifier la puissance de décollage. Schéma éducatif."
+      }
+    },
+    "frog-musc-thigh": {
+      "name": "Muscles de la cuisse",
+      "location": "Autour du fémur, entre le bassin et le genou.",
+      "function": "Étendent violemment la hanche et le genou au début du saut.",
+      "importance": "Offrent le couple moteur principal de la détente et du battement de nage.",
+      "levels": {
+        "beginner": "Muscles volumineux de la cuisse qui poussent la patte vers l’arrière.",
+        "intermediate": "Réunit le triceps femoris (extenseur du genou), le semimembranosus et le gracilis (extenseurs de la hanche et fléchisseurs).",
+        "advanced": "M. triceps femoris, semimembranosus et gracilis : puissants moteurs bipennés et fusiformes innervés par le nerf sciatique. Schéma éducatif."
+      }
+    },
+    "frog-musc-gastrocnemius": {
+      "name": "Muscle gastrocnémien (mollet)",
+      "location": "Face postérieure de la tibiofibula.",
+      "function": "Tend le pied et les orteils vers l’arrière grâce au long tendon d’Achille.",
+      "importance": "Libère l’énergie élastique stockée dans le tendon pour un saut explosif.",
+      "levels": {
+        "beginner": "Gros muscle arrondi du mollet qui se prolonge par un tendon jusqu’au pied.",
+        "intermediate": "Le gastrocnémien (plantaris longus) forme un ventre massif prolongé par le tendon d’Achille jusqu’à la voûte plantaire.",
+        "advanced": "M. gastrocnemius et tendo Achillis : unité muscle-tendon catapulte permettant une puissance de pointe supérieure à celle du muscle seul. Schéma éducatif."
+      }
+    },
+    "frog-musc-tibialis": {
+      "name": "Tibial antérieur et péronier",
+      "location": "Face avant et latérale de la jambe basse.",
+      "function": "Replient la cheville et le tarse après le saut ou lors du retour en nage.",
+      "importance": "Préparent rapidement la patte en position repliée en Z pour un second bond.",
+      "levels": {
+        "beginner": "Muscle fin sur le devant de la jambe qui aide à replier la patte.",
+        "intermediate": "Antagoniste du mollet, le tibialis anticus longus fléchit le tarse et aide à ranger la patte près du corps.",
+        "advanced": "M. tibialis anticus longus et peroneus contrôlant la dorsiflexion tarsienne et la rétraction rapide du membre postérieur. Schéma éducatif."
+      }
+    },
+    "frog-org-heart": {
+      "name": "Cœur (à 3 cavités)",
+      "location": "Poitrine ventrale, juste derrière la ceinture pectorale, entre les deux poumons.",
+      "function": "Pompe le sang pauvre et le sang riche en oxygène vers le corps, les poumons et la peau.",
+      "importance": "Contrairement aux mammifères (4 cavités), la grenouille possède un cœur à 3 cavités : 2 oreillettes et 1 seul ventricule.",
+      "levels": {
+        "beginner": "Cœur en forme de petit cône situé entre les poumons : il possède trois cavités au lieu de quatre chez le chien ou le chat.",
+        "intermediate": "Cœur tricaméral formé de deux oreillettes distinctes (droite et gauche), d’un unique ventricule musculeux, du conus arteriosus et du sinus venosus dorsal.",
+        "advanced": "Cor amphibiorum tricamérale assurant une double circulation partiellement séparée grâce aux trabécules ventriculaires et à la valvule spirale du conus arteriosus. Schéma éducatif."
+      }
+    },
+    "frog-org-heart-ventricle": {
+      "name": "Ventricule unique",
+      "location": "Pointe inférieure et ventrale du cœur.",
+      "function": "Propulse à la fois le sang veineux vers les poumons/peau et le sang oxygéné vers le corps.",
+      "importance": "Des replis internes (trabécules) limitent fortement le mélange des deux sangs.",
+      "levels": {
+        "beginner": "Grande poche musclée pointue en bas du cœur qui envoie le sang dans tout le corps.",
+        "intermediate": "Unique cavité à paroi épaisse recevant le sang désoxygéné de l’oreillette droite et le sang oxygéné de l’oreillette gauche.",
+        "advanced": "Ventriculus cordis unicus à architecture spongieuse trabéculaire maintenant une séparation fonctionnelle laminaire entre les flux systémique et pulmocutané. Schéma éducatif."
+      }
+    },
+    "frog-org-heart-atrium-right": {
+      "name": "Oreillette droite",
+      "location": "Partie supérieure droite du cœur (côté droit anatomique de la grenouille).",
+      "function": "Reçoit le sang pauvre en oxygène ramené du corps par le sinus venosus.",
+      "importance": "Envoie ce sang vers la partie droite du ventricule unique.",
+      "levels": {
+        "beginner": "Poche haute à droite du cœur où arrive le sang venant du corps.",
+        "intermediate": "Cavité à paroi mince qui collecte le sang désoxygéné des veines caves via le sinus venosus dorsal (et partiellement oxygéné via la peau).",
+        "advanced": "Atrium dextrum séparé de l’oreillette gauche par un septum interauriculaire complet ; dirige le flux veineux vers le conus côté pulmocutané. Schéma éducatif."
+      }
+    },
+    "frog-org-heart-atrium-left": {
+      "name": "Oreillette gauche",
+      "location": "Partie supérieure gauche du cœur (côté gauche anatomique).",
+      "function": "Reçoit le sang fraîchement oxygéné en provenance des deux poumons.",
+      "importance": "Envoie ce sang riche en oxygène vers le côté gauche du ventricule.",
+      "levels": {
+        "beginner": "Poche haute à gauche du cœur qui reçoit le sang riche en oxygène venu des poumons.",
+        "intermediate": "Reçoit les veines pulmonaires droite et gauche et vide son sang oxygéné dans le ventricule unique séparément de l’oreillette droite.",
+        "advanced": "Atrium sinistrum alimentant le courant oxygéné destiné préférentiellement aux arcs carotidiens et systémiques via le jeu de la valvule spirale. Schéma éducatif."
+      }
+    },
+    "frog-org-conus-arteriosus": {
+      "name": "Conus arteriosus (cône artériel)",
+      "location": "Face ventrale avant du ventricule, sortant vers les grands vaisseaux.",
+      "function": "Canalise le sang sortant du ventricule vers les carotides, les aortes et les artères pulmocutanées.",
+      "importance": "Sa valvule spirale interne trie les flux sanguins selon leur taux d’oxygène.",
+      "levels": {
+        "beginner": "Gros tube qui sort de l’avant du cœur et distribue le sang vers trois paires de vaisseaux.",
+        "intermediate": "Tube musculeux antérieur prolongeant le ventricule ; il contient une valvule spirale qui oriente le sang oxygéné vers le corps et le sang pauvre vers les poumons et la peau.",
+        "advanced": "Conus/Truncus arteriosus divisé intérieurement par la plica spiralis, dirigeant sélectivement le sang vers les arcs carotidiens, systémiques et pulmocutanés. Schéma éducatif."
+      }
+    },
+    "frog-org-heart-sinus-venosus": {
+      "name": "Sinus venosus",
+      "location": "Face dorsale (arrière) du cœur, derrière l’oreillette droite.",
+      "function": "Collecte le sang des veines caves avant de le verser dans l’oreillette droite.",
+      "importance": "Abrite le stimulateur cardiaque naturel qui déclenche chaque battement.",
+      "levels": {
+        "beginner": "Petite poche cachée derrière le cœur qui rassemble le sang des veines et lance le battement.",
+        "intermediate": "Sac veineux triangulaire dorsal recevant les deux veines caves antérieures et la veine cave postérieure avant l’entrée dans l’oreillette droite.",
+        "advanced": "Sinus venosus dorsal conservé chez les amphibiens adultes ; il initie l’onde de dépolarisation sinusale avant la contraction auriculaire et ventriculaire. Schéma éducatif."
+      }
+    },
+    "frog-org-great-vessels": {
+      "name": "Grands vaisseaux (arcs aortiques et pulmocutanés)",
+      "location": "Départ antérieur du cœur et dos médian.",
+      "function": "Conduisent le sang vers la tête, le corps, les poumons et la peau, et ramènent le sang veineux.",
+      "importance": "Les artères pulmocutanées irriguent à la fois les poumons et la peau respiratoire.",
+      "levels": {
+        "beginner": "Principaux tuyaux sanguins qui partent du cœur vers le corps, les poumons et la peau.",
+        "intermediate": "Comprend les arcs systémiques (aortes), les arcs pulmocutanés (vers les poumons et la peau dorsale) et la veine cave postérieure.",
+        "advanced": "Arcus aortici, arteriae pulmocutaneae (double cible pulmonaire et cutanée unique aux amphibiens) et vena cava posterior. Schéma éducatif."
+      }
+    },
+    "frog-org-glottis-larynx": {
+      "name": "Glotte et larynx",
+      "location": "Fond de la bouche, derrière la base de la langue.",
+      "function": "Contrôle l’entrée et la sortie d’air vers les poumons et produit les sons de coassement.",
+      "importance": "Les cordes vocales du larynx vibrent lorsque l’air circule entre les poumons et le sac vocal.",
+      "levels": {
+        "beginner": "Petite fente au fond de la gorge qui laisse passer l’air vers les poumons et sert à coasser.",
+        "intermediate": "La glotte s’ouvre sur une très courte chambre laryngotrachéale (sans longue trachée) abritant les cordes vocales.",
+        "advanced": "Glottis et camera laryngotrachealis (absence de trachée allongée chez les Ranidés) synchronisée avec l’appareil hyoïdien pour la ventilation et l’appel vocal. Schéma éducatif."
+      }
+    },
+    "frog-org-lungs": {
+      "name": "Poumons sacculaires",
+      "location": "Cavité antérieure du tronc, de part et d’autre du cœur.",
+      "function": "Assurent une partie des échanges d’oxygène et de CO₂, complétés par la peau humide.",
+      "importance": "Poumons simples en forme de sacs minces ; ils sont rendus translucides en mode Fenêtre cardiaque pour révéler le cœur.",
+      "levels": {
+        "beginner": "Deux petits sacs roses de chaque côté du cœur qui aident à respirer en plus de la peau humide.",
+        "intermediate": "Sacs pulmonaires à paroi fine et faibles replis internes (faveoles), beaucoup moins denses que les poumons alvéolaires des mammifères.",
+        "advanced": "Pulmones sacculi faiblement cloisonnés ventilés par pression positive buccale ; complètent la respiration cutanée (et buccopharyngienne) indispensable en hibernation. Schéma éducatif."
+      }
+    },
+    "frog-org-tongue": {
+      "name": "Langue bifide protractile",
+      "location": "Plancher de la bouche, fixée à l’avant près de la mandibule.",
+      "function": "Se projette vers l’extérieur en se retournant pour attraper les insectes avec son mucus collant.",
+      "importance": "Contrairement à l’humain, elle est attachée à l’avant de la bouche et libre à l’arrière.",
+      "levels": {
+        "beginner": "Langue collante fourchue attachée à l’avant de la bouche qui se retourne comme un fouet pour attraper les insectes.",
+        "intermediate": "Fixée au bord antérieur de la mandibule, elle est repliée vers la gorge au repos puis projetée vers l’avant en une fraction de seconde.",
+        "advanced": "Lingua bifida à insertion antérieure et muscles génioglosses/hyoglosses assurant l’éversion balistique et la capture adhésive par mucus visqueux. Schéma éducatif."
+      }
+    },
+    "frog-org-esophagus": {
+      "name": "Œsophage",
+      "location": "Entre l’arrière du pharynx et l’estomac, au-dessus du cœur.",
+      "function": "Conduit rapidement les proies entières vers l’estomac grâce à ses parois souples.",
+      "importance": "Très court et large car la grenouille avale ses proies sans les mâcher.",
+      "levels": {
+        "beginner": "Tube court et élastique qui relie la gorge à l’estomac.",
+        "intermediate": "Canal musculeux cilié s’élargissant fortement pour laisser passer les insectes ou limaces entiers, aidé par la rétraction des yeux.",
+        "advanced": "Oesophagus court tapissé de cellules ciliées et glandes sécrétant du mucus facilitant le transit des proies intactes vers le cardia. Schéma éducatif."
+      }
+    },
+    "frog-org-stomach": {
+      "name": "Estomac",
+      "location": "Côté gauche de la cavité abdominale, juste derrière le foie.",
+      "function": "Stocke les proies avalées entières et débute la digestion chimique des protéines.",
+      "importance": "Sa forme courbe en J possède des parois épaisses sécrétant de l’acide et des enzymes.",
+      "levels": {
+        "beginner": "Poche en forme de J du côté gauche qui ramollit et digère la nourriture.",
+        "intermediate": "Gaster courbe musculeux relié à l’intestin grêle par le sphincter pylorique qui régule le passage du chyme.",
+        "advanced": "Gaster (ventriculus) produisant HCl et pepsinogène pour la protéolyse des exosquelettes et tissus animaux ingérés entiers. Schéma éducatif."
+      }
+    },
+    "frog-org-liver": {
+      "name": "Foie (à 3 lobes)",
+      "location": "Partie ventrale centrale de la cavité du corps, juste sous le cœur et les poumons.",
+      "function": "Produit la bile, stocke le glycogène (réserve d’énergie) et détoxifie le sang.",
+      "importance": "Très grand organe brun-rouge divisé en trois lobes distincts qui recouvrent partiellement l’estomac.",
+      "levels": {
+        "beginner": "Gros organe brun-rouge en trois parties situé juste sous le cœur.",
+        "intermediate": "Divisé en lobes droit, gauche antérieur et gauche postérieur ; il stocke les réserves pour l’hiver et fabrique la bile stockée dans la vésicule.",
+        "advanced": "Hepar trilobatum recevant la veine porte hépatique et sécrétant la bile vers la vesica fellea ; réserve majeure de glycogène durant la brumation. Schéma éducatif."
+      }
+    },
+    "frog-org-gallbladder": {
+      "name": "Vésicule biliaire",
+      "location": "Nichée entre les lobes du foie sur la face ventrale profonde.",
+      "function": "Conserve la bile verte produite par le foie avant de la libérer dans l’intestin.",
+      "importance": "Aide à digérer les graisses contenues dans les proies.",
+      "levels": {
+        "beginner": "Petite poche vert émeraude cachée entre les lobes du foie.",
+        "intermediate": "Sac verdâtre concentrant la bile hépatique et la déversant par le canal cholédoque dans le duodénum.",
+        "advanced": "Vesica fellea dont la coloration vert foncé provient de la biliverdine/bilirubine accumulée entre les repas. Schéma éducatif."
+      }
+    },
+    "frog-org-pancreas": {
+      "name": "Pancréas",
+      "location": "Repli mésentérique entre l’estomac et le début de l’intestin grêle.",
+      "function": "Sécrète les enzymes digestives dans l’intestin et régule le sucre sanguin (insuline).",
+      "importance": "Glande à la fois digestive (exocrine) et hormonale (endocrine).",
+      "levels": {
+        "beginner": "Petite glande pâle coincée entre l’estomac et l’intestin qui fabrique des sucs digestifs.",
+        "intermediate": "Situé dans le mésentère gastro-duodénal, il libère ses enzymes dans le canal biliaire commun et sécrète l’insuline dans le sang.",
+        "advanced": "Pancreas mixte (acini exocrines et îlots endocrines de Langerhans) essentiel à l’homéostasie glycémique saisonnière chez les amphibiens. Schéma éducatif."
+      }
+    },
+    "frog-org-spleen": {
+      "name": "Rate",
+      "location": "Petite sphère rouge sombre dans le mésentère dorsal près du gros intestin.",
+      "function": "Filtre le sang, recycle les globules rouges usés et soutient la défense immunitaire.",
+      "importance": "Organe lymphoïde important bien que de petite taille.",
+      "levels": {
+        "beginner": "Petite boule rouge foncé qui nettoie le sang et aide à défendre le corps.",
+        "intermediate": "Organe sphérique dorsal qui élimine les érythrocytes vieillis et produit des lymphocytes.",
+        "advanced": "Lien (splen) : organe hématopoïétique et lymphoïde secondaire impliqué dans la réponse immunitaire humorale et la clairance érythrocytaire. Schéma éducatif."
+      }
+    },
+    "frog-org-intestines": {
+      "name": "Intestins (grêle et gros)",
+      "location": "Centre et arrière de la cavité abdominale, derrière le foie.",
+      "function": "Finissent la digestion, absorbent les nutriments et préparent les déchets.",
+      "importance": "Relativement courts chez la grenouille adulte carnivore (très longs chez le têtard herbivore !).",
+      "levels": {
+        "beginner": "Long tube replié qui absorbe les nutriments de la nourriture avant de mener au cloaque.",
+        "intermediate": "Comporte l’intestin grêle très sinueux (absorption) suivi du gros intestin plus court et plus large débouchant dans le cloaque.",
+        "advanced": "Tractus intestinal raccourci lors de la métamorphose (passage d’un régime algal larvaire à une carnivorie stricte adulte). Schéma éducatif."
+      }
+    },
+    "frog-org-small-intestine": {
+      "name": "Intestin grêle",
+      "location": "Boucles centrales entre l’estomac et le gros intestin.",
+      "function": "Achève la digestion grâce à la bile et au pancréas, puis absorbe les nutriments.",
+      "importance": "Sa longueur diminue fortement quand le têtard se transforme en grenouille carnivore.",
+      "levels": {
+        "beginner": "Partie fine et enroulée de l’intestin où passent les nutriments vers le sang.",
+        "intermediate": "Comprend le duodénum (qui reçoit la bile et les sucs pancréatiques) et l’iléon replié pour maximiser la surface d’absorption.",
+        "advanced": "Intestinum tenue (duodenum et ileum) maintenu par le mésentère ; son remodelage drastique à la métamorphose illustre l’adaptation trophique. Schéma éducatif."
+      }
+    },
+    "frog-org-large-intestine": {
+      "name": "Gros intestin (rectum)",
+      "location": "Segment terminal droit du tube digestif, devant le cloaque.",
+      "function": "Réabsorbe l’eau restante et stocke temporairement les résidus alimentaires.",
+      "importance": "Se termine dans le cloaque, carrefour commun aux voies digestives, urinaires et génitales.",
+      "levels": {
+        "beginner": "Dernier tronçon plus large de l’intestin avant la sortie commune appelée cloaque.",
+        "intermediate": "Court segment postérieur où l’eau est récupérée avant le passage des fèces dans la chambre cloacale.",
+        "advanced": "Intestinum crassum (rectum) s’ouvrant directement dans le coprodéum du cloaque sans rectum ni anus indépendants. Schéma éducatif."
+      }
+    },
+    "frog-org-cloaca": {
+      "name": "Cloaque",
+      "location": "Extrémité postérieure du tronc, à la base ventrale de l’urostyle.",
+      "function": "Chambre unique recevant les déchets digestifs, l’urine et les cellules reproductrices (œufs ou sperme).",
+      "importance": "Trait fondamental des amphibiens (absent chez les mammifères placentaires comme le chien ou le cheval).",
+      "levels": {
+        "beginner": "Poche de sortie unique à l’arrière du corps où aboutissent intestin, urine et œufs ou sperme.",
+        "intermediate": "Carrefour anatomique postérieur commun aux systèmes digestif, urinaire et reproducteur s’ouvrant vers l’extérieur par l’orifice cloacal.",
+        "advanced": "Cloaca recevant séparément le gros intestin, les canaux mésonéphriques (uretères), les oviductes (♀) et la vessie urinaire bilobée. Schéma éducatif."
+      }
+    },
+    "frog-org-kidneys": {
+      "name": "Reins (mésonéphros)",
+      "location": "Plaqués contre le dos, de chaque côté de la colonne vertébrale.",
+      "function": "Filtrent les déchets du sang et régulent l’eau et les sels minéraux du corps.",
+      "importance": "Reins plats et allongés de type mésonéphros, traversés dorsalement par des glandes surrénales.",
+      "levels": {
+        "beginner": "Deux organes brun-rouge allongés collés contre le dos qui fabriquent l’urine.",
+        "intermediate": "Reins mésonéphriques allongés qui éliminent l’urée (chez l’adulte) et évacuent l’excès d’eau absorbé par la peau.",
+        "advanced": "Renes (mesonephros) essentiels à l’osmorégulation en eau douce ; chez le mâle, ils véhiculent aussi les spermatozoïdes via les canaux de Wolff. Schéma éducatif."
+      }
+    },
+    "frog-org-fat-bodies": {
+      "name": "Corps adipeux (réserves de graisse)",
+      "location": "Juste en avant des reins et des gonades.",
+      "function": "Stockent l’énergie lipidique pour l’hibernation hivernale et la fabrication des œufs ou du sperme.",
+      "importance": "Touffes jaune vif en forme de doigts, très développées avant l’hiver.",
+      "levels": {
+        "beginner": "Petits filaments jaune vif qui servent de réserve de nourriture pour l’hiver.",
+        "intermediate": "Structures digitées jaunes stockant les lipides indispensables à la brumation et à la maturation annuelle des gonades.",
+        "advanced": "Corpora adiposa d’origine embryonnaire commune avec les gonades ; leur volume varie selon le cycle saisonnier de reproduction. Schéma éducatif."
+      }
+    },
+    "frog-org-ureters": {
+      "name": "Uretères (canaux mésonéphriques)",
+      "location": "Entre le bord externe des reins et le cloaque.",
+      "function": "Conduisent l’urine des reins vers le cloaque (et transportent aussi les spermatozoïdes chez le mâle).",
+      "importance": "Double rôle urinaire et génital typique du mâle amphibien.",
+      "levels": {
+        "beginner": "Deux fins tuyaux qui amènent l’urine des reins vers le cloaque.",
+        "intermediate": "Fins conduits reliant chaque rein à la paroi dorsale du cloaque ; chez le mâle, ils servent aussi de canaux déférents.",
+        "advanced": "Ureteres (ductus mesonephrici / canaux de Wolff) illustrant la liaison urogénitale primitive des Anoures mâles. Schéma éducatif."
+      }
+    },
+    "frog-org-bladder": {
+      "name": "Vessie urinaire bilobée",
+      "location": "Bas du ventre, juste devant et sous le cloaque.",
+      "function": "Stocke l’urine très diluée et peut servir de réserve d’eau réabsorbable en milieu sec.",
+      "importance": "Elle n’est pas directement reliée aux uretères : l’urine y reflue depuis le cloaque.",
+      "levels": {
+        "beginner": "Poche transparente à deux lobes dans le bas du ventre qui garde l’eau et l’urine.",
+        "intermediate": "Sac bilobé à paroi très fine s’ouvrant sur la face ventrale du cloaque ; elle permet de réabsorber de l’eau par temps sec.",
+        "advanced": "Vesica urinaria bilobata fonctionnant comme réservoir osmorégulateur contrôlé par l’arginine-vasotocine (AVT). Schéma éducatif."
+      }
+    },
+    "frog-org-reproductive-group": {
+      "name": "Organes reproducteurs (♂ et ♀)",
+      "location": "Région dorsale abdominale, près des reins.",
+      "function": "Produisent les gamètes mâles (spermatozoïdes) ou femelles (ovules) pour la ponte aquatique.",
+      "importance": "Ce modèle éducatif affiche côte à côte les structures homologues du mâle [♂] et de la femelle [♀] pour les comparer.",
+      "levels": {
+        "beginner": "Organes situés près des reins qui produisent les cellules pour faire des têtards (différents chez le mâle et la femelle).",
+        "intermediate": "Compare dans une même vue didactique les testicules ovoïdes du mâle [♂] et les ovaires/oviductes lobés de la femelle [♀].",
+        "advanced": "Organa genitalia : présentation schématique juxtaposée des homologues mâles et femelles (ne coexistent pas chez un individu sain). Schéma éducatif."
+      }
+    },
+    "frog-org-testes": {
+      "name": "Testicules [♂]",
+      "location": "Collés sous la face ventrale des reins chez le mâle.",
+      "function": "Produisent les spermatozoïdes et les hormones mâles déclenchant le chant et les callosités nuptiales.",
+      "importance": "Seuls présents chez le mâle [♂] ; reliés au rein par les vasa efferentia.",
+      "levels": {
+        "beginner": "[♂] Petits organes ronds jaune pâle situés près des reins chez le mâle.",
+        "intermediate": "[♂] Deux organes ovoïdes présents uniquement chez le mâle, acheminant le sperme à travers les reins puis les uretères vers le cloaque.",
+        "advanced": "[♂] Testes masculins (reliés au mésonéphros par les vasa efferentia) ; sécrètent les androgènes induisant l’amplexus et les callosités nuptiales. Schéma éducatif."
+      }
+    },
+    "frog-org-ovaries": {
+      "name": "Ovaires [♀]",
+      "location": "Région dorsale de l’abdomen chez la femelle, près des reins.",
+      "function": "Produisent des centaines à des milliers d’œufs sombres prêts pour la ponte printanière.",
+      "importance": "Seuls présents chez la femelle [♀] ; peuvent remplir une grande partie du ventre au printemps.",
+      "levels": {
+        "beginner": "[♀] Organes granuleux présents uniquement chez la femelle qui fabriquent les œufs de grenouille.",
+        "intermediate": "[♀] Ovaires lobulés libérant les ovules directement dans la cavité corporelle avant leur capture par les oviductes.",
+        "advanced": "[♀] Ovaria féminins à ovogenèse synchrone saisonnière (ovules pigmentés entourés d’une enveloppe gélatineuse déposée dans l’oviducte). Schéma éducatif."
+      }
+    },
+    "frog-org-oviducts": {
+      "name": "Oviductes [♀]",
+      "location": "Tubes blancs très sinueux de chaque côté des reins chez la femelle.",
+      "function": "Recueillent les ovules et les entourent d’une gelée protectrice qui gonfle dans l’eau.",
+      "importance": "Seuls présents chez la femelle [♀] ; mènent directement au cloaque avant la fécondation externe.",
+      "levels": {
+        "beginner": "[♀] Longs tubes blancs enroulés qui enveloppent les œufs d’une gelée transparente.",
+        "intermediate": "[♀] Conduits glandulaires très contournés présents seulement chez la femelle, conduisant les œufs jusqu’au cloaque.",
+        "advanced": "[♀] Oviductus (canaux de Müller) sécrétant les couches mucopolysaccharidiques assurant l’isolement thermique et la flottabilité des pontes. Schéma éducatif."
+      }
+    },
+    "frog-org-brain": {
+      "name": "Encéphale (cerveau)",
+      "location": "À l’intérieur du crâne, entre les deux orbites.",
+      "function": "Traite les informations des yeux, du tympan et du museau, et commande le saut et la capture.",
+      "importance": "Remarquable par ses lobes optiques très volumineux par rapport au cerveau antérieur.",
+      "levels": {
+        "beginner": "Petit cerveau allongé protégé dans le crâne qui commande les sens, les bonds et la capture d’insectes.",
+        "intermediate": "Aligné d’avant en arrière en lobes olfactifs, cerveau (hémisphères), très gros lobes optiques, cervelet réduit et moelle allongée.",
+        "advanced": "Encephalon amphibiorum linéaire dominé par le mésencéphale (toit optique), reflet d’un comportement sensoriel fortement visuel. Schéma éducatif."
+      }
+    },
+    "frog-org-olfactory-lobes": {
+      "name": "Lobes olfactifs",
+      "location": "Extrémité avant du cerveau, derrière les narines.",
+      "function": "Analysent les odeurs captées dans l’air ou dans l’eau (orientation, nourriture, site de ponte).",
+      "importance": "Aident la grenouille à retrouver sa mare d’origine au printemps.",
+      "levels": {
+        "beginner": "Partie toute avant du cerveau qui sert à sentir les odeurs.",
+        "intermediate": "Paire de lobes antérieurs reliés aux cavités nasales, jouant un rôle dans l’orientation olfactive.",
+        "advanced": "Lobi olfactorii antérieurs recevant les fibres des nerfs olfactifs et participant au retour migratoire (homing) vers les sites de reproduction. Schéma éducatif."
+      }
+    },
+    "frog-org-cerebrum": {
+      "name": "Hémisphères cérébraux",
+      "location": "En arrière des lobes olfactifs, au milieu avant du crâne.",
+      "function": "Coordonnent la mémoire spatiale simple, les comportements d’apprentissage et l’intégration sensorielle.",
+      "importance": "Plus petits proportionnellement que chez les mammifères mais très efficaces pour ses besoins.",
+      "levels": {
+        "beginner": "Deux petites bosses du cerveau qui aident la grenouille à réagir et mémoriser son milieu.",
+        "intermediate": "Portion télencéphalique lisse située devant les grands lobes optiques.",
+        "advanced": "Hemisphaeria cerebri (pallium amphibien lisse, sans néocortex plissé) traitant l’intégration multimodale et la commande comportementale. Schéma éducatif."
+      }
+    },
+    "frog-org-optic-lobes": {
+      "name": "Lobes optiques (mésencéphale)",
+      "location": "Centre dorsal de l’encéphale, juste entre les deux grands yeux.",
+      "function": "Traitent la vision du mouvement, indispensable pour repérer une proie ou un prédateur.",
+      "importance": "La partie la plus développée du cerveau de la grenouille.",
+      "levels": {
+        "beginner": "Deux grosses billes au milieu du cerveau qui analysent ce que voient les yeux.",
+        "intermediate": "Volumineux lobes mésencéphaliques spécialisés dans la détection rapide des objets mobiles (mouches, ombres).",
+        "advanced": "Lobi optici (tectum opticum) à organisation rétinotopique déclenchant les réflexes rapides d’attaque linguale ou de fuite saltatoire. Schéma éducatif."
+      }
+    },
+    "frog-org-cerebellum-medulla": {
+      "name": "Cervelet et bulbe rachidien",
+      "location": "Arrière de l’encéphale, avant l’entrée dans la colonne vertébrale.",
+      "function": "Contrôlent l’équilibre de base, la respiration buccale et le rythme cardiaque.",
+      "importance": "Le cervelet est très petit car la grenouille maintient surtout une posture accroupie simple.",
+      "levels": {
+        "beginner": "Partie arrière du cerveau qui règle la respiration, le cœur et l’équilibre.",
+        "intermediate": "Un minuscule cervelet transversal surmonte le bulbe rachidien (medulla oblongata) qui assure les fonctions vitales automatiques.",
+        "advanced": "Cerebellum rudimentaire et medulla oblongata contenant les centres respiratoires buccopharyngiens, cardiaques et de vocalisation. Schéma éducatif."
+      }
+    },
+    "frog-org-spinal-cord": {
+      "name": "Moelle épinière et nerfs sciatiques",
+      "location": "Dans le canal dorsal des vertèbres, prolongée vers les cuisses.",
+      "function": "Relie le cerveau aux muscles et déclenche les réflexes rapides de saut.",
+      "importance": "Les gros nerfs sciatiques commandent la contraction explosive des pattes arrière.",
+      "levels": {
+        "beginner": "Long cordon nerveux dans le dos avec de gros fils qui vont aux pattes arrière pour sauter.",
+        "intermediate": "Protégée par la colonne vertébrale, elle émet les nerfs spinaux et le plexus lombaire formant les volumineux nerfs sciatiques.",
+        "advanced": "Medulla spinalis courte terminée par le filum terminale dans l’urostyle ; ses nerfs sciatiques (ischiadici) innervent la musculature saltatoire. Schéma éducatif."
+      }
+    },
+    "frog-skin-body": {
+      "name": "Peau respiratoire et plis dorsolatéraux",
+      "location": "Enveloppe externe du dos, des flancs et du ventre.",
+      "function": "Permet la respiration cutanée (échanges de gaz dans l’eau et l’air), le camouflage et la protection.",
+      "importance": "Peau nue, fine, humide et riche en glandes à mucus ; les deux plis dorés dorsolatéraux sont typiques de la grenouille rousse.",
+      "levels": {
+        "beginner": "Peau lisse et humide mouchetée de brun-olive qui aide à respirer et à se cacher dans l’herbe.",
+        "intermediate": "Dépourvue d’écailles ou de poils, traversée par deux plis dorsolatéraux dorés et parcourue d’un riche réseau de capillaires respiratoires.",
+        "advanced": "Integumentum respiratorium de Rana temporaria à épiderme mince kératinisé superficiellement, glandes muqueuses (humidité) et séreuses défensives. Schéma éducatif."
+      }
+    },
+    "frog-skin-head": {
+      "name": "Tête, narines et masque temporal",
+      "location": "Face externe de la tête et du museau.",
+      "function": "Porte les narines externes refermables pour respirer à la surface et le masque sombre camouflant.",
+      "importance": "Le masque temporal brun foncé derrière chaque œil est la signature de Rana temporaria.",
+      "levels": {
+        "beginner": "Tête triangulaire avec deux petites narines sur le dessus et une tache sombre derrière les yeux.",
+        "intermediate": "Les narines externes haut placées se ferment sous l’eau grâce à des valvules ; la tache temporale brune dissimule le tympan et l’œil.",
+        "advanced": "Caput avec nares externae valvulées reliées aux choanes internes et macula temporalis caractéristique de la grenouille rousse. Schéma éducatif."
+      }
+    },
+    "frog-skin-eyes": {
+      "name": "Yeux dorés (à pupille horizontale)",
+      "location": "Saillants sur le dessus de la tête.",
+      "function": "Offrent une vision panoramique à près de 360° et aident à pousser les proies vers la gorge.",
+      "importance": "Protégés sous l’eau par une membrane nictitante transparente ; ils se rétractent pour avaler.",
+      "levels": {
+        "beginner": "Grands yeux dorés placés en haut de la tête pour voir presque tout autour sans bouger.",
+        "intermediate": "Iris doré à pupille horizontale et paupière transparente (membrane nictitante) ; la rétraction des globes oculaires aide à pousser les proies dans l’œsophage.",
+        "advanced": "Oculi saillants à cornée adaptée à l’air et membrane nictitante translucide, contribuant activement à la mécanique de déglutition. Schéma éducatif."
+      }
+    },
+    "frog-skin-tympanum": {
+      "name": "Tympan (oreille externe)",
+      "location": "Disque plat circulaire juste derrière chaque œil.",
+      "function": "Capte les vibrations sonores de l’air (appels des mâles, danger) et les transmet à l’oreille interne.",
+      "importance": "Chez de nombreuses grenouilles, il est plus large chez le mâle que chez la femelle (dimorphisme sexuel).",
+      "levels": {
+        "beginner": "Rond plat juste derrière l’œil qui sert d’oreille pour capter les sons et les coassements.",
+        "intermediate": "Membrane circulaire reliée à l’os columellaire (étrier) transmettant les vibrations jusqu’à l’oreille interne, sans pavillon externe.",
+        "advanced": "Membrana tympani directement affleurante à la peau et couplée à la columelle ; résonance accordée aux fréquences de l’appel nuptial. Schéma éducatif."
+      }
+    },
+    "frog-skin-webbed-feet": {
+      "name": "Pieds palmés",
+      "location": "Entre les orteils des pattes arrière.",
+      "function": "Transforme le pied en large rame efficace pour nager rapidement dans l’eau.",
+      "importance": "Très développée aux pattes arrière (5 orteils) et presque absente aux pattes avant (4 doigts).",
+      "levels": {
+        "beginner": "Peau fine tendue entre les orteils arrière comme des palmes pour mieux nager.",
+        "intermediate": "Membrane interdigitale translucide tendue entre les cinq longs orteils postérieurs, augmentant la poussée aquatique.",
+        "advanced": "Pedes palmati offrant une grande surface propulsive lors de l’extension symétrique et une traînée minimale au repli. Schéma éducatif."
+      }
+    },
+    "frog-skin-vocal-sac": {
+      "name": "Sac vocal (gorge)",
+      "location": "Sous la gorge du mâle.",
+      "function": "S’enfle comme une caisse de résonance pour amplifier le coassement de reproduction.",
+      "importance": "Chez la grenouille rousse mâle, les sacs vocaux sont internes et gonflent la gorge.",
+      "levels": {
+        "beginner": "Peau élastique sous la gorge qui gonfle comme un ballon pour rendre le chant plus fort.",
+        "intermediate": "Poche de résonance ventrale reliée à la cavité buccale ; l’air va et vient entre les poumons et le sac pour produire le son bouche fermée.",
+        "advanced": "Saccus vocalis (poche gulaire interne chez Rana temporaria mâle) permettant un recyclage rapide de l’air pulmonaire et une amplification acoustique. Schéma éducatif."
+      }
+    },
+    "frog-skin-nuptial-pads": {
+      "name": "Callosités nuptiales [♂]",
+      "location": "Face interne du premier doigt (pouce) des pattes avant du mâle.",
+      "function": "Aident le mâle à ne pas glisser sur la peau humide de la femelle lors de l’amplexus.",
+      "importance": "Caractère sexuel secondaire saisonnier propre au mâle adulte [♂].",
+      "levels": {
+        "beginner": "[♂] Petits coussinets rugueux sombres sur le pouce du mâle pour tenir la femelle sans glisser.",
+        "intermediate": "[♂] Épaississements rugueux de la peau du premier doigt chez le mâle adulte, apparaissant pendant la saison des amours.",
+        "advanced": "[♂] Callus nuptialis kératinisé et glandulaire développé sous contrôle androgénique, assurant l’adhérence mécanique durant l’amplexus axillaire. Schéma éducatif."
       }
     }
   }

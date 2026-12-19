@@ -44,6 +44,28 @@
         "hint": "Activez le mode Fantôme sur la peau pour relier les nageoires à leur charpente."
       }
     },
+    "frog": {
+      "1": {
+        "title": "Étape 1 : Squelette sauteur sans côtes",
+        "summary": "Découvrez le crâne plat dicondyle, les vertèbres sans vraies côtes, l'urostyle rigide, les ilions allongés, le tibiofibula et le tarse allongé.",
+        "hint": "Observez le double segment astragale-calcanéum qui agit comme un troisième levier de saut."
+      },
+      "2": {
+        "title": "Étape 2 : Muscles propulseurs et pompe buccale",
+        "summary": "Les puissants muscles de la cuisse et du mollet assurent le bond tandis que le plancher buccal insuffle l'air dans les poumons.",
+        "hint": "Regardez sous la mandibule pour repérer le muscle mylohyoïdien."
+      },
+      "3": {
+        "title": "Étape 3 : Cœur à 3 chambres et organes",
+        "summary": "Explorez les deux oreillettes et l'unique ventricule (fenêtre cardiaque active), les poumons sacculaires, le foie trilobé, le cloaque et les organes urogénitaux.",
+        "hint": "Activez ou désactivez la fenêtre cardiaque pour comparer le cœur et les poumons."
+      },
+      "4": {
+        "title": "Étape 4 : Peau respiratoire et palmures",
+        "summary": "La peau humide et fine assure la respiration cutanée ; admirez le masque temporal sombre, le tympan et les pieds palmés.",
+        "hint": "Passez la peau en transparence pour relier les palmures aux métatarsiens."
+      }
+    },
     "cat": {
       "1": {
         "title": "Squelette félin",

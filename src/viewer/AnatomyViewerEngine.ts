@@ -37,6 +37,7 @@ import {
   type TissueKind,
   type TissueSurfaceVariant,
 } from './materials';
+import { buildProceduralFrog } from './frogBuilder';
 import { buildProceduralDog, buildProceduralSalmon } from './proceduralCreatures';
 
 // Reusable math temporaries (zero per-frame GC allocation)
@@ -171,6 +172,9 @@ export class AnatomyViewerEngine {
   private lastFrameTime = performance.now();
   private disposed = false;
   private resizeObserver: ResizeObserver | null = null;
+  private resizeRafId = 0;
+  private lastViewportWidth = 0;
+  private lastViewportHeight = 0;
   private loadSequence = 0;
 
   constructor(
@@ -211,12 +215,14 @@ export class AnatomyViewerEngine {
     this.renderer.setPixelRatio(
       this.isSoftwareGl ? 1 : Math.min(window.devicePixelRatio || 1, 2),
     );
-    this.renderer.setSize(width, height);
-    this.renderer.shadowMap.enabled = !this.isSoftwareGl;
-    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.lastViewportWidth = width;
+    this.lastViewportHeight = height;
     this.renderer.domElement.style.display = 'block';
     this.renderer.domElement.style.width = '100%';
     this.renderer.domElement.style.height = '100%';
+    this.renderer.setSize(width, height, false);
+    this.renderer.shadowMap.enabled = !this.isSoftwareGl;
+    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.container.appendChild(this.renderer.domElement);
 
     this.scene = new THREE.Scene();
@@ -305,7 +311,13 @@ export class AnatomyViewerEngine {
     dom.addEventListener('webglcontextlost', this.handleContextLost);
     dom.addEventListener('webglcontextrestored', this.handleContextRestored);
 
-    this.resizeObserver = new ResizeObserver(() => this.handleResize());
+    this.resizeObserver = new ResizeObserver(() => {
+      if (this.disposed || this.resizeRafId) return;
+      this.resizeRafId = requestAnimationFrame(() => {
+        this.resizeRafId = 0;
+        this.handleResize();
+      });
+    });
     this.resizeObserver.observe(this.container);
   }
 
@@ -321,11 +333,15 @@ export class AnatomyViewerEngine {
 
   private handleResize() {
     if (this.disposed || !this.renderer) return;
-    const width = Math.max(1, this.container.clientWidth);
-    const height = Math.max(1, this.container.clientHeight);
+    const width = this.container.clientWidth;
+    const height = this.container.clientHeight;
+    if (width <= 0 || height <= 0) return;
+    if (width === this.lastViewportWidth && height === this.lastViewportHeight) return;
+    this.lastViewportWidth = width;
+    this.lastViewportHeight = height;
     this.camera.aspect = width / height;
     this.camera.updateProjectionMatrix();
-    this.renderer.setSize(width, height);
+    this.renderer.setSize(width, height, false);
     this.requestRender();
   }
 
@@ -681,6 +697,9 @@ export class AnatomyViewerEngine {
     if (speciesId === 'salmon') {
       return buildProceduralSalmon(this.tissueCache, this.quality);
     }
+    if (speciesId === 'frog') {
+      return buildProceduralFrog(this.tissueCache, this.quality);
+    }
     return buildProceduralDog(this.materialPool, this.quality);
   }
 
@@ -995,7 +1014,8 @@ export class AnatomyViewerEngine {
         this.thoracicWindow &&
         (this.activeSpeciesId === 'cat' ||
           this.activeSpeciesId === 'cow' ||
-          this.activeSpeciesId === 'horse') &&
+          this.activeSpeciesId === 'horse' ||
+          this.activeSpeciesId === 'frog') &&
         entry.leafStructureId === cardiacWindowLungId &&
         this.layerState.organs === 'visible' &&
         this.isolatedStructureId !== cardiacWindowLungId;
@@ -1320,6 +1340,10 @@ export class AnatomyViewerEngine {
   public dispose() {
     this.disposed = true;
     cancelAnimationFrame(this.frameId);
+    if (this.resizeRafId) {
+      cancelAnimationFrame(this.resizeRafId);
+      this.resizeRafId = 0;
+    }
     clearTimeout(this.frameId);
 
     this.resizeObserver?.disconnect();

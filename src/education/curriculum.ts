@@ -8,6 +8,7 @@ import type {
 import { CAT_ADAPTIVE_QUIZZES, CAT_LEARNING_PATH } from './catLearningPath';
 import { COW_ADAPTIVE_QUIZZES, COW_LEARNING_PATH } from './cowLearningPath';
 import { DOG_ADAPTIVE_QUIZZES, DOG_LEARNING_PATH } from './dogLearningPath';
+import { FROG_ADAPTIVE_QUIZZES, FROG_LEARNING_PATH } from './frogLearningPath';
 import { HORSE_ADAPTIVE_QUIZZES, HORSE_LEARNING_PATH } from './horseLearningPath';
 import { SALMON_ADAPTIVE_QUIZZES, SALMON_LEARNING_PATH } from './salmonLearningPath';
 
@@ -94,6 +95,15 @@ export const GUIDED_TOURS: Record<string, GuidedTourStep[]> = {
     { structureId: 'fish-org-swim-bladder', system: 'organs', preset: 'iso', durationMs: 3200 },
     { structureId: 'fish-skin-body', system: 'skin', preset: 'iso', durationMs: 3200 },
   ],
+  frog: [
+    { structureId: 'frog-skel-skull', system: 'skeleton', preset: 'front', durationMs: 3200 },
+    { structureId: 'frog-skel-urostyle', system: 'skeleton', preset: 'top', durationMs: 3200 },
+    { structureId: 'frog-musc-gastrocnemius', system: 'muscles', preset: 'right', durationMs: 3200 },
+    { structureId: 'frog-org-heart-ventricle', system: 'organs', preset: 'front', durationMs: 3200 },
+    { structureId: 'frog-org-lungs', system: 'organs', preset: 'left', durationMs: 3200 },
+    { structureId: 'frog-org-liver', system: 'organs', preset: 'iso', durationMs: 3200 },
+    { structureId: 'frog-skin-webbed-feet', system: 'skin', preset: 'iso', durationMs: 3200 },
+  ],
 };
 
 export const LESSONS: LessonModule[] = [
@@ -102,6 +112,7 @@ export const LESSONS: LessonModule[] = [
   ...CAT_LEARNING_PATH,
   ...COW_LEARNING_PATH,
   ...HORSE_LEARNING_PATH,
+  ...FROG_LEARNING_PATH,
 ];
 
 export const QUIZZES: QuizQuestion[] = [
@@ -110,6 +121,7 @@ export const QUIZZES: QuizQuestion[] = [
   ...CAT_ADAPTIVE_QUIZZES,
   ...COW_ADAPTIVE_QUIZZES,
   ...HORSE_ADAPTIVE_QUIZZES,
+  ...FROG_ADAPTIVE_QUIZZES,
 ];
 
 export const ACHIEVEMENTS: AchievementDef[] = [

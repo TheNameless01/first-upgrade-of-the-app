@@ -76,6 +76,7 @@ try {
     'src/anatomy/cowHierarchy.ts',
     'src/anatomy/horseHierarchy.ts',
     'src/anatomy/salmonHierarchy.ts',
+    'src/anatomy/frogHierarchy.ts',
   ];
   const seenIds = new Set();
   const structureMap = new Map();

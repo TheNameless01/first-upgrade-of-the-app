@@ -13,6 +13,8 @@ import frCowLearning from './locales/fr/cow_learning.json';
 import arCowLearning from './locales/ar/cow_learning.json';
 import frDogLearning from './locales/fr/dog_learning.json';
 import arDogLearning from './locales/ar/dog_learning.json';
+import frFrogLearning from './locales/fr/frog_learning.json';
+import arFrogLearning from './locales/ar/frog_learning.json';
 import frHorseLearning from './locales/fr/horse_learning.json';
 import arHorseLearning from './locales/ar/horse_learning.json';
 import frSalmonLearning from './locales/fr/salmon_learning.json';
@@ -28,6 +30,7 @@ export const LOCALE_BUNDLES = {
     catLearning: frCatLearning,
     cowLearning: frCowLearning,
     horseLearning: frHorseLearning,
+    frogLearning: frFrogLearning,
   },
   ar: {
     common: arCommon,
@@ -38,6 +41,7 @@ export const LOCALE_BUNDLES = {
     catLearning: arCatLearning,
     cowLearning: arCowLearning,
     horseLearning: arHorseLearning,
+    frogLearning: arFrogLearning,
   },
 } as const;
 
@@ -231,6 +235,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         bundle.catLearning.lessons,
         bundle.cowLearning.lessons,
         bundle.horseLearning.lessons,
+        bundle.frogLearning.lessons,
       ] as Record<string, AdaptiveLessonTranslation>[];
       for (const pool of pools) {
         if (pool[lessonId]) return pool[lessonId];
@@ -248,6 +253,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         bundle.catLearning.quizzes,
         bundle.cowLearning.quizzes,
         bundle.horseLearning.quizzes,
+        bundle.frogLearning.quizzes,
       ] as Record<string, AdaptiveQuizTranslation>[];
       for (const pool of pools) {
         if (pool[quizId]) return pool[quizId];
@@ -265,6 +271,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         bundle.catLearning.quizzes,
         bundle.cowLearning.quizzes,
         bundle.horseLearning.quizzes,
+        bundle.frogLearning.quizzes,
       ] as Record<string, AdaptiveQuizTranslation>[];
       for (const pool of pools) {
         if (pool[quizId]?.prompt) return pool[quizId].prompt;

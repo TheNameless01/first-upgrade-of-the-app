@@ -1,6 +1,7 @@
 import catPlate from '../assets/images/cat_anatomy_plate_1797615742975.jpg';
 import cowPlate from '../assets/images/cow_anatomy_plate_1797617189138.jpg';
 import dogPlate from '../assets/images/dog_anatomy_plate_1797608773605.jpg';
+import frogPlate from '../assets/images/frog_anatomy_plate_1797618859005.jpg';
 import horsePlate from '../assets/images/horse_anatomy_plate_1797617488120.jpg';
 import salmonPlate from '../assets/images/salmon_anatomy_plate_1797608772675.jpg';
 import type { CreatureMetadata } from '../types/anatomy';
@@ -130,13 +131,14 @@ export const CREATURES: CreatureMetadata[] = [
     id: 'frog',
     scientificName: 'Rana temporaria',
     category: 'amphibians',
-    availability: 'awaiting-assets',
-    availableSystems: [],
+    availability: 'available',
+    plateImage: frogPlate,
+    availableSystems: ['skeleton', 'muscles', 'organs', 'skin'],
     supportedLevels: ['beginner', 'intermediate', 'advanced'],
-    assetIds: ['frog-amphibian-glb-slot'],
-    glbUrl: '/models/amphibians/frog-anatomy.glb',
-    defaultCameraTarget: [0, 0.45, 0],
-    defaultCameraDistance: 2.4,
+    assetIds: ['frog-procedural-multilayer'],
+    facing: '-z',
+    defaultCameraTarget: [0, 0.22, -0.09],
+    defaultCameraDistance: 1.85,
   },
 ];
 
