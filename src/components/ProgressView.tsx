@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Award, Download, Trash2 } from 'lucide-react';
 import { getStructuresBySpecies } from '../anatomy/structures';
 import { CREATURES } from '../creatures/registry';
@@ -12,7 +12,11 @@ interface ProgressViewProps {
 }
 
 export const ProgressView: React.FC<ProgressViewProps> = ({ progress, onResetProgress }) => {
-  const { t, getCreatureText, getAchievementText } = useI18n();
+  const { t, language, ensureAllLearningPacks, getCreatureText, getAchievementText } = useI18n();
+
+  useEffect(() => {
+    void ensureAllLearningPacks(language);
+  }, [language, ensureAllLearningPacks]);
 
   const totalExplored = Object.values(progress.exploredStructures).reduce(
     (sum, arr) => sum + arr.length,

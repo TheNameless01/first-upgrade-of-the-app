@@ -1,88 +1,20 @@
-import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
+import React, { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import type { LanguageCode, LearningLevel } from '../types/anatomy';
 
+// Only tiny French shell dictionaries are loaded synchronously for instant Frame-0 paint.
+// Arabic UI, anatomy descriptions, Human 1,796-structure dictionaries (3.7 MB raw), and
+// all 14 per-species learning JSON packs are lazy-loaded on demand into O(1) Map caches.
 import frCommon from './locales/fr/common.json';
-import arCommon from './locales/ar/common.json';
-import frAnatomy from './locales/fr/anatomy.json';
-import arAnatomy from './locales/ar/anatomy.json';
 import frEducation from './locales/fr/education.json';
-import arEducation from './locales/ar/education.json';
-import frCatLearning from './locales/fr/cat_learning.json';
-import arCatLearning from './locales/ar/cat_learning.json';
-import frCowLearning from './locales/fr/cow_learning.json';
-import arCowLearning from './locales/ar/cow_learning.json';
-import frDogLearning from './locales/fr/dog_learning.json';
-import arDogLearning from './locales/ar/dog_learning.json';
-import frFrogLearning from './locales/fr/frog_learning.json';
-import arFrogLearning from './locales/ar/frog_learning.json';
-import frHorseLearning from './locales/fr/horse_learning.json';
-import arHorseLearning from './locales/ar/horse_learning.json';
-import frHumanAnatomy from './locales/fr/human_anatomy.json';
-import arHumanAnatomy from './locales/ar/human_anatomy.json';
-import frHumanLearning from './locales/fr/human_learning.json';
-import arHumanLearning from './locales/ar/human_learning.json';
-import frSalmonLearning from './locales/fr/salmon_learning.json';
-import arSalmonLearning from './locales/ar/salmon_learning.json';
 
-export const LOCALE_BUNDLES = {
-  fr: {
-    common: frCommon,
-    anatomy: {
-      ...frAnatomy,
-      structures: {
-        ...frAnatomy.structures,
-        ...frHumanAnatomy,
-      },
-    },
-    education: frEducation,
-    dogLearning: frDogLearning,
-    salmonLearning: frSalmonLearning,
-    catLearning: frCatLearning,
-    cowLearning: frCowLearning,
-    horseLearning: frHorseLearning,
-    frogLearning: frFrogLearning,
-    humanLearning: frHumanLearning,
-  },
-  ar: {
-    common: arCommon,
-    anatomy: {
-      ...arAnatomy,
-      structures: {
-        ...arAnatomy.structures,
-        ...arHumanAnatomy,
-      },
-    },
-    education: arEducation,
-    dogLearning: arDogLearning,
-    salmonLearning: arSalmonLearning,
-    catLearning: arCatLearning,
-    cowLearning: arCowLearning,
-    horseLearning: arHorseLearning,
-    frogLearning: arFrogLearning,
-    humanLearning: arHumanLearning,
-  },
-} as const;
-
-export function normalizeSearchText(input: string): string {
-  return input
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '') // French accents
-    .replace(/[\u064B-\u065F\u0670]/g, '') // Arabic tashkeel
-    .replace(/[أإآ]/g, 'ا')
-    .replace(/ى/g, 'ي')
-    .replace(/ة/g, 'ه')
-    .trim();
-}
-
-function resolvePath(obj: unknown, path: string): unknown {
-  return path.split('.').reduce<unknown>((acc, key) => {
-    if (acc && typeof acc === 'object' && key in (acc as Record<string, unknown>)) {
-      return (acc as Record<string, unknown>)[key];
-    }
-    return undefined;
-  }, obj);
-}
+export type LearningSpeciesKey =
+  | 'dog'
+  | 'salmon'
+  | 'cat'
+  | 'cow'
+  | 'horse'
+  | 'frog'
+  | 'human';
 
 export interface StructureTranslation {
   name: string;
@@ -130,10 +62,242 @@ export interface AdaptiveQuizTranslation {
   limitationNote?: string;
 }
 
+interface AnatomyBundleShape {
+  creatures: Record<string, CreatureTranslation>;
+  structures: Record<string, StructureTranslation>;
+}
+
+interface LearningPackShape {
+  lessons: Record<string, AdaptiveLessonTranslation>;
+  quizzes: Record<string, AdaptiveQuizTranslation>;
+}
+
+interface LanguageCache {
+  common: Record<string, unknown> | null;
+  education: Record<string, unknown> | null;
+  creatures: Record<string, CreatureTranslation>;
+  structures: Record<string, StructureTranslation>;
+  humanLoaded: boolean;
+  anatomyLoaded: boolean;
+  learningLoaded: Set<LearningSpeciesKey>;
+  lessonsMap: Map<string, AdaptiveLessonTranslation>;
+  quizzesMap: Map<string, AdaptiveQuizTranslation>;
+}
+
+const CREATURE_FALLBACKS: Record<LanguageCode, Record<string, CreatureTranslation>> = {
+  fr: {
+    dog: { name: 'Chien domestique', description: '' },
+    cat: { name: 'Chat domestique', description: '' },
+    cow: { name: 'Vache domestique', description: '' },
+    horse: { name: 'Cheval domestique', description: '' },
+    salmon: { name: 'Saumon atlantique', description: '' },
+    frog: { name: 'Grenouille rousse', description: '' },
+    human: { name: 'Être humain', description: '' },
+  },
+  ar: {
+    dog: { name: 'الكلب المنزلي', description: '' },
+    cat: { name: 'القط المنزلي', description: '' },
+    cow: { name: 'البقرة الأهلية', description: '' },
+    horse: { name: 'الحصان', description: '' },
+    salmon: { name: 'السلمون الأطلسي', description: '' },
+    frog: { name: 'الضفدع الشائع', description: '' },
+    human: { name: 'الإنسان', description: '' },
+  },
+};
+
+const LANG_CACHE: Record<LanguageCode, LanguageCache> = {
+  fr: {
+    common: frCommon as Record<string, unknown>,
+    education: frEducation as Record<string, unknown>,
+    creatures: { ...CREATURE_FALLBACKS.fr },
+    structures: {},
+    humanLoaded: false,
+    anatomyLoaded: false,
+    learningLoaded: new Set(),
+    lessonsMap: new Map(),
+    quizzesMap: new Map(),
+  },
+  ar: {
+    common: null,
+    education: null,
+    creatures: { ...CREATURE_FALLBACKS.ar },
+    structures: {},
+    humanLoaded: false,
+    anatomyLoaded: false,
+    learningLoaded: new Set(),
+    lessonsMap: new Map(),
+    quizzesMap: new Map(),
+  },
+};
+
+const IN_FLIGHT = new Map<string, Promise<void>>();
+
+function dedup(key: string, factory: () => Promise<void>): Promise<void> {
+  const existing = IN_FLIGHT.get(key);
+  if (existing) return existing;
+  const p = factory().finally(() => IN_FLIGHT.delete(key));
+  IN_FLIGHT.set(key, p);
+  return p;
+}
+
+const LEARNING_IMPORTERS: Record<
+  LanguageCode,
+  Record<LearningSpeciesKey, () => Promise<{ default: unknown }>>
+> = {
+  fr: {
+    dog: () => import('./locales/fr/dog_learning.json'),
+    salmon: () => import('./locales/fr/salmon_learning.json'),
+    cat: () => import('./locales/fr/cat_learning.json'),
+    cow: () => import('./locales/fr/cow_learning.json'),
+    horse: () => import('./locales/fr/horse_learning.json'),
+    frog: () => import('./locales/fr/frog_learning.json'),
+    human: () => import('./locales/fr/human_learning.json'),
+  },
+  ar: {
+    dog: () => import('./locales/ar/dog_learning.json'),
+    salmon: () => import('./locales/ar/salmon_learning.json'),
+    cat: () => import('./locales/ar/cat_learning.json'),
+    cow: () => import('./locales/ar/cow_learning.json'),
+    horse: () => import('./locales/ar/horse_learning.json'),
+    frog: () => import('./locales/ar/frog_learning.json'),
+    human: () => import('./locales/ar/human_learning.json'),
+  },
+};
+
+export async function loadLanguageCore(lang: LanguageCode): Promise<void> {
+  const cache = LANG_CACHE[lang];
+  if (cache.common && cache.education) return;
+  return dedup(`core:${lang}`, async () => {
+    if (lang === 'ar') {
+      const [commonMod, eduMod] = await Promise.all([
+        import('./locales/ar/common.json'),
+        import('./locales/ar/education.json'),
+      ]);
+      cache.common = commonMod.default as Record<string, unknown>;
+      cache.education = eduMod.default as Record<string, unknown>;
+    }
+  });
+}
+
+export async function loadAnatomyBundle(lang: LanguageCode): Promise<void> {
+  const cache = LANG_CACHE[lang];
+  if (cache.anatomyLoaded) return;
+  return dedup(`anatomy:${lang}`, async () => {
+    const mod =
+      lang === 'fr'
+        ? await import('./locales/fr/anatomy.json')
+        : await import('./locales/ar/anatomy.json');
+    const data = mod.default as AnatomyBundleShape;
+    Object.assign(cache.creatures, data.creatures);
+    Object.assign(cache.structures, data.structures);
+    cache.anatomyLoaded = true;
+  });
+}
+
+export async function loadHumanAnatomyBundle(lang: LanguageCode): Promise<void> {
+  const cache = LANG_CACHE[lang];
+  if (cache.humanLoaded) return;
+  return dedup(`human:${lang}`, async () => {
+    const mod =
+      lang === 'fr'
+        ? await import('./locales/fr/human_anatomy.json')
+        : await import('./locales/ar/human_anatomy.json');
+    Object.assign(cache.structures, mod.default as Record<string, StructureTranslation>);
+    cache.humanLoaded = true;
+  });
+}
+
+export async function loadLearningPack(lang: LanguageCode, speciesId: string): Promise<void> {
+  const key = speciesId as LearningSpeciesKey;
+  const importer = LEARNING_IMPORTERS[lang][key];
+  if (!importer) return;
+  const cache = LANG_CACHE[lang];
+  if (cache.learningLoaded.has(key)) return;
+  return dedup(`learning:${lang}:${key}`, async () => {
+    const mod = await importer();
+    const pack = mod.default as LearningPackShape;
+    for (const [id, lesson] of Object.entries(pack.lessons)) {
+      cache.lessonsMap.set(id, lesson);
+    }
+    for (const [id, quiz] of Object.entries(pack.quizzes)) {
+      cache.quizzesMap.set(id, quiz);
+    }
+    cache.learningLoaded.add(key);
+  });
+}
+
+export async function loadAllLearningPacks(lang: LanguageCode): Promise<void> {
+  const species: LearningSpeciesKey[] = ['dog', 'salmon', 'cat', 'cow', 'horse', 'frog', 'human'];
+  await Promise.all(species.map((sp) => loadLearningPack(lang, sp)));
+}
+
+export async function loadValidationLocaleSnapshot(): Promise<
+  Record<
+    LanguageCode,
+    {
+      creatures: Record<string, CreatureTranslation>;
+      structures: Record<string, StructureTranslation>;
+    }
+  >
+> {
+  await Promise.all([
+    loadAnatomyBundle('fr'),
+    loadAnatomyBundle('ar'),
+    loadHumanAnatomyBundle('fr'),
+    loadHumanAnatomyBundle('ar'),
+  ]);
+  return {
+    fr: {
+      creatures: LANG_CACHE.fr.creatures,
+      structures: LANG_CACHE.fr.structures,
+    },
+    ar: {
+      creatures: LANG_CACHE.ar.creatures,
+      structures: LANG_CACHE.ar.structures,
+    },
+  };
+}
+
+export function normalizeSearchText(input: string): string {
+  return input
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '') // French accents
+    .replace(/[\u064B-\u065F\u0670]/g, '') // Arabic tashkeel
+    .replace(/[أإآ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .trim();
+}
+
+const PATH_CACHE = new Map<string, string[]>();
+function resolvePath(obj: unknown, path: string): unknown {
+  if (!obj) return undefined;
+  let parts = PATH_CACHE.get(path);
+  if (!parts) {
+    parts = path.split('.');
+    PATH_CACHE.set(path, parts);
+  }
+  let acc: unknown = obj;
+  for (let i = 0; i < parts.length; i++) {
+    const key = parts[i];
+    if (acc && typeof acc === 'object' && key in (acc as Record<string, unknown>)) {
+      acc = (acc as Record<string, unknown>)[key];
+    } else {
+      return undefined;
+    }
+  }
+  return acc;
+}
+
 interface I18nContextValue {
   language: LanguageCode;
   dir: 'ltr' | 'rtl';
+  bundleVersion: number;
   setLanguage: (lang: LanguageCode) => void;
+  ensureSpeciesAnatomy: (speciesId: string, lang?: LanguageCode) => Promise<void>;
+  ensureLearningPack: (speciesId: string, lang?: LanguageCode) => Promise<void>;
+  ensureAllLearningPacks: (lang?: LanguageCode) => Promise<void>;
   t: (key: string) => string;
   getCreatureText: (speciesId: string) => CreatureTranslation;
   getStructureText: (structureId: string) => StructureTranslation | null;
@@ -166,6 +330,19 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
     return 'fr';
   });
+  const [bundleVersion, setBundleVersion] = useState(0);
+  const mountedRef = useRef(true);
+
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => {
+      mountedRef.current = false;
+    };
+  }, []);
+
+  const bump = useCallback(() => {
+    if (mountedRef.current) setBundleVersion((v) => v + 1);
+  }, []);
 
   const dir: 'ltr' | 'rtl' = language === 'ar' ? 'rtl' : 'ltr';
 
@@ -177,141 +354,146 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
     } catch {
       // ignore
     }
-  }, [language, dir]);
+
+    let cancelled = false;
+    void Promise.all([loadLanguageCore(language), loadAnatomyBundle(language)]).then(() => {
+      if (!cancelled) bump();
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [language, dir, bump]);
 
   const setLanguage = useCallback((lang: LanguageCode) => {
     setLanguageState(lang);
   }, []);
 
-  const bundle = LOCALE_BUNDLES[language];
+  const ensureSpeciesAnatomy = useCallback(
+    async (speciesId: string, lang: LanguageCode = language) => {
+      await loadAnatomyBundle(lang);
+      if (speciesId === 'human') {
+        await loadHumanAnatomyBundle(lang);
+      }
+      bump();
+    },
+    [language, bump],
+  );
+
+  const ensureLearningPack = useCallback(
+    async (speciesId: string, lang: LanguageCode = language) => {
+      await loadLearningPack(lang, speciesId);
+      bump();
+    },
+    [language, bump],
+  );
+
+  const ensureAllLearningPacks = useCallback(
+    async (lang: LanguageCode = language) => {
+      await loadAllLearningPacks(lang);
+      bump();
+    },
+    [language, bump],
+  );
+
+  const cache = LANG_CACHE[language];
+  const frCache = LANG_CACHE.fr;
 
   const t = useCallback(
     (key: string): string => {
-      const value = resolvePath(bundle.common, key);
+      const value = resolvePath(cache.common, key);
       if (typeof value === 'string') return value;
-      const fallback = resolvePath(LOCALE_BUNDLES.fr.common, key);
+      const fallback = resolvePath(frCache.common, key);
       return typeof fallback === 'string' ? fallback : key;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getCreatureText = useCallback(
     (speciesId: string): CreatureTranslation => {
-      const creatures = bundle.anatomy.creatures as Record<string, CreatureTranslation>;
       return (
-        creatures[speciesId] ||
-        (LOCALE_BUNDLES.fr.anatomy.creatures as Record<string, CreatureTranslation>)[speciesId] || {
+        cache.creatures[speciesId] ||
+        frCache.creatures[speciesId] || {
           name: speciesId,
           description: '',
         }
       );
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getStructureText = useCallback(
     (structureId: string): StructureTranslation | null => {
-      const structures = bundle.anatomy.structures as Record<string, StructureTranslation>;
-      return (
-        structures[structureId] ||
-        (LOCALE_BUNDLES.fr.anatomy.structures as Record<string, StructureTranslation>)[
-          structureId
-        ] ||
-        null
-      );
+      return cache.structures[structureId] || frCache.structures[structureId] || null;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getGuidedStageText = useCallback(
     (speciesId: string, stage: number) => {
-      const guided = bundle.education.guided as Record<
-        string,
-        Record<string, { title: string; summary: string; hint: string }>
-      >;
-      return guided[speciesId]?.[String(stage)] ?? null;
+      const edu = (cache.education ?? frCache.education) as {
+        guided?: Record<string, Record<string, { title: string; summary: string; hint: string }>>;
+      } | null;
+      return edu?.guided?.[speciesId]?.[String(stage)] ?? null;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getLessonText = useCallback(
     (lessonId: string) => {
-      const lessons = bundle.education.lessons as Record<
-        string,
-        { title: string; summary: string; content: Record<LearningLevel, string> }
-      >;
-      return lessons[lessonId] ?? null;
+      const edu = (cache.education ?? frCache.education) as {
+        lessons?: Record<
+          string,
+          { title: string; summary: string; content: Record<LearningLevel, string> }
+        >;
+      } | null;
+      return edu?.lessons?.[lessonId] ?? null;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getAdaptiveLesson = useCallback(
     (lessonId: string): AdaptiveLessonTranslation | null => {
-      const pools = [
-        bundle.dogLearning.lessons,
-        bundle.salmonLearning.lessons,
-        bundle.catLearning.lessons,
-        bundle.cowLearning.lessons,
-        bundle.horseLearning.lessons,
-        bundle.frogLearning.lessons,
-        bundle.humanLearning.lessons,
-      ] as Record<string, AdaptiveLessonTranslation>[];
-      for (const pool of pools) {
-        if (pool[lessonId]) return pool[lessonId];
-      }
-      return null;
+      return cache.lessonsMap.get(lessonId) ?? frCache.lessonsMap.get(lessonId) ?? null;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getAdaptiveQuiz = useCallback(
     (quizId: string): AdaptiveQuizTranslation | null => {
-      const pools = [
-        bundle.dogLearning.quizzes,
-        bundle.salmonLearning.quizzes,
-        bundle.catLearning.quizzes,
-        bundle.cowLearning.quizzes,
-        bundle.horseLearning.quizzes,
-        bundle.frogLearning.quizzes,
-        bundle.humanLearning.quizzes,
-      ] as Record<string, AdaptiveQuizTranslation>[];
-      for (const pool of pools) {
-        if (pool[quizId]) return pool[quizId];
-      }
-      return null;
+      return cache.quizzesMap.get(quizId) ?? frCache.quizzesMap.get(quizId) ?? null;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getQuizPrompt = useCallback(
     (quizId: string) => {
-      const pools = [
-        bundle.dogLearning.quizzes,
-        bundle.salmonLearning.quizzes,
-        bundle.catLearning.quizzes,
-        bundle.cowLearning.quizzes,
-        bundle.horseLearning.quizzes,
-        bundle.frogLearning.quizzes,
-        bundle.humanLearning.quizzes,
-      ] as Record<string, AdaptiveQuizTranslation>[];
-      for (const pool of pools) {
-        if (pool[quizId]?.prompt) return pool[quizId].prompt;
-      }
-      const quizzes = bundle.education.quizzes as Record<string, { prompt: string }>;
-      return quizzes[quizId]?.prompt ?? quizId;
+      const adaptive = cache.quizzesMap.get(quizId) ?? frCache.quizzesMap.get(quizId);
+      if (adaptive?.prompt) return adaptive.prompt;
+      const edu = (cache.education ?? frCache.education) as {
+        quizzes?: Record<string, { prompt: string }>;
+      } | null;
+      return edu?.quizzes?.[quizId]?.prompt ?? quizId;
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   const getAchievementText = useCallback(
     (achievementId: string) => {
-      const achievements = bundle.education.achievements as Record<
-        string,
-        { title: string; description: string }
-      >;
-      return achievements[achievementId] ?? { title: achievementId, description: '' };
+      const edu = (cache.education ?? frCache.education) as {
+        achievements?: Record<string, { title: string; description: string }>;
+      } | null;
+      return edu?.achievements?.[achievementId] ?? { title: achievementId, description: '' };
     },
-    [bundle],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [cache, frCache, bundleVersion],
   );
 
   return (
@@ -319,7 +501,11 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
       value={{
         language,
         dir,
+        bundleVersion,
         setLanguage,
+        ensureSpeciesAnatomy,
+        ensureLearningPack,
+        ensureAllLearningPacks,
         t,
         getCreatureText,
         getStructureText,

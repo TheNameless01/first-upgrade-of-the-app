@@ -16,11 +16,16 @@
 - **`ResizeObserver loop completed with undelivered notifications.` (RESOLVED — Session 7)**: Coalesced `ResizeObserver` callbacks in `src/viewer/AnatomyViewerEngine.ts` inside `requestAnimationFrame` (`resizeRafId`), gated unchanged/non-positive dimensions, used `renderer.setSize(width, height, false)`, and canceled pending RAF on `dispose()`.
 - **Primitive Educational-Schematic Frog Appearance (RESOLVED — Session 7)**: Replaced the 257-mesh sphere/box/cylinder frog in `frogBuilder.ts` with 95 continuous sculpted meshes across `frogSculpt.ts`, `frogLandmarks.ts`, `frogSkeleton.ts`, `frogMuscles.ts`, `frogOrgans.ts`, `frogBuilder.ts`, plus deterministic `DataTexture` dermal/iris/organ surface maps in `materials.ts`.
 
+## Resolved in Session 9 (2026-12-19 — Performance & Resource Optimization)
+- **Monolithic 8.79 MB Entry Bundle (RESOLVED)**: Split secondary routes via `React.lazy()`, isolated `three` into `vendor-three`, converted all 22 FR/AR JSON files to on-demand lazy `import()` with promise dedup, and decoupled `HomeView` from `structures.ts` via `structureCounts.ts`. Entry chunk dropped **-91.4% raw / -88.0% gz** (`775.7 KB raw / 146.2 KB gz`).
+- **Per-Call Draco Worker Teardown & Unbounded Refetches (RESOLVED)**: Replaced per-call `DRACOLoader` creation/disposal in `glbLoader.ts` with singleton loaders, in-flight fetch dedup, neuter-safe `buffer.slice(0)` parsing, and profile-bounded LRU raw buffer caching.
+- **O(N) Viewer & Search Hot Paths (RESOLVED)**: Added `structureMeshesMap`, cached `visiblePickMeshes`, O(k) `updateHoverVisuals()`, indexed projection/focus loops, in-place GLB `setQuality()`, O(1) `structures.ts` Maps/memo caches, and precomputed `ExplorerView` `searchIndex`.
+
 ## Current Unresolved / Environment Limitations (Verified 2026-12-19)
 1. **No Downloadable Open-License *Rana* GLB Found**: Verified external repositories directly: Sketchfab (`/download` HTTP `401`), MorphoSource (Anubis JS challenge), NIH/Thingiverse/Poly.pizza (`403`/Cloudflare), Zenodo `10951411` (morphologically incompatible *Xenopus laevis* CT STLs). Frog remains `format: 'procedural-ts'` (`educational-schematic`).
-2. **Missing External GLB for Human**: `manifest.ts` declares `/models/humans/human-anatomy.glb` (`awaiting-assets`, **1 expected validator warning**).
-3. **No Headless Browser in This Container**: `chromium`, `google-chrome`, and `playwright` are not installed. Visual WebGL screenshot capture cannot be automated in this container and must be verified in a real browser.
-4. **Unused `@google/genai` Dependency**: Present in `package.json` from the template; unused by the app.
+2. **Duplicate Bundled Draco Assets**: Vite emits `draco_decoder-fzg4nYZr.js`, two `.wasm` variants, and two wrappers (~1,284 KB raw) in `dist/assets/` alongside `public/draco/` (746 KB). Left untouched pending live offline browser verification.
+3. **No Headless Browser in This Container**: `chromium`, `google-chrome`, and `playwright` are not installed. Live FPS, FCP/LCP, draw calls, and WebGL VRAM are `unavailable` and must be checked in a real desktop browser.
+4. **Unused `@google/genai` Dependency**: Present in `package.json` from the template (`hasGenAI: false` in production bundle — tree-shaken out).
 5. **Tauri Desktop Not Initialized**: Packaging is documented (`docs/TAURI_AND_TESTING.md`), `src-tauri/` absent.
 
 ## Dog Asset Licensing Constraint

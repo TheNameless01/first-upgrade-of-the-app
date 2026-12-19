@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { ASSET_MANIFEST } from '../anatomy/manifest';
 import { getStructuresForLevel } from '../anatomy/structures';
@@ -17,7 +17,11 @@ export const CreatureDetailView: React.FC<CreatureDetailViewProps> = ({
   onBack,
   onOpenExplorer,
 }) => {
-  const { t, dir, getCreatureText } = useI18n();
+  const { t, dir, language, ensureSpeciesAnatomy, getCreatureText } = useI18n();
+  useEffect(() => {
+    void ensureSpeciesAnatomy(speciesId, language);
+  }, [speciesId, language, ensureSpeciesAnatomy]);
+
   const creature = getCreatureById(speciesId);
   const BackArrow = dir === 'rtl' ? ArrowRight : ArrowLeft;
 

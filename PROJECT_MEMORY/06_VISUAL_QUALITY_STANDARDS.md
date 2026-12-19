@@ -6,6 +6,7 @@
 - Display a persistent top-start RTL-safe Selected Structure readout badge (`showSelectedBadge`, disabled during unanswered `identify-3d` quizzes) opposite the top-end hover/tour banner.
 - When a clipping plane is active (Human `sagittal` / `coronal` / `axial`), display a subtle wireframe cut-plane outline and filter raycast hits on the invisible clipped half so deep internal structures remain clickable.
 - Human skin uses `'human-skin'` surface variant (`roughness: 0.68`, `clearcoat: 0.08`, `sheen: 0.18`); selected tissue structures use teal emissive lift (`0.28`).
+- **Quality-Preserving Performance Separation (Session 9)**: `PerformanceProfile` (`eco` | `balanced` | `high`) governs resource budgets only (GLB LRU buffer cache, hover throttle, Human decode concurrency, damping, idle preload). It never alters anatomical mesh completeness, scientific accuracy, texture fidelity, or localization; GLB-backed species update pixel ratio and shadows in-place without reloading geometry when `QualityLevel` changes.
 
 ## Acceptable Realism Bar
 - **Mammals (Dog, Cat, future mammals)**: Real scan-reconstructed or veterinary-sculpted multi-layer GLBs aligned to a single coordinate frame (`Y` up, floor `y = 0`, facing `-Z`, animal's left `-X`, metric scale). Do NOT substitute primitive procedural blobs for mammalian species when real open-license models exist.

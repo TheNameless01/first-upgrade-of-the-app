@@ -26,6 +26,10 @@ import {
 import { CREATURES } from '../creatures/registry';
 import { GUIDED_STAGES, GUIDED_TOURS } from '../education/curriculum';
 import { normalizeSearchText, useI18n } from '../i18n/I18nProvider';
+import {
+  PERFORMANCE_PROFILES,
+  type PerformanceProfile,
+} from '../services/performanceProfile';
 import type {
   AnatomicalRegionId,
   AnatomicalStructureMeta,
@@ -47,6 +51,7 @@ interface ExplorerViewProps {
   mode: ExplorationMode;
   learningLevel: LearningLevel;
   quality: QualityLevel;
+  performanceProfile?: PerformanceProfile;
   initialStructureId?: string | null;
   onChangeSpecies: (speciesId: string) => void;
   onChangeMode: (mode: ExplorationMode) => void;
@@ -108,6 +113,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
   mode,
   learningLevel,
   quality,
+  performanceProfile = 'balanced',
   initialStructureId,
   onChangeSpecies,
   onChangeMode,
@@ -116,8 +122,40 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
   onExploreStructure,
   onCompleteGuidedStage,
 }) => {
-  const { t, dir, getCreatureText, getStructureText, getGuidedStageText } = useI18n();
+  const {
+    t,
+    dir,
+    language,
+    bundleVersion,
+    ensureSpeciesAnatomy,
+    ensureLearningPack,
+    getCreatureText,
+    getStructureText,
+    getGuidedStageText,
+  } = useI18n();
   const viewportRef = useRef<AnatomyViewportHandle | null>(null);
+
+  useEffect(() => {
+    void ensureSpeciesAnatomy(speciesId, language);
+    if (!PERFORMANCE_PROFILES[performanceProfile].preloadLearningPack) return;
+    const w = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (typeof w.requestIdleCallback === 'function') {
+      const idleId = w.requestIdleCallback(
+        () => {
+          void ensureLearningPack(speciesId, language);
+        },
+        { timeout: 2500 },
+      );
+      return () => w.cancelIdleCallback?.(idleId);
+    }
+    const timer = window.setTimeout(() => {
+      void ensureLearningPack(speciesId, language);
+    }, 900);
+    return () => window.clearTimeout(timer);
+  }, [speciesId, language, performanceProfile, ensureSpeciesAnatomy, ensureLearningPack]);
 
   const availableCreatures = useMemo(
     () => CREATURES.filter((c) => c.availability === 'available'),
@@ -317,6 +355,23 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
     viewportRef.current?.setCameraPreset('iso');
   };
 
+  // Precompute normalized search strings once per species/level/language pack load
+  // so typing in the Explorer search bar avoids calling Unicode NFD normalization per structure.
+  const searchIndex = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const s of structures) {
+      const text = getStructureText(s.id);
+      map.set(
+        s.id,
+        normalizeSearchText(
+          `${text?.name ?? ''} ${s.scientificName} ${t(`systems.${s.system}`)} ${t(`regions.${s.region}`)}`,
+        ),
+      );
+    }
+    return map;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [structures, language, bundleVersion, getStructureText, t]);
+
   const filteredStructures = useMemo(() => {
     const q = normalizeSearchText(searchQuery);
     return structures.filter((s) => {
@@ -327,13 +382,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
         }
       }
       if (!q) return true;
-      const text = getStructureText(s.id);
-      const hay = normalizeSearchText(
-        `${text?.name ?? ''} ${s.scientificName} ${t(`systems.${s.system}`)} ${t(`regions.${s.region}`)}`,
-      );
-      return hay.includes(q);
+      return (searchIndex.get(s.id) ?? '').includes(q);
     });
-  }, [structures, searchQuery, getStructureText, t, speciesId, humanVariant, humanSubSystemFilter]);
+  }, [structures, searchQuery, searchIndex, speciesId, humanVariant, humanSubSystemFilter]);
 
   const groupedByRegion = useMemo(() => {
     const map = new Map<AnatomicalRegionId, AnatomicalStructureMeta[]>();
@@ -955,6 +1006,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             explodeFactor={explodeFactor}
             quality={quality}
             learningLevel={learningLevel}
+            performanceProfile={performanceProfile}
             humanVariant={humanVariant}
             humanSubSystemFilter={humanSubSystemFilter}
             clippingAxis={clippingAxis}

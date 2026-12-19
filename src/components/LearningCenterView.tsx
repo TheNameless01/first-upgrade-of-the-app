@@ -49,6 +49,9 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
 }) => {
   const {
     t,
+    language,
+    ensureSpeciesAnatomy,
+    ensureLearningPack,
     getCreatureText,
     getLessonText,
     getAdaptiveLesson,
@@ -72,6 +75,11 @@ export const LearningCenterView: React.FC<LearningCenterViewProps> = ({
       setSystemFilter('all');
     }
   }, [initialSpeciesId]);
+
+  useEffect(() => {
+    void ensureSpeciesAnatomy(speciesFilter, language);
+    void ensureLearningPack(speciesFilter, language);
+  }, [speciesFilter, language, ensureSpeciesAnatomy, ensureLearningPack]);
 
   const levelLessons = useMemo(() => {
     const forSpecies = LESSONS.filter((l) => l.speciesId === speciesFilter);

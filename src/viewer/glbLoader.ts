@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { GLTFLoader, type GLTF } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import type {
@@ -26,14 +26,113 @@ export type MeshMetaResolver = (
   mesh: THREE.Mesh,
 ) => ResolvedMeshMeta;
 
-function configureGLTFLoader(): { loader: GLTFLoader; dracoLoader: DRACOLoader } {
-  const loader = new GLTFLoader();
-  const dracoLoader = new DRACOLoader();
-  // Local offline-capable Draco decoder bundled under public/draco/
-  dracoLoader.setDecoderPath('/draco/');
-  loader.setDRACOLoader(dracoLoader);
-  loader.setMeshoptDecoder(MeshoptDecoder);
-  return { loader, dracoLoader };
+// Shared singleton loaders avoid repeatedly tearing down and recreating Draco WASM workers.
+let sharedDracoLoader: DRACOLoader | null = null;
+let sharedGltfLoader: GLTFLoader | null = null;
+
+function getSharedGLTFLoader(): GLTFLoader {
+  if (!sharedDracoLoader) {
+    sharedDracoLoader = new DRACOLoader();
+    // Local offline-capable Draco decoder bundled under public/draco/
+    sharedDracoLoader.setDecoderPath('/draco/');
+  }
+  if (!sharedGltfLoader) {
+    sharedGltfLoader = new GLTFLoader();
+    sharedGltfLoader.setDRACOLoader(sharedDracoLoader);
+    sharedGltfLoader.setMeshoptDecoder(MeshoptDecoder);
+  }
+  return sharedGltfLoader;
+}
+
+// Bounded LRU cache of raw compressed GLB bytes (GPU geometries are still disposed cleanly on species switch).
+let maxGlbCacheBytes = 24 * 1024 * 1024;
+let cachedGlbBytes = 0;
+const glbBufferCache = new Map<string, ArrayBuffer>();
+const inFlightBufferRequests = new Map<string, Promise<ArrayBuffer>>();
+
+function evictOverflowEntries(): void {
+  while (cachedGlbBytes > maxGlbCacheBytes && glbBufferCache.size > 0) {
+    const oldestKey = glbBufferCache.keys().next().value;
+    if (oldestKey === undefined) break;
+    const oldestBuf = glbBufferCache.get(oldestKey);
+    glbBufferCache.delete(oldestKey);
+    if (oldestBuf) {
+      cachedGlbBytes -= oldestBuf.byteLength;
+    }
+  }
+}
+
+export function setGlbCacheBudgetBytes(bytes: number): void {
+  maxGlbCacheBytes = Math.max(0, bytes);
+  if (maxGlbCacheBytes === 0) {
+    clearGlbCache();
+    return;
+  }
+  evictOverflowEntries();
+}
+
+export function clearGlbCache(): void {
+  glbBufferCache.clear();
+  cachedGlbBytes = 0;
+}
+
+export function getGlbCacheStats(): { entries: number; bytes: number; budgetBytes: number } {
+  return {
+    entries: glbBufferCache.size,
+    bytes: cachedGlbBytes,
+    budgetBytes: maxGlbCacheBytes,
+  };
+}
+
+async function fetchGlbBuffer(url: string): Promise<ArrayBuffer> {
+  const cached = glbBufferCache.get(url);
+  if (cached) {
+    // Refresh recency order for LRU eviction
+    glbBufferCache.delete(url);
+    glbBufferCache.set(url, cached);
+    return cached;
+  }
+
+  const pending = inFlightBufferRequests.get(url);
+  if (pending) return pending;
+
+  const request = fetch(url)
+    .then((res) => {
+      if (!res.ok) {
+        throw new Error(`Failed to fetch GLB ${url}: ${res.status} ${res.statusText}`);
+      }
+      return res.arrayBuffer();
+    })
+    .then((buffer) => {
+      if (maxGlbCacheBytes > 0 && buffer.byteLength <= maxGlbCacheBytes) {
+        const existing = glbBufferCache.get(url);
+        if (existing) {
+          cachedGlbBytes -= existing.byteLength;
+          glbBufferCache.delete(url);
+        }
+        glbBufferCache.set(url, buffer);
+        cachedGlbBytes += buffer.byteLength;
+        evictOverflowEntries();
+      }
+      return buffer;
+    })
+    .finally(() => {
+      inFlightBufferRequests.delete(url);
+    });
+
+  inFlightBufferRequests.set(url, request);
+  return request;
+}
+
+async function loadGltfFromUrl(url: string): Promise<GLTF> {
+  const loader = getSharedGLTFLoader();
+  const buffer = await fetchGlbBuffer(url);
+  const slashIdx = url.lastIndexOf('/');
+  const resourcePath = slashIdx >= 0 ? url.slice(0, slashIdx + 1) : '';
+  return new Promise<GLTF>((resolve, reject) => {
+    // Always parse a detached copy (slice) so worker transfers cannot neuter the cached ArrayBuffer.
+    loader.parse(buffer.slice(0), resourcePath, resolve, reject);
+  });
 }
 
 function appendLoadedSceneMeshes(
@@ -140,24 +239,19 @@ export async function loadAnatomicalGLB(
   materialCache: TissueMaterialCache = new TissueMaterialCache(),
   resolver?: MeshMetaResolver,
 ): Promise<THREE.Group> {
-  const { loader, dracoLoader } = configureGLTFLoader();
-  try {
-    const gltf = await loader.loadAsync(url);
-    const root = new THREE.Group();
-    root.name = 'glb-flattened-root';
-    const pooledGlbMaterials = new Map<string, THREE.Material>();
-    appendLoadedSceneMeshes(
-      gltf.scene,
-      root,
-      defaultSystem,
-      materialCache,
-      pooledGlbMaterials,
-      resolver,
-    );
-    return root;
-  } finally {
-    dracoLoader.dispose();
-  }
+  const gltf = await loadGltfFromUrl(url);
+  const root = new THREE.Group();
+  root.name = 'glb-flattened-root';
+  const pooledGlbMaterials = new Map<string, THREE.Material>();
+  appendLoadedSceneMeshes(
+    gltf.scene,
+    root,
+    defaultSystem,
+    materialCache,
+    pooledGlbMaterials,
+    resolver,
+  );
+  return root;
 }
 
 /**
@@ -170,25 +264,20 @@ export async function loadSystemLayerGLB(
   resolver?: MeshMetaResolver,
   options?: { rotateY180?: boolean; groupName?: string },
 ): Promise<THREE.Group> {
-  const { loader, dracoLoader } = configureGLTFLoader();
+  const gltf = await loadGltfFromUrl(url);
+  const sysGroup = new THREE.Group();
+  sysGroup.name = options?.groupName ?? `layer-${system}`;
   const pooledGlbMaterials = new Map<string, THREE.Material>();
-  try {
-    const gltf = await loader.loadAsync(url);
-    const sysGroup = new THREE.Group();
-    sysGroup.name = options?.groupName ?? `layer-${system}`;
-    appendLoadedSceneMeshes(
-      gltf.scene,
-      sysGroup,
-      system,
-      materialCache,
-      pooledGlbMaterials,
-      resolver,
-      options,
-    );
-    return sysGroup;
-  } finally {
-    dracoLoader.dispose();
-  }
+  appendLoadedSceneMeshes(
+    gltf.scene,
+    sysGroup,
+    system,
+    materialCache,
+    pooledGlbMaterials,
+    resolver,
+    options,
+  );
+  return sysGroup;
 }
 
 /**
@@ -199,37 +288,32 @@ export async function loadMultiSystemGLBs(
   materialCache: TissueMaterialCache,
   resolver?: MeshMetaResolver,
 ): Promise<THREE.Group> {
-  const { loader, dracoLoader } = configureGLTFLoader();
   const root = new THREE.Group();
   root.name = 'multi-glb-specimen';
   const pooledGlbMaterials = new Map<string, THREE.Material>();
 
   const entries = Object.entries(systemUrls) as [AnatomicalSystemId, string][];
 
-  try {
-    const loaded = await Promise.all(
-      entries.map(async ([system, url]) => {
-        const gltf = await loader.loadAsync(url);
-        return { system, scene: gltf.scene };
-      }),
+  const loaded = await Promise.all(
+    entries.map(async ([system, url]) => {
+      const gltf = await loadGltfFromUrl(url);
+      return { system, scene: gltf.scene };
+    }),
+  );
+
+  for (const { system, scene } of loaded) {
+    const sysGroup = new THREE.Group();
+    sysGroup.name = `layer-${system}`;
+    appendLoadedSceneMeshes(
+      scene,
+      sysGroup,
+      system,
+      materialCache,
+      pooledGlbMaterials,
+      resolver,
     );
-
-    for (const { system, scene } of loaded) {
-      const sysGroup = new THREE.Group();
-      sysGroup.name = `layer-${system}`;
-      appendLoadedSceneMeshes(
-        scene,
-        sysGroup,
-        system,
-        materialCache,
-        pooledGlbMaterials,
-        resolver,
-      );
-      root.add(sysGroup);
-    }
-
-    return root;
-  } finally {
-    dracoLoader.dispose();
+    root.add(sysGroup);
   }
+
+  return root;
 }

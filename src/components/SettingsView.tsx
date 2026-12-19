@@ -1,25 +1,56 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { CheckCircle2, ShieldAlert } from 'lucide-react';
 import { ASSET_MANIFEST } from '../anatomy/manifest';
 import { useI18n } from '../i18n/I18nProvider';
 import { validateAnatomyContent } from '../services/contentValidator';
+import type { PerformanceProfile } from '../services/performanceProfile';
 import type { LearningLevel, QualityLevel, ValidationReport } from '../types/anatomy';
 
 interface SettingsViewProps {
   learningLevel: LearningLevel;
   quality: QualityLevel;
+  performanceProfile?: PerformanceProfile;
   onChangeLevel: (level: LearningLevel) => void;
   onChangeQuality: (quality: QualityLevel) => void;
+  onChangePerformanceProfile?: (profile: PerformanceProfile) => void;
 }
 
 export const SettingsView: React.FC<SettingsViewProps> = ({
   learningLevel,
   quality,
+  performanceProfile = 'balanced',
   onChangeLevel,
   onChangeQuality,
+  onChangePerformanceProfile,
 }) => {
   const { t, language, setLanguage } = useI18n();
-  const [report, setReport] = useState<ValidationReport>(() => validateAnatomyContent());
+  const [report, setReport] = useState<ValidationReport | null>(null);
+  const [validating, setValidating] = useState(false);
+
+  const runValidation = async () => {
+    setValidating(true);
+    try {
+      const next = await validateAnatomyContent();
+      setReport(next);
+    } finally {
+      setValidating(false);
+    }
+  };
+
+  useEffect(() => {
+    let cancelled = false;
+    setValidating(true);
+    void validateAnatomyContent()
+      .then((next) => {
+        if (!cancelled) setReport(next);
+      })
+      .finally(() => {
+        if (!cancelled) setValidating(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   return (
     <div className="max-w-[1100px] mx-auto px-4 sm:px-6 py-10 space-y-8">
@@ -31,7 +62,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           {t('settings.preferencesTitle')}
         </h2>
 
-        <div className="grid sm:grid-cols-3 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div className="space-y-1.5">
             <label className="text-xs font-medium text-slate-600 block">
               {t('languages.label')}
@@ -83,7 +114,28 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <option value="high">{t('quality.high')}</option>
             </select>
           </div>
+
+          <div className="space-y-1.5">
+            <label className="text-xs font-medium text-slate-600 block">
+              {t('performanceProfile.label')}
+            </label>
+            <select
+              value={performanceProfile}
+              onChange={(e) =>
+                onChangePerformanceProfile?.(e.target.value as PerformanceProfile)
+              }
+              className="w-full px-3 py-2 text-xs font-medium bg-slate-50 border border-slate-200 rounded-lg"
+            >
+              <option value="eco">{t('performanceProfile.eco')}</option>
+              <option value="balanced">{t('performanceProfile.balanced')}</option>
+              <option value="high">{t('performanceProfile.high')}</option>
+            </select>
+          </div>
         </div>
+
+        <p className="text-xs text-slate-500">
+          {t(`performanceProfile.${performanceProfile}Desc`)}
+        </p>
       </section>
 
       {/* Offline & Tauri Windows Architecture */}
@@ -134,49 +186,58 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </div>
           <button
             type="button"
-            onClick={() => setReport(validateAnatomyContent())}
-            className="px-4 py-2 text-xs font-semibold bg-teal-700 hover:bg-teal-800 text-white rounded-lg transition-colors cursor-pointer"
+            disabled={validating}
+            onClick={() => void runValidation()}
+            className="px-4 py-2 text-xs font-semibold bg-teal-700 hover:bg-teal-800 disabled:opacity-60 text-white rounded-lg transition-colors cursor-pointer"
           >
-            {t('actions.runValidation')}
+            {validating ? t('explorer.loading') : t('actions.runValidation')}
           </button>
         </div>
 
-        <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular bg-slate-50 border border-slate-200 rounded-xl p-3.5">
-          <span className="inline-flex items-center gap-1.5 font-semibold text-teal-800">
-            <CheckCircle2 className="w-4 h-4" />
-            <span>{report.passed ? 'PASS' : 'FAIL'}</span>
-          </span>
-          <span>Creatures: {report.summary.creatures}</span>
-          <span>Structures: {report.summary.structures}</span>
-          <span>Assets: {report.summary.assets}</span>
-          <span>Errors: {report.summary.errors}</span>
-          <span>Warnings: {report.summary.warnings}</span>
-        </div>
-
-        <div className="space-y-2">
-          {report.issues.map((issue, idx) => (
-            <div
-              key={`${issue.code}-${idx}`}
-              className="flex items-start gap-2.5 text-xs p-2.5 rounded-lg border border-slate-100 bg-slate-50"
-            >
-              <ShieldAlert
-                className={`w-4 h-4 shrink-0 mt-0.5 ${
-                  issue.severity === 'error'
-                    ? 'text-rose-600'
-                    : issue.severity === 'warning'
-                      ? 'text-amber-600'
-                      : 'text-slate-500'
-                }`}
-              />
-              <div>
-                <span className="font-mono-tabular font-semibold text-slate-700">
-                  [{issue.code}]
-                </span>{' '}
-                <span className="text-slate-700">{issue.message}</span>
-              </div>
+        {report ? (
+          <>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+              <span className="inline-flex items-center gap-1.5 font-semibold text-teal-800">
+                <CheckCircle2 className="w-4 h-4" />
+                <span>{report.passed ? 'PASS' : 'FAIL'}</span>
+              </span>
+              <span>Creatures: {report.summary.creatures}</span>
+              <span>Structures: {report.summary.structures}</span>
+              <span>Assets: {report.summary.assets}</span>
+              <span>Errors: {report.summary.errors}</span>
+              <span>Warnings: {report.summary.warnings}</span>
             </div>
-          ))}
-        </div>
+
+            <div className="space-y-2">
+              {report.issues.map((issue, idx) => (
+                <div
+                  key={`${issue.code}-${idx}`}
+                  className="flex items-start gap-2.5 text-xs p-2.5 rounded-lg border border-slate-100 bg-slate-50"
+                >
+                  <ShieldAlert
+                    className={`w-4 h-4 shrink-0 mt-0.5 ${
+                      issue.severity === 'error'
+                        ? 'text-rose-600'
+                        : issue.severity === 'warning'
+                          ? 'text-amber-600'
+                          : 'text-slate-500'
+                    }`}
+                  />
+                  <div>
+                    <span className="font-mono-tabular font-semibold text-slate-700">
+                      [{issue.code}]
+                    </span>{' '}
+                    <span className="text-slate-700">{issue.message}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </>
+        ) : (
+          <div className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+            {t('explorer.loading')}
+          </div>
+        )}
       </section>
     </div>
   );

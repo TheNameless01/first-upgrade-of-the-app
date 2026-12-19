@@ -1,7 +1,7 @@
 import React from 'react';
 import { Layers, Compass, ArrowRight, ArrowLeft } from 'lucide-react';
 import { CREATURES, getCreatureById } from '../creatures/registry';
-import { getStructuresForLevel } from '../anatomy/structures';
+import { getStructureCountForLevel } from '../anatomy/structureCounts';
 import { useI18n } from '../i18n/I18nProvider';
 import type { LearningLevel } from '../types/anatomy';
 import type { AppSection } from './TopBar';
@@ -156,7 +156,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="grid md:grid-cols-2 gap-6">
           {readyCreatures.map((creature) => {
             const text = getCreatureText(creature.id);
-            const structCount = getStructuresForLevel(creature.id, learningLevel).length;
+            const structCount = getStructureCountForLevel(creature.id, learningLevel);
             return (
               <article
                 key={creature.id}
@@ -167,6 +167,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <img
                       src={creature.plateImage}
                       alt={text.name}
+                      loading="lazy"
+                      decoding="async"
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover"
                     />

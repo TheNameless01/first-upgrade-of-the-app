@@ -12,6 +12,7 @@ import { getStructureById } from '../anatomy/structures';
 import { CREATURES } from '../creatures/registry';
 import { LESSONS, QUIZZES } from '../education/curriculum';
 import { normalizeSearchText, useI18n } from '../i18n/I18nProvider';
+import type { PerformanceProfile } from '../services/performanceProfile';
 import type {
   AdaptiveTopicId,
   AnatomicalSystemId,
@@ -48,6 +49,7 @@ const SYSTEM_FILTER_OPTIONS: ('all' | AnatomicalSystemId)[] = [
 interface QuizzesViewProps {
   learningLevel: LearningLevel;
   quality: QualityLevel;
+  performanceProfile?: PerformanceProfile;
   questionAttempts?: Record<string, QuestionAttemptRecord>;
   onChangeLevel: (level: LearningLevel) => void;
   onRecordAttempt?: (
@@ -69,6 +71,7 @@ interface QuizzesViewProps {
 export const QuizzesView: React.FC<QuizzesViewProps> = ({
   learningLevel,
   quality,
+  performanceProfile = 'balanced',
   questionAttempts,
   onChangeLevel,
   onRecordAttempt,
@@ -77,6 +80,9 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
 }) => {
   const {
     t,
+    language,
+    ensureSpeciesAnatomy,
+    ensureLearningPack,
     getCreatureText,
     getQuizPrompt,
     getAdaptiveQuiz,
@@ -91,6 +97,10 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
   );
 
   const [speciesId, setSpeciesId] = useState<string>('cat');
+  useEffect(() => {
+    void ensureSpeciesAnatomy(speciesId, language);
+    void ensureLearningPack(speciesId, language);
+  }, [speciesId, language, ensureSpeciesAnatomy, ensureLearningPack]);
   const [quizMode, setQuizMode] = useState<QuizMode>('level');
   const [systemFilter, setSystemFilter] = useState<'all' | AnatomicalSystemId>(
     'all',
@@ -714,6 +724,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               explodeFactor={0}
               quality={quality}
               learningLevel={activeLevel}
+              performanceProfile={performanceProfile}
               humanVariant={
                 speciesId === 'human' &&
                 getStructureById(activeQuestion.targetStructureId)?.sexVariant === 'female'

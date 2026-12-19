@@ -1,15 +1,14 @@
 # Session Handover Summary
 
-*Updated 2026-12-19 (End of Session 8 — Human Quality Upgrade).*
+*Updated 2026-12-19 (End of Session 9 — Full Performance, Resource & Architecture Optimization).*
 
 ## Current Working State
 - **7 live creatures**: Dog (`132` nodes, 30/30), Cat (`134` nodes, 30/30), Cow (`104` nodes, 30/30), Horse (`107` nodes, 30/30), Salmon (`39` nodes, 30/30), Frog (`74` nodes, 30/30), and **Human** (*Homo sapiens*, 7 Z-Anatomy Draco GLBs + procedural skin/female reproductive supplements, 13 sub-systems, Male/Female variants, 3 clipping planes, **1,796** entries: **34** Beginner / **118** Intermediate / **1,653** Advanced, **30 lessons (10/10/10)**, **36 adaptive quizzes (12/12/12)**).
-- **Totals**: **2,322** validated anatomical structures (`0 errors | 0 warnings`), **210** progressive lessons, **216** adaptive quizzes, **7** ES-imported editorial plates bundled into `dist/assets/`.
-- **Session 8 Key Fixes**:
-  1. Assigned missing `humanPlate` in `src/creatures/registry.ts` and replaced dev-only `/src/assets/...` URL in `HomeView.tsx`.
-  2. Fixed clipping-plane raycasting in `AnatomyViewerEngine.ts`, added wireframe cut-plane guide, stronger selected emissive lift, auto-loading of `joints`/`lymphatic` GLBs on Beginner selection, safe-margin clamping & full `lastProjectedKey`.
-  3. Added crisp SVG leader lines and persistent RTL-safe `showSelectedBadge` readout in `AnatomyViewport.tsx` (gated in `QuizzesView.tsx` to avoid leaking `identify-3d` answers), separated top hover banner in `ExplorerView.tsx`, synced `humanSubSystemFilter`, and added quick Inspector re-center button.
-  4. Repaired FR/AR `human_anatomy.json` & `humanZaCatalogData.json` (1,193 corrupted FR tokens, 67 unbalanced FR/AR parens + 19 catalog parens, dictionary noise `*`/`//`/`''`/`Lat_Fis`/`interm_prim`, and 28 AR bronchus mistranslations).
-  5. Expanded Human curriculum from 24 lessons / 30 quizzes to **30 lessons (10/10/10)** and **36 quizzes (12/12/12)** in full FR/AR parity.
-- **Verification**: `validate-content.mjs` (`2322 structures checked | 0 errors | 0 warnings`), Human QA Node check (`badRefs: 0`, `frAnatomy/arAnatomy: 1796`, `frLessons/arLessons: 30`, `frQuizzes/arQuizzes: 36`), plus `compile_applet` & `lint_applet` executed after edits.
-- **Environment Limitation**: No headless Chromium/Playwright binary is installed in this container — automated visual WebGL screenshot verification cannot run here and must be done in a desktop browser.
+- **Totals**: **2,322** validated anatomical structures (`0 errors | 0 warnings`; **2,386** total including supplements), **210** progressive lessons, **216** adaptive quizzes, **7** ES-imported editorial plates bundled into `dist/assets/`.
+- **Session 9 Performance & Resource Upgrades** (full details in `PROJECT_MEMORY/PERFORMANCE/` & 8 reusable skills in `PROJECT_SKILLS/PERFORMANCE/`):
+  1. **Bundle Splitting & Lazy Locales**: `React.lazy()` routes in `App.tsx`, `vendor-three` manual chunk in `vite.config.ts`, lazy dynamic imports + promise dedup + `bundleVersion` reactivity + async `validateAnatomyContent()` in `I18nProvider.tsx` / `contentValidator.ts`, and `structureCounts.ts` decoupling from `HomeView`. Entry chunk dropped **9,001.9 → 775.7 KB raw (-91.4%)** and **1,216.6 → 146.2 KB gz (-88.0%)** with `hasWebGLRenderer: false`, `hasArabicUI: false`, `hasGenAI: false`.
+  2. **Dataset & Search Indexing**: Precomputed O(1) Maps and memo caches in `src/anatomy/structures.ts` + memoized normalized `searchIndex` in `ExplorerView.tsx`. (`100× FR Human search`: **113.31 → 32.80 ms**; `resolveStructureForLevel`: **16.39 → 0.50 ms**; `getStructureChildren`: **32.30 → 0.25 ms**; Node RSS **207.4 → 183.2 MB**.)
+  3. **3D Loader & Viewer Engine**: Singleton `DRACOLoader` + `GLTFLoader`, in-flight fetch dedup, neuter-safe bounded LRU raw buffer cache (`glbLoader.ts`), `structureMeshesMap`, cached `visiblePickMeshes`, O(k) hover fast-path, in-place GLB `setQuality()`, and batched Human concurrency (`AnatomyViewerEngine.ts`).
+  4. **Decoupled Performance Profile**: Added `src/services/performanceProfile.ts` (`eco` | `balanced` | `high`) persisted in `localStorage`, wired into `SettingsView`, `ExplorerView`, `QuizzesView`, and `AnatomyViewport` with FR/AR labels.
+- **Verification**: `tsc --noEmit` (`lint_applet`) PASS, Vite production build (`compile_applet`) PASS, `validate-content.mjs` PASS (`2322 structures checked | 0 errors | 0 warnings`).
+- **Environment Limitation**: No headless Chromium/Playwright binary is installed in this container — live FPS, FCP/LCP, draw calls, and WebGL VRAM are `unavailable` and must be checked in a desktop browser.

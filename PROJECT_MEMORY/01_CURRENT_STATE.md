@@ -1,6 +1,6 @@
 # Current Implementation State
 
-*Last verified via direct codebase audit, `validate-content.mjs`, Human QA Node checks, `lint_applet`, and `compile_applet` on 2026-12-19 (Session 8 — Human Quality Upgrade: Profile Plate, 3D Labels/Leader Lines, Clipping Raycasts, FR/AR Terminology Repair & 30/36 Curriculum).*
+*Last verified via direct codebase audit, `validate-content.mjs`, Node micro-benchmarks, bundle audit, `lint_applet`, and `compile_applet` on 2026-12-19 (Session 9 — Full Performance, Resource & Architecture Optimization).*
 
 ## Verified Implemented Features
 
@@ -12,13 +12,12 @@
   - **Salmon** (*Salmo salar*): procedural multi-layer morphometric builder, 39 nodes, 30 lessons / 30 quizzes.
   - **Frog** (*Rana temporaria*): sculpted multi-module organic procedural builder (`frogBuilder.ts`), 95 meshes / 62 leaves / 74 nodes, 30 lessons / 30 quizzes.
   - **Human** (*Homo sapiens*): 7 Z-Anatomy Draco GLB modules (`public/models/human/*.glb`, 19 MB, 2,827 raw mesh nodes, 0 unmapped) + procedural skin & female reproductive supplements (`humanSupplementBuilder.ts`), 13 sub-systems, Male/Female variants, 3 clipping planes (sagittal/coronal/axial) with wireframe cut-plane outline & clipping-aware raycasting, **1,796** total hierarchy entries (**34** Beginner / **118** Intermediate / **1,653** Advanced), **30 lessons (10/10/10)** and **36 adaptive quizzes (12/12/12)** across all 10 interactive formats.
-- **Total Content**: **2,322** validated anatomical structures (`0 errors | 0 warnings`), **210** progressive lessons, **216** distinct adaptive quizzes, **7** ES-imported editorial plates bundled into `dist/assets/`.
+- **Total Content**: **2,322** validated anatomical structures (`0 errors | 0 warnings`; **2,386** total including supplements), **210** progressive lessons, **216** distinct adaptive quizzes, **7** ES-imported editorial plates bundled into `dist/assets/`.
+- **Performance & Resource Optimization (Session 9 — see `PROJECT_MEMORY/PERFORMANCE/`)**:
+  - Entry chunk (`index-*.js`) reduced from **9,001.9 KB raw / 1,216.6 KB gz** → **775.7 KB raw / 146.2 KB gz** (**-91.4% raw / -88.0% gz**) via `React.lazy()` routes, `vendor-three` manual chunk, lazy FR/AR locale & learning JSON imports, and `structureCounts.ts` decoupling from `HomeView`.
+  - O(1) indexed `src/anatomy/structures.ts` + memoized `resolveStructureForLevel` (**16.39 → 0.50 ms**), `getStructureChildren` (**32.30 → 0.25 ms**), and precomputed `ExplorerView` search index (**113.31 → 32.80 ms** for 100× FR Human searches).
+  - Singleton `DRACOLoader`/`GLTFLoader`, in-flight fetch dedup, neuter-safe bounded LRU GLB buffer cache, cached `visiblePickMeshes`, `structureMeshesMap`, O(k) hover fast-path, in-place `setQuality()` for GLBs, batched Human concurrency, and decoupled `PerformanceProfile` (`eco` | `balanced` | `high`) in Settings.
 - **3D Viewer & Selection UX (`AnatomyViewerEngine.ts`, `AnatomyViewport.tsx`, `ExplorerView.tsx`)**:
-  - Clipped-half raycast filtering (`clipPlane.distanceToPoint(hit.point) < -0.0005`) so picking on Human cross-sections hits visible internal structures.
-  - Subtle `LineLoop` cutting-plane frame outline shown when Human clipping is active.
-  - SVG leader-line layer connecting real 3D anchors (`anchorX`, `anchorY`) to safe-margin clamped label cards; selected label is never dropped during rotation, zoom, pan, resize, or slicing.
-  - Persistent RTL-safe top-start Selected Structure readout badge (gated by `showSelectedBadge` so `QuizzesView` never leaks answers before submission).
-  - Top-end hover/tour banner positioned clear of the top-start selected badge; quick focus/re-center button in Inspector; auto-loading backing GLB modules (`joints`, `lymphatic`) if explicitly selected from Beginner mode.
-  - `HomeView` hero plate updated from dev-only `/src/assets/...` path to ES-imported `getCreatureById('dog')?.plateImage`.
-  - Complete FR/AR `human_anatomy.json` cleanup: 0 regex-corrupted French tokens (fixed 1,193 occurrences across 761 entries), 0 unbalanced parentheses across FR/AR/catalog (fixed 67 names + 19 catalog `scientificName`s), 0 dictionary noise tokens (`*`, `//`, `''`, `Lat_Fis`, `interm_prim`), and 28 AR bronchus mistranslations (`قصبة هوائية` → `شعبة هوائية`).
-- **Verification Limitations**: No headless browser (`chromium`, `google-chrome`, `playwright`) is installed in this container. All checks above are code/CLI/Node/build/lint verified; interactive WebGL screenshot QA remains pending in a desktop browser.
+  - Clipped-half raycast filtering (`clipPlane.distanceToPoint(hit.point) < -0.0005`), subtle `LineLoop` cutting-plane outline, SVG leader lines connecting 3D anchors (`anchorX`, `anchorY`) to safe-margin clamped label cards, persistent RTL-safe top-start Selected Structure badge (gated by `showSelectedBadge` in `QuizzesView`), top-end hover/tour banner, and quick Inspector focus/re-center button.
+  - Complete FR/AR `human_anatomy.json` cleanup (0 regex corruptions, 0 unbalanced parens, 0 noise tokens, 28 AR bronchus fixes).
+- **Verification Limitations**: No headless browser (`chromium`, `google-chrome`, `playwright`) is installed in this container. All checks above are code/CLI/Node/build/lint verified; live FPS, FCP/LCP, draw calls, and WebGL VRAM remain `unavailable` pending desktop browser QA.

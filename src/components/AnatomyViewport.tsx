@@ -1,6 +1,7 @@
 import React, { useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { getStructureById } from '../anatomy/structures';
 import { useI18n } from '../i18n/I18nProvider';
+import type { PerformanceProfile } from '../services/performanceProfile';
 import type {
   CameraPreset,
   ClippingAxis,
@@ -31,6 +32,7 @@ interface AnatomyViewportProps {
   explodeFactor: number;
   quality: QualityLevel;
   learningLevel: LearningLevel;
+  performanceProfile?: PerformanceProfile;
   humanVariant?: HumanVariant;
   humanSubSystemFilter?: 'all' | HumanSubSystemId;
   clippingAxis?: ClippingAxis;
@@ -56,6 +58,7 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
       explodeFactor,
       quality,
       learningLevel,
+      performanceProfile = 'balanced',
       humanVariant = 'male',
       humanSubSystemFilter = 'all',
       clippingAxis = 'none',
@@ -94,14 +97,20 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
       const container = mountRef.current;
       if (!container) return;
 
-      const engine = new AnatomyViewerEngine(container, quality, learningLevel, {
-        onSelectStructure: (id) => callbacksRef.current.onSelectStructure(id),
-        onHoverStructure: (id) => callbacksRef.current.onHoverStructure?.(id),
-        onUserInteraction: () => callbacksRef.current.onUserInteraction?.(),
-        onLoadingChange: (isLoading) => setLoading(isLoading),
-        onError: (err) => setErrorCode(err),
-        onAnnotationsChange: (pins) => setAnnotations(pins),
-      });
+      const engine = new AnatomyViewerEngine(
+        container,
+        quality,
+        learningLevel,
+        {
+          onSelectStructure: (id) => callbacksRef.current.onSelectStructure(id),
+          onHoverStructure: (id) => callbacksRef.current.onHoverStructure?.(id),
+          onUserInteraction: () => callbacksRef.current.onUserInteraction?.(),
+          onLoadingChange: (isLoading) => setLoading(isLoading),
+          onError: (err) => setErrorCode(err),
+          onAnnotationsChange: (pins) => setAnnotations(pins),
+        },
+        performanceProfile,
+      );
 
       engineRef.current = engine;
 
@@ -159,6 +168,10 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
     useEffect(() => {
       engineRef.current?.setLearningLevel(learningLevel);
     }, [learningLevel]);
+
+    useEffect(() => {
+      engineRef.current?.setPerformanceProfile(performanceProfile);
+    }, [performanceProfile]);
 
     useEffect(() => {
       engineRef.current?.setHumanVariant(humanVariant);

@@ -99,3 +99,8 @@ All three plates are now emitted with content hashes into `dist/assets/` during 
 - `horse_anatomy_plate_1797617488120.jpg`
 - `frog_anatomy_plate_1797618859005.jpg`
 - `human_anatomy_plate_1797676140197.jpg`
+
+## Asset Optimization & Delivery Integrity (Session 9)
+- Zero anatomical GLB meshes were decimated, removed, or re-compressed; zero textures or editorial plates were downgraded.
+- All GLBs are delivered through singleton `DRACOLoader` (`/draco/` local offline decoder) and `MeshoptDecoder`, with in-flight fetch deduplication and a profile-bounded LRU raw `ArrayBuffer` cache (`eco: 0 MB`, `balanced: 24 MB`, `high: 56 MB`).
+- Note: Vite currently emits duplicate Draco assets inside `dist/assets/` (~1,284 KB raw) alongside `public/draco/` (746 KB). Kept untouched until offline decoding is verified in a live browser.

@@ -59,6 +59,15 @@
     "medium": "Moyenne (équilibrée)",
     "high": "Haute (détaillée)"
   },
+  "performanceProfile": {
+    "label": "Profil de performance",
+    "eco": "Économie (mémoire réduite)",
+    "balanced": "Équilibré (recommandé)",
+    "high": "Fluide (cache étendu)",
+    "ecoDesc": "Sans cache GLB persistant, concurrence réduite et interactions allégées pour les ordinateurs modestes.",
+    "balancedDesc": "Cache mémoire borné à 24 Mo et chargement progressif équilibré sans perte de qualité visuelle.",
+    "highDesc": "Cache mémoire jusqu'à 56 Mo et chargement parallèle rapide pour les machines dotées de mémoire."
+  },
   "systems": {
     "skeleton": "Squelette",
     "muscles": "Muscles",

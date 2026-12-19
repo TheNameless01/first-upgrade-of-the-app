@@ -2,10 +2,11 @@ import { ASSET_MANIFEST, SOURCE_REFERENCES } from '../anatomy/manifest';
 import { ANATOMICAL_STRUCTURES } from '../anatomy/structures';
 import { CREATURES } from '../creatures/registry';
 import { LESSONS, QUIZZES } from '../education/curriculum';
-import { LOCALE_BUNDLES } from '../i18n/I18nProvider';
+import { loadValidationLocaleSnapshot } from '../i18n/I18nProvider';
 import type { ValidationIssue, ValidationReport } from '../types/anatomy';
 
-export function validateAnatomyContent(): ValidationReport {
+export async function validateAnatomyContent(): Promise<ValidationReport> {
+  const locales = await loadValidationLocaleSnapshot();
   const issues: ValidationIssue[] = [];
 
   // 1. Check duplicate Creature IDs & missing asset manifest links
@@ -44,11 +45,8 @@ export function validateAnatomyContent(): ValidationReport {
       });
     }
 
-    // Check FR & AR translations for creature
     for (const lang of ['fr', 'ar'] as const) {
-      const cTrans = (
-        LOCALE_BUNDLES[lang].anatomy.creatures as Record<string, { name?: string }>
-      )[creature.id];
+      const cTrans = locales[lang].creatures[creature.id];
       if (!cTrans || !cTrans.name) {
         issues.push({
           severity: 'error',
@@ -103,13 +101,14 @@ export function validateAnatomyContent(): ValidationReport {
     }
 
     for (const lang of ['fr', 'ar'] as const) {
-      const sTrans = (
-        LOCALE_BUNDLES[lang].anatomy.structures as Record<
-          string,
-          { name?: string; levels?: Record<string, string> }
-        >
-      )[s.id];
-      if (!sTrans || !sTrans.name || !sTrans.levels?.beginner || !sTrans.levels?.intermediate || !sTrans.levels?.advanced) {
+      const sTrans = locales[lang].structures[s.id];
+      if (
+        !sTrans ||
+        !sTrans.name ||
+        !sTrans.levels?.beginner ||
+        !sTrans.levels?.intermediate ||
+        !sTrans.levels?.advanced
+      ) {
         issues.push({
           severity: 'error',
           code: 'MISSING_STRUCTURE_TRANSLATION',
