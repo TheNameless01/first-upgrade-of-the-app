@@ -21,8 +21,9 @@
       "misconception": "La peau n'est pas une simple enveloppe inerte : elle se renouvelle en permanence et synthétise la vitamine D.",
       "activityPrompt": "Passez la couche Peau en mode Fantôme pour visualiser le squelette et les organes sous l'enveloppe externe.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-skeleton-axial": {
@@ -46,7 +47,9 @@
       "misconception": "La colonne vertébrale n'est pas droite : ses courbures naturelles assurent l'équilibre bipède.",
       "activityPrompt": "Sélectionnez le crâne puis la cage thoracique et activez la vue Latérale pour observer les courbures du dos.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-limbs-joints": {
@@ -70,7 +73,9 @@
       "misconception": "Les os ne se touchent pas à sec : le cartilage et les ligaments protègent chaque articulation.",
       "activityPrompt": "Isolez le squelette et comparez la longueur du bras et de la jambe.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-muscles": {
@@ -94,15 +99,17 @@
       "misconception": "Un muscle ne pousse jamais : il ne sait que tirer en se contractant.",
       "activityPrompt": "Affichez le système musculaire avec le squelette en mode Fantôme.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-cardiorespiratory": {
       "title": "Le cœur, les vaisseaux et les poumons",
-      "summary": "Cœur et poumons forment un duo vital qui oxygène chaque cellule du corps.",
+      "summary": "Le cœur, les vaisseaux et les poumons forment un duo inséparable : la respiration recharge le sang en oxygène, et la circulation le livre à chaque cellule avant de préparer l’étude des systèmes digestif et urinaire.",
       "objective": "Localiser le cœur, les grands vaisseaux, la trachée et les poumons.",
       "prerequisite": "Le squelette axial.",
-      "explanation": "Les poumons absorbent l'oxygène de l'air inspiré par la trachée et les bronches. Le cœur, une pompe musculaire à quatre cavités, propulse le sang oxygéné dans tout le corps par les artères et récupère le sang pauvre en oxygène par les veines.",
+      "explanation": "Pour maintenir en vie des milliards de cellules, l’organisme humain ne peut pas compter sur la simple diffusion : il lui faut un réseau de transport rapide et continu. Ce rôle repose sur le couplage intime entre le cœur, les vaisseaux sanguins et les poumons. Logé dans le médiastin entre les deux poumons, le cœur agit comme une double pompe musculaire. Son côté droit propulse le sang pauvre en oxygène vers les poumons, où les alvéoles assurent la captation du dioxygène et l’élimination du dioxyde de carbone. Le sang ainsi enrichi revient ensuite vers le côté gauche du cœur, qui le distribue par l’aorte et le réseau artériel vers le cerveau, les muscles et les viscères. À mesure que le sang libère son oxygène et ses nutriments au niveau des capillaires, les veines le ramènent au cœur, refermant un cycle ininterrompu. Une fois cette circulation comprise, l’étape suivante examine comment les systèmes digestif et urinaire renouvellent en permanence la composition chimique de ce sang.",
       "terminology": [
         {
           "term": "Artère",
@@ -118,15 +125,17 @@
       "misconception": "Le cœur n'est pas tout à fait à gauche : il est centré dans le thorax avec sa pointe inclinée vers la gauche.",
       "activityPrompt": "Utilisez la coupe coronale pour révéler le cœur entre les deux poumons.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-digestive-urinary": {
       "title": "Systèmes digestif et urinaire",
-      "summary": "La digestion fournit l'énergie et la filtration rénale maintient l'équilibre hydrique du sang.",
+      "summary": "Le tube digestif approvisionne le sang en nutriments grâce au foie et au pancréas, tandis que les reins épurent ce même sang pour préserver l’équilibre interne de l’organisme.",
       "objective": "Situer l'estomac, le foie, les intestins et les reins.",
       "prerequisite": "Le cœur et les poumons.",
-      "explanation": "Le tube digestif (bouche, œsophage, estomac, intestins) décompose les aliments en nutriments avec l'aide du foie et du pancréas. Les reins filtrent ensuite le sang en continu pour produire l'urine stockée dans la vessie.",
+      "explanation": "Une fois que la circulation sanguine sait transporter les gaz respiratoires, il reste à comprendre comment elle reçoit son carburant et élimine ses déchets métaboliques. C’est la double mission des systèmes digestif et urinaire. Le long du tube digestif, les aliments progressent de la bouche vers l’œsophage puis l’estomac, où la digestion mécanique et acide prépare la dégradation chimique. Dans l’intestin grêle, les enzymes du pancréas et la bile produite par le foie achèvent la fragmentation des nutriments, qui franchissent la paroi intestinale pour rejoindre le sang. En parallèle, les cellules produisent des déchets azotés dissous dans le plasma. Les deux reins filtrent ce sang en continu pour maintenir l’équilibre hydrique et minéral : l’excédent d’eau et les solutés indésirables forment l’urine, acheminée par les uretères jusqu’à la vessie avant son évacuation. Ensemble, ces deux appareils maintiennent la stabilité du milieu intérieur et préparent la découverte du système nerveux qui coordonne leurs fonctions.",
       "terminology": [
         {
           "term": "Foie",
@@ -142,7 +151,9 @@
       "misconception": "L'estomac n'absorbe presque pas les nutriments : la majorité de l'absorption se fait dans l'intestin grêle.",
       "activityPrompt": "Cliquez sur les glandes digestives puis sur les reins en vue postérieure.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-nervous-sensory": {
@@ -166,7 +177,9 @@
       "misconception": "L'oreille interne ne sert pas seulement à entendre : elle gère aussi notre sens de l'équilibre.",
       "activityPrompt": "Filtrez le sous-système Nerveux puis Organes des sens.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-regulatory-repro": {
@@ -190,8 +203,9 @@
       "misconception": "Les systèmes reproducteurs ne sont pas identiques anatomiquement : basculez la variante pour observer les deux modèles.",
       "activityPrompt": "Basculez entre Masculin et Féminin avec le sous-système Reproducteur sélectionné.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-skin-layers": {
@@ -215,7 +229,9 @@
       "misconception": "Le bronzage est une réaction de défense de la peau face aux rayons ultraviolets, pas un signe de santé cutanée.",
       "activityPrompt": "Sélectionnez le bloc histologique de la peau pour observer ses couches.",
       "references": [
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-axial-joints": {
@@ -239,7 +255,9 @@
       "misconception": "Les disques intervertébraux ne sont pas des os : ce sont des fibrocartilages souples.",
       "activityPrompt": "Filtrez Articulations et ligaments et zoomez sur le genou puis le rachis lombaire.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-muscular-chains": {
@@ -263,15 +281,17 @@
       "misconception": "Les abdominaux ne remplacent pas le diaphragme dans la respiration calme.",
       "activityPrompt": "Isolez le sous-système Musculaire et observez le diaphragme par une coupe sagittale.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-heart-chambers": {
       "title": "Les quatre cavités cardiaques et l'aorte",
-      "summary": "La double pompe cardiaque maintient une oxygénation efficace à haute pression vers les organes.",
+      "summary": "Quatre cavités et quatre valves imposent un circuit à sens unique : la circulation pulmonaire réoxygène le sang à basse pression, puis le ventricule gauche à paroi épaisse l’éjecte dans l’aorte.",
       "objective": "Tracer le trajet du sang dans les oreillettes, ventricules et l'aorte.",
       "prerequisite": "Cœur et poumons (Débutant).",
-      "explanation": "Le cœur droit (oreillette et ventricule droits) propulse le sang pauvre en oxygène vers les poumons. Le cœur gauche (oreillette et ventricule gauches) reçoit le sang oxygéné et l'expulse dans l'aorte vers l'ensemble du corps. Sa paroi musculaire gauche est beaucoup plus épaisse.",
+      "explanation": "Dans la leçon précédente, nous avons suivi la synergie globale entre muscles respiratoires et posture. Descendons maintenant au cœur du médiastin moyen pour observer comment l’architecture interne du cœur impose un flux sanguin strictement unidirectionnel. L’organe comporte quatre cavités réparties en deux pompes accolées : les atriums droit et gauche reçoivent le sang à basse pression, tandis que les ventricules droit et gauche assurent l’éjection. Le sang veineux systémique arrive dans l’atrium droit par les veines caves, franchit la valve tricuspide puis est chassé par le ventricule droit à travers la valve pulmonaire vers la circulation pulmonaire. De retour des poumons, le sang oxygéné pénètre dans l’atrium gauche, traverse la valve mitrale et atteint le ventricule gauche, dont la paroi myocardique est nettement plus épaisse afin de vaincre la résistance vasculaire systémique via l’aorte. Cette organisation mécanique empêche tout mélange entre sang oxygéné et sang désoxygéné ; elle prépare directement l’étude de l’arbre bronchique et des organes lymphatiques qui épaulent la fonction cardiorespiratoire.",
       "terminology": [
         {
           "term": "Ventricule gauche",
@@ -287,7 +307,9 @@
       "misconception": "Les deux moitiés du cœur battent simultanément mais ne mélangent jamais le sang oxygéné et désoxygéné chez l'adulte.",
       "activityPrompt": "Filtrez le sous-système Cardiovasculaire et repérez les artères en rouge et les veines en bleu.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-respiratory-lymph": {
@@ -311,7 +333,9 @@
       "misconception": "Les poumons droit et gauche n'ont pas exactement la même taille ni le même nombre de lobes.",
       "activityPrompt": "Comparez le sous-système Respiratoire puis Lymphatique et immunitaire.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-digestive-urinary": {
@@ -335,7 +359,9 @@
       "misconception": "Les reins sont situés haut dans le dos (rétropéritonéaux), partiellement protégés par les dernières côtes.",
       "activityPrompt": "Activez une coupe axiale à hauteur de l'abdomen pour situer foie, estomac, pancréas et reins.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-neuro-sensory": {
@@ -359,7 +385,9 @@
       "misconception": "La vision se réalise dans le cerveau (lobe occipital), pas uniquement dans l'œil.",
       "activityPrompt": "Sélectionnez le cervelet puis l'oreille interne dans le filtre Nerveux / Organes des sens.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-endocrine-repro": {
@@ -383,8 +411,9 @@
       "misconception": "La thyroïde n'est pas située dans le thorax mais à la face antérieure du cou, sous le larynx.",
       "activityPrompt": "Activez le filtre Endocrinien puis basculez entre variantes Masculine et Féminine sur Reproducteur.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-osteology": {
@@ -404,11 +433,13 @@
         }
       ],
       "example": "Un pivot brusque pied bloqué peut rompre le LCA et provoquer une instabilité du genou.",
-      "speciesFact": "Le modèle avancé expose individuellement les 1 643 structures Z-Anatomy canoniques.",
+      "speciesFact": "Le niveau avancé donne accès aux subdivisions osseuses, articulaires et viscérales conformes à la nomenclature anatomique internationale.",
       "misconception": "Le ligament croisé antérieur appartient au module Articulations, distinct des os du squelette.",
       "activityPrompt": "Recherchez « ligament croisé antérieur » puis isolez-le avec le fémur.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-myology": {
@@ -432,15 +463,17 @@
       "misconception": "Le quadriceps ne comprend pas uniquement des muscles mono-articulaires : le droit fémoral croise aussi la hanche.",
       "activityPrompt": "Examinez le droit fémoral et le chef latéral du gastrocnémien en niveau Avancé.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-cardiac-valves": {
       "title": "Architecture myocardique, coronaire et crosse aortique",
-      "summary": "La perfusion coronaire conditionne en permanence la survie mécanique du cœur.",
+      "summary": "Le squelette fibreux, la spirale myocardique et la perfusion coronaire diastolique assurent l’efficacité mécanique continue du cœur avant de nourrir la vascularisation encéphalique.",
       "objective": "Décrire la vulnérabilité clinique de l'artère circonflexe et le rôle de la crosse aortique.",
       "prerequisite": "Quatre cavités cardiaques (Intermédiaire).",
-      "explanation": "La crosse aortique émet trois troncs majeurs vers la tête et les membres supérieurs. À la base de l'aorte naissent les artères coronaires : l'artère circonflexe irrigue la paroi latérale et postérieure du cœur gauche. Une occlusion coronaire compromet rapidement la perfusion myocardique.",
+      "explanation": "Après avoir détaillé l’ostéologie protectrice et les leviers myologiques qui encadrent le thorax, l’analyse cardiovasculaire avancée se concentre sur l’architecture myocardique, les valves et la vascularisation propre du cœur. Les faisceaux musculaires ventriculaires s’enroulent en spirale autour du squelette fibreux cardiaque, qui ancre à la fois les valves atrioventriculaires (tricuspide et mitrale) et les valves sigmoïdes (pulmonaire et aortique) tout en isolant électriquement atriums et ventricules. À la racine de l’aorte ascendante, juste au-dessus des cuspides aortiques, naissent les artères coronaires gauche et droite : elles perfusent le myocarde principalement durant la diastole, lorsque la relaxation ventriculaire relâche la compression pariétale. Plus haut, la crosse aortique distribue le tronc brachiocéphalique, la carotide commune gauche et la subclavière gauche vers l’encéphale et les membres supérieurs. Ce lien étroit entre débit cardiaque, perfusion coronaire et axe carotidien introduit naturellement l’étude de la neuroanatomie profonde et du contrôle autonome.",
       "terminology": [
         {
           "term": "Artère circonflexe",
@@ -452,11 +485,13 @@
         }
       ],
       "example": "Les artères coronaires se remplissent principalement durant la diastole ventriculaire.",
-      "speciesFact": "Le module cardiovasculaire Z-Anatomy contient 676 nœuds vasculaires et cardiaques détaillés.",
+      "speciesFact": "L’arbre cardiovasculaire regroupe les artères, veines et cavités cardiaques majeures et leurs ramifications régionales.",
       "misconception": "Le sang à l'intérieur des cavités cardiaques ne nourrit pas directement la majorité de l'épaisseur du myocarde.",
       "activityPrompt": "Utilisez la coupe coronale sur le cœur avancé pour suivre la crosse aortique et l'artère circonflexe.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-neuroanatomy": {
@@ -480,7 +515,9 @@
       "misconception": "Toutes les informations sensorielles passent par le thalamus, à l'exception notable de l'olfaction directe.",
       "activityPrompt": "Explorez le module Nerveux en niveau Avancé avec la coupe sagittale.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-hepatobiliary-resp": {
@@ -500,11 +537,13 @@
         }
       ],
       "example": "Contrairement au cheval, l'humain possède une vésicule biliaire adaptée aux repas riches en lipides.",
-      "speciesFact": "Les poumons humains sont segmentés jusqu'aux bronches lobaires et segmentaires dans Z-Anatomy.",
+      "speciesFact": "Les poumons humains s’organisent en lobes et segments bronchopulmonaires alimentés par les bronches lobaires et segmentaires.",
       "misconception": "La vésicule biliaire ne fabrique pas la bile : elle la stocke et la concentre.",
       "activityPrompt": "Observez le duodénum et la vésicule biliaire en isolant le sous-système Digestif.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-lymph-endocrine": {
@@ -528,7 +567,9 @@
       "misconception": "L'hypophyse postérieure ne synthétise pas l'ocytocine : elle la stocke et la libère.",
       "activityPrompt": "Filtrez Endocrinien et localisez l'adénohypophyse en coupe sagittale médiane.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-reproductive": {
@@ -552,8 +593,9 @@
       "misconception": "La fécondation a normalement lieu dans l'ampoule de la trompe utérine, pas dans la cavité utérine.",
       "activityPrompt": "Basculez entre Masculin et Féminin en coupe sagittale médiane pelvienne.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-integration-challenge": {
@@ -577,7 +619,9 @@
       "misconception": "Les organes ne fonctionnent jamais isolément : chaque geste intègre circulation, respiration et contrôle nerveux.",
       "activityPrompt": "Activez tous les systèmes et repérez la crosse aortique, le nerf vague et le diaphragme.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-bipedal-head-leg": {
@@ -601,8 +645,9 @@
       "misconception": "Tenir la tête droite ne dépend pas uniquement des os : les muscles cervicaux travaillent constamment en synergie avec la vision et l’oreille interne.",
       "activityPrompt": "Dans l’explorateur 3D, affichez le bassin puis activez les muscles de la tête, du cou et de la jambe en vue latérale.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-beg-circulation-senses": {
@@ -626,8 +671,9 @@
       "misconception": "Toutes les veines ne transportent pas un sang pauvre en oxygène : les veines pulmonaires ramènent du sang oxygéné des poumons vers le cœur.",
       "activityPrompt": "Comparez la position antérieure des yeux et latérale des oreilles en faisant pivoter la tête humaine en vue de face et de profil.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-joints-biomechanics": {
@@ -651,8 +697,9 @@
       "misconception": "Une articulation très mobile n’est pas forcément plus solide : plus la surface osseuse est emboîtée, plus la stabilité augmente.",
       "activityPrompt": "Activez le filtre Articulations en mode Intermédiaire et comparez la forme de l’épaule et de la hanche en vue 3/4.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-int-circulation-renal": {
@@ -676,8 +723,9 @@
       "misconception": "Le sang qui traverse les cavités du cœur ne nourrit pas directement l’épaisseur du myocarde : cette tâche revient aux artères coronaires.",
       "activityPrompt": "Utilisez le plan de coupe coronal sur le thorax humain pour visualiser le rapport entre le cœur et les vaisseaux pulmonaires.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-portal-thoracic": {
@@ -701,8 +749,9 @@
       "misconception": "La veine porte hépatique n’apporte pas le sang du foie vers le cœur ; elle apporte au contraire le sang digestif vers le foie.",
       "activityPrompt": "En mode Avancé, isolez la veine porte hépatique puis activez la coupe sagittale pour situer trachée et œsophage.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     },
     "human-adv-clinical-cross-section": {
@@ -726,8 +775,9 @@
       "misconception": "Les uretères ne traversent pas librement la cavité péritonéale : ils cheminent contre la paroi abdominale postérieure.",
       "activityPrompt": "Activez une coupe sagittale à 50 % pour repérer le corps calleux, puis inspectez le tendon calcanéen à la cheville.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Anatomie et physiologie humaines (Pearson)"
       ]
     }
   },

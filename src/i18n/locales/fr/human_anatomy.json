@@ -1686,7 +1686,7 @@
     "name": "Antérieur cellules de ethmoïde os",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Antérieur cellules de ethmoïde os (Cellulae anteriores ossis ethmoidei) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cellulae anteriores ossis ethmoidei) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -1697,7 +1697,7 @@
     "name": "Aryténoïde cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Aryténoïde cartilage (Cartilago arytenoidea) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cartilago arytenoidea) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -1708,7 +1708,7 @@
     "name": "Atlas (C1)",
     "location": "Squelette humain — rattaché à « Vertèbres cervicales (C1–C7) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Atlas (C1 (Atlas (C1) : élément du groupe « Vertèbres cervicales (C1–C7) ».",
       "intermediate": "Structure anatomique humaine (Atlas (C1) intégrée à l’ensemble « Vertèbres cervicales (C1–C7) ».",
@@ -1719,7 +1719,7 @@
     "name": "Axis (C2)",
     "location": "Squelette humain — rattaché à « Vertèbres cervicales (C1–C7) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Axis (C2 (Axis (C2) : élément du groupe « Vertèbres cervicales (C1–C7) ».",
       "intermediate": "Structure anatomique humaine (Axis (C2) intégrée à l’ensemble « Vertèbres cervicales (C1–C7) ».",
@@ -1730,7 +1730,7 @@
     "name": "Corps de sternum",
     "location": "Squelette humain — rattaché à « Sternum »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Corps de sternum (Corpus sterni) : élément du groupe « Sternum ».",
       "intermediate": "Structure anatomique humaine (Corpus sterni) intégrée à l’ensemble « Sternum ».",
@@ -1741,7 +1741,7 @@
     "name": "Calcanéus",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Calcanéus (Calcaneus) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Calcaneus) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -1752,7 +1752,7 @@
     "name": "Capitatum os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Capitatum os (Os capitatum) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os capitatum) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -1763,7 +1763,7 @@
     "name": "Clavicule",
     "location": "Squelette humain — rattaché à « Clavicule »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Clavicule (Clavicula) : élément du groupe « Clavicule ».",
       "intermediate": "Structure anatomique humaine (Clavicula) intégrée à l’ensemble « Clavicule ».",
@@ -1774,7 +1774,7 @@
     "name": "Coccyx",
     "location": "Squelette humain — rattaché à « Sacrum et coccyx »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Coccyx (Os coccygis) : élément du groupe « Sacrum et coccyx ».",
       "intermediate": "Structure anatomique humaine (Os coccygis) intégrée à l’ensemble « Sacrum et coccyx ».",
@@ -1785,7 +1785,7 @@
     "name": "Corniculé cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Corniculé cartilage (Cartilago corniculata) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cartilago corniculata) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -1796,7 +1796,7 @@
     "name": "Costal cartilage de huitième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de huitième côte (Cartilago costae octavae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae octavae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1807,7 +1807,7 @@
     "name": "Costal cartilage de cinquième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de cinquième côte (Cartilago costae quinti costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae quinti costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1818,7 +1818,7 @@
     "name": "Costal cartilage de premier côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de premier côte (Cartilago costae primae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae primae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1829,7 +1829,7 @@
     "name": "Costal cartilage de quatrième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de quatrième côte (Cartilago costae quarti costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae quarti costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1840,7 +1840,7 @@
     "name": "Costal cartilage de neuvième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de neuvième côte (Costa cartilago nonae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Costa cartilago nonae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1851,7 +1851,7 @@
     "name": "Costal cartilage de deuxième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de deuxième côte (Cartilago costae secundae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae secundae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1862,7 +1862,7 @@
     "name": "Costal cartilage de du septumème côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de du septumème côte (Cartilago costae septimi costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae septimi costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1873,7 +1873,7 @@
     "name": "Costal cartilage de sixième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de sixième côte (Cartilago costae sextae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae sextae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1884,7 +1884,7 @@
     "name": "Costal cartilage de dixième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de dixième côte (Cartilago costae decimae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae decimae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1895,7 +1895,7 @@
     "name": "Costal cartilage de troisième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Costal cartilage de troisième côte (Cartilago costae tertiae costae) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Cartilago costae tertiae costae) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -1906,7 +1906,7 @@
     "name": "Cricoïde cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Cricoïde cartilage (Cartilago cricoidea) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cartilago cricoidea) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -1917,7 +1917,7 @@
     "name": "Cuboïde os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Cuboïde os (Os cuboideum) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os cuboideum) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -1928,7 +1928,7 @@
     "name": "Distal phalange de cinquième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de cinquième doigt de pied (Phalanx distalis quintum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis quintum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -1939,7 +1939,7 @@
     "name": "Distal phalange de cinquième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de cinquième doigt de principal (Phalanx distalis quintum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis quintum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -1950,7 +1950,7 @@
     "name": "Distal phalange de premier doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de premier doigt de pied (Phalanx distalis primum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis primum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -1961,7 +1961,7 @@
     "name": "Distal phalange de premier doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de premier doigt de principal (Phalanx distalis primum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis primum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -1972,7 +1972,7 @@
     "name": "Distal phalange de quatrième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de quatrième doigt de pied (Phalanx distalis quartum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis quartum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -1983,7 +1983,7 @@
     "name": "Distal phalange de quatrième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de quatrième doigt de principal (Phalanx distalis quartum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis quartum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -1994,7 +1994,7 @@
     "name": "Distal phalange de deuxième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de deuxième doigt de pied (Phalanx distalis secundum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis secundum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2005,7 +2005,7 @@
     "name": "Distal phalange de deuxième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de deuxième doigt de principal (Phalanx distalis secundum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis secundum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2016,7 +2016,7 @@
     "name": "Distal phalange de troisième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de troisième doigt de pied (Phalanx distalis tertium digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis tertium digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2027,7 +2027,7 @@
     "name": "Distal phalange de troisième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Distal phalange de troisième doigt de principal (Phalanx distalis tertium digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx distalis tertium digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2038,7 +2038,7 @@
     "name": "Huitième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Huitième côte (Octava costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Octava costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2049,7 +2049,7 @@
     "name": "Onzième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Onzième côte (Undecima costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Undecima costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2060,7 +2060,7 @@
     "name": "Os ethmoïde",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os ethmoïde (Os ethmoideum) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os ethmoideum) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2071,7 +2071,7 @@
     "name": "Fémur",
     "location": "Squelette humain — rattaché à « Fémur »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Fémur (Os femoris) : élément du groupe « Fémur ».",
       "intermediate": "Structure anatomique humaine (Os femoris) intégrée à l’ensemble « Fémur ».",
@@ -2082,7 +2082,7 @@
     "name": "Fibula (péroné)",
     "location": "Squelette humain — rattaché à « Tibia et fibula (péroné) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Fibula (péroné) (Fibula) : élément du groupe « Tibia et fibula (péroné) ».",
       "intermediate": "Structure anatomique humaine (Fibula) intégrée à l’ensemble « Tibia et fibula (péroné) ».",
@@ -2093,7 +2093,7 @@
     "name": "Cinquième métacarpien os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Cinquième métacarpien os (Os quintum metacarpi) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os quintum metacarpi) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2104,7 +2104,7 @@
     "name": "Cinquième métatarsien os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Cinquième métatarsien os (Os quintum metatarsi) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os quintum metatarsi) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2115,7 +2115,7 @@
     "name": "Cinquième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Cinquième côte (Quinta costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Quinta costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2126,7 +2126,7 @@
     "name": "Premier métacarpien os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Premier métacarpien os (Os primum metarcapi) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os primum metarcapi) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2137,7 +2137,7 @@
     "name": "Premier métatarsien os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Premier métatarsien os (Os primum metatarsi) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os primum metatarsi) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2148,7 +2148,7 @@
     "name": "Premier côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Premier côte (Costa prima) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Costa prima) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2159,7 +2159,7 @@
     "name": "Quatrième métacarpien os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Quatrième métacarpien os (Os quartum metacarpi) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os quartum metacarpi) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2170,7 +2170,7 @@
     "name": "Quatrième métatarsien os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Quatrième métatarsien os (Os quatum metatarsi) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os quatum metatarsi) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2181,7 +2181,7 @@
     "name": "Quatrième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Quatrième côte (Quarta costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Quarta costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2192,7 +2192,7 @@
     "name": "Os frontal",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os frontal (Os frontale) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os frontale) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2203,7 +2203,7 @@
     "name": "Hamatum os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Hamatum os (Os hamatum) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os hamatum) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2214,7 +2214,7 @@
     "name": "Os coxal (os de la hanche)",
     "location": "Squelette humain — rattaché à « Os coxal (ilium, ischium, pubis) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os coxal (os de la hanche) (Os coxae) : élément du groupe « Os coxal (ilium, ischium, pubis) ».",
       "intermediate": "Structure anatomique humaine (Os coxae) intégrée à l’ensemble « Os coxal (ilium, ischium, pubis) ».",
@@ -2225,7 +2225,7 @@
     "name": "Humérus",
     "location": "Squelette humain — rattaché à « Humérus »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Humérus (Humerus) : élément du groupe « Humérus ».",
       "intermediate": "Structure anatomique humaine (Humerus) intégrée à l’ensemble « Humérus ».",
@@ -2236,7 +2236,7 @@
     "name": "Os hyoïde",
     "location": "Squelette humain — rattaché à « Mandibule et os hyoïde »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os hyoïde (Os hyoideum) : élément du groupe « Mandibule et os hyoïde ».",
       "intermediate": "Structure anatomique humaine (Os hyoideum) intégrée à l’ensemble « Mandibule et os hyoïde ».",
@@ -2258,7 +2258,7 @@
     "name": "Cornet nasal inférieur",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Cornet nasal inférieur (Concha nasalis inferior) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Concha nasalis inferior) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2269,7 +2269,7 @@
     "name": "Intermédiaireédiaireédiaire cunéiforme os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Intermédiaireédiaire cunéiforme os (Os cuneiforme intermedium) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os cuneiforme intermedium) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2280,7 +2280,7 @@
     "name": "Os lacrymal",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os lacrymal (Os lacrimale) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os lacrimale) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2291,7 +2291,7 @@
     "name": "Latéral cunéiforme os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Latéral cunéiforme os (Os cuneiforme laterale) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os cuneiforme laterale) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2302,7 +2302,7 @@
     "name": "Latéral processus de nasal septal cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Latéral processus de nasal septal cartilage (Processus lateralis cartilaginis septi nasi) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Processus lateralis cartilaginis septi nasi) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2313,7 +2313,7 @@
     "name": "Inférieur canine",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur canine (Dens caninus inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens caninus inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2324,7 +2324,7 @@
     "name": "Inférieur premier molaire dent",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur premier molaire dent (Dens molaris primus inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens molaris primus inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2335,7 +2335,7 @@
     "name": "Inférieur premier prémolaire",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur premier prémolaire (Dens premolaris primus inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens premolaris primus inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2346,7 +2346,7 @@
     "name": "Inférieur latéral incisive",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur latéral incisive (Dens incisivus lateralis inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens incisivus lateralis inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2357,7 +2357,7 @@
     "name": "Inférieur médial incisive",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur médial incisive (Dens incisivus medialis inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens incisivus medialis inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2368,7 +2368,7 @@
     "name": "Inférieur deuxième molaire dent",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur deuxième molaire dent (Dens molaris secundus inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens molaris secundus inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2379,7 +2379,7 @@
     "name": "Inférieur deuxième prémolaire",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Inférieur deuxième prémolaire (Dens premolaris secundus inferioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens premolaris secundus inferioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -2390,7 +2390,7 @@
     "name": "Lunatum os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Lunatum os (Os lunatum) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os lunatum) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2401,7 +2401,7 @@
     "name": "Grand alaire cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Grand alaire cartilage (Cartilago alaris major) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cartilago alaris major) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2423,7 +2423,7 @@
     "name": "Mandibule",
     "location": "Squelette humain — rattaché à « Mandibule et os hyoïde »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Mandibule (Mandibula) : élément du groupe « Mandibule et os hyoïde ».",
       "intermediate": "Structure anatomique humaine (Mandibula) intégrée à l’ensemble « Mandibule et os hyoïde ».",
@@ -2434,7 +2434,7 @@
     "name": "Manubrium de sternum",
     "location": "Squelette humain — rattaché à « Sternum »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Manubrium de sternum (Manubrium sterni) : élément du groupe « Sternum ».",
       "intermediate": "Structure anatomique humaine (Manubrium sterni) intégrée à l’ensemble « Sternum ».",
@@ -2445,7 +2445,7 @@
     "name": "Os maxillaire",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os maxillaire (Maxilla) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Maxilla) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2456,7 +2456,7 @@
     "name": "Médial cunéiforme os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Médial cunéiforme os (Os cuneiforme mediale) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os cuneiforme mediale) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2467,7 +2467,7 @@
     "name": "Moyen cellules de ethmoïde os",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen cellules de ethmoïde os (Cellulae mediae ossis ethmoidei) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cellulae mediae ossis ethmoidei) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2478,7 +2478,7 @@
     "name": "Moyen phalange de cinquième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de cinquième doigt de pied (Phalanx media quintum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media quintum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2489,7 +2489,7 @@
     "name": "Moyen phalange de cinquième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de cinquième doigt de principal (Phalanx media quintum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media quintum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2500,7 +2500,7 @@
     "name": "Moyen phalange de quatrième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de quatrième doigt de pied (Phalanx media quartum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media quartum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2511,7 +2511,7 @@
     "name": "Moyen phalange de quatrième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de quatrième doigt de principal (Phalanx media quartum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media quartum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2522,7 +2522,7 @@
     "name": "Moyen phalange de deuxième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de deuxième doigt de pied (Phalanx media secundum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media secundum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2533,7 +2533,7 @@
     "name": "Moyen phalange de deuxième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de deuxième doigt de principal (Phalanx media scundum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media scundum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2544,7 +2544,7 @@
     "name": "Moyen phalange de troisième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de troisième doigt de pied (Phalanx media tertium digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media tertium digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2555,7 +2555,7 @@
     "name": "Moyen phalange de troisième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Moyen phalange de troisième doigt de principal (Phalanx media tertium digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx media tertium digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2566,7 +2566,7 @@
     "name": "Os nasal",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os nasal (Os nasale) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os nasale) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2577,7 +2577,7 @@
     "name": "Nasal septal cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Nasal septal cartilage (Cartilago septi nasi) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cartilago septi nasi) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2588,7 +2588,7 @@
     "name": "Naviculaire os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Naviculaire os (Os naviculare) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os naviculare) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2599,7 +2599,7 @@
     "name": "Neuvième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Neuvième côte (Nona costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Nona costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2610,7 +2610,7 @@
     "name": "Os occipital",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os occipital (Os occipitale) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os occipitale) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2621,7 +2621,7 @@
     "name": "Os palatin",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os palatin (Os palatinum) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os palatinum) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2632,7 +2632,7 @@
     "name": "Os pariétal",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os pariétal (Os parietale) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os parietale) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2643,7 +2643,7 @@
     "name": "Patella (rotule)",
     "location": "Squelette humain — rattaché à « Patella (rotule) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Patella (rotule) (Patella) : élément du groupe « Patella (rotule) ».",
       "intermediate": "Structure anatomique humaine (Patella) intégrée à l’ensemble « Patella (rotule) ».",
@@ -2654,7 +2654,7 @@
     "name": "Pisiforme os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Pisiforme os (Os pisiforme) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os pisiforme) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2665,7 +2665,7 @@
     "name": "Postérieur cellules de ethmoïde os",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Postérieur cellules de ethmoïde os (Cellulae posteriores ossis ethmoidei) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cellulae posteriores ossis ethmoidei) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2676,7 +2676,7 @@
     "name": "Proximal phalange de cinquième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de cinquième doigt de pied (Phalanx proximalis quintum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis quintum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2687,7 +2687,7 @@
     "name": "Proximal phalange de cinquième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de cinquième doigt de principal (Phalanx proximalis quintum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis quintum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2698,7 +2698,7 @@
     "name": "Proximal phalange de premier doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de premier doigt de pied (Phalanx proximalis primum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis primum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2709,7 +2709,7 @@
     "name": "Proximal phalange de premier doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de premier doigt de principal (Phalanx proximalis primum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis primum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2720,7 +2720,7 @@
     "name": "Proximal phalange de quatrième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de quatrième doigt de pied (Phalanx proximalis quartum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis quartum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2731,7 +2731,7 @@
     "name": "Proximal phalange de quatrième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de quatrième doigt de principal (Phalanx proximalis quartum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis quartum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2742,7 +2742,7 @@
     "name": "Proximal phalange de deuxième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de deuxième doigt de pied (Phalanx proximalis secundum digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis secundum digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2753,7 +2753,7 @@
     "name": "Proximal phalange de deuxième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de deuxième doigt de principal (Phalanx proximalis secundum digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis secundum digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2764,7 +2764,7 @@
     "name": "Proximal phalange de troisième doigt de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de troisième doigt de pied (Phalanx proximalis tertium digitorum pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis tertium digitorum pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2775,7 +2775,7 @@
     "name": "Proximal phalange de troisième doigt de principal",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Proximal phalange de troisième doigt de principal (Phalanx proximalis tertium digitorum manus) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Phalanx proximalis tertium digitorum manus) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2786,7 +2786,7 @@
     "name": "Radius",
     "location": "Squelette humain — rattaché à « Radius et ulna (cubitus) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Radius (Radius) : élément du groupe « Radius et ulna (cubitus) ».",
       "intermediate": "Structure anatomique humaine (Radius) intégrée à l’ensemble « Radius et ulna (cubitus) ».",
@@ -2797,7 +2797,7 @@
     "name": "Sacrum",
     "location": "Squelette humain — rattaché à « Sacrum et coccyx »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Sacrum (Os sacrum) : élément du groupe « Sacrum et coccyx ».",
       "intermediate": "Structure anatomique humaine (Os sacrum) intégrée à l’ensemble « Sacrum et coccyx ».",
@@ -2808,7 +2808,7 @@
     "name": "Scaphoïde os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Scaphoïde os (Os scaphoideum) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os scaphoideum) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2819,7 +2819,7 @@
     "name": "Scapula (omoplate)",
     "location": "Squelette humain — rattaché à « Scapula (omoplate) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Scapula (omoplate) (Scapula) : élément du groupe « Scapula (omoplate) ».",
       "intermediate": "Structure anatomique humaine (Scapula) intégrée à l’ensemble « Scapula (omoplate) ».",
@@ -2830,7 +2830,7 @@
     "name": "Deuxième métacarpien os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Deuxième métacarpien os (Os secundum metacarpi) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os secundum metacarpi) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2841,7 +2841,7 @@
     "name": "Deuxième métatarsien os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Deuxième métatarsien os (Os secundum metatarsi) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os secundum metatarsi) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2852,7 +2852,7 @@
     "name": "Deuxième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Deuxième côte (Costa secunda) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Costa secunda) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2863,7 +2863,7 @@
     "name": "Sésamoïde os de pied",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Sésamoïde os de pied (Ossa sesamoidea pedis) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Ossa sesamoidea pedis) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2874,7 +2874,7 @@
     "name": "Du septumème côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Du septumème côte (Septima costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Septima costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2885,7 +2885,7 @@
     "name": "Sinus de frontal os",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Sinus de frontal os (Sinus ossis frontalis) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Sinus ossis frontalis) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2896,7 +2896,7 @@
     "name": "Sinus de sphénoïde os",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Sinus de sphénoïde os (Sinus ossis sphenoidei) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Sinus ossis sphenoidei) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2907,7 +2907,7 @@
     "name": "Sixième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Sixième côte (Sexta costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Sexta costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2918,7 +2918,7 @@
     "name": "Os sphénoïde",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os sphénoïde (Os sphenoideum) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os sphenoideum) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2940,7 +2940,7 @@
     "name": "Talus (astragale)",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Talus (astragale) (Os tali) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os tali) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2951,7 +2951,7 @@
     "name": "Os temporal",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os temporal (Os temporale) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os temporale) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -2962,7 +2962,7 @@
     "name": "Dixième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Dixième côte (Decima costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Decima costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -2973,7 +2973,7 @@
     "name": "Troisième métacarpien os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Troisième métacarpien os (Os tertium metacarpi) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os tertium metacarpi) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -2984,7 +2984,7 @@
     "name": "Troisième métatarsien os",
     "location": "Squelette humain — rattaché à « Os du pied (tarse, métatarse, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Troisième métatarsien os (Os tertium metatarsi) : élément du groupe « Os du pied (tarse, métatarse, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os tertium metatarsi) intégrée à l’ensemble « Os du pied (tarse, métatarse, phalanges) ».",
@@ -2995,7 +2995,7 @@
     "name": "Troisième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Troisième côte (Tertia costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Tertia costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -3006,7 +3006,7 @@
     "name": "Thyroïde cartilage",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Thyroïde cartilage (Cartilago thyreoidea) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Cartilago thyreoidea) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3017,7 +3017,7 @@
     "name": "Tibia",
     "location": "Squelette humain — rattaché à « Tibia et fibula (péroné) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Tibia (Tibia) : élément du groupe « Tibia et fibula (péroné) ».",
       "intermediate": "Structure anatomique humaine (Tibia) intégrée à l’ensemble « Tibia et fibula (péroné) ».",
@@ -3028,7 +3028,7 @@
     "name": "Trapèze os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Trapèze os (Os trapezium) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os trapezium) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -3039,7 +3039,7 @@
     "name": "Trapézoïde os",
     "location": "Squelette humain — rattaché à « Os de la main (carpe, métacarpe, phalanges) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Trapézoïde os (Os trapezoideum) : élément du groupe « Os de la main (carpe, métacarpe, phalanges) ».",
       "intermediate": "Structure anatomique humaine (Os trapezoideum) intégrée à l’ensemble « Os de la main (carpe, métacarpe, phalanges) ».",
@@ -3050,7 +3050,7 @@
     "name": "Triquétrum os",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Triquétrum os (Os triquetrum) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os triquetrum) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3061,7 +3061,7 @@
     "name": "Douzième côte",
     "location": "Squelette humain — rattaché à « Côtes et cartilages costaux »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Douzième côte (Duodecima costa) : élément du groupe « Côtes et cartilages costaux ».",
       "intermediate": "Structure anatomique humaine (Duodecima costa) intégrée à l’ensemble « Côtes et cartilages costaux ».",
@@ -3072,7 +3072,7 @@
     "name": "Ulna (cubitus)",
     "location": "Squelette humain — rattaché à « Radius et ulna (cubitus) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Ulna (cubitus) (Ulna) : élément du groupe « Radius et ulna (cubitus) ».",
       "intermediate": "Structure anatomique humaine (Ulna) intégrée à l’ensemble « Radius et ulna (cubitus) ».",
@@ -3083,7 +3083,7 @@
     "name": "Supérieur canine",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur canine (Dens caninus superioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens caninus superioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3094,7 +3094,7 @@
     "name": "Supérieur premier molaire dent",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur premier molaire dent (Dens molaris primus suprioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens molaris primus suprioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3105,7 +3105,7 @@
     "name": "Supérieur premier prémolaire",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur premier prémolaire (Dens premolaris primus superioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens premolaris primus superioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3116,7 +3116,7 @@
     "name": "Supérieur latéral incisive",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur latéral incisive (Dens incisivus lateralis superioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens incisivus lateralis superioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3127,7 +3127,7 @@
     "name": "Supérieur médial incisive",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur médial incisive (Dens incisivus medialis superioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens incisivus medialis superioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3138,7 +3138,7 @@
     "name": "Supérieur deuxième molaire dent",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur deuxième molaire dent (Dens molaris secundus superioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens molaris secundus superioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3149,7 +3149,7 @@
     "name": "Supérieur deuxième prémolaire",
     "location": "Squelette humain — rattaché à « Dents (arcades dentaires) »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Supérieur deuxième prémolaire (Dens premolaris secundus superioris) : élément du groupe « Dents (arcades dentaires) ».",
       "intermediate": "Structure anatomique humaine (Dens premolaris secundus superioris) intégrée à l’ensemble « Dents (arcades dentaires) ».",
@@ -3160,7 +3160,7 @@
     "name": "Vertèbre C3",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre C3 (Vertebra cervicalis III) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra cervicalis III) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3171,7 +3171,7 @@
     "name": "Vertèbre C4",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre C4 (Vertebra cervicalis IV) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra cervicalis IV) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3182,7 +3182,7 @@
     "name": "Vertèbre C5",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre C5 (Vertebra cervicalis V) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra cervicalis V) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3193,7 +3193,7 @@
     "name": "Vertèbre C6",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre C6 (Vertebra cervicalis VI) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra cervicalis VI) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3204,7 +3204,7 @@
     "name": "Vertèbre C7",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre C7 (Vertebra cervicalis VII) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra cervicalis VII) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3215,7 +3215,7 @@
     "name": "Vertèbre L1",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre L1 (Vertebra lumborum I) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra lumborum I) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3226,7 +3226,7 @@
     "name": "Vertèbre L2",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre L2 (Vertebra lumborum II) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra lumborum II) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3237,7 +3237,7 @@
     "name": "Vertèbre L3",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre L3 (Vertebra lumborum III) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra lumborum III) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3248,7 +3248,7 @@
     "name": "Vertèbre L4",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre L4 (Vertebra lumborum IV) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra lumborum IV) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3259,7 +3259,7 @@
     "name": "Vertèbre L5",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre L5 (Vertebra lumborum V) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra lumborum V) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3270,7 +3270,7 @@
     "name": "Vertèbre T1",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T1 (Vertebra thoracis I) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis I) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3281,7 +3281,7 @@
     "name": "Vertèbre T10",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T10 (Vertebra thoracis X) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis X) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3292,7 +3292,7 @@
     "name": "Vertèbre T11",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T11 (Vertebra thoracis XI) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis XI) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3303,7 +3303,7 @@
     "name": "Vertèbre T12",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T12 (Vertebra thoracis XII) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis XII) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3314,7 +3314,7 @@
     "name": "Vertèbre T2",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T2 (Vertebra thoracis II) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis II) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3325,7 +3325,7 @@
     "name": "Vertèbre T3",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T3 (Vertebra thoracis III) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis III) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3336,7 +3336,7 @@
     "name": "Vertèbre T4",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T4 (Vertebra thoracis IV) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis IV) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3347,7 +3347,7 @@
     "name": "Vertèbre T5",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T5 (Vertebra thoracis V) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis V) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3358,7 +3358,7 @@
     "name": "Vertèbre T6",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T6 (Vertebra thoracis VI) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis VI) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3369,7 +3369,7 @@
     "name": "Vertèbre T7",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T7 (Vertebra thoracis VII) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis VII) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3380,7 +3380,7 @@
     "name": "Vertèbre T8",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T8 (Vertebra thoracis VIII) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis VIII) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3391,7 +3391,7 @@
     "name": "Vertèbre T9",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vertèbre T9 (Vertebra thoracis IX) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vertebra thoracis IX) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3402,7 +3402,7 @@
     "name": "Vomer",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Vomer (Vomer) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Vomer) intégrée à l’ensemble « Neurocrâne et massif facial ».",
@@ -3413,7 +3413,7 @@
     "name": "Xiphoïde processus",
     "location": "Squelette humain — rattaché à « Sternum »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Xiphoïde processus (Processus xiphoideus) : élément du groupe « Sternum ».",
       "intermediate": "Structure anatomique humaine (Processus xiphoideus) intégrée à l’ensemble « Sternum ».",
@@ -3424,7 +3424,7 @@
     "name": "Os zygomatique",
     "location": "Squelette humain — rattaché à « Neurocrâne et massif facial »",
     "function": "Assure le soutien mécanique, la protection des viscères et sert de levier rigide aux muscles.",
-    "importance": "Fait partie des 206 os du squelette adulte humain (modèle Z-Anatomy).",
+    "importance": "Fait partie des 206 os du squelette adulte humain.",
     "levels": {
       "beginner": "Os zygomatique (Os zygomaticum) : élément du groupe « Neurocrâne et massif facial ».",
       "intermediate": "Structure anatomique humaine (Os zygomaticum) intégrée à l’ensemble « Neurocrâne et massif facial ».",

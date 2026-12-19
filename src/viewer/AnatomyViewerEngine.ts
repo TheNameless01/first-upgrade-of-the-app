@@ -227,6 +227,7 @@ export class AnatomyViewerEngine {
   private lastHoverTime = 0;
 
   private frameId = 0;
+  private syncTimerId = 0;
   private renderBusy = false;
   private renderDirty = false;
   private lastFrameTime = performance.now();
@@ -1040,6 +1041,7 @@ export class AnatomyViewerEngine {
   }
 
   private clearActiveSpecies() {
+    const ownedFallbackMaterials = new Set<THREE.Material>();
     for (const entry of this.meshEntries) {
       if (entry.detailedMaterial.clippingPlanes?.length) {
         entry.detailedMaterial.clippingPlanes = [];
@@ -1053,6 +1055,12 @@ export class AnatomyViewerEngine {
         entry.overrideMaterial.dispose();
         entry.overrideMaterial = null;
       }
+      if (entry.detailedMaterial.userData?.ownedByGlbLoader) {
+        ownedFallbackMaterials.add(entry.detailedMaterial);
+      }
+    }
+    for (const mat of ownedFallbackMaterials) {
+      mat.dispose();
     }
     this.meshEntries = [];
     this.structureMeshesMap.clear();
@@ -1234,6 +1242,7 @@ export class AnatomyViewerEngine {
     this.materialPool.updateForLevel(level);
 
     // Re-roll every mesh's active structureId for the new level and rebuild O(1) index
+    this.hoveredStructureId = null;
     for (const entry of this.meshEntries) {
       entry.structureId = resolveStructureForLevel(entry.leafStructureId, level);
       entry.beginnerMaterial = null;
@@ -1757,7 +1766,7 @@ export class AnatomyViewerEngine {
   private afterDraw(cb: () => void) {
     const gl = this.renderer.getContext() as WebGL2RenderingContext;
     if (!gl || typeof gl.fenceSync !== 'function') {
-      this.frameId = window.setTimeout(cb, 80);
+      this.syncTimerId = window.setTimeout(cb, 80);
       return;
     }
     const sync = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
@@ -1770,13 +1779,13 @@ export class AnatomyViewerEngine {
       }
       const state = sync ? gl.getSyncParameter(sync, gl.SYNC_STATUS) : gl.SIGNALED;
       if (state === gl.UNSIGNALED && performance.now() - started < 450) {
-        this.frameId = window.setTimeout(poll, 16);
+        this.syncTimerId = window.setTimeout(poll, 16);
       } else {
         if (sync) gl.deleteSync(sync);
-        this.frameId = window.setTimeout(cb, 50);
+        this.syncTimerId = window.setTimeout(cb, 50);
       }
     };
-    this.frameId = window.setTimeout(poll, 16);
+    this.syncTimerId = window.setTimeout(poll, 16);
   }
 
   public requestRender = () => {
@@ -1890,7 +1899,7 @@ export class AnatomyViewerEngine {
       cancelAnimationFrame(this.resizeRafId);
       this.resizeRafId = 0;
     }
-    clearTimeout(this.frameId);
+    clearTimeout(this.syncTimerId);
 
     this.resizeObserver?.disconnect();
     this.resizeObserver = null;

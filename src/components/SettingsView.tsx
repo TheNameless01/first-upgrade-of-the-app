@@ -32,6 +32,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     try {
       const next = await validateAnatomyContent();
       setReport(next);
+    } catch (err) {
+      console.warn('Content validation failed (check offline cache):', err);
     } finally {
       setValidating(false);
     }
@@ -43,6 +45,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     void validateAnatomyContent()
       .then((next) => {
         if (!cancelled) setReport(next);
+      })
+      .catch((err) => {
+        console.warn('Content validation failed (check offline cache):', err);
       })
       .finally(() => {
         if (!cancelled) setValidating(false);
@@ -199,13 +204,31 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular bg-slate-50 border border-slate-200 rounded-xl p-3.5">
               <span className="inline-flex items-center gap-1.5 font-semibold text-teal-800">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>{report.passed ? 'PASS' : 'FAIL'}</span>
+                <span>
+                  {report.passed
+                    ? language === 'ar'
+                      ? 'محتوى متسق'
+                      : 'Conforme'
+                    : language === 'ar'
+                      ? 'يتطلب مراجعة'
+                      : 'À vérifier'}
+                </span>
               </span>
-              <span>Creatures: {report.summary.creatures}</span>
-              <span>Structures: {report.summary.structures}</span>
-              <span>Assets: {report.summary.assets}</span>
-              <span>Errors: {report.summary.errors}</span>
-              <span>Warnings: {report.summary.warnings}</span>
+              <span>
+                {language === 'ar' ? 'الأنواع:' : 'Espèces :'} {report.summary.creatures}
+              </span>
+              <span>
+                {language === 'ar' ? 'البنى:' : 'Structures :'} {report.summary.structures}
+              </span>
+              <span>
+                {language === 'ar' ? 'المراجع:' : 'Sources :'} {report.summary.assets}
+              </span>
+              <span>
+                {language === 'ar' ? 'أخطاء:' : 'Erreurs :'} {report.summary.errors}
+              </span>
+              <span>
+                {language === 'ar' ? 'تنبيهات:' : 'Avertissements :'} {report.summary.warnings}
+              </span>
             </div>
 
             <div className="space-y-2">

@@ -15,7 +15,12 @@
           "definition": "حيوان عاشب يهضم الألياف النباتية بفضل معدة رباعية الحجرات."
         }
       ],
-      "example": "لاحظ المظهر الجانبي: الضرع البطني والأظلاف المزدوجة تميز الأبقار الحلوب بوضوح."
+      "example": "لاحظ المظهر الجانبي: الضرع البطني والأظلاف المزدوجة تميز الأبقار الحلوب بوضوح.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-skeleton": {
       "title": "مقدمة في الهيكل العظمي للبقرة",
@@ -32,7 +37,12 @@
           "definition": "13 زوجاً من الأضلاع تحمي القلب والرئتين."
         }
       ],
-      "example": "انقر على الأضلاع لملاحظة عمقها ودورها في حماية الصدر."
+      "example": "انقر على الأضلاع لملاحظة عمقها ودورها في حماية الصدر.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-muscles": {
       "title": "المجموعات العضلية الكبرى",
@@ -50,7 +60,12 @@
         }
       ],
       "example": "قارن حجم عضلات الفخذ بحجم عضلات الكتف.",
-      "limitationNote": "العضلات ثلاثية الأبعاد مصممة تخطيطياً فوق المعالم العظمية الحقيقية للبقرة."
+      "limitationNote": "العضلات ثلاثية الأبعاد مصممة تخطيطياً فوق المعالم العظمية الحقيقية للبقرة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-organs": {
       "title": "اكتشاف الأعضاء الداخلية",
@@ -67,13 +82,18 @@
           "definition": "التجويف الخلفي الكبير الحاوي للأعضاء الهضمية."
         }
       ],
-      "example": "لاحظ الحجم الهائل للكرش الذي يشغل معظم الجانب الأيسر من البطن."
+      "example": "لاحظ الحجم الهائل للكرش الذي يشغل معظم الجانب الأيسر من البطن.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-heart": {
       "title": "القلب والدورة الدموية",
       "objective": "تحديد موقع قلب البقرة بين الرئتين وفهم وظيفته كمضخة للدم.",
       "prerequisite": "اكتشاف الأعضاء الداخلية.",
-      "explanation": "القلب عضلة قوية تقع بين الرئتين. يستخدم هذا النموذج مسحاً حقيقياً ثلاثي الأبعاد لقلب بقرة مثبت (Visible Heart Lab) لإظهار حجمه واتجاهه التشريحي الحقيقي.",
+      "explanation": "القلب عضلة قوية تقع بين الرئتين. يُبرز العرض الخارجي للقلب حجمه واتجاهه التشريحي الحقيقي.",
       "terminology": [
         {
           "term": "Cor",
@@ -85,7 +105,12 @@
         }
       ],
       "example": "فعّل أو عطّل النافذة القلبية من لوحة الأعضاء لترى كيف تحيط الرئتان بالقلب.",
-      "limitationNote": "القلب مسح خارجي واحد (29,952 مثلثاً)؛ الحجرات الداخلية والصمامات ليست مفصولة."
+      "limitationNote": "القلب مسح خارجي واحد (29,952 مثلثاً)؛ الحجرات الداخلية والصمامات ليست مفصولة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-lungs": {
       "title": "التنفس عبر الرئتين",
@@ -98,13 +123,18 @@
           "definition": "عضوان مسؤولان عن تبادل الغازات التنفسية."
         }
       ],
-      "example": "اختر الرئتين في العارض ثلاثي الأبعاد لجعلهما معتمتين ومعاينة حجمهما الكامل."
+      "example": "اختر الرئتين في العارض ثلاثي الأبعاد لجعلهما معتمتين ومعاينة حجمهما الكامل.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-four-stomachs": {
       "title": "اكتشاف الحجرات الأربع للمعدة",
       "objective": "التمييز بصرياً بين الكرش والشبكية والورقية والمنفحة.",
       "prerequisite": "اكتشاف الأعضاء الداخلية.",
-      "explanation": "على عكس الكلب والقط ذوي المعدة الواحدة، تمتلك البقرة أربع حجرات حقيقية مقطوعة من عينة تشريحية فعلية (OVCanatomy): الكرش، الشبكية، الورقية، والمنفحة.",
+      "explanation": "على عكس الكلب والقط ذوي المعدة الواحدة، تمتلك البقرة أربع حجرات حقيقية مقطوعة من عينة تشريحية فعلية: الكرش، الشبكية، الورقية، والمنفحة.",
       "terminology": [
         {
           "term": "الكرش (Rumen)",
@@ -123,7 +153,12 @@
           "definition": "المعدة الحقيقية المفرزة للأحماض والإنزيمات."
         }
       ],
-      "example": "أدِر البقرة يساراً لرؤية الكرش والشبكية، ويميناً لمشاهدة الورقية والمنفحة."
+      "example": "أدِر البقرة يساراً لرؤية الكرش والشبكية، ويميناً لمشاهدة الورقية والمنفحة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-digestion": {
       "title": "مقدمة في الهضم",
@@ -136,7 +171,12 @@
           "definition": "عودة الطعام إلى الفم لمضغ ثانٍ دقيق."
         }
       ],
-      "example": "لاحظ اتصال المنفحة بالأمعاء الدقيقة على الجانب الأيمن."
+      "example": "لاحظ اتصال المنفحة بالأمعاء الدقيقة على الجانب الأيمن.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-review": {
       "title": "تحدي المراجعة — مبتدئ",
@@ -149,7 +189,12 @@
           "definition": "دراسة أوجه التشابه والاختلاف بين الأنواع."
         }
       ],
-      "example": "ابدأ اختبار المبتدئ للتحقق من تقدمك."
+      "example": "ابدأ اختبار المبتدئ للتحقق من تقدمك.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-skeletal": {
       "title": "تشريح الهيكل العظمي للبقرة",
@@ -166,7 +211,12 @@
           "definition": "الرسغ والمشط والسلاميات في القائمة الأمامية."
         }
       ],
-      "example": "قارن عدد الفقرات القطنية (6) بعددها في الكلب والقط (7)."
+      "example": "قارن عدد الفقرات القطنية (6) بعددها في الكلب والقط (7).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-muscular": {
       "title": "التشريح العضلي الإقليمي",
@@ -183,7 +233,12 @@
           "definition": "عضلة رئيسية لبسط الورك."
         }
       ],
-      "example": "اختر العضلة الماضغة على الفك السفلي لمعاينة مساحتها."
+      "example": "اختر العضلة الماضغة على الفك السفلي لمعاينة مساحتها.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-cardiovascular": {
       "title": "التشريح القلبي الوعائي",
@@ -197,7 +252,12 @@
         }
       ],
       "example": "لاحظ خروج الأوعية الكبرى مباشرة أعلى قاعدة القلب.",
-      "limitationNote": "الأوعية الكبرى مدمجة في مجسم تخطيطي واحد وليست مفصولة إلى أبهر وشرايين رئوية مستقلة."
+      "limitationNote": "تُعرض الأوعية الكبرى بصورة تركيبية لتوضيح خروج الأبهر وعودة الأوردة الجوفاء إلى القلب.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-respiratory": {
       "title": "الجهاز التنفسي والحجاب الحاجز",
@@ -215,7 +275,12 @@
         }
       ],
       "example": "حدد موقع الحجاب الحاجز بين الرئتين أماماً والكبد/الشبكية خلفاً.",
-      "limitationNote": "التجويف الأنفي والبلعوم والحنجرة والشعب الهوائية ليست مجسمات منفصلة."
+      "limitationNote": "تُستعرض الممرات الهوائية العليا وتفرعات الشعب الهوائية في الشرح استكمالاً للرؤية العامة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-digestive-overview": {
       "title": "نظرة عامة على الهضم عند المجترات",
@@ -228,7 +293,12 @@
           "definition": "أنبوب عضلي ينقل الطعام إلى المعدة الأمامية."
         }
       ],
-      "example": "لاحظ موقع الكبد إلى اليمين من الحجرات الأمامية."
+      "example": "لاحظ موقع الكبد إلى اليمين من الحجرات الأمامية.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-stomach-compartments": {
       "title": "الحجرات الأربع بالتفصيل",
@@ -245,7 +315,12 @@
           "definition": "المعدة الغدية المماثلة لمعدة غير المجترات."
         }
       ],
-      "example": "انقر على كل حجرة بالتتابع لملاحظة توضعها على الجانبين الأيسر والأيمن."
+      "example": "انقر على كل حجرة بالتتابع لملاحظة توضعها على الجانبين الأيسر والأيمن.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-intestines": {
       "title": "تشريح الأمعاء",
@@ -263,7 +338,12 @@
         }
       ],
       "example": "لاحظ دفع الأمعاء إلى الجانب الأيمن بسبب كبر حجم الكرش في اليسار.",
-      "limitationNote": "الأعور والمستقيم غير مفصولين كمجسمات مستقلة عن الأمعاء الغليظة."
+      "limitationNote": "يُدرَس الأعور والمستقيم ضمن السياق التشريحي للأمعاء الغليظة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-urinary": {
       "title": "الجهاز البولي",
@@ -281,7 +361,12 @@
         }
       ],
       "example": "أخفِ الأمعاء لإظهار الكليتين بوضوح تحت الفقرات القطنية.",
-      "limitationNote": "الحالبان والإحليل ليست مجسمات منفصلة في هذا النموذج."
+      "limitationNote": "يُشرح مسار الحالبين والإحليل استكمالاً لدراسة الكليتين والمثانة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-relationships": {
       "title": "العلاقات التشريحية بين الصدر والبطن",
@@ -294,7 +379,12 @@
           "definition": "العلاقات المكانية المباشرة على جانبي الحجاب الحاجز."
         }
       ],
-      "example": "مع جعل الرئتين شفافتين، ارسم خطاً مستقيماً يربط الشبكية بالحجاب الحاجز فالقلب."
+      "example": "مع جعل الرئتين شفافتين، ارسم خطاً مستقيماً يربط الشبكية بالحجاب الحاجز فالقلب.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-review": {
       "title": "تحدي المراجعة — متوسط",
@@ -307,7 +397,12 @@
           "definition": "عضو تناسلي أنثوي يقع أعلى المثانة البولية."
         }
       ],
-      "example": "انتقل إلى اختبار المتوسط لاختبار مهاراتك."
+      "example": "انتقل إلى اختبار المتوسط لاختبار مهاراتك.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-skeletal": {
       "title": "علم العظام المتقدم عند الأبقار",
@@ -325,7 +420,12 @@
         }
       ],
       "example": "قارن مشط القائمة الأمامية بمشط القائمة الخلفية.",
-      "limitationNote": "بعض الأضلاع (1–3 و10–13) والفقرات الذيلية (3–18) وأجزاء القص مصممة لاستكمال العينة المتحفية؛ الرسغ ممسوح من أيل (نفس صيغة المجترات)."
+      "limitationNote": "بعض الأضلاع (1–3 و10–13) والفقرات الذيلية (3–18) وأجزاء القص مصممة لاستكمال العينة المتحفية؛ الرسغ ممسوح من أيل (نفس صيغة المجترات).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-muscular": {
       "title": "علم العضلات المتقدم عند الأبقار",
@@ -339,7 +439,12 @@
         }
       ],
       "example": "اختر العضلة الألوية السطحية ثم ذات الرأسين الفخذية للمقارنة.",
-      "limitationNote": "في ملف GLB المصدري بقيت العضلتان منفصلتين."
+      "limitationNote": "تتحد العضلة الألوية السطحية وذات الرأسين الفخذية وظيفياً لدى الأبقار الحية لتكوين الكتلة الألوية الفخذية.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-thoracic": {
       "title": "تشريح الصدر والقفص الضلعي",
@@ -352,7 +457,12 @@
           "definition": "الأضلاع الحقيقية المتصلة مباشرة بالقص."
         }
       ],
-      "example": "اعزل القص والقلب لمشاهدة محاذاتهما الدقيقة."
+      "example": "اعزل القص والقلب لمشاهدة محاذاتهما الدقيقة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-cardiovascular": {
       "title": "ديناميكا الدم وقلب البقرة",
@@ -366,7 +476,12 @@
         }
       ],
       "example": "اعرض القلب من اليسار ومن الأسفل مع تفعيل النافذة القلبية.",
-      "limitationNote": "نموذج خارجي فقط دون تقسيم الأذينين والبطينين والصمامات."
+      "limitationNote": "نموذج خارجي فقط دون تقسيم الأذينين والبطينين والصمامات.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-ruminant-system": {
       "title": "فسيولوجيا الجهاز الهضمي المجتر",
@@ -379,20 +494,30 @@
           "definition": "نواتج تخمير الألياف النباتية كمصدر طاقة رئيسي."
         }
       ],
-      "example": "اربط حجم الكرش بالتدفق المستمر نحو الورقية والمنفحة."
+      "example": "اربط حجم الكرش بالتدفق المستمر نحو الورقية والمنفحة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-stomach-detailed": {
       "title": "التشريح الدقيق للحجرات الأربع",
-      "objective": "دراسة التفاصيل السطحية والأخاديد الفاصلة في نموذج OVCanatomy.",
+      "objective": "دراسة المورفولوجيا الخارجية والأخاديد الفاصلة بين الحجرات الأربع لمعدة المجترات.",
       "prerequisite": "فسيولوجيا الجهاز الهضمي المجتر.",
-      "explanation": "يوفر نموذج OVCanatomy مأخوذاً من معدة بقرة حقيقية مثبتة نوافذ تشريحية تُبرز الأخاديد الفاصلة بين الحجرات الأربع.",
+      "explanation": "تُظهر معدة الأبقار تنظيماً خارجياً مميزاً تفصل فيه أخاديد عميقة بين الكرش والقلنسوة والورقية والمنفحة، بما يعكس دور كل حجرة في التخمير والهضم.",
       "terminology": [
         {
           "term": "الأخدود الكرشي الشبكي",
           "definition": "الحد التشريحي والوظيفي بين الكرش والشبكية."
         }
       ],
-      "example": "اعزل كل حجرة على حدة لمراجعة انحناءاتها."
+      "example": "اعزل كل حجرة على حدة لمراجعة انحناءاتها.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-intestines": {
       "title": "ديناميكا الأمعاء والكبد والبنكرياس",
@@ -406,7 +531,12 @@
         }
       ],
       "example": "أظهر الكبد والبنكرياس والمنفحة والأمعاء الدقيقة معاً.",
-      "limitationNote": "المرارة والأعور والمستقيم ليست مجسمات منفصلة."
+      "limitationNote": "تُشرح المرارة والأعور والمستقيم تفصيلياً ضمن الجهاز الهضمي للمجترات.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-urinary-repro": {
       "title": "الأجهزة البولية والتناسلية والغدة الثديية",
@@ -424,7 +554,12 @@
         }
       ],
       "example": "اجعل الجلد شفافاً لمحاذاة الرحم والمبيضين مع الضرع.",
-      "limitationNote": "الحالبان والإحليل والغدد الكظرية والجهاز الذكري غير متوفرة."
+      "limitationNote": "الحالبان والإحليل والغدد الكظرية والجهاز الذكري غير متوفرة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-relationships": {
       "title": "الخلاصة الطوبوغرافية الوظيفية",
@@ -437,7 +572,12 @@
           "definition": "الكرش في اليسار والكبد والأمعاء في اليمين."
         }
       ],
-      "example": "بدّل بين المنظورين الأيسر والأيمن لترسيخ هذا التوزع."
+      "example": "بدّل بين المنظورين الأيسر والأيمن لترسيخ هذا التوزع.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-challenge": {
       "title": "التحدي المتقدم — سيناريو بيطري",
@@ -450,7 +590,12 @@
           "definition": "حالة هضمية شائعة بعد الولادة في الأبقار الحلوب."
         }
       ],
-      "example": "أكمل اختبار المتقدم لإثبات الإتقان."
+      "example": "أكمل اختبار المتقدم لإثبات الإتقان.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-udder-hooves": {
       "title": "الضرع والقرون والأظلاف المشقوقة",
@@ -468,7 +613,12 @@
         }
       ],
       "example": "تأمل الضرع والحوافر على النموذج الخارجي.",
-      "limitationNote": "الحوافر في النموذج المصدر غير مفصولة إلى ظلفين هندسياً."
+      "limitationNote": "الحوافر في النموذج المصدر غير مفصولة إلى ظلفين هندسياً.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     }
   },
   "quizzes": {
@@ -489,9 +639,9 @@
     },
     "cow-b-q2": {
       "prompt": "انقر على القلب في النموذج ثلاثي الأبعاد للبقرة.",
-      "correctFeedback": "أحسنت! حددت القلب الحقيقي (مسح Visible Heart Lab) عبر النافذة القلبية.",
+      "correctFeedback": "أحسنت! لقد حدّدت موقع القلب في المنصف البطني عبر النافذة القلبية.",
       "genericWrongFeedback": "ابحث في منتصف الصدر بين الرئتين الشفافتين.",
-      "limitationNote": "تظهر الرئتان شفافتين تلقائياً لأنهما تغطيان القلب بالكامل في ملف GLB المصدري."
+      "limitationNote": "تتيح النافذة القلبية إظهار الرئتين بشفافية لرؤية موقع القلب بوضوح داخل المنصف."
     },
     "cow-b-q3": {
       "prompt": "انقر على الكرش، أكبر حجرات المعدة الأربع.",
@@ -709,7 +859,7 @@
       "prompt": "انقر على العضلة الألوية السطحية (جزء من gluteobiceps في البقرة الحية).",
       "correctFeedback": "أحسنت! لاحظ أنها تلتحم في الأبقار الحية مع ذات الرأسين الفخذية.",
       "genericWrongFeedback": "ابحث على الجانب الخارجي لمنطقة الورك والكفل.",
-      "limitationNote": "تبقى العضلتان منفصلتين في ملف GLB المصدري."
+      "limitationNote": "تشكل العضلتان وحدة وظيفية واحدة لدى الأبقار الحية تُعرف بالعضلة الألوية الفخذية."
     },
     "cow-a-q8": {
       "prompt": "بعد الولادة تمددت المنفحة بالغاز وانزلقت إلى اليسار تحت الكرش. ما التشخيص؟",

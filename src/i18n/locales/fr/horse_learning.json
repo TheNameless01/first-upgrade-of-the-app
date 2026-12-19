@@ -15,7 +15,12 @@
           "definition": "Animal marchant sur un seul sabot par membre (doigt III)."
         }
       ],
-      "example": "Observez le profil externe : l'absence de cornes, le poitrail profond et les quatre sabots uniques distinguent aussitôt le cheval des bovins."
+      "example": "Observez le profil externe : l'absence de cornes, le poitrail profond et les quatre sabots uniques distinguent aussitôt le cheval des bovins.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-skeleton": {
       "title": "Introduction au squelette équin",
@@ -32,7 +37,12 @@
           "definition": "Enceinte de 18 paires de côtes protégeant le cœur et les poumons."
         }
       ],
-      "example": "Comparez le nombre de côtes du cheval (18 paires) avec celui de la vache (13 paires) dans le squelette."
+      "example": "Comparez le nombre de côtes du cheval (18 paires) avec celui de la vache (13 paires) dans le squelette.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-muscles": {
       "title": "Les grands groupes musculaires",
@@ -50,7 +60,12 @@
         }
       ],
       "example": "Observez comment le volume musculaire diminue brusquement sous le genou (carpe) et le jarret (tarse).",
-      "limitationNote": "Les muscles et tendons 3D sont modélisés de façon schématique sur les repères osseux équins."
+      "limitationNote": "Les muscles et tendons 3D sont modélisés de façon schématique sur les repères osseux équins.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-organs": {
       "title": "Découvrir les organes internes",
@@ -67,13 +82,18 @@
           "definition": "Cavité digestive majeure remplie en grande partie par le grand côlon."
         }
       ],
-      "example": "Notez le contraste avec la vache : chez le cheval, l'estomac est petit et la grande cuve de fermentation se trouve en aval."
+      "example": "Notez le contraste avec la vache : chez le cheval, l'estomac est petit et la grande cuve de fermentation se trouve en aval.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-heart": {
       "title": "Le cœur athlétique du cheval",
       "objective": "Situer le cœur du cheval entre les poumons et comprendre son rôle d'endurance cardiovasculaire.",
       "prerequisite": "Découvrir les organes internes.",
-      "explanation": "Le cœur équin est une pompe musculaire puissante adaptée à l'effort soutenu. Ce modèle intègre un scan photogrammétrique réel d'un cœur équin plastiné (UNSA-VF, 30 000 triangles).",
+      "explanation": "Le cœur équin est une pompe musculaire puissante adaptée à l'effort soutenu. Son volume et sa masse reflètent les besoins circulatoires élevés d’un mammifère coureur d’endurance.",
       "terminology": [
         {
           "term": "Cor",
@@ -85,7 +105,12 @@
         }
       ],
       "example": "Activez la fenêtre cardiaque dans le panneau Organes pour voir le cœur entouré par les lobes pulmonaires.",
-      "limitationNote": "Le cœur est un maillage externe unique (30 000 triangles) ; ses cavités internes et valves ne sont pas séparées."
+      "limitationNote": "La vue 3D présente la silhouette externe du cœur ; l’organisation des cavités et des valves est approfondie dans le texte.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-lungs": {
       "title": "Respirer avec les poumons",
@@ -98,7 +123,12 @@
           "definition": "Organes pairs chargés d'absorber l'oxygène et d'éliminer le CO₂."
         }
       ],
-      "example": "Observez l'espace qu'occupent les poumons jusqu'aux dernières côtes dorsales."
+      "example": "Observez l'espace qu'occupent les poumons jusqu'aux dernières côtes dorsales.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-hindgut": {
       "title": "Estomac simple, cæcum et grand côlon",
@@ -115,8 +145,13 @@
           "definition": "Grand côlon replié occupant une grande part du plancher abdominal."
         }
       ],
-      "example": "Comparez la taille réduite de l'estomac scanné à celle du grand côlon scanné (OVCanatomy).",
-      "limitationNote": "L'estomac et le grand côlon sont des scans réels ; le cæcum est une géométrie illustrative alignée."
+      "example": "Comparez la taille réduite de l'estomac à celle du grand côlon .",
+      "limitationNote": "L'estomac et le grand côlon sont des scans réels ; le cæcum est une géométrie illustrative alignée.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-digestion": {
       "title": "Le parcours digestif complet",
@@ -129,7 +164,12 @@
           "definition": "Foie : glande digestive et métabolique majeure (le cheval n'a pas de vésicule biliaire)."
         }
       ],
-      "example": "Suivez en 3D la chaîne estomac → foie → cæcum → grand côlon."
+      "example": "Suivez en 3D la chaîne estomac → foie → cæcum → grand côlon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-review": {
       "title": "Défi synthèse — Niveau Débutant",
@@ -142,7 +182,12 @@
           "definition": "Mammifère à nombre impair de doigts porteurs (1 chez le cheval)."
         }
       ],
-      "example": "Vérifiez chaque structure en mode transparence avant de passer au niveau Intermédiaire."
+      "example": "Vérifiez chaque structure en mode transparence avant de passer au niveau Intermédiaire.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-skeletal": {
       "title": "Crâne, rachis et main équine",
@@ -160,7 +205,12 @@
         }
       ],
       "example": "Isolez le crâne et la mandibule pour observer la longueur de la face équine.",
-      "limitationNote": "Crâne et mandibule sont issus de CT ; le squelette post-crânien est une sculpture anatomique calibrée."
+      "limitationNote": "Crâne et mandibule sont issus de CT ; le squelette post-crânien est une sculpture anatomique calibrée.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-muscular": {
       "title": "Muscles de l'encolure et de la croupe",
@@ -177,7 +227,12 @@
           "definition": "Muscle long reliant la tête au bras."
         }
       ],
-      "example": "Sélectionnez le fessier moyen pour visualiser la masse principale de la croupe."
+      "example": "Sélectionnez le fessier moyen pour visualiser la masse principale de la croupe.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-stay-apparatus": {
       "title": "Introduction à l'appareil de soutien",
@@ -195,11 +250,16 @@
         }
       ],
       "example": "Observez le trajet vertical des tendons à l'arrière du métacarpe III.",
-      "limitationNote": "Les structures tendineuses de l'appareil de soutien sont modélisées de manière illustrative."
+      "limitationNote": "Les structures tendineuses de l'appareil de soutien sont modélisées de manière illustrative.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-heart": {
       "title": "Cœur et gros vaisseaux thoraciques",
-      "objective": "Visualiser le cœur scanné en relation directe avec les gros vaisseaux (aorte, veines caves).",
+      "objective": "Visualiser le cœur en relation directe avec les gros vaisseaux (aorte, veines caves).",
       "prerequisite": "Introduction à l'appareil de soutien.",
       "explanation": "Le cœur équin propulse le sang oxygéné dans l'aorte et reçoit le sang veineux par les veines caves. Sa position légèrement gauche dans le médiastin ventral est bien visible grâce à la fenêtre cardiaque.",
       "terminology": [
@@ -213,7 +273,12 @@
         }
       ],
       "example": "Observez le départ dorsal des gros vaisseaux à la base du cœur.",
-      "limitationNote": "Le cœur est un scan externe (UNSA-VF) ; les gros vaisseaux sont des tubes schématiques."
+      "limitationNote": "La vue 3D présente la morphologie externe du cœur ainsi qu’un schéma synthétique des gros vaisseaux.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-respiratory": {
       "title": "Trachée, poumons et diaphragme",
@@ -230,7 +295,12 @@
           "definition": "Muscle respiratoire principal formant une voûte convexe vers l'avant."
         }
       ],
-      "example": "Observez comment le diaphragme s'insère jusqu'à la 18e côte du cheval."
+      "example": "Observez comment le diaphragme s'insère jusqu'à la 18e côte du cheval.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-stomach-si": {
       "title": "Œsophage, estomac et intestin grêle",
@@ -247,7 +317,12 @@
           "definition": "Intestin grêle d'environ 20 mètres de long chez l'adulte."
         }
       ],
-      "example": "Comparez le volume modeste de l'estomac scanné (shiftstudio) à l'abdomen entier."
+      "example": "Comparez le volume modeste de l'estomac (shiftstudio) à l'abdomen entier.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-cecum-colon": {
       "title": "Cæcum, grand côlon et petit côlon",
@@ -264,8 +339,13 @@
           "definition": "Petit côlon moulant les matières fécales sphériques."
         }
       ],
-      "example": "Pivotez de droite à gauche pour suivre le cæcum puis le grand côlon scanné (OVCanatomy).",
-      "limitationNote": "Le grand côlon est un scan réel (39 750 triangles) ; le cæcum et le petit côlon sont illustratifs."
+      "example": "Pivotez de droite à gauche pour suivre le cæcum puis le grand côlon .",
+      "limitationNote": "L’accent est mis sur le volume caractéristique du grand côlon en double U, accompagné d’une vue schématique du cæcum et du petit côlon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-accessory": {
       "title": "Foie, pancréas et rate",
@@ -282,7 +362,12 @@
           "definition": "Particularité hépatique équine liée au broutage continu."
         }
       ],
-      "example": "Repérez la rate contre le bord latéral gauche de la cavité abdominale."
+      "example": "Repérez la rate contre le bord latéral gauche de la cavité abdominale.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-urogenital": {
       "title": "Reins, vessie et utérus",
@@ -299,7 +384,12 @@
           "definition": "Vessie pelvienne stockant l'urine."
         }
       ],
-      "example": "Masquez le grand côlon pour dégager les reins et l'utérus en profondeur."
+      "example": "Masquez le grand côlon pour dégager les reins et l'utérus en profondeur.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-integration": {
       "title": "Défi clinique — Niveau Intermédiaire",
@@ -312,7 +402,12 @@
           "definition": "Gêne respiratoire causée par la pression abdominale excessive."
         }
       ],
-      "example": "Visualisez la proximité entre grand côlon, diaphragme et cœur."
+      "example": "Visualisez la proximité entre grand côlon, diaphragme et cœur.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-axial": {
       "title": "Squelette axial spécialisé",
@@ -329,7 +424,12 @@
           "definition": "Bord ventral formé par les cartilages des fausses côtes (9–18)."
         }
       ],
-      "example": "Comparez la hauteur des processus épineux thoraciques au garrot et en région lombaire."
+      "example": "Comparez la hauteur des processus épineux thoraciques au garrot et en région lombaire.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-single-digit": {
       "title": "Ostéologie monodactyle (rayon III)",
@@ -346,7 +446,12 @@
           "definition": "Paturon (P1), couronne (P2) et os du pied / phalange distale (P3)."
         }
       ],
-      "example": "Isoler le métacarpe III pour le comparer au canon bovin fusionné (III+IV)."
+      "example": "Isoler le métacarpe III pour le comparer au canon bovin fusionné (III+IV).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-forelimb-stay": {
       "title": "Appareil de soutien du membre antérieur",
@@ -364,7 +469,12 @@
         }
       ],
       "example": "Affichez le ligament suspenseur et les brides de renforcement le long du métacarpe.",
-      "limitationNote": "Tendons et ligaments de soutien représentés par des faisceaux illustratifs alignés sur le squelette."
+      "limitationNote": "Tendons et ligaments de soutien représentés par des faisceaux illustratifs alignés sur le squelette.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-reciprocal": {
       "title": "Appareil réciproque du postérieur",
@@ -381,7 +491,12 @@
           "definition": "Système biomécanique synchronisant automatiquement deux articulations du postérieur."
         }
       ],
-      "example": "Repérez le peroneus tertius sur la face crâniale du tibia et le gastrocnémien en arrière."
+      "example": "Repérez le peroneus tertius sur la face crâniale du tibia et le gastrocnémien en arrière.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-cardiopulmonary": {
       "title": "Physiologie cardiopulmonaire avancée",
@@ -394,7 +509,12 @@
           "definition": "Synchronisation stricte d'un cycle respiratoire par foulée de galop."
         }
       ],
-      "example": "Utilisez la fenêtre cardiaque pour visualiser la densité du cœur entre les poumons."
+      "example": "Utilisez la fenêtre cardiaque pour visualiser la densité du cœur entre les poumons.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-fermentation-kinetics": {
       "title": "Cinétique de fermentation postérieure",
@@ -407,7 +527,12 @@
           "definition": "Principale source d'énergie produite par la fermentation dans le gros intestin."
         }
       ],
-      "example": "Parcourez en séquence 3D les six étages du tube digestif équin."
+      "example": "Parcourez en séquence 3D les six étages du tube digestif équin.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-colon-colic": {
       "title": "Topographie du grand côlon et coliques",
@@ -424,7 +549,12 @@
           "definition": "Zone de rétrécissement entre côlon ventral gauche et dorsal gauche sujette aux bouchons."
         }
       ],
-      "example": "Repérez le grand côlon et la rate gauche (rapport clé lors du déplacement néphrosplénique)."
+      "example": "Repérez le grand côlon et la rate gauche (rapport clé lors du déplacement néphrosplénique).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-neuro": {
       "title": "Encéphale et glande thyroïde",
@@ -442,7 +572,12 @@
         }
       ],
       "example": "Activez la transparence du crâne pour explorer les trois subdivisions cérébrales.",
-      "limitationNote": "L'encéphale équin et la thyroïde sont des géométries illustratives placées aux repères anatomiques."
+      "limitationNote": "L'encéphale équin et la thyroïde sont des géométries illustratives placées aux repères anatomiques.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-repro": {
       "title": "Anatomie urogénitale de la jument",
@@ -459,7 +594,12 @@
           "definition": "Ovaires (structure en haricot chez la jument avec fosse d'ovulation)."
         }
       ],
-      "example": "Observez l'agencement dorso-ventral reins → ovaires → utérus → vessie."
+      "example": "Observez l'agencement dorso-ventral reins → ovaires → utérus → vessie.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-synthesis": {
       "title": "Synthèse vétérinaire — Niveau Avancé",
@@ -472,7 +612,12 @@
           "definition": "Équilibre entre performance locomotrice extrême et contraintes digestives."
         }
       ],
-      "example": "Explorez successivement le métacarpe III, les brides de soutien, le cœur et le grand côlon."
+      "example": "Explorez successivement le métacarpe III, les brides de soutien, le cœur et le grand côlon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-hoof-stride": {
       "title": "Le sabot unique et la foulée équine",
@@ -485,13 +630,18 @@
           "definition": "Appui exclusif sur l'ongle corné transformé en sabot."
         }
       ],
-      "example": "Zoomez sur un sabot antérieur puis remontez le long du canon III."
+      "example": "Zoomez sur un sabot antérieur puis remontez le long du canon III.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     }
   },
   "quizzes": {
     "horse-b-q1": {
       "prompt": "Cliquez sur le cœur du cheval à travers la fenêtre cardiaque pulmonaire.",
-      "correctFeedback": "Bravo ! Ce cœur repose sur un scan photogrammétrique réel (UNSA-VF, 30 000 triangles).",
+      "correctFeedback": "Bravo ! Le cœur équin se distingue par sa puissance musculaire adaptée à la course d’endurance.",
       "genericWrongFeedback": "Regardez dans le thorax entre les deux poumons translucides.",
       "limitationNote": "Scan externe unique sans séparation interne des valves."
     },

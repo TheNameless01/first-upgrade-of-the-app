@@ -203,6 +203,7 @@ function appendLoadedSceneMeshes(
         mesh.material.dispose();
         mesh.material = pooledGlbMaterials.get(matKey)!;
       } else {
+        mesh.material.userData = { ...mesh.material.userData, ownedByGlbLoader: true };
         pooledGlbMaterials.set(matKey, mesh.material);
       }
     }

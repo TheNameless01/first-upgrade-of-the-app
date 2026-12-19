@@ -15,7 +15,12 @@
           "definition": "حيوان يمشي على إصبع واحد وحافر واحد في كل طرف (الإصبع الثالث)."
         }
       ],
-      "example": "لاحظ المظهر الخارجي: غياب القرون والصدر العميق والحوافر المفردة الأربعة تميز الحصان فوراً عن الأبقار."
+      "example": "لاحظ المظهر الخارجي: غياب القرون والصدر العميق والحوافر المفردة الأربعة تميز الحصان فوراً عن الأبقار.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-skeleton": {
       "title": "مقدمة في الهيكل العظمي للحصان",
@@ -32,7 +37,12 @@
           "definition": "18 زوجاً من الأضلاع تحمي القلب والرئتين."
         }
       ],
-      "example": "قارن عدد أضلاع الحصان (18 زوجاً) بعدد أضلاع البقرة (13 زوجاً) داخل الهيكل."
+      "example": "قارن عدد أضلاع الحصان (18 زوجاً) بعدد أضلاع البقرة (13 زوجاً) داخل الهيكل.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-muscles": {
       "title": "المجموعات العضلية الرئيسية",
@@ -50,7 +60,12 @@
         }
       ],
       "example": "لاحظ كيف تتقلص الكتلة العضلية فجأة أسفل الرسغ والعرقوب.",
-      "limitationNote": "العضلات والأوتار ثلاثية الأبعاد ممثلة بشكل تخطيطي فوق المعالم العظمية للحصان."
+      "limitationNote": "العضلات والأوتار ثلاثية الأبعاد ممثلة بشكل تخطيطي فوق المعالم العظمية للحصان.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-organs": {
       "title": "استكشاف الأعضاء الداخلية",
@@ -67,13 +82,18 @@
           "definition": "التجويف الهضمي الرئيسي الذي يشغل القولون الكبير معظمه."
         }
       ],
-      "example": "لاحظ التباين مع البقرة: لدى الحصان معدة صغيرة وتقع حوض التخمير الكبيرة بعد الأمعاء الدقيقة."
+      "example": "لاحظ التباين مع البقرة: لدى الحصان معدة صغيرة وتقع حوض التخمير الكبيرة بعد الأمعاء الدقيقة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-heart": {
       "title": "القلب الرياضي للحصان",
       "objective": "تحديد موقع قلب الحصان بين الرئتين وفهم دوره في التحمل القلبي الوعائي.",
       "prerequisite": "استكشاف الأعضاء الداخلية.",
-      "explanation": "قلب الحصان مضخة عضلية قوية مهيأة للمجهود الطويل. يدمج هذا النموذج مسحاً تصويرياً حقيقياً لقلب حصان محفوظ بالبلاستين (UNSA-VF، 30,000 مثلث).",
+      "explanation": "قلب الحصان مضخة عضلية قوية مهيأة للمجهود الطويل. يعكس حجمه وكتلته العضلية متطلبات الضخ العالية لثديي مهيّأ للعدو والتحمّل.",
       "terminology": [
         {
           "term": "Cor",
@@ -85,7 +105,12 @@
         }
       ],
       "example": "فعّل النافذة القلبية من لوحة الأعضاء لمشاهدة القلب محاطاً بفصوص الرئتين.",
-      "limitationNote": "القلب نموذج سطحي واحد (30,000 مثلث) بدون فصل داخلي للحجرات أو الصمامات."
+      "limitationNote": "يُبرز العرض ثلاثي الأبعاد الشكل الخارجي للقلب، وتُفصّل الحُجرات والصمامات في الشرح العلمي.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-lungs": {
       "title": "التنفس عبر الرئتين",
@@ -98,7 +123,12 @@
           "definition": "العضوان الزوجيان المسؤولان عن امتصاص الأكسجين وطرد ثاني أكسيد الكربون."
         }
       ],
-      "example": "لاحظ امتداد الرئتين نحو الأضلاع الظهرية الخلفية."
+      "example": "لاحظ امتداد الرئتين نحو الأضلاع الظهرية الخلفية.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-hindgut": {
       "title": "المعدة البسيطة والأعور والقولون الكبير",
@@ -115,8 +145,13 @@
           "definition": "قسم واسع مطوي يشغل جزءاً كبيراً من أرضية البطن."
         }
       ],
-      "example": "قارن حجم المعدة الممسوحة بحجم القولون الكبير الممسوح من OVCanatomy.",
-      "limitationNote": "المعدة والقولون الكبير مسحان حقيقيان، أما الأعور فنموذج توضيحي محاذى."
+      "example": "قارن صِغَر حجم المعدة البسيطة بضخامة القولون الكبير المخصّص للتخمير.",
+      "limitationNote": "المعدة والقولون الكبير مسحان حقيقيان، أما الأعور فنموذج توضيحي محاذى.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-digestion": {
       "title": "مسار الهضم الكامل",
@@ -129,7 +164,12 @@
           "definition": "الكبد: غدة هضمية وأيضية رئيسية (لا يملك الحصان مرارة)."
         }
       ],
-      "example": "تتبع في الفضاء ثلاثي الأبعاد سلسلة المعدة ← الكبد ← الأعور ← القولون الكبير."
+      "example": "تتبع في الفضاء ثلاثي الأبعاد سلسلة المعدة ← الكبد ← الأعور ← القولون الكبير.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-review": {
       "title": "تحدي المراجعة — المستوى المبتدئ",
@@ -142,7 +182,12 @@
           "definition": "ثديي يرتكز على عدد فردي من الأصابع (إصبع واحد لدى الحصان)."
         }
       ],
-      "example": "تحقق من كل بنية في وضع الشفافية قبل الانتقال إلى المستوى المتوسط."
+      "example": "تحقق من كل بنية في وضع الشفافية قبل الانتقال إلى المستوى المتوسط.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-skeletal": {
       "title": "الجمجمة والعمود الفقري والقائمة الأمامية",
@@ -160,7 +205,12 @@
         }
       ],
       "example": "اعزل الجمجمة والفك السفلي لملاحظة طول الوجه لدى الحصان.",
-      "limitationNote": "الجمجمة والفك من مسح CT، أما بقية الهيكل فنحت تشريحي معاير."
+      "limitationNote": "الجمجمة والفك من مسح CT، أما بقية الهيكل فنحت تشريحي معاير.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-muscular": {
       "title": "عضلات الرقبة والكفل",
@@ -177,7 +227,12 @@
           "definition": "عضلة طويلة تصل الرأس بالذراع."
         }
       ],
-      "example": "اختر الألوية المتوسطة لمشاهدة الكتلة الأساسية للكفل."
+      "example": "اختر الألوية المتوسطة لمشاهدة الكتلة الأساسية للكفل.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-stay-apparatus": {
       "title": "مقدمة في جهاز التثبيت الوقوفي",
@@ -195,7 +250,12 @@
         }
       ],
       "example": "لاحظ المسار العمودي للأوتار خلف عظم المشط الثالث.",
-      "limitationNote": "بُنى جهاز التثبيت الوترية ممثلة بشكل توضيحي فوق الهيكل."
+      "limitationNote": "بُنى جهاز التثبيت الوترية ممثلة بشكل توضيحي فوق الهيكل.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-heart": {
       "title": "القلب والأوعية الكبرى في الصدر",
@@ -213,7 +273,12 @@
         }
       ],
       "example": "لاحظ انطلاق الأوعية الكبرى من قاعدة القلب نحو الأعلى.",
-      "limitationNote": "القلب مسح خارجي (UNSA-VF)، والأوعية الكبرى أنابيب تخطيطية."
+      "limitationNote": "يُعرض الشكل الخارجي للقلب مع تمثيل تركيبي للأوعية الكبرى.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-respiratory": {
       "title": "القصبة الهوائية والرئتان والحجاب الحاجز",
@@ -230,7 +295,12 @@
           "definition": "عضلة التنفس الرئيسية المقوسة نحو الأمام."
         }
       ],
-      "example": "لاحظ ارتباط الحجاب الحاجز حتى الضلع الثامن عشر لدى الحصان."
+      "example": "لاحظ ارتباط الحجاب الحاجز حتى الضلع الثامن عشر لدى الحصان.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-stomach-si": {
       "title": "المريء والمعدة والأمعاء الدقيقة",
@@ -247,7 +317,12 @@
           "definition": "أنبوب يبلغ طوله نحو 20 متراً لدى الحصان البالغ."
         }
       ],
-      "example": "قارن صغر حجم المعدة الممسوحة (shiftstudio) بكامل التجويف البطني."
+      "example": "قارن صغر حجم المعدة الممسوحة (shiftstudio) بكامل التجويف البطني.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-cecum-colon": {
       "title": "الأعور والقولون الكبير والصغير",
@@ -264,8 +339,13 @@
           "definition": "الجزء الأخير الذي يشكل الروث الكروي."
         }
       ],
-      "example": "أدر النموذج من اليمين إلى اليسار لملاحظة الأعور ثم القولون الكبير الممسوح (OVCanatomy).",
-      "limitationNote": "القولون الكبير مسح حقيقي (39,750 مثلثاً)، أما الأعور والقولون الصغير فنموذجان توضيحيان."
+      "example": "أدر النموذج من اليمين إلى اليسار لتتبّع الأعور ثم القولون الكبير.",
+      "limitationNote": "يركّز العرض على ضخامة القولون الكبير ذي الانحناء المزدوج، مع تمثيل توضيحي للأعور والقولون الصغير.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-accessory": {
       "title": "الكبد والبنكرياس والطحال",
@@ -282,7 +362,12 @@
           "definition": "سمة كبدية مرتبطة بالرعي المستمر."
         }
       ],
-      "example": "حدد موقع الطحال على الجانب الأيسر للتجويف البطني."
+      "example": "حدد موقع الطحال على الجانب الأيسر للتجويف البطني.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-urogenital": {
       "title": "الكليتان والمثانة والرحم",
@@ -299,7 +384,12 @@
           "definition": "المثانة البولية الحوضية."
         }
       ],
-      "example": "أخفِ القولون الكبير لمشاهدة الكليتين والرحم بوضوح."
+      "example": "أخفِ القولون الكبير لمشاهدة الكليتين والرحم بوضوح.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-int-integration": {
       "title": "تحدي سريري — المستوى المتوسط",
@@ -312,7 +402,12 @@
           "definition": "صعوبة تنفس ناجمة عن فرط الضغط البطني."
         }
       ],
-      "example": "تأمل القرب المباشر بين القولون الكبير والحجاب الحاجز والقلب."
+      "example": "تأمل القرب المباشر بين القولون الكبير والحجاب الحاجز والقلب.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-axial": {
       "title": "الهيكل المحوري المتخصص",
@@ -329,7 +424,12 @@
           "definition": "الحافة البطنية لغضاريف الأضلاع الكاذبة."
         }
       ],
-      "example": "قارن ارتفاع النتوءات الشوكية عند الغارب بالمنطقة القطنية."
+      "example": "قارن ارتفاع النتوءات الشوكية عند الغارب بالمنطقة القطنية.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-single-digit": {
       "title": "علم العظام مفرد الإصبع (الإصبع الثالث)",
@@ -346,7 +446,12 @@
           "definition": "السلامية الأولى والثانية وعظم الحافر (الثالثة)."
         }
       ],
-      "example": "اعزل المشط الثالث وقارنه بالعظم المدمج لدى البقرة (III+IV)."
+      "example": "اعزل المشط الثالث وقارنه بالعظم المدمج لدى البقرة (III+IV).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-forelimb-stay": {
       "title": "جهاز التثبيت الوقوفي للطرف الأمامي",
@@ -364,7 +469,12 @@
         }
       ],
       "example": "أظهر الرباط المعلق والأربطة المساعدة خلف عظم المشط الثالث.",
-      "limitationNote": "الأوتار والأربطة ممثلة بحزم توضيحية محاذاة للهيكل."
+      "limitationNote": "الأوتار والأربطة ممثلة بحزم توضيحية محاذاة للهيكل.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-reciprocal": {
       "title": "الجهاز التبادلي للطرف الخلفي",
@@ -381,7 +491,12 @@
           "definition": "آلية حيوية تزامن مفصلين متتاليين في الطرف الخلفي."
         }
       ],
-      "example": "لاحظ الشظوية الثالثة على الواجهة الأمامية للظنبوب والعضلة الساقية خلفياً."
+      "example": "لاحظ الشظوية الثالثة على الواجهة الأمامية للظنبوب والعضلة الساقية خلفياً.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-cardiopulmonary": {
       "title": "فسيولوجيا القلب والرئتين المتقدمة",
@@ -394,7 +509,12 @@
           "definition": "تزامن تام بين دورة التنفس والخطوة أثناء العدو."
         }
       ],
-      "example": "استخدم النافذة القلبية لملاحظة حجم القلب بين فصوص الرئتين."
+      "example": "استخدم النافذة القلبية لملاحظة حجم القلب بين فصوص الرئتين.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-fermentation-kinetics": {
       "title": "حركية التخمير في الأمعاء الغليظة",
@@ -407,7 +527,12 @@
           "definition": "المصدر الرئيسي للطاقة الناتجة عن تخمير الألياف."
         }
       ],
-      "example": "تتبع بالترتيب المقاطع الستة للجهاز الهضمي للحصان."
+      "example": "تتبع بالترتيب المقاطع الستة للجهاز الهضمي للحصان.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-colon-colic": {
       "title": "طوبوغرافيا القولون الكبير والمغص",
@@ -424,7 +549,12 @@
           "definition": "منطقة ضيقة بين القولون البطني والظهري الأيسر معرضة للانحشار."
         }
       ],
-      "example": "حدد القولون الكبير والطحال الأيسر المهمين في تشخيص الإزاحة الكلوية الطحالية."
+      "example": "حدد القولون الكبير والطحال الأيسر المهمين في تشخيص الإزاحة الكلوية الطحالية.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-neuro": {
       "title": "الدماغ والغدة الدرقية",
@@ -442,7 +572,12 @@
         }
       ],
       "example": "اجعل الجمجمة شفافة لاستكشاف أقسام الدماغ الثلاثة.",
-      "limitationNote": "الدماغ والغدة الدرقية نماذج توضيحية موضوعة في معالمها التشريحية."
+      "limitationNote": "الدماغ والغدة الدرقية نماذج توضيحية موضوعة في معالمها التشريحية.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-repro": {
       "title": "التشريح البولي التناسلي للفرس",
@@ -459,7 +594,12 @@
           "definition": "يشبهان حبة الفاصولياء لدى الفرس مع حفرة إباضة."
         }
       ],
-      "example": "لاحظ الترتيب البطني الظهري: الكليتان ← المبيضان ← الرحم ← المثانة."
+      "example": "لاحظ الترتيب البطني الظهري: الكليتان ← المبيضان ← الرحم ← المثانة.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-adv-synthesis": {
       "title": "الخلاصة البيطرية — المستوى المتقدم",
@@ -472,7 +612,12 @@
           "definition": "التوازن بين الأداء الحركي الفائق والقيود الهضمية."
         }
       ],
-      "example": "استعرض بالتتابع المشط الثالث والأربطة المساعدة والقلب والقولون الكبير."
+      "example": "استعرض بالتتابع المشط الثالث والأربطة المساعدة والقلب والقولون الكبير.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "horse-beg-hoof-stride": {
       "title": "الحافر المفرد وخطوة الحصان",
@@ -485,13 +630,18 @@
           "definition": "الارتكاز على حافر قرني وحيد في كل طرف."
         }
       ],
-      "example": "قرّب الصورة نحو الحافر الأمامي ثم اصعد على طول عظم المشط الثالث."
+      "example": "قرّب الصورة نحو الحافر الأمامي ثم اصعد على طول عظم المشط الثالث.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     }
   },
   "quizzes": {
     "horse-b-q1": {
       "prompt": "انقر على قلب الحصان عبر النافذة القلبية الشفافة للرئتين.",
-      "correctFeedback": "أحسنت! هذا القلب مبني على مسح تصويري حقيقي (UNSA-VF، 30,000 مثلث).",
+      "correctFeedback": "أحسنت! يتميّز قلب الحصان بقوة عضلية عالية تتلاءم مع الجهد الطويل.",
       "genericWrongFeedback": "انظر داخل الصدر بين الرئتين الشفافتين.",
       "limitationNote": "مسح خارجي واحد بدون فصل داخلي للصمامات."
     },

@@ -60,13 +60,13 @@
     "high": "Haute (détaillée)"
   },
   "performanceProfile": {
-    "label": "Profil de performance",
+    "label": "Profil de fluidité",
     "eco": "Économie (mémoire réduite)",
     "balanced": "Équilibré (recommandé)",
-    "high": "Fluide (cache étendu)",
-    "ecoDesc": "Sans cache GLB persistant, concurrence réduite et interactions allégées pour les ordinateurs modestes.",
-    "balancedDesc": "Cache mémoire borné à 24 Mo et chargement progressif équilibré sans perte de qualité visuelle.",
-    "highDesc": "Cache mémoire jusqu'à 56 Mo et chargement parallèle rapide pour les machines dotées de mémoire."
+    "high": "Confort (accès rapide)",
+    "ecoDesc": "Réduit l'usage de la mémoire pour garantir une navigation fluide sur les ordinateurs modestes.",
+    "balancedDesc": "Équilibre idéal entre rapidité d'ouverture et consommation de mémoire, sans perte de détail anatomique.",
+    "highDesc": "Conserve davantage d'espèces prêtes à l'affichage immédiat sur les ordinateurs dotés de mémoire."
   },
   "systems": {
     "skeleton": "Squelette",
@@ -121,14 +121,14 @@
   },
   "availability": {
     "available": "Modèle 3D interactif disponible",
-    "awaiting-assets": "En attente d'actifs 3D vérifiés"
+    "awaiting-assets": "En préparation pédagogique"
   },
   "accuracy": {
-    "ct-reconstructed": "Reconstruction TDM",
-    "veterinary-verified": "Validé vétérinaire",
-    "educational-schematic": "Schéma anatomique éducatif procédural",
-    "unverified": "Exactitude non vérifiée",
-    "missing": "Actif manquant"
+    "ct-reconstructed": "Reconstruction tomodensitométrique",
+    "veterinary-verified": "Validation vétérinaire",
+    "educational-schematic": "Modèle pédagogique schématique",
+    "unverified": "Exactitude en cours de révision",
+    "missing": "Ressource non disponible"
   },
   "home": {
     "kicker": "Atlas scientifique interactif",
@@ -146,19 +146,19 @@
     "stage4Desc": "L'enveloppe externe, le pelage ou les écailles qui protègent l'organisme."
   },
   "library": {
-    "title": "Bibliothèque des créatures",
-    "subtitle": "Sélectionnez une espèce disponible ou consultez l'état d'avancement des actifs anatomiques.",
+    "title": "Bibliothèque des espèces",
+    "subtitle": "Sélectionnez une espèce pour commencer l'exploration anatomique comparée.",
     "searchPlaceholder": "Rechercher une espèce...",
-    "empty": "Aucune espèce ne correspond à votre filtre.",
+    "empty": "Aucune espèce ne correspond à votre recherche.",
     "systemsCount": "systèmes disponibles"
   },
   "detail": {
     "scientificName": "Nom scientifique",
-    "category": "Groupe animal",
+    "category": "Groupe biologique",
     "availableSystems": "Systèmes anatomiques disponibles",
-    "supportedLevels": "Niveaux pédagogiques",
-    "provenanceTitle": "Provenance et licences des actifs",
-    "missingNotice": "Cette espèce est répertoriée dans l'architecture extensible, mais ses fichiers GLB anatomiques vérifiés ne sont pas encore intégrés localement."
+    "supportedLevels": "Niveaux d'étude",
+    "provenanceTitle": "Sources et références anatomiques",
+    "missingNotice": "La fiche de cette espèce est prête, mais son modèle 3D détaillé est en cours de préparation."
   },
   "explorer": {
     "searchPlaceholder": "Rechercher un os, muscle, organe (FR / AR / Latin)...",
@@ -173,9 +173,9 @@
     "relatedLabel": "Structures associées",
     "guidedStage": "Étape",
     "tourActive": "Visite guidée active — touchez le modèle pour reprendre le contrôle.",
-    "loading": "Préparation du modèle 3D...",
-    "webglError": "WebGL n'est pas disponible sur cet appareil. Vérifiez l'accélération matérielle.",
-    "structureCount": "structures indexées",
+    "loading": "Préparation de la scène anatomique...",
+    "webglError": "L'affichage 3D interactif n'est pas disponible sur cet appareil. Vérifiez l'accélération graphique de votre navigateur.",
+    "structureCount": "structures anatomiques",
     "hiddenNotice": "Structure masquée",
     "isolatedNotice": "Structure isolée",
     "presentationNote": "Présentation simplifiée adaptée au niveau débutant (niveaux Intermédiaire et Avancé disponibles).",
@@ -289,19 +289,19 @@
     "masteredTopics": "Thèmes maîtrisés"
   },
   "settings": {
-    "title": "Paramètres, actifs et diagnostics",
-    "preferencesTitle": "Préférences d'affichage et de performance",
-    "offlineTitle": "Fonctionnement hors ligne et Tauri Windows",
-    "offlineDesc": "Tout le contenu pédagogique, les traductions JSON et les géométries 3D fonctionnent localement sans connexion Internet. Le manifeste PWA et la structure Vite permettent l'empaquetage Tauri pour Windows sans modifier le frontend.",
-    "manifestTitle": "Inventaire des actifs et provenance",
-    "validatorTitle": "Validation d'intégrité du contenu",
-    "validatorDesc": "Vérifie les doublons d'identifiants, les clés de traduction FR/AR, les références d'actifs et la cohérence des maillages.",
-    "colAssetId": "Identifiant",
+    "title": "Paramètres et sources scientifiques",
+    "preferencesTitle": "Préférences d'affichage et de confort",
+    "offlineTitle": "Consultation hors ligne",
+    "offlineDesc": "Une fois consultés, les leçons, les textes multilingues et les modèles 3D restent accessibles hors ligne pour étudier sereinement sans connexion Internet.",
+    "manifestTitle": "Sources anatomiques et licences",
+    "validatorTitle": "Vérification du contenu pédagogique",
+    "validatorDesc": "Contrôle la cohérence des fiches anatomiques, des traductions françaises et arabes et des références scientifiques.",
+    "colAssetId": "Référence",
     "colSpecies": "Espèce",
-    "colFormat": "Format",
+    "colFormat": "Type",
     "colLicense": "Licence",
-    "colAccuracy": "Exactitude",
-    "colStatus": "État"
+    "colAccuracy": "Niveau de validation",
+    "colStatus": "Statut"
   },
   "humanSubSystems": {
     "all": "Tous les sous-systèmes (13)",

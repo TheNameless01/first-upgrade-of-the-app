@@ -16,7 +16,12 @@
         }
       ],
       "example": "يشبه الفراء معطفاً مرناً يرافق حركة القط دون أن يعيق قفزاته.",
-      "limitationNote": "الشوارب (الأهداب الحسية) ووسائد القدم غير مفصولة كأشكال مستقلة داخل النموذج."
+      "limitationNote": "الشوارب (الأهداب الحسية) ووسائد القدم غير مفصولة كأشكال مستقلة داخل النموذج.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-skeleton": {
       "title": "مقدمة في الهيكل العظمي",
@@ -34,7 +39,12 @@
         }
       ],
       "example": "فكّر في الأضلاع كسلة حماية مرنة تتسع قليلاً عندما يتنفس القط.",
-      "limitationNote": "يعتمد هيكل القط على نموذج سنّوري واقعي يجمع بين مسح الجمجمة وإعادة البناء التشريحي."
+      "limitationNote": "يعتمد هيكل القط على نموذج سنّوري واقعي يجمع بين مسح الجمجمة وإعادة البناء التشريحي.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-muscles": {
       "title": "مقدمة في العضلات",
@@ -52,7 +62,12 @@
         }
       ],
       "example": "مثل أربطة مطاطية قوية، تعمل العضلات في أزواج لثني المفصل ثم مدّه.",
-      "limitationNote": "في مستوى المبتدئين تُجمع العضلات الصغيرة ضمن مناطق كبيرة سهلة التعرّف."
+      "limitationNote": "في مستوى المبتدئين تُجمع العضلات الصغيرة ضمن مناطق كبيرة سهلة التعرّف.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-organs": {
       "title": "اكتشاف الأعضاء الداخلية",
@@ -70,7 +85,12 @@
         }
       ],
       "example": "في وضع النافذة القلبية تصبح الرئتان شفافتين حتى يظهر القلب بوضوح بينهما.",
-      "limitationNote": "في ملف GLB الأصلي تحيط الرئتان بالقلب بالكامل؛ لذا فُعّلت النافذة القلبية افتراضياً ليظهر القلب ويكون قابلاً للنقر."
+      "limitationNote": "تُفعَّل النافذة القلبية افتراضياً لإظهار الرئتين بشفافية وإبراز موقع القلب بوضوح داخل المنصف.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-heart": {
       "title": "القلب ودوران الدم",
@@ -88,7 +108,12 @@
         }
       ],
       "example": "تخيّل مضخة هادئة لا تتوقف أبداً؛ مع كل نبضة ترسل الدم حتى أطراف الأذنين والقوائم.",
-      "limitationNote": "القلب مجسّم حقيقي مستقل يقع بين الأضلاع ٣ إلى ٦؛ وتُشرح حُجراته الداخلية بدءاً من المستوى المتوسط."
+      "limitationNote": "القلب مجسّم حقيقي مستقل يقع بين الأضلاع ٣ إلى ٦؛ وتُشرح حُجراته الداخلية بدءاً من المستوى المتوسط.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-lungs": {
       "title": "التنفس والرئتان",
@@ -106,7 +131,12 @@
         }
       ],
       "example": "تشبه الرئتان إسفنجتين ورديتين خفيفتين تمتلئان بالهواء في كل نفس.",
-      "limitationNote": "تُعرض الرئتان بشكل شبه شفاف أثناء استكشاف الصدر لإبقاء القلب واضحاً."
+      "limitationNote": "تُعرض الرئتان بشكل شبه شفاف أثناء استكشاف الصدر لإبقاء القلب واضحاً.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-digestion": {
       "title": "الهضم",
@@ -124,7 +154,12 @@
         }
       ],
       "example": "تعمل المعدة كخلاط لطيف يهيئ الطعام قبل أن تستخلص الأمعاء منه الطاقة.",
-      "limitationNote": "تجويف الفم واللسان والمرارة المنفصلة ليست موجودة كمجسّمات مستقلة."
+      "limitationNote": "تُفصَّل تجويف الفم واللسان والمرارة في الشرح استكمالاً للأعضاء البطنية الرئيسية.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-review": {
       "title": "تحدي المراجعة — مبتدئ",
@@ -138,7 +173,12 @@
         }
       ],
       "example": "حاول العثور في جولة واحدة على الدماغ والقلب والرئتين والمعدة والعمود الفقري.",
-      "limitationNote": "استخدم قسم الاختبارات في مستوى المبتدئ لتسجيل نتائجك حسب الموضوع."
+      "limitationNote": "استخدم قسم الاختبارات في مستوى المبتدئ لتسجيل نتائجك حسب الموضوع.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-skeleton": {
       "title": "تقسيمات الهيكل العظمي للقط",
@@ -156,7 +196,12 @@
         }
       ],
       "example": "أثناء الجري تنثني المنطقة القطنية ثم تمتد كنابض لتوسيع خطوة القط.",
-      "limitationNote": "يتضمن النموذج الفقرات C1–C7 وT1–T13 وL1–L7 والعجز وCd1–Cd17."
+      "limitationNote": "يتضمن النموذج الفقرات C1–C7 وT1–T13 وL1–L7 والعجز وCd1–Cd17.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-muscles": {
       "title": "المجموعات العضلية الكبرى",
@@ -174,7 +219,12 @@
         }
       ],
       "example": "عند الهبوط تتحكم باسطات الطرف الأمامي في سرعة النزول لحماية المفاصل.",
-      "limitationNote": "تظهر العضلات العميقة الفردية بشكل كامل في المستوى المتقدم."
+      "limitationNote": "تظهر العضلات العميقة الفردية بشكل كامل في المستوى المتقدم.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-organs": {
       "title": "تنظيم الأعضاء الداخلية",
@@ -192,7 +242,12 @@
         }
       ],
       "example": "لاحظ موقع الكبد خلف الحجاب الحاجز مباشرةً وملامسته للمعدة.",
-      "limitationNote": "الفص الأيمن للبنكرياس والمستقيم مُمثّلان توضيحياً كمكمّل لمسح الأشعة المقطعية."
+      "limitationNote": "الفص الأيمن للبنكرياس والمستقيم مُمثّلان توضيحياً كمكمّل لمسح الأشعة المقطعية.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-heart": {
       "title": "حُجرات القلب والدورة الدموية",
@@ -214,7 +269,12 @@
         }
       ],
       "example": "يمتلك البطين الأيسر أسمك جدار لأنه يدفع الدم إلى كافة أنحاء الجسم.",
-      "limitationNote": "ملاحظة شفافية 3D: القلب في ملف GLB عبارة عن مجسّم خارجي واحد؛ وتُشرح الحُجرات الأربع والصمامات نظرياً."
+      "limitationNote": "يُبرز العرض ثلاثي الأبعاد الشكل الخارجي للقلب، بينما تُشرح الحُجرات الأربع والصمامات نصياً.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-respiratory": {
       "title": "التشريح التنفسي والحجاب الحاجز",
@@ -232,7 +292,12 @@
         }
       ],
       "example": "يعمل الحجاب الحاجز كمكبس محقنة يسحب الهواء النقي إلى داخل الرئتين.",
-      "limitationNote": "التجويف الأنفي والبلعوم والحنجرة والشعب الهوائية ليست مفصولة كمجسّمات مستقلة."
+      "limitationNote": "تُستعرض الممرات الهوائية العليا وتفرعات الشعب الهوائية في الشرح استكمالاً للرؤية العامة.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-digestive": {
       "title": "التشريح الهضمي التفصيلي",
@@ -250,7 +315,12 @@
         }
       ],
       "example": "رغم مجاورة الطحال للمعدة يساراً، إلا أن وظيفته مناعية ودموية وليست هضمية.",
-      "limitationNote": "المرارة مدمجة ضمن حجم الكبد المقطعي، والأعور والمستقيم غير مفصولَين."
+      "limitationNote": "المرارة مدمجة ضمن حجم الكبد المقطعي، والأعور والمستقيم غير مفصولَين.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-urinary": {
       "title": "التشريح البولي",
@@ -268,7 +338,12 @@
         }
       ],
       "example": "تستطيع القطط تركيز بولها بكفاءة عالية انعكاساً لتكيّفها مع البيئات الجافة.",
-      "limitationNote": "الحالبان والإحليل غير مفصولَين كمجسّمات قابلة للنقر بشكل مستقل."
+      "limitationNote": "يُشرح مسار الحالبين والإحليل نصياً استكمالاً لاستعراض الكليتين والمثانة.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-systems": {
       "title": "العلاقات بين الأجهزة",
@@ -282,7 +357,12 @@
         }
       ],
       "example": "أثناء الجري يرفع احتياج العضلات للأكسجين معدل ضربات القلب والتنفس معاً.",
-      "limitationNote": "الأعصاب المحيطية والأوعية الطرفية الدقيقة غير ممثلة في النموذج."
+      "limitationNote": "الأعصاب المحيطية والأوعية الطرفية الدقيقة غير ممثلة في النموذج.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-review": {
       "title": "تحدي التركيب — متوسط",
@@ -296,7 +376,12 @@
         }
       ],
       "example": "قارن بين مسار المريء (الغذاء) والقصبة الهوائية (الهواء) في منطقة العنق.",
-      "limitationNote": "تُسجّل دقة المستوى المتوسط بشكل مستقل عن التصفح الحر."
+      "limitationNote": "تُسجّل دقة المستوى المتوسط بشكل مستقل عن التصفح الحر.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-skeleton": {
       "title": "تشريح عظام القط المتقدم",
@@ -314,7 +399,12 @@
         }
       ],
       "example": "بخلاف الكلب الذي يمتلك عظم قضيب نامياً، يغيب هذا العظم المتطور في هيكل القط.",
-      "limitationNote": "الترقوة والعظم اللامي مُمثّلان توضيحياً بينما الجمجمة والفك مأخوذان من مسح حقيقي."
+      "limitationNote": "الترقوة والعظم اللامي مُمثّلان توضيحياً بينما الجمجمة والفك مأخوذان من مسح حقيقي.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-muscles": {
       "title": "التخصصات العضلية للقط",
@@ -332,7 +422,12 @@
         }
       ],
       "example": "الجمع بين الترقوة الطافية والعضلة العضدية الكعبرية والمخالب القابلة للسحب يفسّر دقة الطرف الأمامي للقط.",
-      "limitationNote": "لا تُدرج المنشأ والمرتكز إلا حيثما تكون موثقة؛ وبعض العضلات العميقة الدقيقة غير مدرجة في النموذج."
+      "limitationNote": "لا تُدرج المنشأ والمرتكز إلا حيثما تكون موثقة؛ وبعض العضلات العميقة الدقيقة غير مدرجة في النموذج.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-thorax": {
       "title": "التشريح الطبوغرافي للصدر",
@@ -350,7 +445,12 @@
         }
       ],
       "example": "يُسمع صوت قلب القط سريرياً غالباً بين الحيزين الوربيين الرابع والسادس.",
-      "limitationNote": "تعوّض شفافية الرئتين الافتراضية غياب ثلمة قلبية واسعة في مجسّم الرئة الأصلي."
+      "limitationNote": "تعوّض شفافية الرئتين الافتراضية غياب ثلمة قلبية واسعة في مجسّم الرئة الأصلي.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-cardio": {
       "title": "الجهاز القلبي الوعائي والأوعية الكبرى",
@@ -368,7 +468,12 @@
         }
       ],
       "example": "بعكس الشرايين الجهازية، يحمل الشريان الرئوي دماً قليل الأكسجين.",
-      "limitationNote": "قيد هندسي موثّق: الأوعية الكبرى مجمّعة في مجسّم واحد (cat_visceral_great-vessels) ولا تتضمن الصمامات أو الحُجرات كأشكال مستقلة."
+      "limitationNote": "تُعرض الأوعية الكبرى بصورة تركيبية لتوضيح المحور الوعائي الرئيسي، بينما تُفصّل الصمامات والحُجرات في الشرح العلمي.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-respiratory": {
       "title": "العلاقات التنفسية والعنقية",
@@ -386,7 +491,12 @@
         }
       ],
       "example": "في الفتق الحجابي تنزاح أحشاء البطن إلى الصدر فتضغط مباشرةً على الرئتين وتعيق التنفس.",
-      "limitationNote": "فصا الغدة الدرقية والقصبة الهوائية مُمثّلان توضيحياً وفق المعالم الهيكلية."
+      "limitationNote": "فصا الغدة الدرقية والقصبة الهوائية مُمثّلان توضيحياً وفق المعالم الهيكلية.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-digestive": {
       "title": "الطوبوغرافيا الهضمية في البطن",
@@ -404,7 +514,12 @@
         }
       ],
       "example": "تضمنت بيانات الأشعة الأصلية تبديلاً في أسماء الطحال والبنكرياس والمعدة، وقد صُحّح هذا الخطأ عند إعادة البناء.",
-      "limitationNote": "الفص الأيمن للبنكرياس والمستقيم توضيحيان، والمرارة غير مفصولة عن حجم الكبد."
+      "limitationNote": "الفص الأيمن للبنكرياس والمستقيم توضيحيان، والمرارة غير مفصولة عن حجم الكبد.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-urogenital": {
       "title": "التشريح البولي التناسلي",
@@ -422,7 +537,12 @@
         }
       ],
       "example": "يساعد موقع الكليتين بالنسبة للفقرات القطنية في قراءة الصور الشعاعية للبطن.",
-      "limitationNote": "الغدتان الكظريتان والحالبان المنفصلان والجهاز التناسلي الأنثوي غير متوفرة حالياً في ملفات GLB."
+      "limitationNote": "تُشرح الغدتان الكظريتان ومسار الحالبين والأعضاء التناسلية الأنثوية نصياً استكمالاً لاستعراض الكليتين والمثانة.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-orientation": {
       "title": "توجّه الدماغ والمقارنة التشريحية",
@@ -440,7 +560,12 @@
         }
       ],
       "example": "المخالب القابلة للسحب مع الترقوة الأثرية والمخيخ المتخصص تشرح قدرات القط الفريدة.",
-      "limitationNote": "الجهاز العصبي المحيطي غير ممثّل في النموذج."
+      "limitationNote": "الجهاز العصبي المحيطي غير ممثّل في النموذج.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-challenge": {
       "title": "التحدي التكاملي المتقدم للقط",
@@ -454,7 +579,12 @@
         }
       ],
       "example": "فسّر سبب تأثّر التبادل الغازي الرئوي فوراً عند إصابة الحجاب الحاجز.",
-      "limitationNote": "راجع بطاقة مصادر الأصول للتحقق من مرجع كل عضو قبل التعميم السريري."
+      "limitationNote": "راجع بطاقة مصادر الأصول للتحقق من مرجع كل عضو قبل التعميم السريري.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-paw-agility": {
       "title": "مرونة كف القط",
@@ -468,7 +598,12 @@
         }
       ],
       "example": "قرّب الصورة نحو الأطراف الأمامية والخلفية.",
-      "speciesFact": "يمتلك القط خمسة أصابع في اليد وأربعة في القدم."
+      "speciesFact": "يمتلك القط خمسة أصابع في اليد وأربعة في القدم.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-brain-senses": {
       "title": "دماغ القط وحواسه",
@@ -481,7 +616,12 @@
           "definition": "قدرة فطرية على الاعتدال أثناء السقوط."
         }
       ],
-      "example": "فعّل شفافية الجمجمة لتحديد الدماغ."
+      "example": "فعّل شفافية الجمجمة لتحديد الدماغ.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-tail-claws": {
       "title": "الذيل والمخالب القابلة للانسحاب والإبصار",
@@ -494,7 +634,12 @@
           "definition": "مخفية داخل أغمادها برباط مرن."
         }
       ],
-      "example": "اعزل الذيل ثم المخالب ثم العينين."
+      "example": "اعزل الذيل ثم المخالب ثم العينين.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-thyroid-neuro": {
       "title": "الغدة الدرقية والمخيخ وتخصصات القط",
@@ -507,7 +652,12 @@
           "definition": "عضلة مميزة لدى القط تغيب في الكلب."
         }
       ],
-      "example": "اعرض الترقوة الحرة والمخيخ والعضلة الذيلية الفخذية معاً."
+      "example": "اعرض الترقوة الحرة والمخيخ والعضلة الذيلية الفخذية معاً.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     }
   },
   "quizzes": {
@@ -603,7 +753,7 @@
         "three": "القلب ذو ٣ حُجرات يميّز البرمائيات ومعظم الزواحف.",
         "five": "يتكوّن قلب الثدييات دائماً من ٤ حُجرات فقط."
       },
-      "limitationNote": "تُدرّس الحُجرات الأربع نظرياً لأن مجسّم القلب في GLB عبارة عن غلاف خارجي واحد."
+      "limitationNote": "يُعرض الشكل الخارجي للقلب ثلاثي الأبعاد، بينما تُفصّل الحُجرات الأربع والصمامات في الشرح التشريحي."
     },
     "cat-i-q2": {
       "prompt": "انقر على الأوعية الكبرى (الأبهر والأوردة الجوفاء) المتصلة بالقلب.",
@@ -707,7 +857,7 @@
       },
       "correctFeedback": "إتقان كامل! ميّزت بوضوح بين العود الوريدي والدورة الرئوية والضخ الجهازي.",
       "genericWrongFeedback": "تذكّر: الوريدان الأجوفان يصبان في القلب الأيمن ثم الدورة الرئوية قبل القلب الأيسر والأبهر.",
-      "limitationNote": "الصمامات والحُجرات الداخلية غير مفصولة كمجسّمات مستقلة في ملف GLB."
+      "limitationNote": "تُفصّل الصمامات والحُجرات الداخلية في الشرح استكمالاً لرؤية السطح الخارجي للقلب."
     },
     "cat-a-q4": {
       "prompt": "سيناريو سريري: عند حدوث فتق حجابي بعد صدمة لدى القط، ما الأثر الميكانيكي الأول الذي يظهر؟",

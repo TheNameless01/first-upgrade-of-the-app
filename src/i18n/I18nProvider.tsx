@@ -164,10 +164,11 @@ const LEARNING_IMPORTERS: Record<
   },
 };
 
-export async function loadLanguageCore(lang: LanguageCode): Promise<void> {
+export async function loadLanguageCore(lang: LanguageCode): Promise<boolean> {
   const cache = LANG_CACHE[lang];
-  if (cache.common && cache.education) return;
-  return dedup(`core:${lang}`, async () => {
+  if (cache.common && cache.education) return false;
+  let loaded = false;
+  await dedup(`core:${lang}`, async () => {
     if (lang === 'ar') {
       const [commonMod, eduMod] = await Promise.all([
         import('./locales/ar/common.json'),
@@ -175,14 +176,18 @@ export async function loadLanguageCore(lang: LanguageCode): Promise<void> {
       ]);
       cache.common = commonMod.default as Record<string, unknown>;
       cache.education = eduMod.default as Record<string, unknown>;
+      loaded = true;
     }
   });
+  return loaded;
 }
 
-export async function loadAnatomyBundle(lang: LanguageCode): Promise<void> {
+export async function loadAnatomyBundle(lang: LanguageCode): Promise<boolean> {
   const cache = LANG_CACHE[lang];
-  if (cache.anatomyLoaded) return;
-  return dedup(`anatomy:${lang}`, async () => {
+  if (cache.anatomyLoaded) return false;
+  let loaded = false;
+  await dedup(`anatomy:${lang}`, async () => {
+    if (cache.anatomyLoaded) return;
     const mod =
       lang === 'fr'
         ? await import('./locales/fr/anatomy.json')
@@ -191,29 +196,37 @@ export async function loadAnatomyBundle(lang: LanguageCode): Promise<void> {
     Object.assign(cache.creatures, data.creatures);
     Object.assign(cache.structures, data.structures);
     cache.anatomyLoaded = true;
+    loaded = true;
   });
+  return loaded;
 }
 
-export async function loadHumanAnatomyBundle(lang: LanguageCode): Promise<void> {
+export async function loadHumanAnatomyBundle(lang: LanguageCode): Promise<boolean> {
   const cache = LANG_CACHE[lang];
-  if (cache.humanLoaded) return;
-  return dedup(`human:${lang}`, async () => {
+  if (cache.humanLoaded) return false;
+  let loaded = false;
+  await dedup(`human:${lang}`, async () => {
+    if (cache.humanLoaded) return;
     const mod =
       lang === 'fr'
         ? await import('./locales/fr/human_anatomy.json')
         : await import('./locales/ar/human_anatomy.json');
     Object.assign(cache.structures, mod.default as Record<string, StructureTranslation>);
     cache.humanLoaded = true;
+    loaded = true;
   });
+  return loaded;
 }
 
-export async function loadLearningPack(lang: LanguageCode, speciesId: string): Promise<void> {
+export async function loadLearningPack(lang: LanguageCode, speciesId: string): Promise<boolean> {
   const key = speciesId as LearningSpeciesKey;
   const importer = LEARNING_IMPORTERS[lang][key];
-  if (!importer) return;
+  if (!importer) return false;
   const cache = LANG_CACHE[lang];
-  if (cache.learningLoaded.has(key)) return;
-  return dedup(`learning:${lang}:${key}`, async () => {
+  if (cache.learningLoaded.has(key)) return false;
+  let loaded = false;
+  await dedup(`learning:${lang}:${key}`, async () => {
+    if (cache.learningLoaded.has(key)) return;
     const mod = await importer();
     const pack = mod.default as LearningPackShape;
     for (const [id, lesson] of Object.entries(pack.lessons)) {
@@ -223,12 +236,15 @@ export async function loadLearningPack(lang: LanguageCode, speciesId: string): P
       cache.quizzesMap.set(id, quiz);
     }
     cache.learningLoaded.add(key);
+    loaded = true;
   });
+  return loaded;
 }
 
-export async function loadAllLearningPacks(lang: LanguageCode): Promise<void> {
+export async function loadAllLearningPacks(lang: LanguageCode): Promise<boolean> {
   const species: LearningSpeciesKey[] = ['dog', 'salmon', 'cat', 'cow', 'horse', 'frog', 'human'];
-  await Promise.all(species.map((sp) => loadLearningPack(lang, sp)));
+  const results = await Promise.all(species.map((sp) => loadLearningPack(lang, sp)));
+  return results.some(Boolean);
 }
 
 export async function loadValidationLocaleSnapshot(): Promise<
@@ -356,9 +372,13 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
 
     let cancelled = false;
-    void Promise.all([loadLanguageCore(language), loadAnatomyBundle(language)]).then(() => {
-      if (!cancelled) bump();
-    });
+    void Promise.all([loadLanguageCore(language), loadAnatomyBundle(language)])
+      .then((results) => {
+        if (!cancelled && results.some(Boolean)) bump();
+      })
+      .catch((err) => {
+        console.warn(`Failed to load language bundle for "${language}":`, err);
+      });
     return () => {
       cancelled = true;
     };
@@ -370,27 +390,38 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const ensureSpeciesAnatomy = useCallback(
     async (speciesId: string, lang: LanguageCode = language) => {
-      await loadAnatomyBundle(lang);
-      if (speciesId === 'human') {
-        await loadHumanAnatomyBundle(lang);
+      try {
+        const loadedBase = await loadAnatomyBundle(lang);
+        const loadedHuman =
+          speciesId === 'human' ? await loadHumanAnatomyBundle(lang) : false;
+        if (loadedBase || loadedHuman) bump();
+      } catch (err) {
+        console.warn(`Failed to load anatomy bundle for "${speciesId}" (${lang}):`, err);
       }
-      bump();
     },
     [language, bump],
   );
 
   const ensureLearningPack = useCallback(
     async (speciesId: string, lang: LanguageCode = language) => {
-      await loadLearningPack(lang, speciesId);
-      bump();
+      try {
+        const loaded = await loadLearningPack(lang, speciesId);
+        if (loaded) bump();
+      } catch (err) {
+        console.warn(`Failed to load learning pack for "${speciesId}" (${lang}):`, err);
+      }
     },
     [language, bump],
   );
 
   const ensureAllLearningPacks = useCallback(
     async (lang: LanguageCode = language) => {
-      await loadAllLearningPacks(lang);
-      bump();
+      try {
+        const loaded = await loadAllLearningPacks(lang);
+        if (loaded) bump();
+      } catch (err) {
+        console.warn(`Failed to load all learning packs (${lang}):`, err);
+      }
     },
     [language, bump],
   );

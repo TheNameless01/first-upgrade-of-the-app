@@ -1,0 +1,825 @@
+# ANATOMIA ATLAS — COMPLETE ACADEMIC, EDUCATIONAL, STORYTELLING & LEARNER-FACING CONTENT TRANSFORMATION
+
+## MISSION
+
+I want to transform the entire educational and textual experience of Anatomia Atlas into a professional, scientifically rigorous, coherent, engaging, multilingual anatomy education platform.
+
+The current project contains extensive anatomical data, 3D models, structures, lessons, quizzes, guided tours, explanations, descriptions, and interface text.
+
+However, there are several problems I want you to address together:
+
+1. Some educational content feels like disconnected facts rather than a coherent course.
+2. Some explanations are too short, generic, or insufficiently academic.
+3. The storytelling and continuity between paragraphs, lessons, and anatomical systems are weak.
+4. Some text includes development, implementation, database, or backend terminology that should never appear to learners.
+5. The same anatomical concepts are sometimes explained inconsistently or repeated unnecessarily.
+6. French and Arabic need to feel like professionally authored academic content, not merely translated strings.
+7. The entire platform should communicate consistently, from creature profiles to structure descriptions, lessons, quizzes, feedback, guided tours, and navigation.
+
+I want you to address ALL these issues in one coordinated project-wide transformation.
+
+**Do not just improve the Learning Center. Audit and improve every learner-facing text element throughout Anatomia Atlas.**
+
+Work directly in the existing codebase and content files. Implement the improvements, validate them, and document the work.
+
+---
+
+# PART 1 — COMPLETE AUDIT OF ALL LEARNER-FACING TEXT
+
+Before rewriting anything, inspect the complete application and identify every location where users can encounter text.
+
+This includes:
+
+### A. Main application
+- Home page.
+- Creature selection.
+- Creature profiles.
+- Navigation.
+- Settings.
+- Search.
+- Empty states.
+- Loading messages.
+- Error messages.
+- Tooltips.
+- Help text.
+- Dialogs.
+- Notifications.
+- Confirmation messages.
+
+### B. Anatomy exploration
+- Anatomical system names.
+- System introductions.
+- Structure names.
+- Structure descriptions.
+- Structure information panels.
+- Anatomical labels.
+- Selection badges.
+- Layer descriptions.
+- Dissection instructions.
+- Clipping-plane explanations.
+- Camera and interaction instructions.
+- Anatomy search results.
+- Glossaries.
+
+### C. Educational content
+- Learning Center.
+- Curriculum introductions.
+- Course descriptions.
+- Lesson titles.
+- Lesson introductions.
+- Learning objectives.
+- Main explanations.
+- Section headings.
+- Examples.
+- Scientific facts.
+- Misconceptions.
+- Summaries.
+- Lesson transitions.
+- References.
+- Guided tours.
+- Interactive activities.
+- Challenges.
+
+### D. Assessment
+- Quiz introductions.
+- Questions.
+- Answer options.
+- Correct-answer explanations.
+- Incorrect-answer feedback.
+- Hints.
+- Matching activities.
+- Structure-identification instructions.
+- 3D identification activities.
+- Progress feedback.
+- Recommendations.
+- Final assessments.
+
+### E. Multilingual content
+Audit every visible language, prioritizing French and Arabic.
+
+Do not assume that content is correct just because translation keys exist or validation passes.
+
+Inspect actual rendered text and its meaning.
+
+Create a complete inventory of the learner-facing content sources and their locations.
+
+---
+
+# PART 2 — REMOVE DEVELOPMENT AND BACKEND LANGUAGE FROM THE LEARNING EXPERIENCE
+
+This is a non-negotiable requirement.
+
+The application is an educational product. Learners should encounter anatomy, biology, scientific explanations, and helpful interface instructions — never internal development commentary.
+
+Search all learner-facing content for references to:
+
+- Backend.
+- Frontend.
+- API.
+- JSON.
+- Database.
+- Dataset.
+- Schema.
+- Metadata.
+- Mesh IDs.
+- Mesh mapping.
+- GLB or GLTF.
+- Draco.
+- Meshopt.
+- Three.js.
+- React.
+- TypeScript.
+- Components.
+- Modules.
+- Lazy loading.
+- Dynamic imports.
+- Cache.
+- Cache hits.
+- Asset loading.
+- Rendering pipelines.
+- Build processes.
+- Validation scripts.
+- File paths.
+- Source code.
+- Internal implementation.
+- Development status.
+- Placeholder implementation.
+- Technical limitations.
+- Internal structure counts.
+- Developer instructions.
+
+These terms are acceptable in internal documentation and developer tools when relevant.
+
+They are NOT acceptable in normal learner-facing educational text.
+
+For example:
+
+BAD:
+"The heart structure is connected to the corresponding GLB mesh and loaded dynamically when selected."
+
+GOOD:
+"The heart lies within the mediastinum of the thoracic cavity. Its muscular walls and internal chambers enable it to propel blood through the pulmonary and systemic circulations."
+
+BAD:
+"This lesson uses 12 mapped anatomical structures."
+
+GOOD:
+"Explore the principal structures of the cardiovascular system and discover how they work together to maintain circulation."
+
+BAD:
+"The structure metadata is incomplete."
+
+GOOD:
+If the learner needs to be informed of a genuine limitation, use a clear, appropriate message such as:
+"Detailed information about this structure is not currently available."
+
+Do not simply delete technical information that learners genuinely need. Translate the underlying meaning into appropriate educational language.
+
+### Important distinction
+
+Maintain two separate communication layers:
+
+**Learner-facing layer:**
+Professional, scientific, clear, educational, and free of internal implementation language.
+
+**Developer-facing layer:**
+Technical architecture, data schemas, structure mappings, asset provenance, validation results, performance information, known bugs, and implementation limitations.
+
+Keep these layers strictly separated.
+
+Technical documentation must remain complete. Do not remove useful developer information merely to clean the educational interface.
+
+---
+
+# PART 3 — ESTABLISH ONE PROFESSIONAL ACADEMIC WRITING STANDARD
+
+All educational writing must follow the same high standard.
+
+The platform should feel like a professionally authored university-level anatomy textbook combined with an interactive 3D learning environment.
+
+Use:
+
+- Correct anatomical terminology.
+- Precise scientific explanations.
+- Professional academic language.
+- Natural sentence construction.
+- Logical paragraph organization.
+- Consistent terminology.
+- Appropriate depth.
+- Evidence-based explanations.
+- Clear distinctions between established facts and simplified teaching models.
+
+Avoid:
+
+- Generic AI-style introductions.
+- Repetitive filler paragraphs.
+- Dictionary definitions presented as complete lessons.
+- Unexplained lists of facts.
+- Excessive bullet points.
+- Repeating the same explanation in multiple places.
+- Empty motivational language.
+- Informal expressions in academic content.
+- Unnecessary verbosity.
+- Unsupported claims.
+- Artificial complexity.
+
+Use paragraphs to explain concepts and use lists, tables, diagrams, and summaries when they genuinely improve understanding.
+
+Every explanation should answer relevant questions:
+
+- What is this structure?
+- Where is it located?
+- What is its organization?
+- How does it relate to surrounding structures?
+- What does it do?
+- How does its anatomy support its function?
+- Why does it matter within the organism?
+
+The depth should reflect the learning level and available evidence.
+
+---
+
+# PART 4 — SCIENTIFIC STORYTELLING AND EDUCATIONAL CONTINUITY
+
+This is one of the most important changes.
+
+I do not want a collection of isolated anatomical descriptions.
+
+I want the learner to experience anatomy as a connected explanation of a living organism.
+
+This means continuity at three levels.
+
+## 4.1 Continuity within paragraphs
+
+Each paragraph should develop an idea logically.
+
+Introduce a concept, explain it, connect it to its anatomical context, and prepare the reader for the next idea.
+
+Avoid abrupt transitions between unrelated facts.
+
+## 4.2 Continuity within lessons
+
+Every lesson should develop a coherent argument.
+
+For example, a lesson on cardiac chambers should not randomly jump from chamber names to blood pressure to heart disease.
+
+Explain the chambers in their anatomical order, show their relationships, and establish how their organization supports blood flow.
+
+## 4.3 Continuity between lessons and systems
+
+Lessons should be parts of larger learning pathways.
+
+Each lesson should:
+- Build on previous knowledge.
+- Introduce the next logical concept.
+- Connect to related structures.
+- Explain relevant relationships between systems.
+- Provide a meaningful transition to the next lesson.
+
+### Example: Cardiovascular learning pathway
+
+The course could follow this progression:
+
+1. Why does the body need a transport system?
+2. The organization of the cardiovascular system.
+3. The position and external anatomy of the heart.
+4. The heart's chambers and internal organization.
+5. The cardiac valves and direction of blood flow.
+6. The pulmonary circulation.
+7. The systemic circulation.
+8. Arteries, veins, and capillaries.
+9. Blood and its transport functions.
+10. Connections between circulation, respiration, digestion, and the rest of the organism.
+
+The learner should understand why each topic follows the previous one.
+
+### Apply scientific storytelling to every anatomical system
+
+**Respiratory:** Follow air from entry through the respiratory passages to gas exchange, then connect oxygen transfer to circulation and cellular metabolism.
+
+**Digestive:** Follow food through the digestive tract and explain digestion, absorption, accessory organs, nutrient transport, and elimination.
+
+**Nervous:** Follow information from sensory reception through neural pathways to integration and response.
+
+**Musculoskeletal:** Connect bones, joints, muscles, tendons, ligaments, and nervous control to movement and stability.
+
+**Urinary:** Follow blood filtration, urine formation, transport, storage, and elimination, connecting renal function to circulation and fluid balance.
+
+**Reproductive:** Explain the organization of reproductive anatomy, gamete production, transport, fertilization, and development where appropriate to the species and level.
+
+**Integumentary:** Explain the relationship between the external covering, protection, sensation, temperature regulation, and underlying tissues.
+
+**Endocrine:** Connect glands, hormones, target tissues, feedback mechanisms, and coordination of physiological processes.
+
+Do not force connections where they are scientifically irrelevant.
+
+---
+
+# PART 5 — THREE COMPLETE ACADEMIC LEARNING LEVELS
+
+The three levels must be genuinely different in educational depth.
+
+They must not simply use the same content with longer sentences.
+
+## Beginner — Discover
+
+Provide accessible but scientifically correct education.
+
+Include:
+- Major anatomical systems.
+- Recognizable organs and structures.
+- Basic anatomical position and orientation.
+- Fundamental functions.
+- Simple structure-function relationships.
+- Basic relationships between organs.
+- Clear explanations of biological processes.
+
+Use analogies when helpful, but distinguish analogies from actual biological mechanisms.
+
+## Intermediate — Understand and Explore
+
+Develop deeper anatomical understanding.
+
+Include:
+- Anatomical subdivisions.
+- Regional anatomy.
+- More precise terminology.
+- Relationships between neighboring structures.
+- Functional mechanisms.
+- Tissue and organ organization.
+- Relevant physiological processes.
+- Comparisons between related structures.
+
+## Advanced — Analyze and Master
+
+Provide rigorous academic explanations.
+
+Include, when supported:
+- Detailed subdivisions.
+- Precise scientific nomenclature.
+- Topographical relationships.
+- Neurovascular relationships.
+- Origins and insertions.
+- Histological context.
+- Detailed physiological mechanisms.
+- Anatomical variations.
+- Species comparisons.
+- Advanced anatomical interpretation.
+
+Do not fabricate details to make Advanced content appear sophisticated.
+
+All levels must follow the same coherent learning narrative.
+
+---
+
+# PART 6 — STRUCTURE DESCRIPTIONS AND INFORMATION PANELS
+
+Improve descriptions throughout the 3D exploration experience.
+
+Important structures should have meaningful educational descriptions.
+
+Where relevant, include:
+
+1. Anatomical identity.
+2. Location and orientation.
+3. Morphology and organization.
+4. Relationships with neighboring structures.
+5. Function.
+6. Physiological significance.
+7. Species-specific characteristics.
+8. Related structures.
+9. Appropriate further reading.
+
+Descriptions should adapt to the learning level.
+
+A Beginner description should explain the essentials.
+
+An Intermediate description should explain organization and relationships.
+
+An Advanced description should provide the maximum scientifically supported detail.
+
+Avoid showing technical implementation information in these panels.
+
+Make the 3D viewer an active part of the explanation rather than an unrelated illustration.
+
+When a lesson refers to a structure, connect it to its real structure ID and make it possible to highlight it.
+
+---
+
+# PART 7 — CREATURE-SPECIFIC ACADEMIC CONTENT
+
+Apply the same writing standard to all available creatures:
+
+- Human (*Homo sapiens*).
+- Dog (*Canis lupus familiaris*).
+- Atlantic Salmon (*Salmo salar*).
+- Cat (*Felis catus*).
+- Cow (*Bos taurus*).
+- Horse (*Equus caballus*).
+- Frog (*Rana temporaria*), if currently integrated.
+
+Each species must have its own scientifically appropriate explanations.
+
+Do not simply reuse Human anatomy paragraphs for animals.
+
+Respect important differences in:
+- Anatomical organization.
+- Locomotion.
+- Respiration.
+- Circulation.
+- Digestion.
+- Reproduction.
+- Skeletal and muscular anatomy.
+- Sensory systems.
+- Physiology.
+
+Use comparative anatomy to help learners understand similarities and differences where appropriate.
+
+For example, comparing mammalian and fish circulation should explain their actual anatomical organization rather than forcing them into the same model.
+
+---
+
+# PART 8 — COMPLETE FRENCH AND ARABIC ACADEMIC LOCALIZATION
+
+French and Arabic must be professionally authored educational content.
+
+They must not sound like literal machine translations.
+
+## French
+
+Use natural academic French, correct grammar, precise anatomical terminology, and consistent scientific phrasing.
+
+## Arabic
+
+Use natural Modern Standard Arabic, accurate medical and anatomical terminology, proper Arabic sentence construction, correct punctuation, and correct RTL behavior.
+
+Handle Latin scientific names and mixed-language expressions correctly.
+
+Create or improve a centralized anatomical terminology glossary.
+
+Ensure the same concept uses consistent terminology throughout:
+- Lessons.
+- Structure descriptions.
+- Quizzes.
+- Guided tours.
+- Glossaries.
+- Comparisons.
+- Navigation.
+
+Maintain the English-ready architecture for future expansion.
+
+### Localization must preserve meaning
+
+Do not translate word-for-word when the result becomes scientifically inaccurate or unnatural.
+
+The scientific meaning, educational progression, and level of detail must remain equivalent across languages.
+
+---
+
+# PART 9 — QUIZZES AND LEARNING FEEDBACK
+
+Questions should assess understanding rather than isolated memorization.
+
+Use:
+- Anatomical identification.
+- Structure-function relationships.
+- Spatial relationships.
+- Biological process sequences.
+- 3D model interpretation.
+- System integration.
+- Species comparisons.
+- Advanced reasoning.
+
+Every question should include:
+- A clear question.
+- Correct answer or acceptable answer criteria.
+- Plausible distractors.
+- Scientific explanation.
+- Common misconception explanations.
+- References where relevant.
+- Actual structure IDs where applicable.
+
+Feedback must teach.
+
+BAD:
+"Incorrect. Try again."
+
+BETTER:
+"Not quite. The pulmonary arteries carry blood from the right ventricle toward the lungs. Their name reflects the direction of flow, not whether the blood is oxygen-rich."
+
+Make feedback appropriate to the learning level.
+
+Never reveal answers through visible labels during an unanswered identification question.
+
+---
+
+# PART 10 — REFERENCES AND SCIENTIFIC INTEGRITY
+
+Use reliable academic references.
+
+Prioritize:
+- Established anatomy textbooks.
+- Recognized anatomical terminology systems.
+- University resources.
+- Peer-reviewed publications.
+- Reputable medical and veterinary institutions.
+
+Record references accurately.
+
+Include author or institution, title, edition or publication date when available, and DOI or stable URL where appropriate.
+
+Never invent references or citations.
+
+Distinguish between:
+- Established anatomical facts.
+- Species-specific variations.
+- Simplified explanations.
+- Hypotheses or interpretations.
+- Details that are not adequately supported.
+
+When evidence is insufficient, be transparent rather than inventing content.
+
+---
+
+# PART 11 — USER INTERFACE TEXT AND MICROCOPY
+
+The quality transformation must include the application's general interface.
+
+The application should sound like a polished academic product.
+
+Improve:
+- Navigation labels.
+- Button text.
+- Tooltips.
+- Instructions.
+- Empty states.
+- Loading messages.
+- Error messages.
+- Search prompts.
+- Progress messages.
+- Confirmation messages.
+- Settings descriptions.
+- Accessibility labels.
+
+Keep UI text concise and clear.
+
+Do not put long academic explanations inside buttons, tooltips, or compact navigation elements.
+
+Use educational language where appropriate and neutral interface language for general application operations.
+
+Avoid:
+- Developer jargon.
+- Internal feature names.
+- Debug messages.
+- Raw IDs.
+- Technical file names.
+- Unexplained abbreviations.
+- Inconsistent capitalization.
+- Inconsistent terminology.
+
+For example, an internal error should be translated into a useful user-facing message without exposing stack traces or backend details.
+
+---
+
+# PART 12 — SCIENTIFIC AND LANGUAGE QUALITY CONTROL
+
+Create automated and manual checks.
+
+### A. Technical-language leakage scan
+
+Scan all learner-facing content for internal development terminology.
+
+Create an allowlist for legitimate scientific uses of technical words. For example, "model" may be appropriate in scientific contexts, but "GLB model loader" is not.
+
+Do not rely on a simple word blacklist alone.
+
+Inspect surrounding context and distinguish technical implementation language from legitimate scientific language.
+
+### B. Academic writing audit
+
+Check:
+- Repeated paragraphs.
+- Generic introductions.
+- Incomplete explanations.
+- Abrupt transitions.
+- Inconsistent terminology.
+- Unexplained abbreviations.
+- Unsupported claims.
+- Inappropriate learning-level content.
+
+### C. Curriculum continuity audit
+
+Check:
+- Lesson ordering.
+- Prerequisites.
+- Logical transitions.
+- Cross-system relationships.
+- Repeated topics.
+- Missing foundational concepts.
+- Progression across levels.
+
+### D. Localization audit
+
+Check:
+- Missing translations.
+- Literal translations.
+- Grammar.
+- Anatomical terminology.
+- French accents.
+- Arabic RTL.
+- Mixed-language punctuation.
+- Consistency between languages.
+
+### E. 3D integration audit
+
+Check:
+- Valid structure IDs.
+- Accurate structure links.
+- Existing model availability.
+- Correct selection and highlighting.
+- No false claims about visible anatomy.
+
+Automated checks should identify candidates for review, not automatically rewrite scientific content without verification.
+
+---
+
+# PART 13 — REUSABLE EDUCATIONAL SKILLS
+
+Inspect PROJECT_SKILLS first.
+
+Improve existing equivalent skills rather than creating duplicates.
+
+Ensure the following reusable skills exist:
+
+- 09_academic_anatomy_writing.md
+- 10_educational_storytelling_and_continuity.md
+- 11_curriculum_architecture.md
+- 12_scientific_reference_and_fact_checking.md
+- 13_french_arabic_anatomical_localization.md
+- 14_three_level_academic_progression.md
+- 15_integrated_systems_teaching.md
+- 16_anatomical_quiz_and_assessment_design.md
+- 17_educational_content_quality_audit.md
+- 18_learner_facing_text_and_technical_language_separation.md
+- 19_scientific_microcopy_and_ui_writing.md
+
+Every skill must contain:
+- Purpose.
+- When to use it.
+- Step-by-step workflow.
+- Quality requirements.
+- Common mistakes.
+- Validation.
+- Expected deliverables.
+
+These skills must be reusable when adding future creatures and educational modules.
+
+---
+
+# PART 14 — MARKDOWN DOCUMENTATION AND TOKEN EFFICIENCY
+
+I want future sessions to understand the educational architecture without scanning thousands of content records.
+
+Create or improve:
+
+PROJECT_MEMORY/EDUCATIONAL_CONTENT/
+
+Include:
+
+- ACADEMIC_WRITING_STANDARD.md
+- EDUCATIONAL_STORYTELLING_FRAMEWORK.md
+- LEARNER_FACING_TEXT_POLICY.md
+- CURRICULUM_MAP.md
+- CROSS_SYSTEM_RELATIONSHIPS.md
+- ANATOMICAL_TERMINOLOGY_STANDARD.md
+- SCIENTIFIC_REFERENCES_POLICY.md
+- CONTENT_QUALITY_AUDIT.md
+- LOCALIZATION_QUALITY_AUDIT.md
+- EDUCATIONAL_IMPROVEMENT_LOG.md
+
+Add:
+- A concise summary of current content quality.
+- Which creatures have been audited.
+- Which systems have been improved.
+- Which content remains weak.
+- Which translations require attention.
+- Which lessons have verified references.
+
+Use links between Markdown documents rather than duplicating large content.
+
+Update:
+- PROJECT_MEMORY/00_PROJECT_OVERVIEW.md
+- PROJECT_MEMORY/01_CURRENT_STATE.md
+- PROJECT_MEMORY/10_NEXT_STEPS.md
+- PROJECT_MEMORY/11_SESSION_HANDOVER.md
+- PROJECT_MEMORY/QUICK_START_FOR_NEW_SESSIONS.md
+- PROJECT_MEMORY/FILE_INDEX.md
+
+The session handover must clearly state what was completed and what remains.
+
+---
+
+# PART 15 — IMPLEMENTATION PLAN
+
+Work in the following order:
+
+**Phase 1 — Discovery**
+Audit all learner-facing text sources, content files, and interface components.
+
+**Phase 2 — Standards**
+Establish the academic writing, storytelling, terminology, localization, and technical-language separation standards.
+
+**Phase 3 — Leakage cleanup**
+Identify and remove developer/backend implementation language from all learner-facing content.
+
+**Phase 4 — Curriculum restructuring**
+Improve lesson order, prerequisites, transitions, and cross-system relationships.
+
+**Phase 5 — Content improvement**
+Rewrite and enrich existing lessons, descriptions, creature profiles, tours, and explanations.
+
+**Phase 6 — Assessments**
+Improve quizzes, hints, feedback, and explanations.
+
+**Phase 7 — Localization**
+Bring French and Arabic to equivalent academic standards.
+
+**Phase 8 — Quality assurance**
+Run scientific, language, localization, structural, and learner-facing text audits.
+
+**Phase 9 — Documentation**
+Update reusable skills, content maps, project memory, and session handover.
+
+Work incrementally. Do not replace all content in one uncontrolled generation operation.
+
+Preserve:
+- Existing content IDs.
+- Structure IDs.
+- User progress.
+- Quiz functionality.
+- Lesson relationships.
+- Model mappings.
+- Application functionality.
+- Performance improvements.
+- Offline behavior.
+
+Do not make unnecessary changes to the 3D rendering or performance architecture.
+
+If the project is too large for one session, prioritize quality and save exact progress in the handover document.
+
+---
+
+# PART 16 — FINAL ACCEPTANCE CRITERIA
+
+The transformation is not complete simply because more paragraphs or lessons exist.
+
+A successful result must satisfy these criteria:
+
+1. Every learner-facing area has been audited.
+2. Developer/backend language has been removed or rewritten appropriately.
+3. Educational explanations are academically professional.
+4. Lessons tell a connected scientific story.
+5. Lesson sequences have meaningful continuity.
+6. Anatomical systems are connected where scientifically appropriate.
+7. Beginner, Intermediate, and Advanced offer genuinely different depth.
+8. Structure descriptions are useful and anatomically precise.
+9. 3D interactions support the educational explanations.
+10. French and Arabic are natural, accurate, and consistent.
+11. Quizzes assess understanding and provide educational feedback.
+12. Scientific references are genuine and relevant.
+13. Species-specific anatomy is respected.
+14. UI microcopy is polished and consistent.
+15. All existing application functionality remains intact.
+16. Reusable skills and Markdown documentation are complete.
+
+## FINAL DELIVERABLE
+
+Give me a report containing:
+
+- Total learner-facing content areas audited.
+- Technical/developer-language leaks found and corrected.
+- Creatures audited.
+- Anatomical systems improved.
+- Lessons rewritten or enriched.
+- Structure descriptions improved.
+- Quiz explanations and feedback improved.
+- French and Arabic improvements.
+- Curriculum continuity improvements.
+- Scientific references added or verified.
+- Remaining weak or incomplete content.
+- Validation results.
+- Exact next priorities.
+
+Distinguish between content that was actually reviewed and improved, content that was only scanned, and content that remains untouched.
+
+**FINAL VISION**
+
+Anatomia Atlas should feel like a professional, scientifically rigorous, beautifully written, multilingual interactive anatomy textbook.
+
+A learner should never feel that they are reading backend data, generated filler, or disconnected definitions.
+
+They should feel guided through the anatomy of a living organism, discovering how its structures are organized, how they function, how they relate to each other, and why the entire organism works as an integrated biological system.
+
+The quality of the teaching matters more than the quantity of the text.
+
+Do not just add content. Make the entire educational experience worth studying.

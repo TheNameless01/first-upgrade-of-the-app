@@ -21,5 +21,9 @@
 - **Atlantic Salmon** (*Salmo salar*) & **Common Frog** (*Rana temporaria*) — Sculpted procedural TypeScript builders (`educational-schematic`).
 - **Human** (*Homo sapiens*) — 7 Z-Anatomy Draco GLBs + procedural skin & female reproductive supplements (1,796 hierarchy entries, 13 sub-systems, Male/Female variants, 3 clipping planes).
 
+## Educational Content Standards
+- All learner-facing text in French (LTR) and Arabic (RTL) follows the academic writing, storytelling, terminology, and zero-technical-leak standards documented in `PROJECT_MEMORY/EDUCATIONAL_CONTENT/` and `PROJECT_SKILLS/EDUCATIONAL_CONTENT/`.
+- Developer/3D provenance (`GLB`, compression, licenses, source repositories) stays strictly separated in `src/anatomy/manifest.ts` and `PROJECT_MEMORY/05_ASSET_PROVENANCE.md`.
+
 ## Long-Term Vision
-Expand into a cohesive comparative vertebrate anatomy atlas covering mammals, fish, amphibians, birds, reptiles, and human anatomy while maintaining offline readiness, scientific honesty (accurate provenance & licenses), and smooth performance on average PCs (8 GB RAM, integrated graphics).
+Expand into a cohesive comparative vertebrate anatomy atlas covering mammals, fish, amphibians, birds, reptiles, and human anatomy while maintaining offline readiness, scientific honesty (accurate provenance & licenses), academic-grade learner-facing writing, and smooth performance on average PCs (8 GB RAM, integrated graphics).

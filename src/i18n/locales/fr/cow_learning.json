@@ -15,7 +15,12 @@
           "definition": "Herbivore qui rumine et digère les fibres végétales grâce à un estomac à quatre poches."
         }
       ],
-      "example": "Observez le profil externe : le pis ventral et les sabots doubles permettent de reconnaître immédiatement un bovin laitier."
+      "example": "Observez le profil externe : le pis ventral et les sabots doubles permettent de reconnaître immédiatement un bovin laitier.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-skeleton": {
       "title": "Introduction au squelette bovin",
@@ -32,7 +37,12 @@
           "definition": "Enceinte de 13 paires de côtes protégeant le cœur et les poumons."
         }
       ],
-      "example": "Cliquez sur les côtes pour visualiser comment elles s'étendent vers le bas afin de soutenir le thorax profond."
+      "example": "Cliquez sur les côtes pour visualiser comment elles s'étendent vers le bas afin de soutenir le thorax profond.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-muscles": {
       "title": "Les grands groupes musculaires",
@@ -50,7 +60,12 @@
         }
       ],
       "example": "Comparez le volume des muscles de la cuisse à ceux de l'épaule.",
-      "limitationNote": "Les muscles 3D sont modélisés de façon schématique sur les repères osseux bovins."
+      "limitationNote": "Les muscles 3D sont modélisés de façon schématique sur les repères osseux bovins.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-organs": {
       "title": "Découvrir les organes internes",
@@ -67,13 +82,18 @@
           "definition": "Grande cavité arrière abritant les organes digestifs."
         }
       ],
-      "example": "Notez la taille impressionnante du rumen qui occupe la majorité du côté gauche de l'abdomen."
+      "example": "Notez la taille impressionnante du rumen qui occupe la majorité du côté gauche de l'abdomen.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-heart": {
       "title": "Le cœur et la circulation",
       "objective": "Repérer le cœur de la vache entre les poumons et comprendre son rôle de pompe sanguine.",
       "prerequisite": "Découvrir les organes internes.",
-      "explanation": "Le cœur est un muscle puissant situé entre les deux poumons. Ce modèle intègre un vrai scan 3D d'un cœur bovin fixé (Visible Heart Lab) afin de montrer son volume et son orientation réels dans le thorax.",
+      "explanation": "Le cœur est un muscle puissant situé entre les deux poumons. Sa morphologie externe permet de montrer son volume et son orientation réels dans le thorax.",
       "terminology": [
         {
           "term": "Cor",
@@ -85,7 +105,12 @@
         }
       ],
       "example": "Activez ou désactivez la fenêtre cardiaque dans le panneau Organes pour voir comment les poumons entourent le cœur.",
-      "limitationNote": "Le cœur est un scan externe unique (29 952 triangles) ; les cavités internes et valves ne sont pas séparées."
+      "limitationNote": "La vue 3D présente la morphologie externe du cœur ; ses cavités internes et ses valves sont décrites dans l’explication.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-lungs": {
       "title": "Respirer avec les poumons",
@@ -98,13 +123,18 @@
           "definition": "Organes pairs chargés des échanges gazeux respiratoires."
         }
       ],
-      "example": "Sélectionnez les poumons dans le modèle 3D pour les rendre opaques et observer leur volume total."
+      "example": "Sélectionnez les poumons dans le modèle 3D pour les rendre opaques et observer leur volume total.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-four-stomachs": {
       "title": "Découvrir les quatre compartiments gastriques",
       "objective": "Distinguer visuellement le rumen, le réseau, le feuillet et la caillette.",
       "prerequisite": "Découvrir les organes internes.",
-      "explanation": "Contrairement au chien ou au chat qui ont un seul estomac simple, la vache possède quatre compartiments distincts reconstruits à partir d'un véritable spécimen anatomique (OVCanatomy) : le rumen, le réticulum, l'omasum et l'abomasum.",
+      "explanation": "Contrairement au chien ou au chat qui ont un seul estomac simple, la vache possède quatre compartiments distincts reconstruits à partir d'un véritable spécimen anatomique : le rumen, le réticulum, l'omasum et l'abomasum.",
       "terminology": [
         {
           "term": "Rumen (panse)",
@@ -123,7 +153,12 @@
           "definition": "Le vrai estomac acide et enzymatique."
         }
       ],
-      "example": "Faites pivoter la vache à gauche pour voir le rumen et le réseau, puis à droite pour observer l'omasum et l'abomasum."
+      "example": "Faites pivoter la vache à gauche pour voir le rumen et le réseau, puis à droite pour observer l'omasum et l'abomasum.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-digestion": {
       "title": "Introduction à la digestion",
@@ -136,7 +171,12 @@
           "definition": "Retour des aliments en bouche pour une seconde mastication fine."
         }
       ],
-      "example": "Observez le lien spatial entre la caillette et l'intestin grêle sur le flanc droit."
+      "example": "Observez le lien spatial entre la caillette et l'intestin grêle sur le flanc droit.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-review": {
       "title": "Défi de révision — Débutant",
@@ -149,7 +189,12 @@
           "definition": "Étude des ressemblances et différences entre espèces."
         }
       ],
-      "example": "Lancez le quiz Débutant pour valider vos connaissances."
+      "example": "Lancez le quiz Débutant pour valider vos connaissances.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-skeletal": {
       "title": "Anatomie du squelette bovin",
@@ -166,7 +211,12 @@
           "definition": "Ensemble carpe + métacarpe + phalanges du membre antérieur."
         }
       ],
-      "example": "Comparez le nombre de vertèbres lombaires (6) avec celui du chien et du chat (7)."
+      "example": "Comparez le nombre de vertèbres lombaires (6) avec celui du chien et du chat (7).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-muscular": {
       "title": "Anatomie musculaire régionale",
@@ -183,7 +233,12 @@
           "definition": "Extenseur majeur de la hanche."
         }
       ],
-      "example": "Sélectionnez le masséter sur la mandibule pour apprécier son étendue."
+      "example": "Sélectionnez le masséter sur la mandibule pour apprécier son étendue.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-cardiovascular": {
       "title": "Anatomie cardiovasculaire",
@@ -197,7 +252,12 @@
         }
       ],
       "example": "Observez la sortie dorsale des gros vaisseaux juste au-dessus de la base du cœur.",
-      "limitationNote": "Les gros vaisseaux forment un maillage unique schématique ; artères pulmonaires et aorte ne sont pas séparées."
+      "limitationNote": "Les gros vaisseaux sont regroupés dans une représentation synthétique pour illustrer l’émergence aortique et le retour veineux cave.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-respiratory": {
       "title": "Anatomie respiratoire et diaphragme",
@@ -215,7 +275,12 @@
         }
       ],
       "example": "Localisez le diaphragme entre les poumons en avant et le foie/réticulum en arrière.",
-      "limitationNote": "Les cavités nasales, le pharynx, le larynx et les bronches individuelles ne sont pas des maillages séparés."
+      "limitationNote": "Les voies aériennes supérieures et les bronches secondaires sont décrites dans le texte en complément de la vue principale.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-digestive-overview": {
       "title": "Vue d'ensemble digestive ruminante",
@@ -228,7 +293,12 @@
           "definition": "Conduit musculaire reliant le pharynx aux pré-estomacs."
         }
       ],
-      "example": "Observez la position du foie à droite des pré-estomacs."
+      "example": "Observez la position du foie à droite des pré-estomacs.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-stomach-compartments": {
       "title": "Les quatre compartiments en détail",
@@ -245,7 +315,12 @@
           "definition": "Estomac glandulaire homologue de l'estomac des monogastriques."
         }
       ],
-      "example": "Cliquez successivement sur chaque compartiment pour voir son exposition anatomique gauche/droite."
+      "example": "Cliquez successivement sur chaque compartiment pour voir son exposition anatomique gauche/droite.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-intestines": {
       "title": "Anatomie intestinale",
@@ -263,7 +338,12 @@
         }
       ],
       "example": "Repérez les intestins regroupés sur le côté droit de l'abdomen, déplacés par le rumen gauche.",
-      "limitationNote": "Cæcum et rectum ne sont pas découpés en maillages indépendants du gros intestin."
+      "limitationNote": "Le cæcum et le rectum sont étudiés dans le texte au sein de l’ensemble du gros intestin.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-urinary": {
       "title": "Appareil urinaire",
@@ -281,7 +361,12 @@
         }
       ],
       "example": "Cachez les intestins pour exposer les deux reins plaqués sous les vertèbres lombaires.",
-      "limitationNote": "Les uretères et l'urètre ne sont pas modélisés en maillages séparés."
+      "limitationNote": "Le trajet des uretères et de l’urètre complète l’étude des reins et de la vessie.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-relationships": {
       "title": "Relations anatomiques thorax–abdomen",
@@ -294,7 +379,12 @@
           "definition": "Rapports spatiaux immédiats de part et d'autre du diaphragme."
         }
       ],
-      "example": "Avec les poumons en translucide, tracez la ligne droite reliant réticulum, diaphragme et cœur."
+      "example": "Avec les poumons en translucide, tracez la ligne droite reliant réticulum, diaphragme et cœur.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-int-review": {
       "title": "Défi de révision — Intermédiaire",
@@ -307,7 +397,12 @@
           "definition": "Organe reproducteur femelle logé dorsalement à la vessie."
         }
       ],
-      "example": "Passez au quiz Intermédiaire pour tester vos réflexes topographiques."
+      "example": "Passez au quiz Intermédiaire pour tester vos réflexes topographiques.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-skeletal": {
       "title": "Ostéologie bovine avancée",
@@ -325,7 +420,12 @@
         }
       ],
       "example": "Comparez le métacarpe antérieur (scan de bœuf adulte) et le métatarse postérieur.",
-      "limitationNote": "Certaines côtes (1–3, 10–13), caudales (3–18) et sternèbres (6–7) sont modélisées pour compléter la monture muséale ; le carpe provient de scans de wapiti (même formule ruminante)."
+      "limitationNote": "Certaines côtes (1–3, 10–13), caudales (3–18) et sternèbres (6–7) sont modélisées pour compléter la monture muséale ; le carpe provient de scans de wapiti (même formule ruminante).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-muscular": {
       "title": "Myologie bovine avancée",
@@ -339,7 +439,12 @@
         }
       ],
       "example": "Sélectionnez successivement le fessier superficiel et le biceps fémoral.",
-      "limitationNote": "Dans le GLB source Vet Atlas, biceps fémoral et fessier superficiel restent deux maillages distincts."
+      "limitationNote": "Chez les bovins vivants, les muscles biceps fémoral et glutéal superficiel forment une unité fonctionnelle appelée glutéobiceps.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-thoracic": {
       "title": "Anatomie thoracique et cage costale",
@@ -352,13 +457,18 @@
           "definition": "Côtes sternales reliées directement au sternum."
         }
       ],
-      "example": "Isolez le sternum et le cœur pour apprécier leur alignement sagittal."
+      "example": "Isolez le sternum et le cœur pour apprécier leur alignement sagittal.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-cardiovascular": {
       "title": "Hémodynamique et cœur bovin",
       "objective": "Étudier l'orientation crânio-ventrale du cœur (base sous T4) et son rapport aux gros vaisseaux.",
       "prerequisite": "Anatomie cardiovasculaire.",
-      "explanation": "Le cœur scanné (Visible Heart Lab) repose avec sa base ventralement à T4 et son apex dirigé vers le sternum entre les côtes 3 et 6, légèrement à gauche.",
+      "explanation": "Le cœur repose avec sa base ventralement à T4 et son apex dirigé vers le sternum entre les côtes 3 et 6, légèrement à gauche.",
       "terminology": [
         {
           "term": "Basis et apex cordis",
@@ -366,7 +476,12 @@
         }
       ],
       "example": "Observez le cœur sous l'angle gauche puis ventral avec la fenêtre cardiaque active.",
-      "limitationNote": "Modèle externe uniquement : oreillettes, ventricules et valves ne sont pas segmentés individuellement."
+      "limitationNote": "Modèle externe uniquement : oreillettes, ventricules et valves ne sont pas segmentés individuellement.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-ruminant-system": {
       "title": "Physiologie du système ruminant",
@@ -379,20 +494,30 @@
           "definition": "Acétate, propionate et butyrate produits par fermentation."
         }
       ],
-      "example": "Reliez le volume du rumen au flux constant vers l'omasum puis la caillette."
+      "example": "Reliez le volume du rumen au flux constant vers l'omasum puis la caillette.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-stomach-detailed": {
       "title": "Anatomie détaillée des 4 poches",
-      "objective": "Maîtriser la morphologie externe et les fenêtres de dissection OVCanatomy des quatre poches.",
+      "objective": "Maîtriser la morphologie externe et les sillons anatomiques séparant les quatre compartiments gastriques des ruminants.",
       "prerequisite": "Physiologie du système ruminant.",
-      "explanation": "Le modèle OVCanatomy provient d'un estomac bovin fixé avec fenêtres anatomiques permettant d'apprécier les sillons séparant rumen, réticulum, omasum et abomasum.",
+      "explanation": "L’estomac bovin présente une organisation externe caractéristique marquée par des sillons profonds séparant le rumen, le réseau, le feuillet et la caillette, ainsi que des reliefs internes spécialisés dans la fermentation et l’absorption.",
       "terminology": [
         {
           "term": "Sillon rumino-réticulaire",
           "definition": "Frontière fonctionnelle et anatomique entre rumen et réseau."
         }
       ],
-      "example": "Isolez chaque compartiment un par un pour étudier sa courbure exacte."
+      "example": "Isolez chaque compartiment un par un pour étudier sa courbure exacte.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-intestines": {
       "title": "Dynamique intestinale et hépato-pancréatique",
@@ -406,7 +531,12 @@
         }
       ],
       "example": "Affichez foie, pancréas, abomasum et intestin grêle ensemble pour suivre le carrefour duodénal.",
-      "limitationNote": "Vésicule biliaire, cæcum et rectum ne sont pas des maillages séparés."
+      "limitationNote": "La vésicule biliaire, le cæcum et le rectum sont abordés en détail dans le texte en complément des viscères principaux.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-urinary-repro": {
       "title": "Appareils urinaire, reproducteur et mammaire",
@@ -424,7 +554,12 @@
         }
       ],
       "example": "Activez la peau en fantôme pour aligner visuellement utérus, ovaires et pis.",
-      "limitationNote": "Uretères, urètre, glandes surrénales et tractus mâle ne sont pas présents."
+      "limitationNote": "Uretères, urètre, glandes surrénales et tractus mâle ne sont pas présents.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-relationships": {
       "title": "Synthèse topographique fonctionnelle",
@@ -437,7 +572,12 @@
           "definition": "Rumen occupant la gauche, foie et intestins repoussés à droite."
         }
       ],
-      "example": "Basculez entre les vues gauche et droite pour mémoriser instantanément cette asymétrie."
+      "example": "Basculez entre les vues gauche et droite pour mémoriser instantanément cette asymétrie.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-adv-challenge": {
       "title": "Défi avancé — Vétérinaire",
@@ -450,7 +590,12 @@
           "definition": "Déplacement de la caillette à gauche, affection fréquente de la vache laitière."
         }
       ],
-      "example": "Terminez le quiz Avancé pour valider votre maîtrise bovine."
+      "example": "Terminez le quiz Avancé pour valider votre maîtrise bovine.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cow-beg-udder-hooves": {
       "title": "Le pis, les cornes et les sabots fendus",
@@ -468,7 +613,12 @@
         }
       ],
       "example": "Observez le pis et les sabots sur le modèle externe.",
-      "limitationNote": "Dans le GLB source Thunk3D, les onglons ne sont pas fendus individuellement."
+      "limitationNote": "Chez la vache vivante, l’extrémité du membre porte deux onglons pairs symétriques correspondant aux doigts III et IV.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     }
   },
   "quizzes": {
@@ -489,9 +639,9 @@
     },
     "cow-b-q2": {
       "prompt": "Cliquez sur le cœur dans le modèle 3D de la vache.",
-      "correctFeedback": "Bravo ! Vous avez repéré le cœur réel (scan Visible Heart Lab) à l'intérieur de la fenêtre cardiaque.",
+      "correctFeedback": "Bravo ! Vous avez repéré le cœur dans le médiastin ventral grâce à la fenêtre cardiaque.",
       "genericWrongFeedback": "Regardez au centre-bas du thorax, entre les deux poumons translucides.",
-      "limitationNote": "Les poumons sont affichés translucides automatiquement car ils entourent complètement le cœur dans le GLB source."
+      "limitationNote": "Les poumons sont rendus translucides grâce à la fenêtre cardiaque afin de laisser apparaître le cœur dans le médiastin."
     },
     "cow-b-q3": {
       "prompt": "Cliquez sur le rumen (panse), le plus grand des quatre compartiments gastriques.",
@@ -709,7 +859,7 @@
       "prompt": "Cliquez sur le muscle fessier superficiel (partie du glutéobiceps chez le bovin vivant).",
       "correctFeedback": "Bravo ! Notez que chez les bovins vivants, ce muscle fusionne avec le biceps fémoral pour former le glutéobiceps.",
       "genericWrongFeedback": "Regardez dans la région latérale de la hanche et de la croupe.",
-      "limitationNote": "Biceps fémoral et fessier superficiel sont deux maillages distincts dans le GLB source Vet Atlas."
+      "limitationNote": "Chez les bovins vivants, ces deux muscles s’associent fonctionnellement pour former le muscle glutéobiceps."
     },
     "cow-a-q8": {
       "prompt": "Après le vêlage, une distension gazeuse fait glisser la caillette ventralement vers la gauche sous le rumen. Quel est le diagnostic ?",

@@ -12,25 +12,25 @@
     },
     "human": {
       "name": "Être humain",
-      "description": "Anatomie humaine complète issue de Z-Anatomy / BodyParts3D (7 modules Draco : squelette, articulations, muscles, système cardiovasculaire, lymphatique, nerveux et viscères) complétée par l'enveloppe tégumentaire et les organes reproducteurs féminins. Explorez 13 sous-systèmes, basculez entre variantes masculine et féminine et utilisez les coupes anatomiques 3 axes.",
+      "description": "Anatomie humaine complète organisée en treize sous-systèmes fonctionnels : squelette, articulations, musculature, systèmes cardiovasculaire, lymphatique, nerveux, sensoriel, respiratoire, digestif, urinaire, endocrinien, reproducteur et tégumentaire. Explorez les variantes masculine et féminine ainsi que les coupes sagittale, coronale et axiale pour comprendre l'organisation tridimensionnelle du corps humain.",
       "missingNote": ""
     },
     "frog": {
       "name": "Grenouille rousse",
-      "description": "Amphibien anoure (Rana temporaria) modélisé en 3D multi-couches (schéma éducatif morphométrique MIT) : cœur à 3 chambres distinctes (deux oreillettes, ventricule unique, cône artériel, sinus veineux), poumons sacculaires et respiration cutanée, squelette sauteur sans vraies côtes avec urostyle et tarse allongé, cloaque, organes reproducteurs mâles et femelles distingués, et métamorphose.",
+      "description": "Amphibien anoure (Rana temporaria) illustrant la transition anatomique entre vie aquatique et terrestre : cœur à trois chambres (deux oreillettes, ventricule unique, cône artériel et sinus veineux), poumons sacculaires associés à la respiration cutanée, squelette adapté au saut sans vraies côtes avec urostyle et tarse allongé, cloaque et métamorphose larvaire.",
       "missingNote": ""
     },
     "cat": {
       "name": "Chat domestique",
-      "description": "Carnivore agile doté d'un squelette ultra-souple, d'une clavicule vestigiale, de griffes rétractiles et d'organes reconstruits par imagerie médicale (CT/IRM)."
+      "description": "Carnivore agile (Felis catus) doté d'un squelette vertébral remarquablement souple, d'une clavicule réduite favorisant l'amplitude des membres antérieurs, de griffes rétractiles et d'une organisation viscérale spécialisée pour la prédation et la digestion rapide des protéines animales."
     },
     "cow": {
       "name": "Vache domestique",
-      "description": "Ruminant herbivore doté d’un estomac réel à quatre compartiments (OVCanatomy), d’un cœur scanné (Visible Heart Lab), de métapodes fusionnés et d’un pis."
+      "description": "Ruminant herbivore (Bos taurus) caractérisé par un estomac à quatre compartiments (rumen, réseau, feuillet, caillette), un cœur volumineux irriguant la glande mammaire, des métapodes fusionnés adaptés à la station debout et un appareil locomoteur spécialisé chez les artiodactyles."
     },
     "horse": {
       "name": "Cheval domestique",
-      "description": "Herbivore monodactyle fermenteur postérieur (Equus caballus) doté d'un cœur scanné réel (UNSA-VF, 30 000 tris), d'un grand côlon scanné (OVCanatomy, 39 750 tris), d'un estomac simple scanné (shiftstudio), du cæcum, des os canons uniques Mc/Mt III et de l'appareil de soutien tendineux."
+      "description": "Herbivore monodactyle à fermentation postérieure (Equus caballus) doté d'un cœur puissant adapté à l'endurance, d'un estomac simple de faible volume suivi d'un cæcum et d'un grand côlon fermentaires, de membres réduits au seul troisième doigt (os canons Mc/Mt III) et d'un appareil de soutien tendineux permettant le repos debout."
     }
   },
   "structures": {
@@ -559,7 +559,7 @@
       "levels": {
         "beginner": "Crâne et mandibule : Protège l'encéphale et les organes des sens, et porte la denture carnivore.",
         "intermediate": "Crâne et mandibule — Extrémité rostrale de la colonne vertébrale. Protège l'encéphale et les organes des sens, et porte la denture carnivore. Le crâne félin est court, arrondi et doté de très grandes orbites pour la vision nocturne.",
-        "advanced": "Crâne et mandibule — Extrémité rostrale de la colonne vertébrale. Protège l'encéphale et les organes des sens, et porte la denture carnivore. Le crâne félin est court, arrondi et doté de très grandes orbites pour la vision nocturne. Reconstitution issue du scan RISD Nature Lab."
+        "advanced": "Crâne et mandibule — Extrémité rostrale de la colonne vertébrale. Protège l'encéphale et les organes des sens, et porte la denture carnivore. Le crâne félin est court, arrondi et doté de très grandes orbites pour la vision nocturne. Reconstitution issue du morphologie crânienne féline Nature Lab."
       }
     },
     "cat-skel-cranium": {
@@ -581,7 +581,7 @@
       "levels": {
         "beginner": "Mandibule : Assure la mastication et la prise des proies par un mouvement principalement vertical.",
         "intermediate": "Mandibule — Ventralement au crâne, articulée à l'os temporal. Assure la mastication et la prise des proies par un mouvement principalement vertical. Son articulation en charnière optimise la force de morsure des carnassières.",
-        "advanced": "Mandibule — Ventralement au crâne, articulée à l'os temporal. Assure la mastication et la prise des proies par un mouvement principalement vertical. Son articulation en charnière optimise la force de morsure des carnassières. Spécimen RISD 439.03 ajusté au crâne félin."
+        "advanced": "Mandibule — Ventralement au crâne, articulée à l'os temporal. Assure la mastication et la prise des proies par un mouvement principalement vertical. Son articulation en charnière optimise la force de morsure des carnassières. Spécimen 439.03 ajusté au crâne félin."
       }
     },
     "cat-skel-hyoid": {
@@ -2744,11 +2744,11 @@
       "name": "M. gluteus superficialis",
       "location": "Face latérale de la hanche.",
       "function": "Fusionne avec le biceps fémoral en glutéobiceps chez le bovin vivant.",
-      "importance": "Maillage séparé dans le GLB source.",
+      "importance": "Contribue à l’extension de la hanche et à la stabilité du membre pelvien lors de la locomotion.",
       "levels": {
         "beginner": "M. gluteus superficialis : Fusionne avec le biceps fémoral en glutéobiceps chez le bovin vivant.",
         "intermediate": "M. gluteus superficialis — Face latérale de la hanche. Fusionne avec le biceps fémoral en glutéobiceps chez le bovin vivant.",
-        "advanced": "M. gluteus superficialis (M. gluteus superficialis (pars gluteobiceps)) — Face latérale de la hanche. Fusionne avec le biceps fémoral en glutéobiceps chez le bovin vivant. Maillage séparé dans le GLB source."
+        "advanced": "M. gluteus superficialis (M. gluteus superficialis (pars gluteobiceps)) — Face latérale de la hanche. Fusionne avec le biceps fémoral en glutéobiceps chez le bovin vivant. Chez les bovins vivants, elle est étroitement associée au muscle biceps fémoral pour former le muscle glutéobiceps."
       }
     },
     "cow-musc-tensor-fasciae-latae": {
@@ -2909,22 +2909,22 @@
       "name": "Cœur",
       "location": "Médiastin ventral du thorax entre les poumons.",
       "function": "Propulse le sang vers tout le corps et la mamelle.",
-      "importance": "Vrai scan 3D Visible Heart Lab (29 952 triangles).",
+      "importance": "Organe moteur central assurant la perfusion systémique et pulmonaire ainsi que l’irrigation élevée de la mamelle.",
       "levels": {
         "beginner": "Cœur : Propulse le sang vers tout le corps et la mamelle.",
         "intermediate": "Cœur — Médiastin ventral du thorax entre les poumons. Propulse le sang vers tout le corps et la mamelle.",
-        "advanced": "Cœur (Cor) — Médiastin ventral du thorax entre les poumons. Propulse le sang vers tout le corps et la mamelle. Vrai scan 3D Visible Heart Lab (29 952 triangles)."
+        "advanced": "Cœur (Cor) — Médiastin ventral du thorax entre les poumons. Propulse le sang vers tout le corps et la mamelle. Organe moteur central assurant la perfusion systémique et pulmonaire ainsi que l’irrigation élevée de la mamelle."
       }
     },
     "cow-org-great-vessels": {
       "name": "Gros vaisseaux (aorte et veines caves)",
       "location": "Sortie dorsale du cœur le long de la colonne.",
       "function": "Transportent le sang vers et depuis le cœur.",
-      "importance": "Maillage schématique unique (non séparé en artères/veines).",
+      "importance": "Assurent les échanges sanguins continus entre le cœur, les poumons et l’ensemble du corps.",
       "levels": {
         "beginner": "Gros vaisseaux (aorte et veines caves) : Transportent le sang vers et depuis le cœur.",
         "intermediate": "Gros vaisseaux (aorte et veines caves) — Sortie dorsale du cœur le long de la colonne. Transportent le sang vers et depuis le cœur.",
-        "advanced": "Gros vaisseaux (aorte et veines caves) (Vasa magna (aorta et venae cavae)) — Sortie dorsale du cœur le long de la colonne. Transportent le sang vers et depuis le cœur. Maillage schématique unique (non séparé en artères/veines)."
+        "advanced": "Gros vaisseaux (aorte et veines caves) (Vasa magna (aorta et venae cavae)) — Sortie dorsale du cœur le long de la colonne. Transportent le sang vers et depuis le cœur. Ensemble vasculaire représenté de façon synthétique pour illustrer l’axe aortique et les retours caves."
       }
     },
     "cow-org-lungs": {
@@ -2975,22 +2975,22 @@
       "name": "Estomac ruminant (4 compartiments)",
       "location": "Abdomen gauche et ventral droit.",
       "function": "Fermente la cellulose puis digère enzymatiquement.",
-      "importance": "Modèle réel OVCanatomy découpé en 4 poches.",
+      "importance": "Estomac composé des ruminants comprenant quatre compartiments spécialisés dans la fermentation et la digestion.",
       "levels": {
         "beginner": "Estomac ruminant (4 compartiments) : Fermente la cellulose puis digère enzymatiquement.",
         "intermediate": "Estomac ruminant (4 compartiments) — Abdomen gauche et ventral droit. Fermente la cellulose puis digère enzymatiquement.",
-        "advanced": "Estomac ruminant (4 compartiments) (Gaster ruminantium (4 compartiments)) — Abdomen gauche et ventral droit. Fermente la cellulose puis digère enzymatiquement. Modèle réel OVCanatomy découpé en 4 poches."
+        "advanced": "Estomac ruminant (4 compartiments) (Gaster ruminantium (4 compartiments)) — Abdomen gauche et ventral droit. Fermente la cellulose puis digère enzymatiquement. Estomac composé des ruminants comprenant quatre compartiments spécialisés."
       }
     },
     "cow-org-rumen": {
       "name": "Rumen (panse)",
       "location": "Occupant presque tout le flanc gauche.",
       "function": "Cuve principale de fermentation microbienne des fibres.",
-      "importance": "Plus grand compartiment de l’estomac bovin (40 000 tris).",
+      "importance": "Plus grand compartiment de l’estomac bovin, véritable cuve de fermentation microbienne des fibres végétales.",
       "levels": {
         "beginner": "Rumen (panse) : Cuve principale de fermentation microbienne des fibres.",
         "intermediate": "Rumen (panse) — Occupant presque tout le flanc gauche. Cuve principale de fermentation microbienne des fibres.",
-        "advanced": "Rumen (panse) (Rumen (panse)) — Occupant presque tout le flanc gauche. Cuve principale de fermentation microbienne des fibres. Plus grand compartiment de l’estomac bovin (40 000 tris)."
+        "advanced": "Rumen (panse) (Rumen (panse)) — Occupant presque tout le flanc gauche. Cuve principale de fermentation microbienne des fibres. Plus grand compartiment de l’estomac bovin."
       }
     },
     "cow-org-reticulum": {
@@ -3140,11 +3140,11 @@
       "name": "Peau et pelage",
       "location": "Enveloppe externe complète.",
       "function": "Protège les organes et régule la température.",
-      "importance": "Scan Thunk3D recalé sur le squelette bovin.",
+      "importance": "Enveloppe protectrice externe intervenant dans la thermorégulation et la protection mécanique des tissus sous-jacents.",
       "levels": {
         "beginner": "Peau et pelage : Protège les organes et régule la température.",
         "intermediate": "Peau et pelage — Enveloppe externe complète. Protège les organes et régule la température.",
-        "advanced": "Peau et pelage (Integumentum commune) — Enveloppe externe complète. Protège les organes et régule la température. Scan Thunk3D recalé sur le squelette bovin."
+        "advanced": "Peau et pelage (Integumentum commune) — Enveloppe externe complète. Protège les organes et régule la température. Enveloppe protectrice externe intervenant dans la thermorégulation et la protection mécanique des tissus sous-jacents."
       }
     },
     "cow-skin-udder": {
@@ -3188,18 +3188,18 @@
       "levels": {
         "beginner": "Crâne et mandibule : Protège le cerveau et porte la dentition herbivore équine.",
         "intermediate": "Crâne et mandibule (Cranium et mandibula). Protège le cerveau et porte la dentition herbivore équine. Intégré dans le système « Squelette équin ».",
-        "advanced": "Crâne et mandibule — Cranium et mandibula. Protège le cerveau et porte la dentition herbivore équine. Statut de précision : ct-reconstructed."
+        "advanced": "Crâne et mandibule — Cranium et mandibula. Protège le cerveau et porte la dentition herbivore équine."
       }
     },
     "horse-skel-cranium": {
       "name": "Crâne",
       "location": "Squelette équin (head-neck).",
-      "function": "Loge l'encéphale, les orbites et les cavités nasales (scan CT Université d'Édimbourg).",
+      "function": "Loge l'encéphale, les orbites et les cavités nasales.",
       "importance": "Structure clé du niveau intermediate/advanced chez le cheval (Equus caballus).",
       "levels": {
-        "beginner": "Crâne : Loge l'encéphale, les orbites et les cavités nasales (scan CT Université d'Édimbourg).",
-        "intermediate": "Crâne (Cranium). Loge l'encéphale, les orbites et les cavités nasales (scan CT Université d'Édimbourg). Intégré dans le système « Squelette équin ».",
-        "advanced": "Crâne — Cranium. Loge l'encéphale, les orbites et les cavités nasales (scan CT Université d'Édimbourg). Statut de précision : ct-reconstructed."
+        "beginner": "Crâne : Loge l'encéphale, les orbites et les cavités nasales.",
+        "intermediate": "Crâne (Cranium). Loge l'encéphale, les orbites et les cavités nasales. Intégré dans le système « Squelette équin ».",
+        "advanced": "Crâne — Cranium. Loge l'encéphale, les orbites et les cavités nasales."
       }
     },
     "horse-skel-mandible": {
@@ -3210,7 +3210,7 @@
       "levels": {
         "beginner": "Mandibule : Assure le broyage latéral des fibres grâce aux puissants muscles masticateurs.",
         "intermediate": "Mandibule (Mandibula). Assure le broyage latéral des fibres grâce aux puissants muscles masticateurs. Intégré dans le système « Squelette équin ».",
-        "advanced": "Mandibule — Mandibula. Assure le broyage latéral des fibres grâce aux puissants muscles masticateurs. Statut de précision : ct-reconstructed."
+        "advanced": "Mandibule — Mandibula. Assure le broyage latéral des fibres grâce aux puissants muscles masticateurs."
       }
     },
     "horse-skel-spine": {
@@ -3221,7 +3221,7 @@
       "levels": {
         "beginner": "Colonne vertébrale : Axe osseux rigide et souple reliant la tête au bassin et protégeant la moelle épinière.",
         "intermediate": "Colonne vertébrale (Columna vertebralis). Axe osseux rigide et souple reliant la tête au bassin et protégeant la moelle épinière. Intégré dans le système « Squelette équin ».",
-        "advanced": "Colonne vertébrale — Columna vertebralis. Axe osseux rigide et souple reliant la tête au bassin et protégeant la moelle épinière. Statut de précision : veterinary-verified."
+        "advanced": "Colonne vertébrale — Columna vertebralis. Axe osseux rigide et souple reliant la tête au bassin et protégeant la moelle épinière."
       }
     },
     "horse-skel-cervical": {
@@ -3232,7 +3232,7 @@
       "levels": {
         "beginner": "Vertèbres cervicales (C1–C7) : Soutiennent la longue encolure mobile qui sert de balancier pendant la course.",
         "intermediate": "Vertèbres cervicales (C1–C7) (Vertebrae cervicales (C1–C7)). Soutiennent la longue encolure mobile qui sert de balancier pendant la course. Intégré dans le système « Squelette équin ».",
-        "advanced": "Vertèbres cervicales (C1–C7) — Vertebrae cervicales (C1–C7). Soutiennent la longue encolure mobile qui sert de balancier pendant la course. Statut de précision : veterinary-verified."
+        "advanced": "Vertèbres cervicales (C1–C7) — Vertebrae cervicales (C1–C7). Soutiennent la longue encolure mobile qui sert de balancier pendant la course."
       }
     },
     "horse-skel-atlas": {
@@ -3243,7 +3243,7 @@
       "levels": {
         "beginner": "Atlas (C1) : Première vertèbre cervicale permettant le hochement de la tête.",
         "intermediate": "Atlas (C1) (Atlas (C1)). Première vertèbre cervicale permettant le hochement de la tête. Intégré dans le système « Squelette équin ».",
-        "advanced": "Atlas (C1) — Atlas (C1). Première vertèbre cervicale permettant le hochement de la tête. Statut de précision : veterinary-verified."
+        "advanced": "Atlas (C1) — Atlas (C1). Première vertèbre cervicale permettant le hochement de la tête."
       }
     },
     "horse-skel-axis": {
@@ -3254,7 +3254,7 @@
       "levels": {
         "beginner": "Axis (C2) : Deuxième vertèbre cervicale permettant la rotation de la tête.",
         "intermediate": "Axis (C2) (Axis (C2)). Deuxième vertèbre cervicale permettant la rotation de la tête. Intégré dans le système « Squelette équin ».",
-        "advanced": "Axis (C2) — Axis (C2). Deuxième vertèbre cervicale permettant la rotation de la tête. Statut de précision : veterinary-verified."
+        "advanced": "Axis (C2) — Axis (C2). Deuxième vertèbre cervicale permettant la rotation de la tête."
       }
     },
     "horse-skel-cervical-lower": {
@@ -3265,7 +3265,7 @@
       "levels": {
         "beginner": "Vertèbres cervicales C3–C7 : Forment la courbure en S caractéristique de l'encolure équine.",
         "intermediate": "Vertèbres cervicales C3–C7 (Vertebrae cervicales (C3–C7)). Forment la courbure en S caractéristique de l'encolure équine. Intégré dans le système « Squelette équin ».",
-        "advanced": "Vertèbres cervicales C3–C7 — Vertebrae cervicales (C3–C7). Forment la courbure en S caractéristique de l'encolure équine. Statut de précision : veterinary-verified."
+        "advanced": "Vertèbres cervicales C3–C7 — Vertebrae cervicales (C3–C7). Forment la courbure en S caractéristique de l'encolure équine."
       }
     },
     "horse-skel-thoracolumbar": {
@@ -3276,7 +3276,7 @@
       "levels": {
         "beginner": "Rachis thoracolombaire : Transmet la propulsion des postérieurs vers l'avant du corps.",
         "intermediate": "Rachis thoracolombaire (Vertebrae thoracicae et lumbales (T1–T18, L1–L6)). Transmet la propulsion des postérieurs vers l'avant du corps. Intégré dans le système « Squelette équin ».",
-        "advanced": "Rachis thoracolombaire — Vertebrae thoracicae et lumbales (T1–T18, L1–L6). Transmet la propulsion des postérieurs vers l'avant du corps. Statut de précision : veterinary-verified."
+        "advanced": "Rachis thoracolombaire — Vertebrae thoracicae et lumbales (T1–T18, L1–L6). Transmet la propulsion des postérieurs vers l'avant du corps."
       }
     },
     "horse-skel-thoracic": {
@@ -3287,7 +3287,7 @@
       "levels": {
         "beginner": "Vertèbres thoraciques (T1–T18) : Portent les 18 paires de côtes ; les hautes épines T2–T7 forment le garrot.",
         "intermediate": "Vertèbres thoraciques (T1–T18) (Vertebrae thoracicae (T1–T18)). Portent les 18 paires de côtes ; les hautes épines T2–T7 forment le garrot. Intégré dans le système « Squelette équin ».",
-        "advanced": "Vertèbres thoraciques (T1–T18) — Vertebrae thoracicae (T1–T18). Portent les 18 paires de côtes ; les hautes épines T2–T7 forment le garrot. Statut de précision : veterinary-verified."
+        "advanced": "Vertèbres thoraciques (T1–T18) — Vertebrae thoracicae (T1–T18). Portent les 18 paires de côtes ; les hautes épines T2–T7 forment le garrot."
       }
     },
     "horse-skel-lumbar": {
@@ -3298,7 +3298,7 @@
       "levels": {
         "beginner": "Vertèbres lombaires (L1–L6) : Segment court et solide formant le rein et transmettant l'impulsion du galop.",
         "intermediate": "Vertèbres lombaires (L1–L6) (Vertebrae lumbales (L1–L6)). Segment court et solide formant le rein et transmettant l'impulsion du galop. Intégré dans le système « Squelette équin ».",
-        "advanced": "Vertèbres lombaires (L1–L6) — Vertebrae lumbales (L1–L6). Segment court et solide formant le rein et transmettant l'impulsion du galop. Statut de précision : veterinary-verified."
+        "advanced": "Vertèbres lombaires (L1–L6) — Vertebrae lumbales (L1–L6). Segment court et solide formant le rein et transmettant l'impulsion du galop."
       }
     },
     "horse-skel-sacrum-caudal": {
@@ -3309,7 +3309,7 @@
       "levels": {
         "beginner": "Sacrum et vertèbres caudales : Articulent la colonne avec le bassin et constituent l'armature de la queue.",
         "intermediate": "Sacrum et vertèbres caudales (Os sacrum et vertebrae caudales). Articulent la colonne avec le bassin et constituent l'armature de la queue. Intégré dans le système « Squelette équin ».",
-        "advanced": "Sacrum et vertèbres caudales — Os sacrum et vertebrae caudales. Articulent la colonne avec le bassin et constituent l'armature de la queue. Statut de précision : veterinary-verified."
+        "advanced": "Sacrum et vertèbres caudales — Os sacrum et vertebrae caudales. Articulent la colonne avec le bassin et constituent l'armature de la queue."
       }
     },
     "horse-skel-sacrum": {
@@ -3320,7 +3320,7 @@
       "levels": {
         "beginner": "Sacrum : Os fusionné ancrant solidement le bassin au rachis.",
         "intermediate": "Sacrum (Os sacrum). Os fusionné ancrant solidement le bassin au rachis. Intégré dans le système « Squelette équin ».",
-        "advanced": "Sacrum — Os sacrum. Os fusionné ancrant solidement le bassin au rachis. Statut de précision : veterinary-verified."
+        "advanced": "Sacrum — Os sacrum. Os fusionné ancrant solidement le bassin au rachis."
       }
     },
     "horse-skel-caudal": {
@@ -3331,7 +3331,7 @@
       "levels": {
         "beginner": "Vertèbres caudales : Soutiennent la queue mobile (chasse-mouches et équilibre).",
         "intermediate": "Vertèbres caudales (Vertebrae caudales (Cd1–Cd18)). Soutiennent la queue mobile (chasse-mouches et équilibre). Intégré dans le système « Squelette équin ».",
-        "advanced": "Vertèbres caudales — Vertebrae caudales (Cd1–Cd18). Soutiennent la queue mobile (chasse-mouches et équilibre). Statut de précision : veterinary-verified."
+        "advanced": "Vertèbres caudales — Vertebrae caudales (Cd1–Cd18). Soutiennent la queue mobile (chasse-mouches et équilibre)."
       }
     },
     "horse-skel-ribcage": {
@@ -3342,7 +3342,7 @@
       "levels": {
         "beginner": "Cage thoracique : Enceinte de 18 paires de côtes et sternum protégeant le cœur et les poumons.",
         "intermediate": "Cage thoracique (Cavea thoracis (18 paires)). Enceinte de 18 paires de côtes et sternum protégeant le cœur et les poumons. Intégré dans le système « Squelette équin ».",
-        "advanced": "Cage thoracique — Cavea thoracis (18 paires). Enceinte de 18 paires de côtes et sternum protégeant le cœur et les poumons. Statut de précision : veterinary-verified."
+        "advanced": "Cage thoracique — Cavea thoracis (18 paires). Enceinte de 18 paires de côtes et sternum protégeant le cœur et les poumons."
       }
     },
     "horse-skel-ribs-group": {
@@ -3353,7 +3353,7 @@
       "levels": {
         "beginner": "Côtes (1–18) : Délimitent le thorax profond et participent à la mécanique ventilatoire.",
         "intermediate": "Côtes (1–18) (Costae (I–XVIII)). Délimitent le thorax profond et participent à la mécanique ventilatoire. Intégré dans le système « Squelette équin ».",
-        "advanced": "Côtes (1–18) — Costae (I–XVIII). Délimitent le thorax profond et participent à la mécanique ventilatoire. Statut de précision : veterinary-verified."
+        "advanced": "Côtes (1–18) — Costae (I–XVIII). Délimitent le thorax profond et participent à la mécanique ventilatoire."
       }
     },
     "horse-skel-ribs-true": {
@@ -3364,7 +3364,7 @@
       "levels": {
         "beginner": "Vraies côtes (sternales, 1–8) : S'articulent directement avec le sternum par leur cartilage.",
         "intermediate": "Vraies côtes (sternales, 1–8) (Costae verae (I–VIII)). S'articulent directement avec le sternum par leur cartilage. Intégré dans le système « Squelette équin ».",
-        "advanced": "Vraies côtes (sternales, 1–8) — Costae verae (I–VIII). S'articulent directement avec le sternum par leur cartilage. Statut de précision : veterinary-verified."
+        "advanced": "Vraies côtes (sternales, 1–8) — Costae verae (I–VIII). S'articulent directement avec le sternum par leur cartilage."
       }
     },
     "horse-skel-ribs-false": {
@@ -3375,7 +3375,7 @@
       "levels": {
         "beginner": "Fausses côtes (asternales, 9–18) : Forment l'arc costal et recouvrent le diaphragme et une part des viscères.",
         "intermediate": "Fausses côtes (asternales, 9–18) (Costae spuriae (IX–XVIII) et arcus costalis). Forment l'arc costal et recouvrent le diaphragme et une part des viscères. Intégré dans le système « Squelette équin ».",
-        "advanced": "Fausses côtes (asternales, 9–18) — Costae spuriae (IX–XVIII) et arcus costalis. Forment l'arc costal et recouvrent le diaphragme et une part des viscères. Statut de précision : veterinary-verified."
+        "advanced": "Fausses côtes (asternales, 9–18) — Costae spuriae (IX–XVIII) et arcus costalis. Forment l'arc costal et recouvrent le diaphragme et une part des viscères."
       }
     },
     "horse-skel-sternum": {
@@ -3386,7 +3386,7 @@
       "levels": {
         "beginner": "Sternum : Os ventral du thorax offrant l'attache aux muscles pectoraux.",
         "intermediate": "Sternum (Sternum). Os ventral du thorax offrant l'attache aux muscles pectoraux. Intégré dans le système « Squelette équin ».",
-        "advanced": "Sternum — Sternum. Os ventral du thorax offrant l'attache aux muscles pectoraux. Statut de précision : veterinary-verified."
+        "advanced": "Sternum — Sternum. Os ventral du thorax offrant l'attache aux muscles pectoraux."
       }
     },
     "horse-skel-forelimbs": {
@@ -3397,7 +3397,7 @@
       "levels": {
         "beginner": "Membres antérieurs : Supportent environ 60 % du poids du cheval et amortissent la réception au galop.",
         "intermediate": "Membres antérieurs (Membra thoracica). Supportent environ 60 % du poids du cheval et amortissent la réception au galop. Intégré dans le système « Squelette équin ».",
-        "advanced": "Membres antérieurs — Membra thoracica. Supportent environ 60 % du poids du cheval et amortissent la réception au galop. Statut de précision : veterinary-verified."
+        "advanced": "Membres antérieurs — Membra thoracica. Supportent environ 60 % du poids du cheval et amortissent la réception au galop."
       }
     },
     "horse-skel-scapula": {
@@ -3408,7 +3408,7 @@
       "levels": {
         "beginner": "Scapula (omoplate) : Os plat large sans clavicule, lié au tronc par des muscles formant une sangle.",
         "intermediate": "Scapula (omoplate) (Scapula). Os plat large sans clavicule, lié au tronc par des muscles formant une sangle. Intégré dans le système « Squelette équin ».",
-        "advanced": "Scapula (omoplate) — Scapula. Os plat large sans clavicule, lié au tronc par des muscles formant une sangle. Statut de précision : veterinary-verified."
+        "advanced": "Scapula (omoplate) — Scapula. Os plat large sans clavicule, lié au tronc par des muscles formant une sangle."
       }
     },
     "horse-skel-humerus": {
@@ -3419,7 +3419,7 @@
       "levels": {
         "beginner": "Humérus : Relie l'épaule au coude et transmet la force des extenseurs et fléchisseurs.",
         "intermediate": "Humérus (Humerus). Relie l'épaule au coude et transmet la force des extenseurs et fléchisseurs. Intégré dans le système « Squelette équin ».",
-        "advanced": "Humérus — Humerus. Relie l'épaule au coude et transmet la force des extenseurs et fléchisseurs. Statut de précision : veterinary-verified."
+        "advanced": "Humérus — Humerus. Relie l'épaule au coude et transmet la force des extenseurs et fléchisseurs."
       }
     },
     "horse-skel-antebrachium": {
@@ -3430,7 +3430,7 @@
       "levels": {
         "beginner": "Avant-bras (radius et ulna) : Assure la stabilité verticale de l'avant-bras équin.",
         "intermediate": "Avant-bras (radius et ulna) (Radius et ulna). Assure la stabilité verticale de l'avant-bras équin. Intégré dans le système « Squelette équin ».",
-        "advanced": "Avant-bras (radius et ulna) — Radius et ulna. Assure la stabilité verticale de l'avant-bras équin. Statut de précision : veterinary-verified."
+        "advanced": "Avant-bras (radius et ulna) — Radius et ulna. Assure la stabilité verticale de l'avant-bras équin."
       }
     },
     "horse-skel-radius": {
@@ -3441,7 +3441,7 @@
       "levels": {
         "beginner": "Radius : Principal os porteur de l'avant-bras du cheval.",
         "intermediate": "Radius (Radius). Principal os porteur de l'avant-bras du cheval. Intégré dans le système « Squelette équin ».",
-        "advanced": "Radius — Radius. Principal os porteur de l'avant-bras du cheval. Statut de précision : veterinary-verified."
+        "advanced": "Radius — Radius. Principal os porteur de l'avant-bras du cheval."
       }
     },
     "horse-skel-ulna": {
@@ -3452,7 +3452,7 @@
       "levels": {
         "beginner": "Ulna (olécrane) : Fusionnée au radius distalement ; son olécrane sert de levier au triceps.",
         "intermediate": "Ulna (olécrane) (Ulna (réduite)). Fusionnée au radius distalement ; son olécrane sert de levier au triceps. Intégré dans le système « Squelette équin ».",
-        "advanced": "Ulna (olécrane) — Ulna (réduite). Fusionnée au radius distalement ; son olécrane sert de levier au triceps. Statut de précision : veterinary-verified."
+        "advanced": "Ulna (olécrane) — Ulna (réduite). Fusionnée au radius distalement ; son olécrane sert de levier au triceps."
       }
     },
     "horse-skel-manus": {
@@ -3463,7 +3463,7 @@
       "levels": {
         "beginner": "Main équine (carpe, canon III, phalanges) : Ensemble distal allégé terminé par un seul doigt fonctionnel.",
         "intermediate": "Main équine (carpe, canon III, phalanges) (Manus (carpe, canon III, phalanges)). Ensemble distal allégé terminé par un seul doigt fonctionnel. Intégré dans le système « Squelette équin ».",
-        "advanced": "Main équine (carpe, canon III, phalanges) — Manus (carpe, canon III, phalanges). Ensemble distal allégé terminé par un seul doigt fonctionnel. Statut de précision : veterinary-verified."
+        "advanced": "Main équine (carpe, canon III, phalanges) — Manus (carpe, canon III, phalanges). Ensemble distal allégé terminé par un seul doigt fonctionnel."
       }
     },
     "horse-skel-carpus": {
@@ -3474,7 +3474,7 @@
       "levels": {
         "beginner": "Carpe (genou équin) : Double rangée d'os courts jouant le rôle d'amortisseur articulaire.",
         "intermediate": "Carpe (genou équin) (Ossa carpi). Double rangée d'os courts jouant le rôle d'amortisseur articulaire. Intégré dans le système « Squelette équin ».",
-        "advanced": "Carpe (genou équin) — Ossa carpi. Double rangée d'os courts jouant le rôle d'amortisseur articulaire. Statut de précision : veterinary-verified."
+        "advanced": "Carpe (genou équin) — Ossa carpi. Double rangée d'os courts jouant le rôle d'amortisseur articulaire."
       }
     },
     "horse-skel-metacarpus": {
@@ -3485,7 +3485,7 @@
       "levels": {
         "beginner": "Métacarpe III (os canon antérieur) : Un seul rayon III robuste (périssodactyle), contrairement au canon fusionné III+IV bovin.",
         "intermediate": "Métacarpe III (os canon antérieur) (Os metacarpale III (canon) et rudimentaires II/IV). Un seul rayon III robuste (périssodactyle), contrairement au canon fusionné III+IV bovin. Intégré dans le système « Squelette équin ».",
-        "advanced": "Métacarpe III (os canon antérieur) — Os metacarpale III (canon) et rudimentaires II/IV. Un seul rayon III robuste (périssodactyle), contrairement au canon fusionné III+IV bovin. Statut de précision : veterinary-verified."
+        "advanced": "Métacarpe III (os canon antérieur) — Os metacarpale III (canon) et rudimentaires II/IV. Un seul rayon III robuste (périssodactyle), contrairement au canon fusionné III+IV bovin."
       }
     },
     "horse-skel-phalanges-thoracic": {
@@ -3496,7 +3496,7 @@
       "levels": {
         "beginner": "Phalanges antérieures (P1–P3) : Paturon (P1), couronne (P2) et os du pied (P3) enfermé dans le sabot.",
         "intermediate": "Phalanges antérieures (P1–P3) (Phalanges thoracicae (P1, P2, P3 — doigt III unique)). Paturon (P1), couronne (P2) et os du pied (P3) enfermé dans le sabot. Intégré dans le système « Squelette équin ».",
-        "advanced": "Phalanges antérieures (P1–P3) — Phalanges thoracicae (P1, P2, P3 — doigt III unique). Paturon (P1), couronne (P2) et os du pied (P3) enfermé dans le sabot. Statut de précision : veterinary-verified."
+        "advanced": "Phalanges antérieures (P1–P3) — Phalanges thoracicae (P1, P2, P3 — doigt III unique). Paturon (P1), couronne (P2) et os du pied (P3) enfermé dans le sabot."
       }
     },
     "horse-skel-pelvis": {
@@ -3507,7 +3507,7 @@
       "levels": {
         "beginner": "Bassin et membres postérieurs : Moteur principal de la propulsion et de la vitesse du cheval.",
         "intermediate": "Bassin et membres postérieurs (Membra pelvina et pelvis). Moteur principal de la propulsion et de la vitesse du cheval. Intégré dans le système « Squelette équin ».",
-        "advanced": "Bassin et membres postérieurs — Membra pelvina et pelvis. Moteur principal de la propulsion et de la vitesse du cheval. Statut de précision : veterinary-verified."
+        "advanced": "Bassin et membres postérieurs — Membra pelvina et pelvis. Moteur principal de la propulsion et de la vitesse du cheval."
       }
     },
     "horse-skel-os-coxae": {
@@ -3518,7 +3518,7 @@
       "levels": {
         "beginner": "Os coxal (bassin) : Ancrage puissant des muscles de la croupe et protection des organes pelviens.",
         "intermediate": "Os coxal (bassin) (Os coxae). Ancrage puissant des muscles de la croupe et protection des organes pelviens. Intégré dans le système « Squelette équin ».",
-        "advanced": "Os coxal (bassin) — Os coxae. Ancrage puissant des muscles de la croupe et protection des organes pelviens. Statut de précision : veterinary-verified."
+        "advanced": "Os coxal (bassin) — Os coxae. Ancrage puissant des muscles de la croupe et protection des organes pelviens."
       }
     },
     "horse-skel-femur": {
@@ -3529,7 +3529,7 @@
       "levels": {
         "beginner": "Fémur : Os long massif reliant la hanche au grasset.",
         "intermediate": "Fémur (Femur). Os long massif reliant la hanche au grasset. Intégré dans le système « Squelette équin ».",
-        "advanced": "Fémur — Femur. Os long massif reliant la hanche au grasset. Statut de précision : veterinary-verified."
+        "advanced": "Fémur — Femur. Os long massif reliant la hanche au grasset."
       }
     },
     "horse-skel-patella": {
@@ -3540,7 +3540,7 @@
       "levels": {
         "beginner": "Patella (rotule) : Permet le mécanisme de verrouillage passif du grasset debout.",
         "intermediate": "Patella (rotule) (Patella). Permet le mécanisme de verrouillage passif du grasset debout. Intégré dans le système « Squelette équin ».",
-        "advanced": "Patella (rotule) — Patella. Permet le mécanisme de verrouillage passif du grasset debout. Statut de précision : veterinary-verified."
+        "advanced": "Patella (rotule) — Patella. Permet le mécanisme de verrouillage passif du grasset debout."
       }
     },
     "horse-skel-tibia": {
@@ -3551,7 +3551,7 @@
       "levels": {
         "beginner": "Tibia : Os principal de la jambe entre le grasset et le jarret.",
         "intermediate": "Tibia (Tibia). Os principal de la jambe entre le grasset et le jarret. Intégré dans le système « Squelette équin ».",
-        "advanced": "Tibia — Tibia. Os principal de la jambe entre le grasset et le jarret. Statut de précision : veterinary-verified."
+        "advanced": "Tibia — Tibia. Os principal de la jambe entre le grasset et le jarret."
       }
     },
     "horse-skel-pes": {
@@ -3562,7 +3562,7 @@
       "levels": {
         "beginner": "Pied équin (tarse, canon III, phalanges) : Transmet l'impulsion du postérieur au sol via un seul doigt.",
         "intermediate": "Pied équin (tarse, canon III, phalanges) (Pes (jarret, canon III, phalanges)). Transmet l'impulsion du postérieur au sol via un seul doigt. Intégré dans le système « Squelette équin ».",
-        "advanced": "Pied équin (tarse, canon III, phalanges) — Pes (jarret, canon III, phalanges). Transmet l'impulsion du postérieur au sol via un seul doigt. Statut de précision : veterinary-verified."
+        "advanced": "Pied équin (tarse, canon III, phalanges) — Pes (jarret, canon III, phalanges). Transmet l'impulsion du postérieur au sol via un seul doigt."
       }
     },
     "horse-skel-tarsus": {
@@ -3573,7 +3573,7 @@
       "levels": {
         "beginner": "Tarse (jarret) : Articulation ressort cruciale pour la détente et la poussée.",
         "intermediate": "Tarse (jarret) (Ossa tarsi (jarret)). Articulation ressort cruciale pour la détente et la poussée. Intégré dans le système « Squelette équin ».",
-        "advanced": "Tarse (jarret) — Ossa tarsi (jarret). Articulation ressort cruciale pour la détente et la poussée. Statut de précision : veterinary-verified."
+        "advanced": "Tarse (jarret) — Ossa tarsi (jarret). Articulation ressort cruciale pour la détente et la poussée."
       }
     },
     "horse-skel-metatarsus": {
@@ -3584,7 +3584,7 @@
       "levels": {
         "beginner": "Métatarse III (os canon postérieur) : Long os unique du rayon III supportant le membre postérieur.",
         "intermediate": "Métatarse III (os canon postérieur) (Os metatarsale III (canon postérieur)). Long os unique du rayon III supportant le membre postérieur. Intégré dans le système « Squelette équin ».",
-        "advanced": "Métatarse III (os canon postérieur) — Os metatarsale III (canon postérieur). Long os unique du rayon III supportant le membre postérieur. Statut de précision : veterinary-verified."
+        "advanced": "Métatarse III (os canon postérieur) — Os metatarsale III (canon postérieur). Long os unique du rayon III supportant le membre postérieur."
       }
     },
     "horse-skel-phalanges-pelvic": {
@@ -3595,7 +3595,7 @@
       "levels": {
         "beginner": "Phalanges postérieures (P1–P3) : Paturon, couronne et os du pied postérieurs.",
         "intermediate": "Phalanges postérieures (P1–P3) (Phalanges pelvinae (P1, P2, P3 — doigt III)). Paturon, couronne et os du pied postérieurs. Intégré dans le système « Squelette équin ».",
-        "advanced": "Phalanges postérieures (P1–P3) — Phalanges pelvinae (P1, P2, P3 — doigt III). Paturon, couronne et os du pied postérieurs. Statut de précision : veterinary-verified."
+        "advanced": "Phalanges postérieures (P1–P3) — Phalanges pelvinae (P1, P2, P3 — doigt III). Paturon, couronne et os du pied postérieurs."
       }
     },
     "horse-musc-neck-group": {
@@ -3606,7 +3606,7 @@
       "levels": {
         "beginner": "Muscles de la tête et de l'encolure : Assurent la mastication, le port de tête et le mouvement d'encolure.",
         "intermediate": "Muscles de la tête et de l'encolure (Musculi capitis et colli). Assurent la mastication, le port de tête et le mouvement d'encolure. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscles de la tête et de l'encolure — Musculi capitis et colli. Assurent la mastication, le port de tête et le mouvement d'encolure. Statut de précision : educational-schematic."
+        "advanced": "Muscles de la tête et de l'encolure — Musculi capitis et colli. Assurent la mastication, le port de tête et le mouvement d'encolure."
       }
     },
     "horse-musc-masseter": {
@@ -3617,7 +3617,7 @@
       "levels": {
         "beginner": "Muscle masséter : Puissant muscle de mastication fermant la mandibule pour broyer le fourrage.",
         "intermediate": "Muscle masséter (M. masseter). Puissant muscle de mastication fermant la mandibule pour broyer le fourrage. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle masséter — M. masseter. Puissant muscle de mastication fermant la mandibule pour broyer le fourrage. Statut de précision : educational-schematic."
+        "advanced": "Muscle masséter — M. masseter. Puissant muscle de mastication fermant la mandibule pour broyer le fourrage."
       }
     },
     "horse-musc-temporalis": {
@@ -3628,7 +3628,7 @@
       "levels": {
         "beginner": "Muscle temporal : Assiste la fermeture de la mâchoire en complément du masséter.",
         "intermediate": "Muscle temporal (M. temporalis). Assiste la fermeture de la mâchoire en complément du masséter. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle temporal — M. temporalis. Assiste la fermeture de la mâchoire en complément du masséter. Statut de précision : educational-schematic."
+        "advanced": "Muscle temporal — M. temporalis. Assiste la fermeture de la mâchoire en complément du masséter."
       }
     },
     "horse-musc-brachiocephalicus": {
@@ -3639,7 +3639,7 @@
       "levels": {
         "beginner": "Muscle brachiocéphalique : Protracte le membre antérieur et fléchit latéralement l'encolure.",
         "intermediate": "Muscle brachiocéphalique (M. brachiocephalicus). Protracte le membre antérieur et fléchit latéralement l'encolure. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle brachiocéphalique — M. brachiocephalicus. Protracte le membre antérieur et fléchit latéralement l'encolure. Statut de précision : educational-schematic."
+        "advanced": "Muscle brachiocéphalique — M. brachiocephalicus. Protracte le membre antérieur et fléchit latéralement l'encolure."
       }
     },
     "horse-musc-sternocephalicus": {
@@ -3650,7 +3650,7 @@
       "levels": {
         "beginner": "Muscle sternocéphalique : Fléchit la tête et l'encolure vers le bas.",
         "intermediate": "Muscle sternocéphalique (M. sternocephalicus). Fléchit la tête et l'encolure vers le bas. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle sternocéphalique — M. sternocephalicus. Fléchit la tête et l'encolure vers le bas. Statut de précision : educational-schematic."
+        "advanced": "Muscle sternocéphalique — M. sternocephalicus. Fléchit la tête et l'encolure vers le bas."
       }
     },
     "horse-musc-omotransversarius": {
@@ -3661,7 +3661,7 @@
       "levels": {
         "beginner": "Muscle omotransversaire : Participe à l'avancement de l'épaule et à la flexion du cou.",
         "intermediate": "Muscle omotransversaire (M. omotransversarius). Participe à l'avancement de l'épaule et à la flexion du cou. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle omotransversaire — M. omotransversarius. Participe à l'avancement de l'épaule et à la flexion du cou. Statut de précision : educational-schematic."
+        "advanced": "Muscle omotransversaire — M. omotransversarius. Participe à l'avancement de l'épaule et à la flexion du cou."
       }
     },
     "horse-musc-trapezius": {
@@ -3672,7 +3672,7 @@
       "levels": {
         "beginner": "Muscle trapèze : Élève et stabilise la scapula sur la ligne dorsale.",
         "intermediate": "Muscle trapèze (M. trapezius). Élève et stabilise la scapula sur la ligne dorsale. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle trapèze — M. trapezius. Élève et stabilise la scapula sur la ligne dorsale. Statut de précision : educational-schematic."
+        "advanced": "Muscle trapèze — M. trapezius. Élève et stabilise la scapula sur la ligne dorsale."
       }
     },
     "horse-musc-trunk-group": {
@@ -3683,7 +3683,7 @@
       "levels": {
         "beginner": "Muscles du tronc et du dos : Stabilisent le rachis, soutiennent les viscères et assurent la respiration.",
         "intermediate": "Muscles du tronc et du dos (Musculi trunci). Stabilisent le rachis, soutiennent les viscères et assurent la respiration. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscles du tronc et du dos — Musculi trunci. Stabilisent le rachis, soutiennent les viscères et assurent la respiration. Statut de précision : educational-schematic."
+        "advanced": "Muscles du tronc et du dos — Musculi trunci. Stabilisent le rachis, soutiennent les viscères et assurent la respiration."
       }
     },
     "horse-musc-diaphragm": {
@@ -3694,7 +3694,7 @@
       "levels": {
         "beginner": "Diaphragme : Cloison musculaire séparant thorax et abdomen (s'étend jusqu'à la 18e côte).",
         "intermediate": "Diaphragme (Diaphragma). Cloison musculaire séparant thorax et abdomen (s'étend jusqu'à la 18e côte). Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Diaphragme — Diaphragma. Cloison musculaire séparant thorax et abdomen (s'étend jusqu'à la 18e côte). Statut de précision : educational-schematic."
+        "advanced": "Diaphragme — Diaphragma. Cloison musculaire séparant thorax et abdomen (s'étend jusqu'à la 18e côte)."
       }
     },
     "horse-musc-epaxial": {
@@ -3705,7 +3705,7 @@
       "levels": {
         "beginner": "Muscles épaxiaux (longissimus) : Longent le rachis pour étendre et rigidifier le dos sous la selle.",
         "intermediate": "Muscles épaxiaux (longissimus) (Musculi epaxiales). Longent le rachis pour étendre et rigidifier le dos sous la selle. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscles épaxiaux (longissimus) — Musculi epaxiales. Longent le rachis pour étendre et rigidifier le dos sous la selle. Statut de précision : educational-schematic."
+        "advanced": "Muscles épaxiaux (longissimus) — Musculi epaxiales. Longent le rachis pour étendre et rigidifier le dos sous la selle."
       }
     },
     "horse-musc-latissimus-dorsi": {
@@ -3716,7 +3716,7 @@
       "levels": {
         "beginner": "Muscle grand dorsal : Tire le membre antérieur vers l'arrière et propulse le tronc.",
         "intermediate": "Muscle grand dorsal (M. latissimus dorsi). Tire le membre antérieur vers l'arrière et propulse le tronc. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle grand dorsal — M. latissimus dorsi. Tire le membre antérieur vers l'arrière et propulse le tronc. Statut de précision : educational-schematic."
+        "advanced": "Muscle grand dorsal — M. latissimus dorsi. Tire le membre antérieur vers l'arrière et propulse le tronc."
       }
     },
     "horse-musc-serratus-ventralis": {
@@ -3727,7 +3727,7 @@
       "levels": {
         "beginner": "Muscle dentelé ventral : Suspend élastiquement le thorax entre les deux omoplates.",
         "intermediate": "Muscle dentelé ventral (M. serratus ventralis). Suspend élastiquement le thorax entre les deux omoplates. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle dentelé ventral — M. serratus ventralis. Suspend élastiquement le thorax entre les deux omoplates. Statut de précision : educational-schematic."
+        "advanced": "Muscle dentelé ventral — M. serratus ventralis. Suspend élastiquement le thorax entre les deux omoplates."
       }
     },
     "horse-musc-pectorales": {
@@ -3738,7 +3738,7 @@
       "levels": {
         "beginner": "Muscles pectoraux : Rapprochent et stabilisent les membres antérieurs sous le poitrail.",
         "intermediate": "Muscles pectoraux (Mm. pectorales). Rapprochent et stabilisent les membres antérieurs sous le poitrail. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscles pectoraux — Mm. pectorales. Rapprochent et stabilisent les membres antérieurs sous le poitrail. Statut de précision : educational-schematic."
+        "advanced": "Muscles pectoraux — Mm. pectorales. Rapprochent et stabilisent les membres antérieurs sous le poitrail."
       }
     },
     "horse-musc-obliquus-externus-abdominis": {
@@ -3749,7 +3749,7 @@
       "levels": {
         "beginner": "Muscle oblique externe de l'abdomen : Soutient le lourd grand côlon et participe à l'expiration forcée.",
         "intermediate": "Muscle oblique externe de l'abdomen (M. obliquus externus abdominis). Soutient le lourd grand côlon et participe à l'expiration forcée. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle oblique externe de l'abdomen — M. obliquus externus abdominis. Soutient le lourd grand côlon et participe à l'expiration forcée. Statut de précision : educational-schematic."
+        "advanced": "Muscle oblique externe de l'abdomen — M. obliquus externus abdominis. Soutient le lourd grand côlon et participe à l'expiration forcée."
       }
     },
     "horse-musc-rectus-abdominis": {
@@ -3760,7 +3760,7 @@
       "levels": {
         "beginner": "Muscle droit de l'abdomen : Fléchit le dos et soutient la paroi abdominale ventrale.",
         "intermediate": "Muscle droit de l'abdomen (M. rectus abdominis). Fléchit le dos et soutient la paroi abdominale ventrale. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle droit de l'abdomen — M. rectus abdominis. Fléchit le dos et soutient la paroi abdominale ventrale. Statut de précision : educational-schematic."
+        "advanced": "Muscle droit de l'abdomen — M. rectus abdominis. Fléchit le dos et soutient la paroi abdominale ventrale."
       }
     },
     "horse-musc-forelimb-group": {
@@ -3771,7 +3771,7 @@
       "levels": {
         "beginner": "Muscles et tendons du membre antérieur : Incluent les extenseurs proximaux et l'appareil de soutien tendineux.",
         "intermediate": "Muscles et tendons du membre antérieur (Musculi et tendines membri thoracici). Incluent les extenseurs proximaux et l'appareil de soutien tendineux. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscles et tendons du membre antérieur — Musculi et tendines membri thoracici. Incluent les extenseurs proximaux et l'appareil de soutien tendineux. Statut de précision : educational-schematic."
+        "advanced": "Muscles et tendons du membre antérieur — Musculi et tendines membri thoracici. Incluent les extenseurs proximaux et l'appareil de soutien tendineux."
       }
     },
     "horse-musc-supraspinatus": {
@@ -3782,7 +3782,7 @@
       "levels": {
         "beginner": "Muscle supra-épineux : Étend et stabilise l'articulation de l'épaule.",
         "intermediate": "Muscle supra-épineux (M. supraspinatus). Étend et stabilise l'articulation de l'épaule. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle supra-épineux — M. supraspinatus. Étend et stabilise l'articulation de l'épaule. Statut de précision : educational-schematic."
+        "advanced": "Muscle supra-épineux — M. supraspinatus. Étend et stabilise l'articulation de l'épaule."
       }
     },
     "horse-musc-infraspinatus": {
@@ -3793,7 +3793,7 @@
       "levels": {
         "beginner": "Muscle infra-épineux : Agit comme ligament latéral dynamique de l'épaule.",
         "intermediate": "Muscle infra-épineux (M. infraspinatus). Agit comme ligament latéral dynamique de l'épaule. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle infra-épineux — M. infraspinatus. Agit comme ligament latéral dynamique de l'épaule. Statut de précision : educational-schematic."
+        "advanced": "Muscle infra-épineux — M. infraspinatus. Agit comme ligament latéral dynamique de l'épaule."
       }
     },
     "horse-musc-deltoideus": {
@@ -3804,7 +3804,7 @@
       "levels": {
         "beginner": "Muscle deltoïde : Fléchit l'épaule et porte l'humérus vers l'extérieur.",
         "intermediate": "Muscle deltoïde (M. deltoideus). Fléchit l'épaule et porte l'humérus vers l'extérieur. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle deltoïde — M. deltoideus. Fléchit l'épaule et porte l'humérus vers l'extérieur. Statut de précision : educational-schematic."
+        "advanced": "Muscle deltoïde — M. deltoideus. Fléchit l'épaule et porte l'humérus vers l'extérieur."
       }
     },
     "horse-musc-biceps-brachii": {
@@ -3815,7 +3815,7 @@
       "levels": {
         "beginner": "Muscle biceps brachial : Fléchit le coude et verrouille l'épaule dans l'appareil de soutien.",
         "intermediate": "Muscle biceps brachial (M. biceps brachii). Fléchit le coude et verrouille l'épaule dans l'appareil de soutien. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle biceps brachial — M. biceps brachii. Fléchit le coude et verrouille l'épaule dans l'appareil de soutien. Statut de précision : educational-schematic."
+        "advanced": "Muscle biceps brachial — M. biceps brachii. Fléchit le coude et verrouille l'épaule dans l'appareil de soutien."
       }
     },
     "horse-musc-brachialis": {
@@ -3826,7 +3826,7 @@
       "levels": {
         "beginner": "Muscle brachial : Fléchisseur pur de l'articulation du coude.",
         "intermediate": "Muscle brachial (M. brachialis). Fléchisseur pur de l'articulation du coude. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle brachial — M. brachialis. Fléchisseur pur de l'articulation du coude. Statut de précision : educational-schematic."
+        "advanced": "Muscle brachial — M. brachialis. Fléchisseur pur de l'articulation du coude."
       }
     },
     "horse-musc-triceps-brachii": {
@@ -3837,7 +3837,7 @@
       "levels": {
         "beginner": "Muscle triceps brachial : Puissant extenseur du coude maintenant le membre droit à l'appui.",
         "intermediate": "Muscle triceps brachial (M. triceps brachii). Puissant extenseur du coude maintenant le membre droit à l'appui. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle triceps brachial — M. triceps brachii. Puissant extenseur du coude maintenant le membre droit à l'appui. Statut de précision : educational-schematic."
+        "advanced": "Muscle triceps brachial — M. triceps brachii. Puissant extenseur du coude maintenant le membre droit à l'appui."
       }
     },
     "horse-musc-extensor-carpi-radialis": {
@@ -3848,7 +3848,7 @@
       "levels": {
         "beginner": "Muscle extenseur radial du carpe : Étend le genou équin (carpe) avant le poser du sabot.",
         "intermediate": "Muscle extenseur radial du carpe (M. extensor carpi radialis). Étend le genou équin (carpe) avant le poser du sabot. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle extenseur radial du carpe — M. extensor carpi radialis. Étend le genou équin (carpe) avant le poser du sabot. Statut de précision : educational-schematic."
+        "advanced": "Muscle extenseur radial du carpe — M. extensor carpi radialis. Étend le genou équin (carpe) avant le poser du sabot."
       }
     },
     "horse-musc-extensor-digitorum-communis": {
@@ -3859,7 +3859,7 @@
       "levels": {
         "beginner": "Muscle extenseur commun des doigts : Projette le sabot vers l'avant et étend les phalanges.",
         "intermediate": "Muscle extenseur commun des doigts (M. extensor digitorum communis). Projette le sabot vers l'avant et étend les phalanges. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle extenseur commun des doigts — M. extensor digitorum communis. Projette le sabot vers l'avant et étend les phalanges. Statut de précision : educational-schematic."
+        "advanced": "Muscle extenseur commun des doigts — M. extensor digitorum communis. Projette le sabot vers l'avant et étend les phalanges."
       }
     },
     "horse-musc-flexor-carpi-ulnaris": {
@@ -3870,7 +3870,7 @@
       "levels": {
         "beginner": "Muscle fléchisseur ulnaire du carpe : Fléchit le carpe pendant la phase de soutien aérien.",
         "intermediate": "Muscle fléchisseur ulnaire du carpe (M. flexor carpi ulnaris). Fléchit le carpe pendant la phase de soutien aérien. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle fléchisseur ulnaire du carpe — M. flexor carpi ulnaris. Fléchit le carpe pendant la phase de soutien aérien. Statut de précision : educational-schematic."
+        "advanced": "Muscle fléchisseur ulnaire du carpe — M. flexor carpi ulnaris. Fléchit le carpe pendant la phase de soutien aérien."
       }
     },
     "horse-musc-flexor-digitorum-superficialis-thoracic": {
@@ -3881,7 +3881,7 @@
       "levels": {
         "beginner": "Fléchisseur superficiel du doigt (SDFT, antérieur) : Long tendon ressort longeant l'arrière du canon (appareil de soutien).",
         "intermediate": "Fléchisseur superficiel du doigt (SDFT, antérieur) (M. flexor digitorum superficialis (SDFT)). Long tendon ressort longeant l'arrière du canon (appareil de soutien). Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Fléchisseur superficiel du doigt (SDFT, antérieur) — M. flexor digitorum superficialis (SDFT). Long tendon ressort longeant l'arrière du canon (appareil de soutien). Statut de précision : educational-schematic."
+        "advanced": "Fléchisseur superficiel du doigt (SDFT, antérieur) — M. flexor digitorum superficialis (SDFT). Long tendon ressort longeant l'arrière du canon (appareil de soutien)."
       }
     },
     "horse-musc-flexor-digitorum-profundus": {
@@ -3892,7 +3892,7 @@
       "levels": {
         "beginner": "Fléchisseur profond du doigt (DDFT, antérieur) : S'insère sous P3 et soutient passivement le boulet et le sabot.",
         "intermediate": "Fléchisseur profond du doigt (DDFT, antérieur) (M. flexor digitorum profundus (DDFT)). S'insère sous P3 et soutient passivement le boulet et le sabot. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Fléchisseur profond du doigt (DDFT, antérieur) — M. flexor digitorum profundus (DDFT). S'insère sous P3 et soutient passivement le boulet et le sabot. Statut de précision : educational-schematic."
+        "advanced": "Fléchisseur profond du doigt (DDFT, antérieur) — M. flexor digitorum profundus (DDFT). S'insère sous P3 et soutient passivement le boulet et le sabot."
       }
     },
     "horse-musc-check-ligaments": {
@@ -3903,7 +3903,7 @@
       "levels": {
         "beginner": "Check ligaments (brides de renforcement) : Ligaments accessoires proximal (radial) et distal (carpien) verrouillant les fléchisseurs.",
         "intermediate": "Check ligaments (brides de renforcement) (Ligamenta accessoria (ligaments de soutien)). Ligaments accessoires proximal (radial) et distal (carpien) verrouillant les fléchisseurs. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Check ligaments (brides de renforcement) — Ligamenta accessoria (ligaments de soutien). Ligaments accessoires proximal (radial) et distal (carpien) verrouillant les fléchisseurs. Statut de précision : educational-schematic."
+        "advanced": "Check ligaments (brides de renforcement) — Ligamenta accessoria (ligaments de soutien). Ligaments accessoires proximal (radial) et distal (carpien) verrouillant les fléchisseurs."
       }
     },
     "horse-musc-interosseus-medius": {
@@ -3914,7 +3914,7 @@
       "levels": {
         "beginner": "Ligament suspenseur du boulet (interosseus medius) : Pilier fibreux majeur de l'appareil de soutien empêchant l'hyperextension du boulet.",
         "intermediate": "Ligament suspenseur du boulet (interosseus medius) (M. interosseus medius (ligament suspenseur du boulet)). Pilier fibreux majeur de l'appareil de soutien empêchant l'hyperextension du boulet. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Ligament suspenseur du boulet (interosseus medius) — M. interosseus medius (ligament suspenseur du boulet). Pilier fibreux majeur de l'appareil de soutien empêchant l'hyperextension du boulet. Statut de précision : educational-schematic."
+        "advanced": "Ligament suspenseur du boulet (interosseus medius) — M. interosseus medius (ligament suspenseur du boulet). Pilier fibreux majeur de l'appareil de soutien empêchant l'hyperextension du boulet."
       }
     },
     "horse-musc-hindlimb-group": {
@@ -3925,7 +3925,7 @@
       "levels": {
         "beginner": "Muscles et tendons du membre postérieur : Fournissent la propulsion et intègrent l'appareil réciproque.",
         "intermediate": "Muscles et tendons du membre postérieur (Musculi et tendines membri pelvini). Fournissent la propulsion et intègrent l'appareil réciproque. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscles et tendons du membre postérieur — Musculi et tendines membri pelvini. Fournissent la propulsion et intègrent l'appareil réciproque. Statut de précision : educational-schematic."
+        "advanced": "Muscles et tendons du membre postérieur — Musculi et tendines membri pelvini. Fournissent la propulsion et intègrent l'appareil réciproque."
       }
     },
     "horse-musc-gluteus-medius": {
@@ -3936,7 +3936,7 @@
       "levels": {
         "beginner": "Muscle fessier moyen : Plus gros muscle propulseur de la croupe équine.",
         "intermediate": "Muscle fessier moyen (M. gluteus medius). Plus gros muscle propulseur de la croupe équine. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle fessier moyen — M. gluteus medius. Plus gros muscle propulseur de la croupe équine. Statut de précision : educational-schematic."
+        "advanced": "Muscle fessier moyen — M. gluteus medius. Plus gros muscle propulseur de la croupe équine."
       }
     },
     "horse-musc-gluteus-superficialis": {
@@ -3947,7 +3947,7 @@
       "levels": {
         "beginner": "Muscle fessier superficiel : Assiste l'abduction et la flexion de la hanche.",
         "intermediate": "Muscle fessier superficiel (M. gluteus superficialis). Assiste l'abduction et la flexion de la hanche. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle fessier superficiel — M. gluteus superficialis. Assiste l'abduction et la flexion de la hanche. Statut de précision : educational-schematic."
+        "advanced": "Muscle fessier superficiel — M. gluteus superficialis. Assiste l'abduction et la flexion de la hanche."
       }
     },
     "horse-musc-tensor-fasciae-latae": {
@@ -3958,7 +3958,7 @@
       "levels": {
         "beginner": "Muscle tenseur du fascia lata : Tend la fascia latérale et fléchit la hanche.",
         "intermediate": "Muscle tenseur du fascia lata (M. tensor fasciae latae). Tend la fascia latérale et fléchit la hanche. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle tenseur du fascia lata — M. tensor fasciae latae. Tend la fascia latérale et fléchit la hanche. Statut de précision : educational-schematic."
+        "advanced": "Muscle tenseur du fascia lata — M. tensor fasciae latae. Tend la fascia latérale et fléchit la hanche."
       }
     },
     "horse-musc-quadriceps-femoris": {
@@ -3969,7 +3969,7 @@
       "levels": {
         "beginner": "Muscle quadriceps fémoral : Puissant extenseur du grasset actionnant la patella.",
         "intermediate": "Muscle quadriceps fémoral (M. quadriceps femoris). Puissant extenseur du grasset actionnant la patella. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle quadriceps fémoral — M. quadriceps femoris. Puissant extenseur du grasset actionnant la patella. Statut de précision : educational-schematic."
+        "advanced": "Muscle quadriceps fémoral — M. quadriceps femoris. Puissant extenseur du grasset actionnant la patella."
       }
     },
     "horse-musc-biceps-femoris": {
@@ -3980,7 +3980,7 @@
       "levels": {
         "beginner": "Muscle biceps fémoral : Étend hanche, grasset et jarret pour la poussée arrière.",
         "intermediate": "Muscle biceps fémoral (M. biceps femoris). Étend hanche, grasset et jarret pour la poussée arrière. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle biceps fémoral — M. biceps femoris. Étend hanche, grasset et jarret pour la poussée arrière. Statut de précision : educational-schematic."
+        "advanced": "Muscle biceps fémoral — M. biceps femoris. Étend hanche, grasset et jarret pour la poussée arrière."
       }
     },
     "horse-musc-semitendinosus": {
@@ -3991,7 +3991,7 @@
       "levels": {
         "beginner": "Muscle semi-tendineux : Contribue à l'extension de la hanche et à la flexion du grasset.",
         "intermediate": "Muscle semi-tendineux (M. semitendinosus). Contribue à l'extension de la hanche et à la flexion du grasset. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle semi-tendineux — M. semitendinosus. Contribue à l'extension de la hanche et à la flexion du grasset. Statut de précision : educational-schematic."
+        "advanced": "Muscle semi-tendineux — M. semitendinosus. Contribue à l'extension de la hanche et à la flexion du grasset."
       }
     },
     "horse-musc-semimembranosus": {
@@ -4002,7 +4002,7 @@
       "levels": {
         "beginner": "Muscle semi-membraneux : Étend la hanche et rapproche le membre vers la ligne médiane.",
         "intermediate": "Muscle semi-membraneux (M. semimembranosus). Étend la hanche et rapproche le membre vers la ligne médiane. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle semi-membraneux — M. semimembranosus. Étend la hanche et rapproche le membre vers la ligne médiane. Statut de précision : educational-schematic."
+        "advanced": "Muscle semi-membraneux — M. semimembranosus. Étend la hanche et rapproche le membre vers la ligne médiane."
       }
     },
     "horse-musc-sartorius": {
@@ -4013,7 +4013,7 @@
       "levels": {
         "beginner": "Muscle couturier (sartorius) : Fléchit la hanche et ramène le membre postérieur vers l'avant.",
         "intermediate": "Muscle couturier (sartorius) (M. sartorius). Fléchit la hanche et ramène le membre postérieur vers l'avant. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle couturier (sartorius) — M. sartorius. Fléchit la hanche et ramène le membre postérieur vers l'avant. Statut de précision : educational-schematic."
+        "advanced": "Muscle couturier (sartorius) — M. sartorius. Fléchit la hanche et ramène le membre postérieur vers l'avant."
       }
     },
     "horse-musc-gracilis": {
@@ -4024,7 +4024,7 @@
       "levels": {
         "beginner": "Muscle gracile (droit interne) : Adducteur puissant de la face médiale de la cuisse.",
         "intermediate": "Muscle gracile (droit interne) (M. gracilis). Adducteur puissant de la face médiale de la cuisse. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle gracile (droit interne) — M. gracilis. Adducteur puissant de la face médiale de la cuisse. Statut de précision : educational-schematic."
+        "advanced": "Muscle gracile (droit interne) — M. gracilis. Adducteur puissant de la face médiale de la cuisse."
       }
     },
     "horse-musc-gastrocnemius": {
@@ -4035,7 +4035,7 @@
       "levels": {
         "beginner": "Muscle gastrocnémien : Étend le jarret via la corde du jarret (tendon calcanéen).",
         "intermediate": "Muscle gastrocnémien (M. gastrocnemius). Étend le jarret via la corde du jarret (tendon calcanéen). Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle gastrocnémien — M. gastrocnemius. Étend le jarret via la corde du jarret (tendon calcanéen). Statut de précision : educational-schematic."
+        "advanced": "Muscle gastrocnémien — M. gastrocnemius. Étend le jarret via la corde du jarret (tendon calcanéen)."
       }
     },
     "horse-musc-tibialis-cranialis": {
@@ -4046,7 +4046,7 @@
       "levels": {
         "beginner": "Muscle tibial crânial : Fléchit le jarret pendant la phase d'avancée.",
         "intermediate": "Muscle tibial crânial (M. tibialis cranialis). Fléchit le jarret pendant la phase d'avancée. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle tibial crânial — M. tibialis cranialis. Fléchit le jarret pendant la phase d'avancée. Statut de précision : educational-schematic."
+        "advanced": "Muscle tibial crânial — M. tibialis cranialis. Fléchit le jarret pendant la phase d'avancée."
       }
     },
     "horse-musc-peroneus-tertius": {
@@ -4057,7 +4057,7 @@
       "levels": {
         "beginner": "Muscle péronier tertiaire (peroneus tertius) : Cordon purement tendineux clé de l'appareil réciproque (solidarise grasset et jarret).",
         "intermediate": "Muscle péronier tertiaire (peroneus tertius) (M. peroneus tertius (appareil réciproque)). Cordon purement tendineux clé de l'appareil réciproque (solidarise grasset et jarret). Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Muscle péronier tertiaire (peroneus tertius) — M. peroneus tertius (appareil réciproque). Cordon purement tendineux clé de l'appareil réciproque (solidarise grasset et jarret). Statut de précision : educational-schematic."
+        "advanced": "Muscle péronier tertiaire (peroneus tertius) — M. peroneus tertius (appareil réciproque). Cordon purement tendineux clé de l'appareil réciproque (solidarise grasset et jarret)."
       }
     },
     "horse-musc-flexor-digitorum-superficialis-pelvic": {
@@ -4068,7 +4068,7 @@
       "levels": {
         "beginner": "Fléchisseur superficiel du doigt (SDFT, postérieur) : Traverse la pointe du jarret et participe au mécanisme réciproque.",
         "intermediate": "Fléchisseur superficiel du doigt (SDFT, postérieur) (M. flexor digitorum superficialis (pelvien)). Traverse la pointe du jarret et participe au mécanisme réciproque. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Fléchisseur superficiel du doigt (SDFT, postérieur) — M. flexor digitorum superficialis (pelvien). Traverse la pointe du jarret et participe au mécanisme réciproque. Statut de précision : educational-schematic."
+        "advanced": "Fléchisseur superficiel du doigt (SDFT, postérieur) — M. flexor digitorum superficialis (pelvien). Traverse la pointe du jarret et participe au mécanisme réciproque."
       }
     },
     "horse-musc-flexor-digitorum-profundus-pelvic": {
@@ -4079,7 +4079,7 @@
       "levels": {
         "beginner": "Fléchisseur profond du doigt (DDFT, postérieur) : Soutient le boulet et fléchit les phalanges postérieures.",
         "intermediate": "Fléchisseur profond du doigt (DDFT, postérieur) (M. flexor digitorum profundus (pelvien)). Soutient le boulet et fléchit les phalanges postérieures. Intégré dans le système « Musculature et appareil tendineux équins ».",
-        "advanced": "Fléchisseur profond du doigt (DDFT, postérieur) — M. flexor digitorum profundus (pelvien). Soutient le boulet et fléchit les phalanges postérieures. Statut de précision : educational-schematic."
+        "advanced": "Fléchisseur profond du doigt (DDFT, postérieur) — M. flexor digitorum profundus (pelvien). Soutient le boulet et fléchit les phalanges postérieures."
       }
     },
     "horse-org-brain": {
@@ -4090,7 +4090,7 @@
       "levels": {
         "beginner": "Encéphale : Centre nerveux de commande sensorielle, motrice et autonome.",
         "intermediate": "Encéphale (Encephalon). Centre nerveux de commande sensorielle, motrice et autonome. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Encéphale — Encephalon. Centre nerveux de commande sensorielle, motrice et autonome. Statut de précision : educational-schematic."
+        "advanced": "Encéphale — Encephalon. Centre nerveux de commande sensorielle, motrice et autonome."
       }
     },
     "horse-org-brain-cerebrum": {
@@ -4101,7 +4101,7 @@
       "levels": {
         "beginner": "Télencéphale (cerveau) : Gère la perception, la mémoire et les mouvements volontaires.",
         "intermediate": "Télencéphale (cerveau) (Cerebrum). Gère la perception, la mémoire et les mouvements volontaires. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Télencéphale (cerveau) — Cerebrum. Gère la perception, la mémoire et les mouvements volontaires. Statut de précision : educational-schematic."
+        "advanced": "Télencéphale (cerveau) — Cerebrum. Gère la perception, la mémoire et les mouvements volontaires."
       }
     },
     "horse-org-brain-cerebellum": {
@@ -4112,7 +4112,7 @@
       "levels": {
         "beginner": "Cervelet : Coordonne l'équilibre et la précision de la foulée au galop.",
         "intermediate": "Cervelet (Cerebellum). Coordonne l'équilibre et la précision de la foulée au galop. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Cervelet — Cerebellum. Coordonne l'équilibre et la précision de la foulée au galop. Statut de précision : educational-schematic."
+        "advanced": "Cervelet — Cerebellum. Coordonne l'équilibre et la précision de la foulée au galop."
       }
     },
     "horse-org-brain-brainstem": {
@@ -4123,18 +4123,18 @@
       "levels": {
         "beginner": "Tronc cérébral : Contrôle la respiration, la fréquence cardiaque et les réflexes vitaux.",
         "intermediate": "Tronc cérébral (Truncus encephali). Contrôle la respiration, la fréquence cardiaque et les réflexes vitaux. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Tronc cérébral — Truncus encephali. Contrôle la respiration, la fréquence cardiaque et les réflexes vitaux. Statut de précision : educational-schematic."
+        "advanced": "Tronc cérébral — Truncus encephali. Contrôle la respiration, la fréquence cardiaque et les réflexes vitaux."
       }
     },
     "horse-org-heart": {
       "name": "Cœur",
       "location": "Cavité viscérale équine (cardiorespiratory).",
-      "function": "Pompe musculaire puissante (scan réel UNSA-VF, 30 000 tris), visible via la fenêtre cardiaque.",
+      "function": "Pompe musculaire puissante, visible via la fenêtre cardiaque.",
       "importance": "Structure clé du niveau beginner/intermediate/advanced chez le cheval (Equus caballus).",
       "levels": {
-        "beginner": "Cœur : Pompe musculaire puissante (scan réel UNSA-VF, 30 000 tris), visible via la fenêtre cardiaque.",
-        "intermediate": "Cœur (Cor). Pompe musculaire puissante (scan réel UNSA-VF, 30 000 tris), visible via la fenêtre cardiaque. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Cœur — Cor. Pompe musculaire puissante (scan réel UNSA-VF, 30 000 tris), visible via la fenêtre cardiaque. Statut de précision : ct-reconstructed."
+        "beginner": "Cœur : Pompe musculaire puissante, visible via la fenêtre cardiaque.",
+        "intermediate": "Cœur (Cor). Pompe musculaire puissante, visible via la fenêtre cardiaque. Intégré dans le système « Cavité viscérale équine ».",
+        "advanced": "Cœur — Cor. Pompe musculaire puissante, visible via la fenêtre cardiaque."
       }
     },
     "horse-org-great-vessels": {
@@ -4145,7 +4145,7 @@
       "levels": {
         "beginner": "Gros vaisseaux thoraciques : Aorte et veines caves assurant le transport sanguin systémique.",
         "intermediate": "Gros vaisseaux thoraciques (Vasa magna (aorta et venae cavae)). Aorte et veines caves assurant le transport sanguin systémique. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Gros vaisseaux thoraciques — Vasa magna (aorta et venae cavae). Aorte et veines caves assurant le transport sanguin systémique. Statut de précision : educational-schematic."
+        "advanced": "Gros vaisseaux thoraciques — Vasa magna (aorta et venae cavae). Aorte et veines caves assurant le transport sanguin systémique."
       }
     },
     "horse-org-lungs": {
@@ -4156,7 +4156,7 @@
       "levels": {
         "beginner": "Poumons : Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque).",
         "intermediate": "Poumons (Pulmones (dexter et sinister)). Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque). Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Poumons — Pulmones (dexter et sinister). Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque). Statut de précision : educational-schematic."
+        "advanced": "Poumons — Pulmones (dexter et sinister). Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque)."
       }
     },
     "horse-org-trachea": {
@@ -4167,7 +4167,7 @@
       "levels": {
         "beginner": "Trachée : Conduit aérien cartilagineux conduisant l'air du larynx aux poumons.",
         "intermediate": "Trachée (Trachea et bronchi principales). Conduit aérien cartilagineux conduisant l'air du larynx aux poumons. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Trachée — Trachea et bronchi principales. Conduit aérien cartilagineux conduisant l'air du larynx aux poumons. Statut de précision : educational-schematic."
+        "advanced": "Trachée — Trachea et bronchi principales. Conduit aérien cartilagineux conduisant l'air du larynx aux poumons."
       }
     },
     "horse-org-thyroid": {
@@ -4178,7 +4178,7 @@
       "levels": {
         "beginner": "Glande thyroïde : Glande endocrine cervicale régulant le métabolisme basal.",
         "intermediate": "Glande thyroïde (Glandula thyroidea). Glande endocrine cervicale régulant le métabolisme basal. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Glande thyroïde — Glandula thyroidea. Glande endocrine cervicale régulant le métabolisme basal. Statut de précision : educational-schematic."
+        "advanced": "Glande thyroïde — Glandula thyroidea. Glande endocrine cervicale régulant le métabolisme basal."
       }
     },
     "horse-org-esophagus": {
@@ -4189,18 +4189,18 @@
       "levels": {
         "beginner": "Œsophage : Conduit musculaire menant les aliments vers le petit estomac.",
         "intermediate": "Œsophage (Oesophagus). Conduit musculaire menant les aliments vers le petit estomac. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Œsophage — Oesophagus. Conduit musculaire menant les aliments vers le petit estomac. Statut de précision : educational-schematic."
+        "advanced": "Œsophage — Oesophagus. Conduit musculaire menant les aliments vers le petit estomac."
       }
     },
     "horse-org-stomach": {
       "name": "Estomac simple",
       "location": "Cavité viscérale équine (digestive).",
-      "function": "Petite poche en J (scan réel shiftstudio, 12 000 tris) dédiée à la digestion enzymatique initiale.",
+      "function": "Petite poche en J dédiée à la digestion enzymatique initiale avant le transit rapide vers l’intestin grêle.",
       "importance": "Structure clé du niveau beginner/intermediate/advanced chez le cheval (Equus caballus).",
       "levels": {
-        "beginner": "Estomac simple : Petite poche en J (scan réel shiftstudio, 12 000 tris) dédiée à la digestion enzymatique initiale.",
-        "intermediate": "Estomac simple (Gaster (estomac simple monogastrique)). Petite poche en J (scan réel shiftstudio, 12 000 tris) dédiée à la digestion enzymatique initiale. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Estomac simple — Gaster (estomac simple monogastrique). Petite poche en J (scan réel shiftstudio, 12 000 tris) dédiée à la digestion enzymatique initiale. Statut de précision : veterinary-verified."
+        "beginner": "Estomac simple : Petite poche en J dédiée à la digestion enzymatique initiale.",
+        "intermediate": "Estomac simple (Gaster (estomac simple monogastrique)). Petite poche en J dédiée à la digestion enzymatique initiale. Intégré dans le système « Cavité viscérale équine ».",
+        "advanced": "Estomac simple — Gaster (estomac simple monogastrique). Petite poche en J dédiée à la digestion enzymatique initiale."
       }
     },
     "horse-org-liver": {
@@ -4211,7 +4211,7 @@
       "levels": {
         "beginner": "Foie : Glande métabolique majeure ; le cheval ne possède pas de vésicule biliaire.",
         "intermediate": "Foie (Hepar (sans vésicule biliaire)). Glande métabolique majeure ; le cheval ne possède pas de vésicule biliaire. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Foie — Hepar (sans vésicule biliaire). Glande métabolique majeure ; le cheval ne possède pas de vésicule biliaire. Statut de précision : educational-schematic."
+        "advanced": "Foie — Hepar (sans vésicule biliaire). Glande métabolique majeure ; le cheval ne possède pas de vésicule biliaire."
       }
     },
     "horse-org-pancreas": {
@@ -4222,7 +4222,7 @@
       "levels": {
         "beginner": "Pancréas : Sécrète les enzymes digestives et régule la glycémie.",
         "intermediate": "Pancréas (Pancreas). Sécrète les enzymes digestives et régule la glycémie. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Pancréas — Pancreas. Sécrète les enzymes digestives et régule la glycémie. Statut de précision : educational-schematic."
+        "advanced": "Pancréas — Pancreas. Sécrète les enzymes digestives et régule la glycémie."
       }
     },
     "horse-org-spleen": {
@@ -4233,7 +4233,7 @@
       "levels": {
         "beginner": "Rate : Grand réservoir sanguin falciforme mobilisé à l'effort sur le flanc gauche.",
         "intermediate": "Rate (Lien (splen)). Grand réservoir sanguin falciforme mobilisé à l'effort sur le flanc gauche. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Rate — Lien (splen). Grand réservoir sanguin falciforme mobilisé à l'effort sur le flanc gauche. Statut de précision : educational-schematic."
+        "advanced": "Rate — Lien (splen). Grand réservoir sanguin falciforme mobilisé à l'effort sur le flanc gauche."
       }
     },
     "horse-org-small-intestine": {
@@ -4244,7 +4244,7 @@
       "levels": {
         "beginner": "Intestin grêle : Lieu principal de digestion enzymatique et d'absorption des nutriments (~20 m).",
         "intermediate": "Intestin grêle (Intestinum tenue). Lieu principal de digestion enzymatique et d'absorption des nutriments (~20 m). Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Intestin grêle — Intestinum tenue. Lieu principal de digestion enzymatique et d'absorption des nutriments (~20 m). Statut de précision : educational-schematic."
+        "advanced": "Intestin grêle — Intestinum tenue. Lieu principal de digestion enzymatique et d'absorption des nutriments (~20 m)."
       }
     },
     "horse-org-cecum": {
@@ -4255,18 +4255,18 @@
       "levels": {
         "beginner": "Cæcum : Grande cuve fermentaire en virgule du côté droit lançant la digestion des fibres.",
         "intermediate": "Cæcum (Caecum (cuve de fermentation)). Grande cuve fermentaire en virgule du côté droit lançant la digestion des fibres. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Cæcum — Caecum (cuve de fermentation). Grande cuve fermentaire en virgule du côté droit lançant la digestion des fibres. Statut de précision : educational-schematic."
+        "advanced": "Cæcum — Caecum (cuve de fermentation). Grande cuve fermentaire en virgule du côté droit lançant la digestion des fibres."
       }
     },
     "horse-org-large-colon": {
       "name": "Grand côlon",
       "location": "Cavité viscérale équine (digestive).",
-      "function": "Immense réservoir fermentaire en double U (scan réel OVCanatomy, 39 750 tris).",
+      "function": "Immense réservoir fermentaire en double U.",
       "importance": "Structure clé du niveau beginner/intermediate/advanced chez le cheval (Equus caballus).",
       "levels": {
-        "beginner": "Grand côlon : Immense réservoir fermentaire en double U (scan réel OVCanatomy, 39 750 tris).",
-        "intermediate": "Grand côlon (Colon ascendens (grand côlon en double U)). Immense réservoir fermentaire en double U (scan réel OVCanatomy, 39 750 tris). Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Grand côlon — Colon ascendens (grand côlon en double U). Immense réservoir fermentaire en double U (scan réel OVCanatomy, 39 750 tris). Statut de précision : ct-reconstructed."
+        "beginner": "Grand côlon : Immense réservoir fermentaire en double U.",
+        "intermediate": "Grand côlon (Colon ascendens (grand côlon en double U)). Immense réservoir fermentaire en double U. Intégré dans le système « Cavité viscérale équine ».",
+        "advanced": "Grand côlon — Colon ascendens (grand côlon en double U). Immense réservoir fermentaire en double U."
       }
     },
     "horse-org-small-colon": {
@@ -4277,7 +4277,7 @@
       "levels": {
         "beginner": "Petit côlon : Absorbe l'eau restante et forme les crottins caractéristiques.",
         "intermediate": "Petit côlon (Colon descendens (petit côlon)). Absorbe l'eau restante et forme les crottins caractéristiques. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Petit côlon — Colon descendens (petit côlon). Absorbe l'eau restante et forme les crottins caractéristiques. Statut de précision : educational-schematic."
+        "advanced": "Petit côlon — Colon descendens (petit côlon). Absorbe l'eau restante et forme les crottins caractéristiques."
       }
     },
     "horse-org-kidneys": {
@@ -4288,7 +4288,7 @@
       "levels": {
         "beginner": "Reins : Filtrent le sang en position sous-lombaire et produisent l'urine.",
         "intermediate": "Reins (Renes (dexter et sinister)). Filtrent le sang en position sous-lombaire et produisent l'urine. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Reins — Renes (dexter et sinister). Filtrent le sang en position sous-lombaire et produisent l'urine. Statut de précision : educational-schematic."
+        "advanced": "Reins — Renes (dexter et sinister). Filtrent le sang en position sous-lombaire et produisent l'urine."
       }
     },
     "horse-org-bladder": {
@@ -4299,7 +4299,7 @@
       "levels": {
         "beginner": "Vessie urinaire : Stocke l'urine dans la cavité pelvienne.",
         "intermediate": "Vessie urinaire (Vesica urinaria). Stocke l'urine dans la cavité pelvienne. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Vessie urinaire — Vesica urinaria. Stocke l'urine dans la cavité pelvienne. Statut de précision : educational-schematic."
+        "advanced": "Vessie urinaire — Vesica urinaria. Stocke l'urine dans la cavité pelvienne."
       }
     },
     "horse-org-uterus": {
@@ -4310,7 +4310,7 @@
       "levels": {
         "beginner": "Utérus : Organe reproducteur bicorne en forme de Y de la jument.",
         "intermediate": "Utérus (Uterus). Organe reproducteur bicorne en forme de Y de la jument. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Utérus — Uterus. Organe reproducteur bicorne en forme de Y de la jument. Statut de précision : educational-schematic."
+        "advanced": "Utérus — Uterus. Organe reproducteur bicorne en forme de Y de la jument."
       }
     },
     "horse-org-ovaries": {
@@ -4321,7 +4321,7 @@
       "levels": {
         "beginner": "Ovaires : Glandes reproductrices situées en région sous-lombaire.",
         "intermediate": "Ovaires (Ovaria (dexter et sinister)). Glandes reproductrices situées en région sous-lombaire. Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Ovaires — Ovaria (dexter et sinister). Glandes reproductrices situées en région sous-lombaire. Statut de précision : educational-schematic."
+        "advanced": "Ovaires — Ovaria (dexter et sinister). Glandes reproductrices situées en région sous-lombaire."
       }
     },
     "horse-skin-body": {
@@ -4332,7 +4332,7 @@
       "levels": {
         "beginner": "Peau et robe du cheval : Enveloppe protectrice et thermorégulatrice externe du cheval (modèle Lova Dahn).",
         "intermediate": "Peau et robe du cheval (Integumentum commune). Enveloppe protectrice et thermorégulatrice externe du cheval (modèle Lova Dahn). Intégré dans le système « Enveloppe externe du cheval ».",
-        "advanced": "Peau et robe du cheval — Integumentum commune. Enveloppe protectrice et thermorégulatrice externe du cheval (modèle Lova Dahn). Statut de précision : veterinary-verified."
+        "advanced": "Peau et robe du cheval — Integumentum commune. Enveloppe protectrice et thermorégulatrice externe du cheval (modèle Lova Dahn)."
       }
     },
     "horse-skin-hooves": {
@@ -4343,7 +4343,7 @@
       "levels": {
         "beginner": "Sabots (4 membres) : Étuis cornés uniques enveloppant la phalange distale (P3) de chaque doigt III.",
         "intermediate": "Sabots (4 membres) (Ungulae (sabots uniques monodactyles)). Étuis cornés uniques enveloppant la phalange distale (P3) de chaque doigt III. Intégré dans le système « Enveloppe externe du cheval ».",
-        "advanced": "Sabots (4 membres) — Ungulae (sabots uniques monodactyles). Étuis cornés uniques enveloppant la phalange distale (P3) de chaque doigt III. Statut de précision : educational-schematic."
+        "advanced": "Sabots (4 membres) — Ungulae (sabots uniques monodactyles). Étuis cornés uniques enveloppant la phalange distale (P3) de chaque doigt III."
       }
     },
     "horse-skin-eyes": {
@@ -4354,7 +4354,7 @@
       "levels": {
         "beginner": "Yeux : Organes de la vision à large champ latéral caractéristiques d'une espèce proie.",
         "intermediate": "Yeux (Oculi). Organes de la vision à large champ latéral caractéristiques d'une espèce proie. Intégré dans le système « Enveloppe externe du cheval ».",
-        "advanced": "Yeux — Oculi. Organes de la vision à large champ latéral caractéristiques d'une espèce proie. Statut de précision : veterinary-verified."
+        "advanced": "Yeux — Oculi. Organes de la vision à large champ latéral caractéristiques d'une espèce proie."
       }
     },
     "dog-skel-cranium": {
@@ -4365,7 +4365,7 @@
       "levels": {
         "beginner": "Crâne (boîte crânienne) : Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien.",
         "intermediate": "Crâne (boîte crânienne) (Cranium). Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien. Appartient à « Squelette canin ».",
-        "advanced": "Crâne (boîte crânienne) — Cranium. Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien. Précision : ct-reconstructed."
+        "advanced": "Crâne (boîte crânienne) — Cranium. Protège l'encéphale, abrite les cavités nasales développées et l'odorat exceptionnel du chien."
       }
     },
     "dog-skel-mandible": {
@@ -4376,7 +4376,7 @@
       "levels": {
         "beginner": "Mandibule : Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande.",
         "intermediate": "Mandibule (Mandibula). Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande. Appartient à « Squelette canin ».",
-        "advanced": "Mandibule — Mandibula. Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande. Précision : ct-reconstructed."
+        "advanced": "Mandibule — Mandibula. Mâchoire inférieure mobile portant les dents carnassières pour saisir et cisailler la viande."
       }
     },
     "dog-skel-hyoid": {
@@ -4387,7 +4387,7 @@
       "levels": {
         "beginner": "Appareil hyoïdien : Série d'osselets suspendant la langue et le larynx à la base du crâne.",
         "intermediate": "Appareil hyoïdien (Apparatus hyoideus). Série d'osselets suspendant la langue et le larynx à la base du crâne. Appartient à « Squelette canin ».",
-        "advanced": "Appareil hyoïdien — Apparatus hyoideus. Série d'osselets suspendant la langue et le larynx à la base du crâne. Précision : ct-reconstructed."
+        "advanced": "Appareil hyoïdien — Apparatus hyoideus. Série d'osselets suspendant la langue et le larynx à la base du crâne."
       }
     },
     "dog-skel-atlas": {
@@ -4398,7 +4398,7 @@
       "levels": {
         "beginner": "Atlas (C1) : Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête.",
         "intermediate": "Atlas (C1) (Atlas (C1)). Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête. Appartient à « Squelette canin ».",
-        "advanced": "Atlas (C1) — Atlas (C1). Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête. Précision : ct-reconstructed."
+        "advanced": "Atlas (C1) — Atlas (C1). Première vertèbre cervicale formant avec l'occipital l'articulation du hochement de tête."
       }
     },
     "dog-skel-axis": {
@@ -4409,7 +4409,7 @@
       "levels": {
         "beginner": "Axis (C2) : Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête.",
         "intermediate": "Axis (C2) (Axis (C2)). Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête. Appartient à « Squelette canin ».",
-        "advanced": "Axis (C2) — Axis (C2). Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête. Précision : ct-reconstructed."
+        "advanced": "Axis (C2) — Axis (C2). Deuxième vertèbre cervicale dont la dent permet la rotation latérale de la tête."
       }
     },
     "dog-skel-vertebrae-cervical": {
@@ -4420,7 +4420,7 @@
       "levels": {
         "beginner": "Vertèbres cervicales (C3–C6) : Segment mobile du cou portant la tête et les puissants muscles cervicaux.",
         "intermediate": "Vertèbres cervicales (C3–C6) (Vertebrae cervicales III–VI). Segment mobile du cou portant la tête et les puissants muscles cervicaux. Appartient à « Squelette canin ».",
-        "advanced": "Vertèbres cervicales (C3–C6) — Vertebrae cervicales III–VI. Segment mobile du cou portant la tête et les puissants muscles cervicaux. Précision : ct-reconstructed."
+        "advanced": "Vertèbres cervicales (C3–C6) — Vertebrae cervicales III–VI. Segment mobile du cou portant la tête et les puissants muscles cervicaux."
       }
     },
     "dog-skel-vertebra-c7": {
@@ -4431,7 +4431,7 @@
       "levels": {
         "beginner": "Vertèbre cervicale C7 : Vertèbre de transition reliant l'encolure mobile au thorax rigide.",
         "intermediate": "Vertèbre cervicale C7 (Vertebra cervicalis VII (C7)). Vertèbre de transition reliant l'encolure mobile au thorax rigide. Appartient à « Squelette canin ».",
-        "advanced": "Vertèbre cervicale C7 — Vertebra cervicalis VII (C7). Vertèbre de transition reliant l'encolure mobile au thorax rigide. Précision : ct-reconstructed."
+        "advanced": "Vertèbre cervicale C7 — Vertebra cervicalis VII (C7). Vertèbre de transition reliant l'encolure mobile au thorax rigide."
       }
     },
     "dog-skel-thoracolumbar": {
@@ -4442,7 +4442,7 @@
       "levels": {
         "beginner": "Rachis thoracolombaire et sacrum : Axe porteur central reliant le garrot au bassin et transmettant la propulsion.",
         "intermediate": "Rachis thoracolombaire et sacrum (Vertebrae thoracicae, lumbales et sacrum). Axe porteur central reliant le garrot au bassin et transmettant la propulsion. Appartient à « Squelette canin ».",
-        "advanced": "Rachis thoracolombaire et sacrum — Vertebrae thoracicae, lumbales et sacrum. Axe porteur central reliant le garrot au bassin et transmettant la propulsion. Précision : ct-reconstructed."
+        "advanced": "Rachis thoracolombaire et sacrum — Vertebrae thoracicae, lumbales et sacrum. Axe porteur central reliant le garrot au bassin et transmettant la propulsion."
       }
     },
     "dog-skel-vertebrae-thoracic": {
@@ -4453,7 +4453,7 @@
       "levels": {
         "beginner": "Vertèbres thoraciques (T1–T13) : Portent les 13 paires de côtes du chien et soutiennent la région du garrot.",
         "intermediate": "Vertèbres thoraciques (T1–T13) (Vertebrae thoracicae (T1–T13)). Portent les 13 paires de côtes du chien et soutiennent la région du garrot. Appartient à « Squelette canin ».",
-        "advanced": "Vertèbres thoraciques (T1–T13) — Vertebrae thoracicae (T1–T13). Portent les 13 paires de côtes du chien et soutiennent la région du garrot. Précision : ct-reconstructed."
+        "advanced": "Vertèbres thoraciques (T1–T13) — Vertebrae thoracicae (T1–T13). Portent les 13 paires de côtes du chien et soutiennent la région du garrot."
       }
     },
     "dog-skel-vertebra-l1": {
@@ -4464,7 +4464,7 @@
       "levels": {
         "beginner": "Vertèbre lombaire L1 : Première vertèbre lombaire située juste en arrière de la dernière côte.",
         "intermediate": "Vertèbre lombaire L1 (Vertebra lumbalis I (L1)). Première vertèbre lombaire située juste en arrière de la dernière côte. Appartient à « Squelette canin ».",
-        "advanced": "Vertèbre lombaire L1 — Vertebra lumbalis I (L1). Première vertèbre lombaire située juste en arrière de la dernière côte. Précision : ct-reconstructed."
+        "advanced": "Vertèbre lombaire L1 — Vertebra lumbalis I (L1). Première vertèbre lombaire située juste en arrière de la dernière côte."
       }
     },
     "dog-skel-vertebrae-lumbar": {
@@ -4475,7 +4475,7 @@
       "levels": {
         "beginner": "Vertèbres lombaires (L2–L7) : Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop.",
         "intermediate": "Vertèbres lombaires (L2–L7) (Vertebrae lumbales II–VII). Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop. Appartient à « Squelette canin ».",
-        "advanced": "Vertèbres lombaires (L2–L7) — Vertebrae lumbales II–VII. Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop. Précision : ct-reconstructed."
+        "advanced": "Vertèbres lombaires (L2–L7) — Vertebrae lumbales II–VII. Sept vertèbres flexibles chez le chien, clés de l'extension dorsale au galop."
       }
     },
     "dog-skel-sacrum": {
@@ -4486,7 +4486,7 @@
       "levels": {
         "beginner": "Sacrum : Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal).",
         "intermediate": "Sacrum (Os sacrum). Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal). Appartient à « Squelette canin ».",
-        "advanced": "Sacrum — Os sacrum. Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal). Précision : ct-reconstructed."
+        "advanced": "Sacrum — Os sacrum. Trois vertèbres sacrées fusionnées articulant le rachis avec le bassin (os coxal)."
       }
     },
     "dog-skel-ribs": {
@@ -4497,7 +4497,7 @@
       "levels": {
         "beginner": "Côtes (I–XIII) : Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial.",
         "intermediate": "Côtes (I–XIII) (Costae (I–XIII)). Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial. Appartient à « Squelette canin ».",
-        "advanced": "Côtes (I–XIII) — Costae (I–XIII). Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial. Précision : veterinary-verified."
+        "advanced": "Côtes (I–XIII) — Costae (I–XIII). Treize paires d'arcs osseux protégeant le cœur, les poumons et le foie crânial."
       }
     },
     "dog-skel-sternum-group": {
@@ -4508,7 +4508,7 @@
       "levels": {
         "beginner": "Sternum et manubrium : Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux.",
         "intermediate": "Sternum et manubrium (Sternum et manubrium). Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux. Appartient à « Squelette canin ».",
-        "advanced": "Sternum et manubrium — Sternum et manubrium. Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux. Précision : veterinary-verified."
+        "advanced": "Sternum et manubrium — Sternum et manubrium. Fermeture osseuse ventrale du thorax où s'attachent les côtes sternales et les pectoraux."
       }
     },
     "dog-skel-manubrium": {
@@ -4519,7 +4519,7 @@
       "levels": {
         "beginner": "Manubrium sternal : Première sternèbre crâniale saillante à la pointe du poitrail.",
         "intermediate": "Manubrium sternal (Manubrium sterni). Première sternèbre crâniale saillante à la pointe du poitrail. Appartient à « Squelette canin ».",
-        "advanced": "Manubrium sternal — Manubrium sterni. Première sternèbre crâniale saillante à la pointe du poitrail. Précision : veterinary-verified."
+        "advanced": "Manubrium sternal — Manubrium sterni. Première sternèbre crâniale saillante à la pointe du poitrail."
       }
     },
     "dog-skel-sternum": {
@@ -4530,7 +4530,7 @@
       "levels": {
         "beginner": "Corps du sternum et processus xiphoïde : Alignement des sternèbres fermant ventralement la cage thoracique.",
         "intermediate": "Corps du sternum et processus xiphoïde (Corpus sterni et processus xiphoideus). Alignement des sternèbres fermant ventralement la cage thoracique. Appartient à « Squelette canin ».",
-        "advanced": "Corps du sternum et processus xiphoïde — Corpus sterni et processus xiphoideus. Alignement des sternèbres fermant ventralement la cage thoracique. Précision : veterinary-verified."
+        "advanced": "Corps du sternum et processus xiphoïde — Corpus sterni et processus xiphoideus. Alignement des sternèbres fermant ventralement la cage thoracique."
       }
     },
     "dog-skel-os-coxae": {
@@ -4541,7 +4541,7 @@
       "levels": {
         "beginner": "Os coxal (bassin) : Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum.",
         "intermediate": "Os coxal (bassin) (Os coxae (Ilium, ischium et pubis)). Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum. Appartient à « Squelette canin ».",
-        "advanced": "Os coxal (bassin) — Os coxae (Ilium, ischium et pubis). Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum. Précision : ct-reconstructed."
+        "advanced": "Os coxal (bassin) — Os coxae (Ilium, ischium et pubis). Ilium, ischium et pubis fusionnés reliant les postérieurs au sacrum."
       }
     },
     "dog-skel-os-penis": {
@@ -4552,7 +4552,7 @@
       "levels": {
         "beginner": "Os pénien (baculum) : Os hétérotopique typique du chien mâle protégeant l'urètre distal.",
         "intermediate": "Os pénien (baculum) (Os penis (Baculum)). Os hétérotopique typique du chien mâle protégeant l'urètre distal. Appartient à « Squelette canin ».",
-        "advanced": "Os pénien (baculum) — Os penis (Baculum). Os hétérotopique typique du chien mâle protégeant l'urètre distal. Précision : ct-reconstructed."
+        "advanced": "Os pénien (baculum) — Os penis (Baculum). Os hétérotopique typique du chien mâle protégeant l'urètre distal."
       }
     },
     "dog-skel-limbs": {
@@ -4563,7 +4563,7 @@
       "levels": {
         "beginner": "Os des membres : Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade.",
         "intermediate": "Os des membres (Ossa membrorum (thoracici et pelvini)). Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade. Appartient à « Squelette canin ».",
-        "advanced": "Os des membres — Ossa membrorum (thoracici et pelvini). Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade. Précision : ct-reconstructed."
+        "advanced": "Os des membres — Ossa membrorum (thoracici et pelvini). Squelette appendiculaire antérieur et postérieur adapté à la course digitigrade."
       }
     },
     "dog-skel-humerus": {
@@ -4574,7 +4574,7 @@
       "levels": {
         "beginner": "Humérus : Os long du bras articulant l'épaule au coude.",
         "intermediate": "Humérus (Humerus). Os long du bras articulant l'épaule au coude. Appartient à « Squelette canin ».",
-        "advanced": "Humérus — Humerus. Os long du bras articulant l'épaule au coude. Précision : ct-reconstructed."
+        "advanced": "Humérus — Humerus. Os long du bras articulant l'épaule au coude."
       }
     },
     "dog-skel-radius": {
@@ -4585,7 +4585,7 @@
       "levels": {
         "beginner": "Radius : Principal os porteur de l'avant-bras canin.",
         "intermediate": "Radius (Radius). Principal os porteur de l'avant-bras canin. Appartient à « Squelette canin ».",
-        "advanced": "Radius — Radius. Principal os porteur de l'avant-bras canin. Précision : ct-reconstructed."
+        "advanced": "Radius — Radius. Principal os porteur de l'avant-bras canin."
       }
     },
     "dog-skel-ulna": {
@@ -4596,7 +4596,7 @@
       "levels": {
         "beginner": "Ulna (cubitus) : Os caudal de l'avant-bras ; son olécrane forme le levier du coude.",
         "intermediate": "Ulna (cubitus) (Ulna). Os caudal de l'avant-bras ; son olécrane forme le levier du coude. Appartient à « Squelette canin ».",
-        "advanced": "Ulna (cubitus) — Ulna. Os caudal de l'avant-bras ; son olécrane forme le levier du coude. Précision : ct-reconstructed."
+        "advanced": "Ulna (cubitus) — Ulna. Os caudal de l'avant-bras ; son olécrane forme le levier du coude."
       }
     },
     "dog-skel-forepaw": {
@@ -4607,7 +4607,7 @@
       "levels": {
         "beginner": "Os de la main (patte antérieure) : Carpe, métacarpes et phalanges de la patte avant digitigrade du chien.",
         "intermediate": "Os de la main (patte antérieure) (Ossa manus (Carpus, metacarpus, phalanges)). Carpe, métacarpes et phalanges de la patte avant digitigrade du chien. Appartient à « Squelette canin ».",
-        "advanced": "Os de la main (patte antérieure) — Ossa manus (Carpus, metacarpus, phalanges). Carpe, métacarpes et phalanges de la patte avant digitigrade du chien. Précision : ct-reconstructed."
+        "advanced": "Os de la main (patte antérieure) — Ossa manus (Carpus, metacarpus, phalanges). Carpe, métacarpes et phalanges de la patte avant digitigrade du chien."
       }
     },
     "dog-skel-carpus": {
@@ -4618,7 +4618,7 @@
       "levels": {
         "beginner": "Carpe : Sept os courts formant le poignet canin et amortissant l'impact au sol.",
         "intermediate": "Carpe (Ossa carpi). Sept os courts formant le poignet canin et amortissant l'impact au sol. Appartient à « Squelette canin ».",
-        "advanced": "Carpe — Ossa carpi. Sept os courts formant le poignet canin et amortissant l'impact au sol. Précision : ct-reconstructed."
+        "advanced": "Carpe — Ossa carpi. Sept os courts formant le poignet canin et amortissant l'impact au sol."
       }
     },
     "dog-skel-metacarpus": {
@@ -4629,7 +4629,7 @@
       "levels": {
         "beginner": "Métacarpiens (I–V) : Quatre rayons porteurs (II–V) plus le pouce réduit (ergot).",
         "intermediate": "Métacarpiens (I–V) (Ossa metacarpalia (I–V)). Quatre rayons porteurs (II–V) plus le pouce réduit (ergot). Appartient à « Squelette canin ».",
-        "advanced": "Métacarpiens (I–V) — Ossa metacarpalia (I–V). Quatre rayons porteurs (II–V) plus le pouce réduit (ergot). Précision : ct-reconstructed."
+        "advanced": "Métacarpiens (I–V) — Ossa metacarpalia (I–V). Quatre rayons porteurs (II–V) plus le pouce réduit (ergot)."
       }
     },
     "dog-skel-phalanges-thoracic": {
@@ -4640,7 +4640,7 @@
       "levels": {
         "beginner": "Phalanges antérieures : Os des doigts portant les coussinets et les griffes non rétractiles du chien.",
         "intermediate": "Phalanges antérieures (Ossa digitorum manus). Os des doigts portant les coussinets et les griffes non rétractiles du chien. Appartient à « Squelette canin ».",
-        "advanced": "Phalanges antérieures — Ossa digitorum manus. Os des doigts portant les coussinets et les griffes non rétractiles du chien. Précision : ct-reconstructed."
+        "advanced": "Phalanges antérieures — Ossa digitorum manus. Os des doigts portant les coussinets et les griffes non rétractiles du chien."
       }
     },
     "dog-skel-thigh": {
@@ -4651,7 +4651,7 @@
       "levels": {
         "beginner": "Fémur et rotule : Bras de levier proximal du membre postérieur et sa poulie rotulienne.",
         "intermediate": "Fémur et rotule (Os femoris et patella). Bras de levier proximal du membre postérieur et sa poulie rotulienne. Appartient à « Squelette canin ».",
-        "advanced": "Fémur et rotule — Os femoris et patella. Bras de levier proximal du membre postérieur et sa poulie rotulienne. Précision : ct-reconstructed."
+        "advanced": "Fémur et rotule — Os femoris et patella. Bras de levier proximal du membre postérieur et sa poulie rotulienne."
       }
     },
     "dog-skel-femur": {
@@ -4662,7 +4662,7 @@
       "levels": {
         "beginner": "Fémur : Os le plus robuste du postérieur entre la hanche et le grasset.",
         "intermediate": "Fémur (Os femoris). Os le plus robuste du postérieur entre la hanche et le grasset. Appartient à « Squelette canin ».",
-        "advanced": "Fémur — Os femoris. Os le plus robuste du postérieur entre la hanche et le grasset. Précision : ct-reconstructed."
+        "advanced": "Fémur — Os femoris. Os le plus robuste du postérieur entre la hanche et le grasset."
       }
     },
     "dog-skel-patella": {
@@ -4673,7 +4673,7 @@
       "levels": {
         "beginner": "Patella (rotule) : Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset.",
         "intermediate": "Patella (rotule) (Patella). Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset. Appartient à « Squelette canin ».",
-        "advanced": "Patella (rotule) — Patella. Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset. Précision : ct-reconstructed."
+        "advanced": "Patella (rotule) — Patella. Os sésamoïde glissant dans la trochlée fémorale lors de l'extension du grasset."
       }
     },
     "dog-skel-crus": {
@@ -4684,7 +4684,7 @@
       "levels": {
         "beginner": "Tibia et fibula : Squelette de la jambe entre le grasset et le jarret.",
         "intermediate": "Tibia et fibula (Tibia et fibula). Squelette de la jambe entre le grasset et le jarret. Appartient à « Squelette canin ».",
-        "advanced": "Tibia et fibula — Tibia et fibula. Squelette de la jambe entre le grasset et le jarret. Précision : ct-reconstructed."
+        "advanced": "Tibia et fibula — Tibia et fibula. Squelette de la jambe entre le grasset et le jarret."
       }
     },
     "dog-skel-tibia": {
@@ -4695,7 +4695,7 @@
       "levels": {
         "beginner": "Tibia : Principal os porteur de la jambe canine.",
         "intermediate": "Tibia (Tibia). Principal os porteur de la jambe canine. Appartient à « Squelette canin ».",
-        "advanced": "Tibia — Tibia. Principal os porteur de la jambe canine. Précision : ct-reconstructed."
+        "advanced": "Tibia — Tibia. Principal os porteur de la jambe canine."
       }
     },
     "dog-skel-fibula": {
@@ -4706,7 +4706,7 @@
       "levels": {
         "beginner": "Fibula (péroné) : Os fin latéral offrant des insertions musculaires et stabilisant le tarse.",
         "intermediate": "Fibula (péroné) (Fibula). Os fin latéral offrant des insertions musculaires et stabilisant le tarse. Appartient à « Squelette canin ».",
-        "advanced": "Fibula (péroné) — Fibula. Os fin latéral offrant des insertions musculaires et stabilisant le tarse. Précision : ct-reconstructed."
+        "advanced": "Fibula (péroné) — Fibula. Os fin latéral offrant des insertions musculaires et stabilisant le tarse."
       }
     },
     "dog-skel-hindpaw": {
@@ -4717,7 +4717,7 @@
       "levels": {
         "beginner": "Os du pied (patte postérieure) : Tarse, métatarses et phalanges propulsant le chien lors de la course.",
         "intermediate": "Os du pied (patte postérieure) (Ossa pedis (Tarsus, metatarsus, phalanges)). Tarse, métatarses et phalanges propulsant le chien lors de la course. Appartient à « Squelette canin ».",
-        "advanced": "Os du pied (patte postérieure) — Ossa pedis (Tarsus, metatarsus, phalanges). Tarse, métatarses et phalanges propulsant le chien lors de la course. Précision : ct-reconstructed."
+        "advanced": "Os du pied (patte postérieure) — Ossa pedis (Tarsus, metatarsus, phalanges). Tarse, métatarses et phalanges propulsant le chien lors de la course."
       }
     },
     "dog-skel-tarsus": {
@@ -4728,7 +4728,7 @@
       "levels": {
         "beginner": "Tarse (jarret) : Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille.",
         "intermediate": "Tarse (jarret) (Ossa tarsi). Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille. Appartient à « Squelette canin ».",
-        "advanced": "Tarse (jarret) — Ossa tarsi. Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille. Précision : ct-reconstructed."
+        "advanced": "Tarse (jarret) — Ossa tarsi. Complexe osseux comprenant le calcanéus sur lequel tire le tendon d'Achille."
       }
     },
     "dog-skel-metatarsus": {
@@ -4739,7 +4739,7 @@
       "levels": {
         "beginner": "Métatarsiens : Os longs formant la partie verticale au-dessus des doigts postérieurs.",
         "intermediate": "Métatarsiens (Ossa metatarsalia). Os longs formant la partie verticale au-dessus des doigts postérieurs. Appartient à « Squelette canin ».",
-        "advanced": "Métatarsiens — Ossa metatarsalia. Os longs formant la partie verticale au-dessus des doigts postérieurs. Précision : ct-reconstructed."
+        "advanced": "Métatarsiens — Ossa metatarsalia. Os longs formant la partie verticale au-dessus des doigts postérieurs."
       }
     },
     "dog-skel-phalanges-pelvic": {
@@ -4750,7 +4750,7 @@
       "levels": {
         "beginner": "Phalanges postérieures : Os des doigts postérieurs transmettant la poussée au sol.",
         "intermediate": "Phalanges postérieures (Ossa digitorum pedis). Os des doigts postérieurs transmettant la poussée au sol. Appartient à « Squelette canin ».",
-        "advanced": "Phalanges postérieures — Ossa digitorum pedis. Os des doigts postérieurs transmettant la poussée au sol. Précision : ct-reconstructed."
+        "advanced": "Phalanges postérieures — Ossa digitorum pedis. Os des doigts postérieurs transmettant la poussée au sol."
       }
     },
     "dog-musc-trunk-group": {
@@ -4761,7 +4761,7 @@
       "levels": {
         "beginner": "Muscles de la tête, du cou et du tronc : Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation.",
         "intermediate": "Muscles de la tête, du cou et du tronc (Musculi capitis, colli et trunci). Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation. Appartient à « Musculature canine ».",
-        "advanced": "Muscles de la tête, du cou et du tronc — Musculi capitis, colli et trunci. Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation. Précision : veterinary-verified."
+        "advanced": "Muscles de la tête, du cou et du tronc — Musculi capitis, colli et trunci. Soutiennent la tête, le rachis, la paroi abdominale et assurent la ventilation."
       }
     },
     "dog-musc-masseter": {
@@ -4772,7 +4772,7 @@
       "levels": {
         "beginner": "Muscle masséter : Puissant muscle masticateur fermant la mâchoire sur la joue latérale.",
         "intermediate": "Muscle masséter (M. masseter). Puissant muscle masticateur fermant la mâchoire sur la joue latérale. Appartient à « Musculature canine ».",
-        "advanced": "Muscle masséter — M. masseter. Puissant muscle masticateur fermant la mâchoire sur la joue latérale. Précision : veterinary-verified."
+        "advanced": "Muscle masséter — M. masseter. Puissant muscle masticateur fermant la mâchoire sur la joue latérale."
       }
     },
     "dog-musc-temporalis": {
@@ -4783,7 +4783,7 @@
       "levels": {
         "beginner": "Muscle temporal : Plus volumineux muscle masticateur canin, comblant la fosse temporale.",
         "intermediate": "Muscle temporal (M. temporalis). Plus volumineux muscle masticateur canin, comblant la fosse temporale. Appartient à « Musculature canine ».",
-        "advanced": "Muscle temporal — M. temporalis. Plus volumineux muscle masticateur canin, comblant la fosse temporale. Précision : veterinary-verified."
+        "advanced": "Muscle temporal — M. temporalis. Plus volumineux muscle masticateur canin, comblant la fosse temporale."
       }
     },
     "dog-musc-brachiocephalicus": {
@@ -4794,7 +4794,7 @@
       "levels": {
         "beginner": "Muscle brachiocéphalique : Avance le membre antérieur et fléchit latéralement l'encolure.",
         "intermediate": "Muscle brachiocéphalique (M. brachiocephalicus). Avance le membre antérieur et fléchit latéralement l'encolure. Appartient à « Musculature canine ».",
-        "advanced": "Muscle brachiocéphalique — M. brachiocephalicus. Avance le membre antérieur et fléchit latéralement l'encolure. Précision : veterinary-verified."
+        "advanced": "Muscle brachiocéphalique — M. brachiocephalicus. Avance le membre antérieur et fléchit latéralement l'encolure."
       }
     },
     "dog-musc-sternocephalicus": {
@@ -4805,7 +4805,7 @@
       "levels": {
         "beginner": "Muscle sternocéphalique : Fléchit la tête et le cou vers le bas et le côté.",
         "intermediate": "Muscle sternocéphalique (M. sternocephalicus). Fléchit la tête et le cou vers le bas et le côté. Appartient à « Musculature canine ».",
-        "advanced": "Muscle sternocéphalique — M. sternocephalicus. Fléchit la tête et le cou vers le bas et le côté. Précision : veterinary-verified."
+        "advanced": "Muscle sternocéphalique — M. sternocephalicus. Fléchit la tête et le cou vers le bas et le côté."
       }
     },
     "dog-musc-omotransversarius": {
@@ -4816,7 +4816,7 @@
       "levels": {
         "beginner": "Muscle omotransversaire : Tire l'épaule vers l'avant lors du trot et du galop.",
         "intermediate": "Muscle omotransversaire (M. omotransversarius). Tire l'épaule vers l'avant lors du trot et du galop. Appartient à « Musculature canine ».",
-        "advanced": "Muscle omotransversaire — M. omotransversarius. Tire l'épaule vers l'avant lors du trot et du galop. Précision : veterinary-verified."
+        "advanced": "Muscle omotransversaire — M. omotransversarius. Tire l'épaule vers l'avant lors du trot et du galop."
       }
     },
     "dog-musc-trapezius": {
@@ -4827,7 +4827,7 @@
       "levels": {
         "beginner": "Muscle trapèze : Élève et stabilise la scapula contre la ligne dorsale.",
         "intermediate": "Muscle trapèze (M. trapezius). Élève et stabilise la scapula contre la ligne dorsale. Appartient à « Musculature canine ».",
-        "advanced": "Muscle trapèze — M. trapezius. Élève et stabilise la scapula contre la ligne dorsale. Précision : veterinary-verified."
+        "advanced": "Muscle trapèze — M. trapezius. Élève et stabilise la scapula contre la ligne dorsale."
       }
     },
     "dog-musc-latissimus-dorsi": {
@@ -4838,7 +4838,7 @@
       "levels": {
         "beginner": "Muscle grand dorsal : Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant.",
         "intermediate": "Muscle grand dorsal (M. latissimus dorsi). Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant. Appartient à « Musculature canine ».",
-        "advanced": "Muscle grand dorsal — M. latissimus dorsi. Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant. Précision : veterinary-verified."
+        "advanced": "Muscle grand dorsal — M. latissimus dorsi. Ramène l'humérus vers l'arrière pour propulser le corps vers l'avant."
       }
     },
     "dog-musc-epaxial": {
@@ -4849,7 +4849,7 @@
       "levels": {
         "beginner": "Muscles épaxiaux : Longent le rachis pour étendre le dos et absorber la torsion en virage.",
         "intermediate": "Muscles épaxiaux (Musculi epaxiales (Iliocostalis, longissimus, transversospinalis)). Longent le rachis pour étendre le dos et absorber la torsion en virage. Appartient à « Musculature canine ».",
-        "advanced": "Muscles épaxiaux — Musculi epaxiales (Iliocostalis, longissimus, transversospinalis). Longent le rachis pour étendre le dos et absorber la torsion en virage. Précision : veterinary-verified."
+        "advanced": "Muscles épaxiaux — Musculi epaxiales (Iliocostalis, longissimus, transversospinalis). Longent le rachis pour étendre le dos et absorber la torsion en virage."
       }
     },
     "dog-musc-serratus-ventralis": {
@@ -4860,7 +4860,7 @@
       "levels": {
         "beginner": "Muscle dentelé ventral : Principale sangle musculaire suspendant le thorax entre les scapulas.",
         "intermediate": "Muscle dentelé ventral (M. serratus ventralis). Principale sangle musculaire suspendant le thorax entre les scapulas. Appartient à « Musculature canine ».",
-        "advanced": "Muscle dentelé ventral — M. serratus ventralis. Principale sangle musculaire suspendant le thorax entre les scapulas. Précision : veterinary-verified."
+        "advanced": "Muscle dentelé ventral — M. serratus ventralis. Principale sangle musculaire suspendant le thorax entre les scapulas."
       }
     },
     "dog-musc-obliquus-externus-abdominis": {
@@ -4871,7 +4871,7 @@
       "levels": {
         "beginner": "Muscle oblique externe : Forme la paroi latérale abdominale et protège les viscères.",
         "intermediate": "Muscle oblique externe (M. obliquus externus abdominis). Forme la paroi latérale abdominale et protège les viscères. Appartient à « Musculature canine ».",
-        "advanced": "Muscle oblique externe — M. obliquus externus abdominis. Forme la paroi latérale abdominale et protège les viscères. Précision : veterinary-verified."
+        "advanced": "Muscle oblique externe — M. obliquus externus abdominis. Forme la paroi latérale abdominale et protège les viscères."
       }
     },
     "dog-musc-rectus-abdominis": {
@@ -4882,7 +4882,7 @@
       "levels": {
         "beginner": "Muscle droit de l'abdomen : Soutient le plancher abdominal et fléchit le dos.",
         "intermediate": "Muscle droit de l'abdomen (M. rectus abdominis). Soutient le plancher abdominal et fléchit le dos. Appartient à « Musculature canine ».",
-        "advanced": "Muscle droit de l'abdomen — M. rectus abdominis. Soutient le plancher abdominal et fléchit le dos. Précision : veterinary-verified."
+        "advanced": "Muscle droit de l'abdomen — M. rectus abdominis. Soutient le plancher abdominal et fléchit le dos."
       }
     },
     "dog-musc-diaphragm": {
@@ -4893,7 +4893,7 @@
       "levels": {
         "beginner": "Diaphragme : Cloison musculotendineuse inspiratoire séparant thorax et abdomen.",
         "intermediate": "Diaphragme (Diaphragma). Cloison musculotendineuse inspiratoire séparant thorax et abdomen. Appartient à « Musculature canine ».",
-        "advanced": "Diaphragme — Diaphragma. Cloison musculotendineuse inspiratoire séparant thorax et abdomen. Précision : veterinary-verified."
+        "advanced": "Diaphragme — Diaphragma. Cloison musculotendineuse inspiratoire séparant thorax et abdomen."
       }
     },
     "dog-musc-shoulder": {
@@ -4904,7 +4904,7 @@
       "levels": {
         "beginner": "Muscles de l'épaule : Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète.",
         "intermediate": "Muscles de l'épaule (Mm. deltoideus, supraspinatus et infraspinatus). Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète. Appartient à « Musculature canine ».",
-        "advanced": "Muscles de l'épaule — Mm. deltoideus, supraspinatus et infraspinatus. Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète. Précision : veterinary-verified."
+        "advanced": "Muscles de l'épaule — Mm. deltoideus, supraspinatus et infraspinatus. Stabilisent l'articulation scapulo-humérale dépourvue de clavicule complète."
       }
     },
     "dog-musc-deltoideus": {
@@ -4915,7 +4915,7 @@
       "levels": {
         "beginner": "Muscle deltoïde : Fléchit l'épaule et porte le bras en abduction.",
         "intermediate": "Muscle deltoïde (M. deltoideus). Fléchit l'épaule et porte le bras en abduction. Appartient à « Musculature canine ».",
-        "advanced": "Muscle deltoïde — M. deltoideus. Fléchit l'épaule et porte le bras en abduction. Précision : veterinary-verified."
+        "advanced": "Muscle deltoïde — M. deltoideus. Fléchit l'épaule et porte le bras en abduction."
       }
     },
     "dog-musc-supraspinatus": {
@@ -4926,7 +4926,7 @@
       "levels": {
         "beginner": "Muscle supra-épineux : Étend l'épaule et la stabilise vers l'avant.",
         "intermediate": "Muscle supra-épineux (M. supraspinatus). Étend l'épaule et la stabilise vers l'avant. Appartient à « Musculature canine ».",
-        "advanced": "Muscle supra-épineux — M. supraspinatus. Étend l'épaule et la stabilise vers l'avant. Précision : veterinary-verified."
+        "advanced": "Muscle supra-épineux — M. supraspinatus. Étend l'épaule et la stabilise vers l'avant."
       }
     },
     "dog-musc-infraspinatus": {
@@ -4937,7 +4937,7 @@
       "levels": {
         "beginner": "Muscle infra-épineux : Agit comme un ligament collatéral dynamique latéral de l'épaule.",
         "intermediate": "Muscle infra-épineux (M. infraspinatus). Agit comme un ligament collatéral dynamique latéral de l'épaule. Appartient à « Musculature canine ».",
-        "advanced": "Muscle infra-épineux — M. infraspinatus. Agit comme un ligament collatéral dynamique latéral de l'épaule. Précision : veterinary-verified."
+        "advanced": "Muscle infra-épineux — M. infraspinatus. Agit comme un ligament collatéral dynamique latéral de l'épaule."
       }
     },
     "dog-musc-arm-brachial": {
@@ -4948,7 +4948,7 @@
       "levels": {
         "beginner": "Muscles du bras : Regroupent le triceps extenseur et les fléchisseurs du coude.",
         "intermediate": "Muscles du bras (Mm. triceps brachii, biceps brachii et brachialis). Regroupent le triceps extenseur et les fléchisseurs du coude. Appartient à « Musculature canine ».",
-        "advanced": "Muscles du bras — Mm. triceps brachii, biceps brachii et brachialis. Regroupent le triceps extenseur et les fléchisseurs du coude. Précision : veterinary-verified."
+        "advanced": "Muscles du bras — Mm. triceps brachii, biceps brachii et brachialis. Regroupent le triceps extenseur et les fléchisseurs du coude."
       }
     },
     "dog-musc-triceps-brachii": {
@@ -4959,7 +4959,7 @@
       "levels": {
         "beginner": "Muscle triceps brachial : Puissant extenseur du coude maintenant le membre en appui.",
         "intermediate": "Muscle triceps brachial (M. triceps brachii). Puissant extenseur du coude maintenant le membre en appui. Appartient à « Musculature canine ».",
-        "advanced": "Muscle triceps brachial — M. triceps brachii. Puissant extenseur du coude maintenant le membre en appui. Précision : veterinary-verified."
+        "advanced": "Muscle triceps brachial — M. triceps brachii. Puissant extenseur du coude maintenant le membre en appui."
       }
     },
     "dog-musc-biceps-brachii": {
@@ -4970,7 +4970,7 @@
       "levels": {
         "beginner": "Muscle biceps brachial : Fléchit le coude et étend l'épaule.",
         "intermediate": "Muscle biceps brachial (M. biceps brachii). Fléchit le coude et étend l'épaule. Appartient à « Musculature canine ».",
-        "advanced": "Muscle biceps brachial — M. biceps brachii. Fléchit le coude et étend l'épaule. Précision : veterinary-verified."
+        "advanced": "Muscle biceps brachial — M. biceps brachii. Fléchit le coude et étend l'épaule."
       }
     },
     "dog-musc-brachialis": {
@@ -4981,7 +4981,7 @@
       "levels": {
         "beginner": "Muscle brachial : Fléchisseur pur du coude longeant la face latérale de l'humérus.",
         "intermediate": "Muscle brachial (M. brachialis). Fléchisseur pur du coude longeant la face latérale de l'humérus. Appartient à « Musculature canine ».",
-        "advanced": "Muscle brachial — M. brachialis. Fléchisseur pur du coude longeant la face latérale de l'humérus. Précision : veterinary-verified."
+        "advanced": "Muscle brachial — M. brachialis. Fléchisseur pur du coude longeant la face latérale de l'humérus."
       }
     },
     "dog-musc-forearm": {
@@ -4992,7 +4992,7 @@
       "levels": {
         "beginner": "Muscles de l'avant-bras : Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure.",
         "intermediate": "Muscles de l'avant-bras (Musculi antebrachii (Extensores et flexores)). Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure. Appartient à « Musculature canine ».",
-        "advanced": "Muscles de l'avant-bras — Musculi antebrachii (Extensores et flexores). Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure. Précision : veterinary-verified."
+        "advanced": "Muscles de l'avant-bras — Musculi antebrachii (Extensores et flexores). Extenseurs et fléchisseurs du carpe et des doigts de la patte antérieure."
       }
     },
     "dog-musc-extensor-carpi-radialis": {
@@ -5003,7 +5003,7 @@
       "levels": {
         "beginner": "Extenseur radial du carpe : Principal extenseur du poignet avant la pose de la patte.",
         "intermediate": "Extenseur radial du carpe (M. extensor carpi radialis). Principal extenseur du poignet avant la pose de la patte. Appartient à « Musculature canine ».",
-        "advanced": "Extenseur radial du carpe — M. extensor carpi radialis. Principal extenseur du poignet avant la pose de la patte. Précision : veterinary-verified."
+        "advanced": "Extenseur radial du carpe — M. extensor carpi radialis. Principal extenseur du poignet avant la pose de la patte."
       }
     },
     "dog-musc-extensor-digitorum-communis": {
@@ -5014,7 +5014,7 @@
       "levels": {
         "beginner": "Extenseur commun des doigts : Étend les doigts II à V pendant la foulée.",
         "intermediate": "Extenseur commun des doigts (M. extensor digitorum communis). Étend les doigts II à V pendant la foulée. Appartient à « Musculature canine ».",
-        "advanced": "Extenseur commun des doigts — M. extensor digitorum communis. Étend les doigts II à V pendant la foulée. Précision : veterinary-verified."
+        "advanced": "Extenseur commun des doigts — M. extensor digitorum communis. Étend les doigts II à V pendant la foulée."
       }
     },
     "dog-musc-flexor-carpi-ulnaris": {
@@ -5025,7 +5025,7 @@
       "levels": {
         "beginner": "Fléchisseur ulnaire du carpe : Fléchit le carpe lors du lever de la patte.",
         "intermediate": "Fléchisseur ulnaire du carpe (M. flexor carpi ulnaris). Fléchit le carpe lors du lever de la patte. Appartient à « Musculature canine ».",
-        "advanced": "Fléchisseur ulnaire du carpe — M. flexor carpi ulnaris. Fléchit le carpe lors du lever de la patte. Précision : veterinary-verified."
+        "advanced": "Fléchisseur ulnaire du carpe — M. flexor carpi ulnaris. Fléchit le carpe lors du lever de la patte."
       }
     },
     "dog-musc-gluteal": {
@@ -5036,7 +5036,7 @@
       "levels": {
         "beginner": "Muscles fessiers et pelvitrochantériens : Puissante masse motrice de la hanche chez les canidés.",
         "intermediate": "Muscles fessiers et pelvitrochantériens (Mm. glutei et pelvitrochanterici). Puissante masse motrice de la hanche chez les canidés. Appartient à « Musculature canine ».",
-        "advanced": "Muscles fessiers et pelvitrochantériens — Mm. glutei et pelvitrochanterici. Puissante masse motrice de la hanche chez les canidés. Précision : ct-reconstructed."
+        "advanced": "Muscles fessiers et pelvitrochantériens — Mm. glutei et pelvitrochanterici. Puissante masse motrice de la hanche chez les canidés."
       }
     },
     "dog-musc-gluteus-superficialis": {
@@ -5047,7 +5047,7 @@
       "levels": {
         "beginner": "Fessier superficiel : Étend la hanche et porte le membre en abduction.",
         "intermediate": "Fessier superficiel (M. gluteus superficialis). Étend la hanche et porte le membre en abduction. Appartient à « Musculature canine ».",
-        "advanced": "Fessier superficiel — M. gluteus superficialis. Étend la hanche et porte le membre en abduction. Précision : ct-reconstructed."
+        "advanced": "Fessier superficiel — M. gluteus superficialis. Étend la hanche et porte le membre en abduction."
       }
     },
     "dog-musc-gluteus-medius": {
@@ -5058,7 +5058,7 @@
       "levels": {
         "beginner": "Fessier moyen : Principal extenseur de la hanche durant le galop.",
         "intermediate": "Fessier moyen (M. gluteus medius). Principal extenseur de la hanche durant le galop. Appartient à « Musculature canine ».",
-        "advanced": "Fessier moyen — M. gluteus medius. Principal extenseur de la hanche durant le galop. Précision : ct-reconstructed."
+        "advanced": "Fessier moyen — M. gluteus medius. Principal extenseur de la hanche durant le galop."
       }
     },
     "dog-musc-gluteus-profundus": {
@@ -5069,7 +5069,7 @@
       "levels": {
         "beginner": "Fessier profond : Stabilise la tête fémorale dans l'acétabulum.",
         "intermediate": "Fessier profond (M. gluteus profundus). Stabilise la tête fémorale dans l'acétabulum. Appartient à « Musculature canine ».",
-        "advanced": "Fessier profond — M. gluteus profundus. Stabilise la tête fémorale dans l'acétabulum. Précision : ct-reconstructed."
+        "advanced": "Fessier profond — M. gluteus profundus. Stabilise la tête fémorale dans l'acétabulum."
       }
     },
     "dog-musc-tensor-fasciae-latae": {
@@ -5080,7 +5080,7 @@
       "levels": {
         "beginner": "Tenseur du fascia lata : Fléchit la hanche et tend la fascia latérale de la cuisse.",
         "intermediate": "Tenseur du fascia lata (M. tensor fasciae latae). Fléchit la hanche et tend la fascia latérale de la cuisse. Appartient à « Musculature canine ».",
-        "advanced": "Tenseur du fascia lata — M. tensor fasciae latae. Fléchit la hanche et tend la fascia latérale de la cuisse. Précision : ct-reconstructed."
+        "advanced": "Tenseur du fascia lata — M. tensor fasciae latae. Fléchit la hanche et tend la fascia latérale de la cuisse."
       }
     },
     "dog-musc-iliopsoas": {
@@ -5091,7 +5091,7 @@
       "levels": {
         "beginner": "Muscle iliopsoas : Fléchisseur majeur de la hanche avançant la cuisse.",
         "intermediate": "Muscle iliopsoas (M. iliopsoas). Fléchisseur majeur de la hanche avançant la cuisse. Appartient à « Musculature canine ».",
-        "advanced": "Muscle iliopsoas — M. iliopsoas. Fléchisseur majeur de la hanche avançant la cuisse. Précision : ct-reconstructed."
+        "advanced": "Muscle iliopsoas — M. iliopsoas. Fléchisseur majeur de la hanche avançant la cuisse."
       }
     },
     "dog-musc-obturator-externus": {
@@ -5102,7 +5102,7 @@
       "levels": {
         "beginner": "Obturateur externe : Rotateur externe et stabilisateur profond de la hanche.",
         "intermediate": "Obturateur externe (M. obturatorius externus). Rotateur externe et stabilisateur profond de la hanche. Appartient à « Musculature canine ».",
-        "advanced": "Obturateur externe — M. obturatorius externus. Rotateur externe et stabilisateur profond de la hanche. Précision : ct-reconstructed."
+        "advanced": "Obturateur externe — M. obturatorius externus. Rotateur externe et stabilisateur profond de la hanche."
       }
     },
     "dog-musc-obturator-internus": {
@@ -5113,7 +5113,7 @@
       "levels": {
         "beginner": "Obturateur interne : Stabilise la face caudale de la hanche.",
         "intermediate": "Obturateur interne (M. obturatorius internus). Stabilise la face caudale de la hanche. Appartient à « Musculature canine ».",
-        "advanced": "Obturateur interne — M. obturatorius internus. Stabilise la face caudale de la hanche. Précision : ct-reconstructed."
+        "advanced": "Obturateur interne — M. obturatorius internus. Stabilise la face caudale de la hanche."
       }
     },
     "dog-musc-gemelli": {
@@ -5124,7 +5124,7 @@
       "levels": {
         "beginner": "Muscles jumeaux : Assistent la rotation latérale de la hanche avec l'obturateur interne.",
         "intermediate": "Muscles jumeaux (Mm. gemelli). Assistent la rotation latérale de la hanche avec l'obturateur interne. Appartient à « Musculature canine ».",
-        "advanced": "Muscles jumeaux — Mm. gemelli. Assistent la rotation latérale de la hanche avec l'obturateur interne. Précision : ct-reconstructed."
+        "advanced": "Muscles jumeaux — Mm. gemelli. Assistent la rotation latérale de la hanche avec l'obturateur interne."
       }
     },
     "dog-musc-quadratus-femoris": {
@@ -5135,7 +5135,7 @@
       "levels": {
         "beginner": "Carré fémoral : Étend et fait tourner latéralement le fémur.",
         "intermediate": "Carré fémoral (M. quadratus femoris). Étend et fait tourner latéralement le fémur. Appartient à « Musculature canine ».",
-        "advanced": "Carré fémoral — M. quadratus femoris. Étend et fait tourner latéralement le fémur. Précision : ct-reconstructed."
+        "advanced": "Carré fémoral — M. quadratus femoris. Étend et fait tourner latéralement le fémur."
       }
     },
     "dog-musc-quadriceps-group": {
@@ -5146,7 +5146,7 @@
       "levels": {
         "beginner": "Groupe quadriceps et couturier : Puissants extenseurs du grasset protégeant la rotule.",
         "intermediate": "Groupe quadriceps et couturier (Mm. quadriceps femoris et sartorius). Puissants extenseurs du grasset protégeant la rotule. Appartient à « Musculature canine ».",
-        "advanced": "Groupe quadriceps et couturier — Mm. quadriceps femoris et sartorius. Puissants extenseurs du grasset protégeant la rotule. Précision : ct-reconstructed."
+        "advanced": "Groupe quadriceps et couturier — Mm. quadriceps femoris et sartorius. Puissants extenseurs du grasset protégeant la rotule."
       }
     },
     "dog-musc-quadriceps-femoris": {
@@ -5157,7 +5157,7 @@
       "levels": {
         "beginner": "Quadriceps fémoral (4 chefs) : Principal extenseur du genou (grasset) via le ligament patellaire.",
         "intermediate": "Quadriceps fémoral (4 chefs) (M. quadriceps femoris (4 chefs)). Principal extenseur du genou (grasset) via le ligament patellaire. Appartient à « Musculature canine ».",
-        "advanced": "Quadriceps fémoral (4 chefs) — M. quadriceps femoris (4 chefs). Principal extenseur du genou (grasset) via le ligament patellaire. Précision : ct-reconstructed."
+        "advanced": "Quadriceps fémoral (4 chefs) — M. quadriceps femoris (4 chefs). Principal extenseur du genou (grasset) via le ligament patellaire."
       }
     },
     "dog-musc-sartorius": {
@@ -5168,7 +5168,7 @@
       "levels": {
         "beginner": "Muscle couturier (sartorius) : Fléchit la hanche et avance le membre postérieur.",
         "intermediate": "Muscle couturier (sartorius) (M. sartorius). Fléchit la hanche et avance le membre postérieur. Appartient à « Musculature canine ».",
-        "advanced": "Muscle couturier (sartorius) — M. sartorius. Fléchit la hanche et avance le membre postérieur. Précision : ct-reconstructed."
+        "advanced": "Muscle couturier (sartorius) — M. sartorius. Fléchit la hanche et avance le membre postérieur."
       }
     },
     "dog-musc-hamstrings": {
@@ -5179,7 +5179,7 @@
       "levels": {
         "beginner": "Muscles ischio-jambiers et adducteurs : Fournissent la majeure partie de l'accélération au galop.",
         "intermediate": "Muscles ischio-jambiers et adducteurs (Mm. biceps femoris, semitendinosus, semimembranosus, gracilis). Fournissent la majeure partie de l'accélération au galop. Appartient à « Musculature canine ».",
-        "advanced": "Muscles ischio-jambiers et adducteurs — Mm. biceps femoris, semitendinosus, semimembranosus, gracilis. Fournissent la majeure partie de l'accélération au galop. Précision : ct-reconstructed."
+        "advanced": "Muscles ischio-jambiers et adducteurs — Mm. biceps femoris, semitendinosus, semimembranosus, gracilis. Fournissent la majeure partie de l'accélération au galop."
       }
     },
     "dog-musc-biceps-femoris": {
@@ -5190,7 +5190,7 @@
       "levels": {
         "beginner": "Biceps fémoral : Étend hanche, grasset et jarret lors de la propulsion.",
         "intermediate": "Biceps fémoral (M. biceps femoris). Étend hanche, grasset et jarret lors de la propulsion. Appartient à « Musculature canine ».",
-        "advanced": "Biceps fémoral — M. biceps femoris. Étend hanche, grasset et jarret lors de la propulsion. Précision : ct-reconstructed."
+        "advanced": "Biceps fémoral — M. biceps femoris. Étend hanche, grasset et jarret lors de la propulsion."
       }
     },
     "dog-musc-semitendinosus": {
@@ -5201,7 +5201,7 @@
       "levels": {
         "beginner": "Semi-tendineux : Étend la hanche et fléchit le grasset en course.",
         "intermediate": "Semi-tendineux (M. semitendinosus). Étend la hanche et fléchit le grasset en course. Appartient à « Musculature canine ».",
-        "advanced": "Semi-tendineux — M. semitendinosus. Étend la hanche et fléchit le grasset en course. Précision : ct-reconstructed."
+        "advanced": "Semi-tendineux — M. semitendinosus. Étend la hanche et fléchit le grasset en course."
       }
     },
     "dog-musc-semimembranosus": {
@@ -5212,7 +5212,7 @@
       "levels": {
         "beginner": "Semi-membraneux : Étend puissamment la hanche et ramène le membre vers l'axe.",
         "intermediate": "Semi-membraneux (M. semimembranosus). Étend puissamment la hanche et ramène le membre vers l'axe. Appartient à « Musculature canine ».",
-        "advanced": "Semi-membraneux — M. semimembranosus. Étend puissamment la hanche et ramène le membre vers l'axe. Précision : ct-reconstructed."
+        "advanced": "Semi-membraneux — M. semimembranosus. Étend puissamment la hanche et ramène le membre vers l'axe."
       }
     },
     "dog-musc-gracilis": {
@@ -5223,7 +5223,7 @@
       "levels": {
         "beginner": "Gracile (droit interne) : Principal adducteur plat de la face médiale de la cuisse.",
         "intermediate": "Gracile (droit interne) (M. gracilis). Principal adducteur plat de la face médiale de la cuisse. Appartient à « Musculature canine ».",
-        "advanced": "Gracile (droit interne) — M. gracilis. Principal adducteur plat de la face médiale de la cuisse. Précision : ct-reconstructed."
+        "advanced": "Gracile (droit interne) — M. gracilis. Principal adducteur plat de la face médiale de la cuisse."
       }
     },
     "dog-musc-adductor": {
@@ -5234,7 +5234,7 @@
       "levels": {
         "beginner": "Muscle adducteur : Maintient le membre postérieur aligné sous le bassin.",
         "intermediate": "Muscle adducteur (M. adductor). Maintient le membre postérieur aligné sous le bassin. Appartient à « Musculature canine ».",
-        "advanced": "Muscle adducteur — M. adductor. Maintient le membre postérieur aligné sous le bassin. Précision : ct-reconstructed."
+        "advanced": "Muscle adducteur — M. adductor. Maintient le membre postérieur aligné sous le bassin."
       }
     },
     "dog-musc-pectineus": {
@@ -5245,7 +5245,7 @@
       "levels": {
         "beginner": "Muscle pectiné : Petit adducteur et fléchisseur médial de la hanche.",
         "intermediate": "Muscle pectiné (M. pectineus). Petit adducteur et fléchisseur médial de la hanche. Appartient à « Musculature canine ».",
-        "advanced": "Muscle pectiné — M. pectineus. Petit adducteur et fléchisseur médial de la hanche. Précision : ct-reconstructed."
+        "advanced": "Muscle pectiné — M. pectineus. Petit adducteur et fléchisseur médial de la hanche."
       }
     },
     "dog-musc-crus": {
@@ -5256,7 +5256,7 @@
       "levels": {
         "beginner": "Muscles de la jambe : Actionnent le jarret (tarse) et les doigts postérieurs.",
         "intermediate": "Muscles de la jambe (Musculi cruris (Gastrocnemius, tibialis, flexores/extensores)). Actionnent le jarret (tarse) et les doigts postérieurs. Appartient à « Musculature canine ».",
-        "advanced": "Muscles de la jambe — Musculi cruris (Gastrocnemius, tibialis, flexores/extensores). Actionnent le jarret (tarse) et les doigts postérieurs. Précision : ct-reconstructed."
+        "advanced": "Muscles de la jambe — Musculi cruris (Gastrocnemius, tibialis, flexores/extensores). Actionnent le jarret (tarse) et les doigts postérieurs."
       }
     },
     "dog-musc-gastrocnemius": {
@@ -5267,7 +5267,7 @@
       "levels": {
         "beginner": "Gastrocnémien : Étend le jarret via le tendon calcanéen commun.",
         "intermediate": "Gastrocnémien (M. gastrocnemius). Étend le jarret via le tendon calcanéen commun. Appartient à « Musculature canine ».",
-        "advanced": "Gastrocnémien — M. gastrocnemius. Étend le jarret via le tendon calcanéen commun. Précision : ct-reconstructed."
+        "advanced": "Gastrocnémien — M. gastrocnemius. Étend le jarret via le tendon calcanéen commun."
       }
     },
     "dog-musc-flexor-digitorum-superficialis-pelvic": {
@@ -5278,7 +5278,7 @@
       "levels": {
         "beginner": "Fléchisseur superficiel des doigts (postérieur) : Traverse la pointe du jarret pour fléchir les doigts.",
         "intermediate": "Fléchisseur superficiel des doigts (postérieur) (M. flexor digitorum superficialis). Traverse la pointe du jarret pour fléchir les doigts. Appartient à « Musculature canine ».",
-        "advanced": "Fléchisseur superficiel des doigts (postérieur) — M. flexor digitorum superficialis. Traverse la pointe du jarret pour fléchir les doigts. Précision : ct-reconstructed."
+        "advanced": "Fléchisseur superficiel des doigts (postérieur) — M. flexor digitorum superficialis. Traverse la pointe du jarret pour fléchir les doigts."
       }
     },
     "dog-musc-flexor-digitorum-profundus-pelvic": {
@@ -5289,7 +5289,7 @@
       "levels": {
         "beginner": "Fléchisseur profond des doigts (postérieur) : Étend le jarret et fléchit les phalanges distales.",
         "intermediate": "Fléchisseur profond des doigts (postérieur) (M. flexor digitorum profundus). Étend le jarret et fléchit les phalanges distales. Appartient à « Musculature canine ».",
-        "advanced": "Fléchisseur profond des doigts (postérieur) — M. flexor digitorum profundus. Étend le jarret et fléchit les phalanges distales. Précision : ct-reconstructed."
+        "advanced": "Fléchisseur profond des doigts (postérieur) — M. flexor digitorum profundus. Étend le jarret et fléchit les phalanges distales."
       }
     },
     "dog-musc-popliteus": {
@@ -5300,7 +5300,7 @@
       "levels": {
         "beginner": "Muscle poplité : Fléchit et fait tourner médialement le grasset.",
         "intermediate": "Muscle poplité (M. popliteus). Fléchit et fait tourner médialement le grasset. Appartient à « Musculature canine ».",
-        "advanced": "Muscle poplité — M. popliteus. Fléchit et fait tourner médialement le grasset. Précision : ct-reconstructed."
+        "advanced": "Muscle poplité — M. popliteus. Fléchit et fait tourner médialement le grasset."
       }
     },
     "dog-musc-tibialis-cranialis": {
@@ -5311,7 +5311,7 @@
       "levels": {
         "beginner": "Tibial crânial : Fléchit le jarret pendant la phase aérienne de la foulée.",
         "intermediate": "Tibial crânial (M. tibialis cranialis). Fléchit le jarret pendant la phase aérienne de la foulée. Appartient à « Musculature canine ».",
-        "advanced": "Tibial crânial — M. tibialis cranialis. Fléchit le jarret pendant la phase aérienne de la foulée. Précision : ct-reconstructed."
+        "advanced": "Tibial crânial — M. tibialis cranialis. Fléchit le jarret pendant la phase aérienne de la foulée."
       }
     },
     "dog-musc-extensor-digitorum-longus": {
@@ -5322,7 +5322,7 @@
       "levels": {
         "beginner": "Long extenseur des doigts : Étend les doigts et fléchit le jarret.",
         "intermediate": "Long extenseur des doigts (M. extensor digitorum longus). Étend les doigts et fléchit le jarret. Appartient à « Musculature canine ».",
-        "advanced": "Long extenseur des doigts — M. extensor digitorum longus. Étend les doigts et fléchit le jarret. Précision : ct-reconstructed."
+        "advanced": "Long extenseur des doigts — M. extensor digitorum longus. Étend les doigts et fléchit le jarret."
       }
     },
     "dog-musc-extensor-digitorum-lateralis": {
@@ -5333,7 +5333,7 @@
       "levels": {
         "beginner": "Extenseur latéral des doigts : Assiste l'extension du doigt latéral (V).",
         "intermediate": "Extenseur latéral des doigts (M. extensor digitorum lateralis). Assiste l'extension du doigt latéral (V). Appartient à « Musculature canine ».",
-        "advanced": "Extenseur latéral des doigts — M. extensor digitorum lateralis. Assiste l'extension du doigt latéral (V). Précision : ct-reconstructed."
+        "advanced": "Extenseur latéral des doigts — M. extensor digitorum lateralis. Assiste l'extension du doigt latéral (V)."
       }
     },
     "dog-musc-fibularis-longus": {
@@ -5344,7 +5344,7 @@
       "levels": {
         "beginner": "Long fibulaire (péronier) : Fléchit le tarse et stabilise la face latérale du jarret.",
         "intermediate": "Long fibulaire (péronier) (M. fibularis longus). Fléchit le tarse et stabilise la face latérale du jarret. Appartient à « Musculature canine ».",
-        "advanced": "Long fibulaire (péronier) — M. fibularis longus. Fléchit le tarse et stabilise la face latérale du jarret. Précision : ct-reconstructed."
+        "advanced": "Long fibulaire (péronier) — M. fibularis longus. Fléchit le tarse et stabilise la face latérale du jarret."
       }
     },
     "dog-org-brain-cerebrum": {
@@ -5355,7 +5355,7 @@
       "levels": {
         "beginner": "Télencéphale (cerveau) : Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell).",
         "intermediate": "Télencéphale (cerveau) (Telencephalon (Cerebrum)). Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell). Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Télencéphale (cerveau) — Telencephalon (Cerebrum). Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell). Précision : ct-reconstructed."
+        "advanced": "Télencéphale (cerveau) — Telencephalon (Cerebrum). Siège de la mémoire, des sens et de l'olfaction très développée (MRI Cornell)."
       }
     },
     "dog-org-brain-cerebellum": {
@@ -5366,7 +5366,7 @@
       "levels": {
         "beginner": "Cervelet : Coordonne la posture et la précision des mouvements à la course.",
         "intermediate": "Cervelet (Cerebellum). Coordonne la posture et la précision des mouvements à la course. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Cervelet — Cerebellum. Coordonne la posture et la précision des mouvements à la course. Précision : ct-reconstructed."
+        "advanced": "Cervelet — Cerebellum. Coordonne la posture et la précision des mouvements à la course."
       }
     },
     "dog-org-brain-brainstem": {
@@ -5377,7 +5377,7 @@
       "levels": {
         "beginner": "Tronc cérébral : Assure les fonctions vitales automatiques (respiration, rythme cardiaque).",
         "intermediate": "Tronc cérébral (Truncus encephali). Assure les fonctions vitales automatiques (respiration, rythme cardiaque). Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Tronc cérébral — Truncus encephali. Assure les fonctions vitales automatiques (respiration, rythme cardiaque). Précision : ct-reconstructed."
+        "advanced": "Tronc cérébral — Truncus encephali. Assure les fonctions vitales automatiques (respiration, rythme cardiaque)."
       }
     },
     "dog-org-great-vessels": {
@@ -5388,7 +5388,7 @@
       "levels": {
         "beginner": "Gros vaisseaux thoraciques : Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur.",
         "intermediate": "Gros vaisseaux thoraciques (Vasa majora (Aorta, venae cavae, vasa pulmonalia)). Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Gros vaisseaux thoraciques — Vasa majora (Aorta, venae cavae, vasa pulmonalia). Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur. Précision : ct-reconstructed."
+        "advanced": "Gros vaisseaux thoraciques — Vasa majora (Aorta, venae cavae, vasa pulmonalia). Ensemble aorte, veines caves et vaisseaux pulmonaires connectés au cœur."
       }
     },
     "dog-org-aorta": {
@@ -5399,7 +5399,7 @@
       "levels": {
         "beginner": "Aorte : Artère principale distribuant le sang oxygéné à tout le corps.",
         "intermediate": "Aorte (Aorta). Artère principale distribuant le sang oxygéné à tout le corps. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Aorte — Aorta. Artère principale distribuant le sang oxygéné à tout le corps. Précision : ct-reconstructed."
+        "advanced": "Aorte — Aorta. Artère principale distribuant le sang oxygéné à tout le corps."
       }
     },
     "dog-org-venae-cavae": {
@@ -5410,7 +5410,7 @@
       "levels": {
         "beginner": "Veines caves (crâniale et caudale) : Ramènent le sang désoxygéné vers l'atrium droit du cœur.",
         "intermediate": "Veines caves (crâniale et caudale) (Venae cavae (cranialis et caudalis)). Ramènent le sang désoxygéné vers l'atrium droit du cœur. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Veines caves (crâniale et caudale) — Venae cavae (cranialis et caudalis). Ramènent le sang désoxygéné vers l'atrium droit du cœur. Précision : ct-reconstructed."
+        "advanced": "Veines caves (crâniale et caudale) — Venae cavae (cranialis et caudalis). Ramènent le sang désoxygéné vers l'atrium droit du cœur."
       }
     },
     "dog-org-pulmonary-trunk": {
@@ -5421,7 +5421,7 @@
       "levels": {
         "beginner": "Tronc et artères pulmonaires : Conduisent le sang pauvre en oxygène du ventricule droit aux poumons.",
         "intermediate": "Tronc et artères pulmonaires (Truncus pulmonalis et aa. pulmonales). Conduisent le sang pauvre en oxygène du ventricule droit aux poumons. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Tronc et artères pulmonaires — Truncus pulmonalis et aa. pulmonales. Conduisent le sang pauvre en oxygène du ventricule droit aux poumons. Précision : ct-reconstructed."
+        "advanced": "Tronc et artères pulmonaires — Truncus pulmonalis et aa. pulmonales. Conduisent le sang pauvre en oxygène du ventricule droit aux poumons."
       }
     },
     "dog-org-pulmonary-veins": {
@@ -5432,7 +5432,7 @@
       "levels": {
         "beginner": "Veines pulmonaires : Rapportent le sang oxygéné des poumons vers l'atrium gauche.",
         "intermediate": "Veines pulmonaires (Venae pulmonales). Rapportent le sang oxygéné des poumons vers l'atrium gauche. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Veines pulmonaires — Venae pulmonales. Rapportent le sang oxygéné des poumons vers l'atrium gauche. Précision : ct-reconstructed."
+        "advanced": "Veines pulmonaires — Venae pulmonales. Rapportent le sang oxygéné des poumons vers l'atrium gauche."
       }
     },
     "dog-org-trachea": {
@@ -5443,7 +5443,7 @@
       "levels": {
         "beginner": "Trachée : Conduit cartilagineux dirigeant l'air vers les bronches et poumons.",
         "intermediate": "Trachée (Trachea). Conduit cartilagineux dirigeant l'air vers les bronches et poumons. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Trachée — Trachea. Conduit cartilagineux dirigeant l'air vers les bronches et poumons. Précision : ct-reconstructed."
+        "advanced": "Trachée — Trachea. Conduit cartilagineux dirigeant l'air vers les bronches et poumons."
       }
     },
     "dog-org-thyroid": {
@@ -5454,7 +5454,7 @@
       "levels": {
         "beginner": "Glande thyroïde : Glande endocrine bilobée réglant le métabolisme basal.",
         "intermediate": "Glande thyroïde (Glandula thyroidea). Glande endocrine bilobée réglant le métabolisme basal. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Glande thyroïde — Glandula thyroidea. Glande endocrine bilobée réglant le métabolisme basal. Précision : ct-reconstructed."
+        "advanced": "Glande thyroïde — Glandula thyroidea. Glande endocrine bilobée réglant le métabolisme basal."
       }
     },
     "dog-org-esophagus": {
@@ -5465,7 +5465,7 @@
       "levels": {
         "beginner": "Œsophage : Tube musculaire acheminant le bol alimentaire vers l'estomac.",
         "intermediate": "Œsophage (Oesophagus). Tube musculaire acheminant le bol alimentaire vers l'estomac. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Œsophage — Oesophagus. Tube musculaire acheminant le bol alimentaire vers l'estomac. Précision : ct-reconstructed."
+        "advanced": "Œsophage — Oesophagus. Tube musculaire acheminant le bol alimentaire vers l'estomac."
       }
     },
     "dog-org-pancreas": {
@@ -5476,7 +5476,7 @@
       "levels": {
         "beginner": "Pancréas : Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine).",
         "intermediate": "Pancréas (Pancreas). Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine). Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Pancréas — Pancreas. Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine). Précision : ct-reconstructed."
+        "advanced": "Pancréas — Pancreas. Sécrète les enzymes digestives (exocrine) et l'insuline (endocrine)."
       }
     },
     "dog-org-small-intestine": {
@@ -5487,7 +5487,7 @@
       "levels": {
         "beginner": "Intestin grêle : Principal site d'absorption des nutriments (duodénum, jéjunum, iléon).",
         "intermediate": "Intestin grêle (Intestinum tenue (Duodenum, jejunum, ileum)). Principal site d'absorption des nutriments (duodénum, jéjunum, iléon). Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Intestin grêle — Intestinum tenue (Duodenum, jejunum, ileum). Principal site d'absorption des nutriments (duodénum, jéjunum, iléon). Précision : veterinary-verified."
+        "advanced": "Intestin grêle — Intestinum tenue (Duodenum, jejunum, ileum). Principal site d'absorption des nutriments (duodénum, jéjunum, iléon)."
       }
     },
     "dog-org-large-intestine": {
@@ -5498,7 +5498,7 @@
       "levels": {
         "beginner": "Gros intestin : Cæcum, côlon et rectum récupérant l'eau et stockant les selles.",
         "intermediate": "Gros intestin (Intestinum crassum (Caecum, colon, rectum)). Cæcum, côlon et rectum récupérant l'eau et stockant les selles. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Gros intestin — Intestinum crassum (Caecum, colon, rectum). Cæcum, côlon et rectum récupérant l'eau et stockant les selles. Précision : veterinary-verified."
+        "advanced": "Gros intestin — Intestinum crassum (Caecum, colon, rectum). Cæcum, côlon et rectum récupérant l'eau et stockant les selles."
       }
     },
     "dog-org-urinary-bladder": {
@@ -5509,7 +5509,7 @@
       "levels": {
         "beginner": "Vessie urinaire : Réservoir pelvien extensible stockant l'urine issue des reins.",
         "intermediate": "Vessie urinaire (Vesica urinaria). Réservoir pelvien extensible stockant l'urine issue des reins. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Vessie urinaire — Vesica urinaria. Réservoir pelvien extensible stockant l'urine issue des reins. Précision : ct-reconstructed."
+        "advanced": "Vessie urinaire — Vesica urinaria. Réservoir pelvien extensible stockant l'urine issue des reins."
       }
     },
     "dog-org-prostate": {
@@ -5520,7 +5520,7 @@
       "levels": {
         "beginner": "Prostate : Glande reproductrice mâle entourant l'urètre proximal.",
         "intermediate": "Prostate (Prostata). Glande reproductrice mâle entourant l'urètre proximal. Appartient à « Viscères et système nerveux canins ».",
-        "advanced": "Prostate — Prostata. Glande reproductrice mâle entourant l'urètre proximal. Précision : ct-reconstructed."
+        "advanced": "Prostate — Prostata. Glande reproductrice mâle entourant l'urètre proximal."
       }
     },
     "fish-skel-neurocranium": {
@@ -5531,7 +5531,7 @@
       "levels": {
         "beginner": "Neurocrâne et anneaux orbitaires : Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon.",
         "intermediate": "Neurocrâne et anneaux orbitaires (Neurocranium et annuli orbitales). Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon. Appartient à « Squelette du saumon ».",
-        "advanced": "Neurocrâne et anneaux orbitaires — Neurocranium et annuli orbitales. Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon. Précision : educational-schematic."
+        "advanced": "Neurocrâne et anneaux orbitaires — Neurocranium et annuli orbitales. Boîte crânienne osseuse protégeant l'encéphale et les organes sensoriels du saumon."
       }
     },
     "fish-skel-jaws": {
@@ -5542,7 +5542,7 @@
       "levels": {
         "beginner": "Mâchoires (prémaxillaire, maxillaire, dentaire) : Structure mobile adaptée à la capture des proies aquatiques.",
         "intermediate": "Mâchoires (prémaxillaire, maxillaire, dentaire) (Praemaxilla, maxilla et dentale). Structure mobile adaptée à la capture des proies aquatiques. Appartient à « Squelette du saumon ».",
-        "advanced": "Mâchoires (prémaxillaire, maxillaire, dentaire) — Praemaxilla, maxilla et dentale. Structure mobile adaptée à la capture des proies aquatiques. Précision : educational-schematic."
+        "advanced": "Mâchoires (prémaxillaire, maxillaire, dentaire) — Praemaxilla, maxilla et dentale. Structure mobile adaptée à la capture des proies aquatiques."
       }
     },
     "fish-skel-spine-group": {
@@ -5553,7 +5553,7 @@
       "levels": {
         "beginner": "Colonne vertébrale complète : Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale.",
         "intermediate": "Colonne vertébrale complète (Columna vertebralis (Vertebrae abdominales et caudales)). Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale. Appartient à « Squelette du saumon ».",
-        "advanced": "Colonne vertébrale complète — Columna vertebralis (Vertebrae abdominales et caudales). Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale. Précision : educational-schematic."
+        "advanced": "Colonne vertébrale complète — Columna vertebralis (Vertebrae abdominales et caudales). Axe flexible transmettant l'ondulation latérale jusqu'à la nageoire caudale."
       }
     },
     "fish-skel-spine-trunk": {
@@ -5564,7 +5564,7 @@
       "levels": {
         "beginner": "Vertèbres abdominales (tronc) : Portent les côtes protégeant les viscères dans la cavité abdominale.",
         "intermediate": "Vertèbres abdominales (tronc) (Vertebrae abdominales (Praecaudales)). Portent les côtes protégeant les viscères dans la cavité abdominale. Appartient à « Squelette du saumon ».",
-        "advanced": "Vertèbres abdominales (tronc) — Vertebrae abdominales (Praecaudales). Portent les côtes protégeant les viscères dans la cavité abdominale. Précision : educational-schematic."
+        "advanced": "Vertèbres abdominales (tronc) — Vertebrae abdominales (Praecaudales). Portent les côtes protégeant les viscères dans la cavité abdominale."
       }
     },
     "fish-skel-spine-caudal": {
@@ -5575,7 +5575,7 @@
       "levels": {
         "beginner": "Vertèbres caudales et urostyl : Soutiennent la nageoire caudale propulsive (homocerque).",
         "intermediate": "Vertèbres caudales et urostyl (Vertebrae caudales, urostylum et hypuralia). Soutiennent la nageoire caudale propulsive (homocerque). Appartient à « Squelette du saumon ».",
-        "advanced": "Vertèbres caudales et urostyl — Vertebrae caudales, urostylum et hypuralia. Soutiennent la nageoire caudale propulsive (homocerque). Précision : educational-schematic."
+        "advanced": "Vertèbres caudales et urostyl — Vertebrae caudales, urostylum et hypuralia. Soutiennent la nageoire caudale propulsive (homocerque)."
       }
     },
     "fish-skel-pterygiophores": {
@@ -5586,7 +5586,7 @@
       "levels": {
         "beginner": "Ptérygiophores (radiaux) : Os internes ancrant les rayons des nageoires dorsale et anale.",
         "intermediate": "Ptérygiophores (radiaux) (Pterygiophora (Radiaux dorsaux et anaux)). Os internes ancrant les rayons des nageoires dorsale et anale. Appartient à « Squelette du saumon ».",
-        "advanced": "Ptérygiophores (radiaux) — Pterygiophora (Radiaux dorsaux et anaux). Os internes ancrant les rayons des nageoires dorsale et anale. Précision : educational-schematic."
+        "advanced": "Ptérygiophores (radiaux) — Pterygiophora (Radiaux dorsaux et anaux). Os internes ancrant les rayons des nageoires dorsale et anale."
       }
     },
     "fish-skel-pelvic": {
@@ -5597,7 +5597,7 @@
       "levels": {
         "beginner": "Ceinture pelvienne (basiptérygium) : Os interne soutenant les nageoires pelviennes stabilisatrices.",
         "intermediate": "Ceinture pelvienne (basiptérygium) (Cingulum pelvicum (Basipterygium)). Os interne soutenant les nageoires pelviennes stabilisatrices. Appartient à « Squelette du saumon ».",
-        "advanced": "Ceinture pelvienne (basiptérygium) — Cingulum pelvicum (Basipterygium). Os interne soutenant les nageoires pelviennes stabilisatrices. Précision : educational-schematic."
+        "advanced": "Ceinture pelvienne (basiptérygium) — Cingulum pelvicum (Basipterygium). Os interne soutenant les nageoires pelviennes stabilisatrices."
       }
     },
     "fish-musc-body": {
@@ -5608,7 +5608,7 @@
       "levels": {
         "beginner": "Musculature du tronc (myomères) : Blocs musculaires en W assurant la propulsion ondulatoire.",
         "intermediate": "Musculature du tronc (myomères) (Musculatura trunci (Myomera)). Blocs musculaires en W assurant la propulsion ondulatoire. Appartient à « Musculature myomérique du saumon ».",
-        "advanced": "Musculature du tronc (myomères) — Musculatura trunci (Myomera). Blocs musculaires en W assurant la propulsion ondulatoire. Précision : educational-schematic."
+        "advanced": "Musculature du tronc (myomères) — Musculatura trunci (Myomera). Blocs musculaires en W assurant la propulsion ondulatoire."
       }
     },
     "fish-musc-red-lateral": {
@@ -5619,7 +5619,7 @@
       "levels": {
         "beginner": "Muscle rouge latéral aérobie : Bande superficielle riche en myoglobine pour la nage d'endurance et la migration.",
         "intermediate": "Muscle rouge latéral aérobie (M. lateralis superficialis (Musculature rouge aérobie)). Bande superficielle riche en myoglobine pour la nage d'endurance et la migration. Appartient à « Musculature myomérique du saumon ».",
-        "advanced": "Muscle rouge latéral aérobie — M. lateralis superficialis (Musculature rouge aérobie). Bande superficielle riche en myoglobine pour la nage d'endurance et la migration. Précision : educational-schematic."
+        "advanced": "Muscle rouge latéral aérobie — M. lateralis superficialis (Musculature rouge aérobie). Bande superficielle riche en myoglobine pour la nage d'endurance et la migration."
       }
     },
     "fish-org-spinal-cord": {
@@ -5630,7 +5630,7 @@
       "levels": {
         "beginner": "Moelle épinière : Cordon nerveux dorsal logé dans le canal neural vertébral.",
         "intermediate": "Moelle épinière (Medulla spinalis). Cordon nerveux dorsal logé dans le canal neural vertébral. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Moelle épinière — Medulla spinalis. Cordon nerveux dorsal logé dans le canal neural vertébral. Précision : educational-schematic."
+        "advanced": "Moelle épinière — Medulla spinalis. Cordon nerveux dorsal logé dans le canal neural vertébral."
       }
     },
     "fish-org-otoliths": {
@@ -5641,7 +5641,7 @@
       "levels": {
         "beginner": "Otolithes (oreille interne) : Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon.",
         "intermediate": "Otolithes (oreille interne) (Otolithi (Sagitta, lapillus, asteriscus)). Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Otolithes (oreille interne) — Otolithi (Sagitta, lapillus, asteriscus). Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon. Précision : educational-schematic."
+        "advanced": "Otolithes (oreille interne) — Otolithi (Sagitta, lapillus, asteriscus). Concrétions calcaires servant à l'équilibre et permettant d'estimer l'âge du saumon."
       }
     },
     "fish-org-liver": {
@@ -5652,7 +5652,7 @@
       "levels": {
         "beginner": "Foie et vésicule biliaire : Métabolisme énergétique et production de bile pour la digestion lipidique.",
         "intermediate": "Foie et vésicule biliaire (Hepar et vesica biliaris). Métabolisme énergétique et production de bile pour la digestion lipidique. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Foie et vésicule biliaire — Hepar et vesica biliaris. Métabolisme énergétique et production de bile pour la digestion lipidique. Précision : educational-schematic."
+        "advanced": "Foie et vésicule biliaire — Hepar et vesica biliaris. Métabolisme énergétique et production de bile pour la digestion lipidique."
       }
     },
     "fish-org-stomach": {
@@ -5663,7 +5663,7 @@
       "levels": {
         "beginner": "Œsophage, estomac et cæca pyloriques : Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption.",
         "intermediate": "Œsophage, estomac et cæca pyloriques (Oesophagus, gaster et caeca pylorica). Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Œsophage, estomac et cæca pyloriques — Oesophagus, gaster et caeca pylorica. Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption. Précision : educational-schematic."
+        "advanced": "Œsophage, estomac et cæca pyloriques — Oesophagus, gaster et caeca pylorica. Digestion acide suivie de cæca pyloriques augmentant la surface d'absorption."
       }
     },
     "fish-org-intestine": {
@@ -5674,7 +5674,7 @@
       "levels": {
         "beginner": "Intestin : Assure l'absorption finale des nutriments.",
         "intermediate": "Intestin (Intestinum). Assure l'absorption finale des nutriments. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Intestin — Intestinum. Assure l'absorption finale des nutriments. Précision : educational-schematic."
+        "advanced": "Intestin — Intestinum. Assure l'absorption finale des nutriments."
       }
     },
     "fish-org-spleen": {
@@ -5685,7 +5685,7 @@
       "levels": {
         "beginner": "Rate : Organe hématopoïétique et immunitaire majeur chez les poissons osseux.",
         "intermediate": "Rate (Lien (Splen)). Organe hématopoïétique et immunitaire majeur chez les poissons osseux. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Rate — Lien (Splen). Organe hématopoïétique et immunitaire majeur chez les poissons osseux. Précision : educational-schematic."
+        "advanced": "Rate — Lien (Splen). Organe hématopoïétique et immunitaire majeur chez les poissons osseux."
       }
     },
     "fish-org-gonads": {
@@ -5696,7 +5696,7 @@
       "levels": {
         "beginner": "Gonades (ovaires / testicules) : Produisent les œufs ou la laitance lors du retour en eau douce.",
         "intermediate": "Gonades (ovaires / testicules) (Gonades (Ovaria / Testes)). Produisent les œufs ou la laitance lors du retour en eau douce. Appartient à « Viscères et organes sensoriels du saumon ».",
-        "advanced": "Gonades (ovaires / testicules) — Gonades (Ovaria / Testes). Produisent les œufs ou la laitance lors du retour en eau douce. Précision : educational-schematic."
+        "advanced": "Gonades (ovaires / testicules) — Gonades (Ovaria / Testes). Produisent les œufs ou la laitance lors du retour en eau douce."
       }
     },
     "fish-skin-eyes": {
@@ -5707,7 +5707,7 @@
       "levels": {
         "beginner": "Yeux et cristallin sphérique : Vision aquatique adaptée à la réfraction de l'eau.",
         "intermediate": "Yeux et cristallin sphérique (Bulbus oculi et lens sphaerica). Vision aquatique adaptée à la réfraction de l'eau. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
-        "advanced": "Yeux et cristallin sphérique — Bulbus oculi et lens sphaerica. Vision aquatique adaptée à la réfraction de l'eau. Précision : educational-schematic."
+        "advanced": "Yeux et cristallin sphérique — Bulbus oculi et lens sphaerica. Vision aquatique adaptée à la réfraction de l'eau."
       }
     },
     "fish-skin-lateral-line": {
@@ -5718,7 +5718,7 @@
       "levels": {
         "beginner": "Ligne latérale (neuromastes) : Organe mécanosensoriel détectant les vibrations et courants aquatiques.",
         "intermediate": "Ligne latérale (neuromastes) (Canalis lineae lateralis (Neuromastes)). Organe mécanosensoriel détectant les vibrations et courants aquatiques. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
-        "advanced": "Ligne latérale (neuromastes) — Canalis lineae lateralis (Neuromastes). Organe mécanosensoriel détectant les vibrations et courants aquatiques. Précision : educational-schematic."
+        "advanced": "Ligne latérale (neuromastes) — Canalis lineae lateralis (Neuromastes). Organe mécanosensoriel détectant les vibrations et courants aquatiques."
       }
     },
     "fish-skin-fins-group": {
@@ -5729,7 +5729,7 @@
       "levels": {
         "beginner": "Nageoires (membranes et rayons) : Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson.",
         "intermediate": "Nageoires (membranes et rayons) (Pinnae (Membranae pinnarum)). Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
-        "advanced": "Nageoires (membranes et rayons) — Pinnae (Membranae pinnarum). Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson. Précision : educational-schematic."
+        "advanced": "Nageoires (membranes et rayons) — Pinnae (Membranae pinnarum). Gouvernails et propulseurs aquatiques stabilisant et accélérant le poisson."
       }
     },
     "fish-skin-fins-median": {
@@ -5740,7 +5740,7 @@
       "levels": {
         "beginner": "Nageoires impaires (dorsale, adipeuse, anale, caudale) : Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés).",
         "intermediate": "Nageoires impaires (dorsale, adipeuse, anale, caudale) (Pinnae dorsalis, adiposa, analis et caudalis). Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés). Appartient à « Peau, ligne latérale et nageoires du saumon ».",
-        "advanced": "Nageoires impaires (dorsale, adipeuse, anale, caudale) — Pinnae dorsalis, adiposa, analis et caudalis. Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés). Précision : educational-schematic."
+        "advanced": "Nageoires impaires (dorsale, adipeuse, anale, caudale) — Pinnae dorsalis, adiposa, analis et caudalis. Assurent la stabilité anti-roulis et la propulsion caudale (adipeuse typique des salmonidés)."
       }
     },
     "fish-skin-fins-paired": {
@@ -5751,7 +5751,7 @@
       "levels": {
         "beginner": "Nageoires paires (pectorales et pelviennes) : Contrôlent le freinage, le virage et le maintien vertical.",
         "intermediate": "Nageoires paires (pectorales et pelviennes) (Pinnae pectorales et pelvicae). Contrôlent le freinage, le virage et le maintien vertical. Appartient à « Peau, ligne latérale et nageoires du saumon ».",
-        "advanced": "Nageoires paires (pectorales et pelviennes) — Pinnae pectorales et pelvicae. Contrôlent le freinage, le virage et le maintien vertical. Précision : educational-schematic."
+        "advanced": "Nageoires paires (pectorales et pelviennes) — Pinnae pectorales et pelvicae. Contrôlent le freinage, le virage et le maintien vertical."
       }
     },
     "frog-skel-skull-group": {
@@ -5762,7 +5762,7 @@
       "levels": {
         "beginner": "Ensemble des os de la tête formant une boîte aplatie et large qui protège le cerveau et encadre les grands yeux.",
         "intermediate": "Complexe cranio-mandibulaire réunissant le crâne aplati, la mâchoire inférieure sans dents et l’appareil hyoïdien de la gorge.",
-        "advanced": "Ensemble Cranium et mandibula large et fenestré (orbites confluentes), réduisant la masse crânienne. Modèle procédural éducatif (educational-schematic)."
+        "advanced": "Ensemble Cranium et mandibula large et fenestré (orbites confluentes), réduisant la masse crânienne.Représentation pédagogique schématique."
       }
     },
     "frog-skel-skull": {

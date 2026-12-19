@@ -34,10 +34,33 @@ All numbers below were measured directly in the build container (`/app/applet`) 
 - `node scripts/validate-content.mjs`: **PASS** (`2322 structures checked | 0 errors | 0 warnings`)
 - Structure counts unchanged: Dog `132`, Salmon `39`, Cat `134`, Cow `104`, Horse `107`, Human `1,796`, Frog `74` (**2,386 total**).
 
-## 4. Browser Runtime Metrics (Honest Availability Disclosure)
+## 4. Session 10 Stress-Test & Verification Results (Executed in Node / Disk)
+### A. GLB LRU Cache (`src/viewer/glbLoader.ts` with mocked `fetch` & real disk GLB byte sizes)
+| Test Case | Measured Result |
+| --- | --- |
+| 5 concurrent requests (same uncached Human GLB) | `1` fetch call (in-flight dedup verified) |
+| Cache hit + `buffer.slice(0)` isolation | `0` extra fetches; consumer mutation did not alter cached byte (`0x67`) |
+| All 7 Human GLBs (`18.09 MiB`) in `balanced` (`24 MiB`) | `7` entries retained; reopen = `0` extra fetches |
+| All 5 GLB species (`46.87 MiB`) in `balanced` (`24 MiB`) | Bounded to `11` entries / `23.26 MiB` (`<= 24 MiB`); MRU Human retained, LRU Dog evicted |
+| All 5 GLB species (`46.87 MiB`) in `high` (`56 MiB`) | `23` entries / `46.87 MiB` retained; reopen = `0` extra fetches |
+| Dynamic shrink `high -> balanced -> eco` | `23 (46.87 MiB) -> 11 (23.26 MiB) -> 0 (0 B)` |
+| `eco` (`0 B` budget) 2 sequential loads | `2` fetches, `0` entries cached |
+| Simulated offline fetch failure + retry | Threw cleanly, cleared `inFlightBufferRequests`, recovered & cached on retry |
+
+### B. Disk Assets, Chunk Integrity & Dataset Stress
+- **GLB headers (`public/models/`)**: 23/23 valid `glTF` v2 headers matching exact byte sizes — Dog `9.09 MiB` (4), Cat `7.83 MiB` (4), Cow `6.68 MiB` (4), Horse `5.17 MiB` (4), Human `18.09 MiB` (7), Total **`46.87 MiB`** (`49,141,864 B`).
+- **Draco decoders (`public/draco/`)**: 3 files, `745.5 KB` (`763,341 B`).
+- **Registry & SW references**: `23/23` registry GLB URLs exist; `9/9` SW `CORE_ASSETS` URLs exist.
+- **Locale packs**: FR (`11` files, `2,492.2 KB`) & AR (`11` files, `2,969.9 KB`) — `594` anatomy, `1,796` human, `210` lessons, `216` quizzes each.
+- **`structureCounts.ts` drift check**: `0` mismatches across 7 species × 3 levels (`dog 15/43/102`, `salmon 10/22/33`, `cat 17/39/106`, `cow 22/52/86`, `horse 18/53/90`, `frog 22/48/62`, `human 34/118/1653`).
+- **`structures.ts` stress**: `30×(7×3)` level cycles (`79,350` items) in **`0.87 ms`**; `2,000×5` hierarchy/lookup/color ops in **`9.58 ms`**; FR+AR Human Advanced (`1,653` structs) index build in **`108.51 ms`**; `200` bilingual scans (`11,417` hits) in **`68.27 ms`**.
+- **I18n loader boolean guard**: Concurrent FR anatomy `[true, false, false]`, cached revisit `false`; FR human `[true, false]`, revisit `false`; FR dog learning `[true, false]`, revisit `false`; AR core & all learning first/revisit `true / false`; snapshot `2,390` FR / `2,390` AR entries.
+
+## 5. Browser Runtime Metrics (Honest Availability Disclosure)
 | Metric | Status |
 | --- | --- |
 | Live FPS (idle / orbit / explode) | `unavailable` (no Chromium/Playwright binary in container) |
 | First Contentful Paint / LCP | `unavailable` (no headless browser binary in container) |
 | WebGL draw calls / GPU VRAM | `unavailable` (no headless browser binary in container) |
 | Draco WASM decode latency | `unavailable` (no headless browser binary in container) |
+| Main-thread long tasks | `unavailable` (no headless browser binary in container) |

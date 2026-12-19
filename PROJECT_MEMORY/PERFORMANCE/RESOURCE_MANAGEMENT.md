@@ -15,9 +15,15 @@
 3. **Shared Loader & Material Pools**:
    - Single module-level `DRACOLoader` (path `/draco/`) and `GLTFLoader` (`MeshoptDecoder`) reused across all loads.
    - `TissueMaterialCache`, `SharedAnatomyMaterialPool`, and per-load `pooledGlbMaterials` deduplicate identical PBR/shader materials across thousands of meshes.
+   - Fallback GLB materials without `TissueMaterialCache` metadata are tagged `userData.ownedByGlbLoader = true` and disposed (deduped via `Set`) inside `clearActiveSpecies()` without touching shared pools.
 4. **Async Cancellation & Safe Teardown**:
    - `loadSequence` integer guard + `disposed` flag discard stale async GLB completions and immediately dispose their geometries.
-   - `AnatomyViewerEngine.dispose()` cancels `requestAnimationFrame`, resize RAF, and pending `setTimeout`, disconnects `ResizeObserver`, removes pointer and WebGL context listeners, disposes environment render target, contact shadow, grid helper, clip wireframe, controls, and renderer.
+   - `AnatomyViewerEngine.dispose()` cancels `frameId` (`requestAnimationFrame`), `resizeRafId`, and `syncTimerId` (`setTimeout`) separately, disconnects `ResizeObserver`, removes pointer and WebGL context listeners, disposes environment render target, contact shadow, grid helper, clip wireframe, controls, and renderer.
+   - `setLearningLevel()` clears stale `hoveredStructureId` before rebuilding `structureMeshesMap`.
 5. **Streaming Concurrency**:
    - Human Z-Anatomy GLB modules stream in chunks bounded by `PerformanceProfile.humanModuleConcurrency` (`eco: 2`, `balanced: 3`, `high: 6`).
    - Non-essential Human modules (`joints`, `lymphatic`) defer until Beginner users select them or switch to Intermediate/Advanced.
+6. **Service Worker & Offline Scope (`public/sw.js`)**:
+   - Precaches app shell, `/draco/*` decoders (`745.5 KB`), and **Dog GLBs only** (`9.09 MiB`).
+   - Cat/Cow/Horse/Human GLBs (`37.77 MiB`) and hashed lazy JS chunks cache lazily after first online visit.
+   - HTML navigations use **network-first** with cached `/index.html` fallback to avoid stale chunk references after deployment; non-navigation misses reject cleanly so loader retry logic works.

@@ -21,8 +21,9 @@
       "misconception": "الجلد ليس غلافاً خاملاً، بل يتجدد باستمرار ويصنّع فيتامين د.",
       "activityPrompt": "اجعل طبقة الجلد شفافة لتشاهد الهيكل العظمي والأعضاء تحتها.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-skeleton-axial": {
@@ -46,7 +47,9 @@
       "misconception": "العمود الفقري ليس مستقيماً تماماً؛ انحناءاته ضرورية للتوازن المنتصب.",
       "activityPrompt": "حدّد الجمجمة ثم القفص الصدري واختر المنظور الجانبي لملاحظة انحناءات الظهر.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-limbs-joints": {
@@ -70,7 +73,9 @@
       "misconception": "لا تحتك العظام ببعضها مباشرةً، بل يحميها الغضروف والأربطة.",
       "activityPrompt": "اعزل الهيكل العظمي وقارن طول الذراع بطول الساق.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-muscles": {
@@ -94,15 +99,17 @@
       "misconception": "العضلة لا تدفع أبداً؛ بل تسحب فقط عند انقباضها.",
       "activityPrompt": "أظهر الجهاز العضلي مع جعل الهيكل العظمي شفافاً.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-cardiorespiratory": {
       "title": "القلب والأوعية الدموية والرئتان",
-      "summary": "يشكّل القلب والرئتان ثنائياً حيوياً يزوّد جميع الخلايا بالأكسجين.",
+      "summary": "يشكّل القلب والأوعية والرئتان منظومة متكاملة: يجدّد التنفّس أكسجين الدم وتوزّعه الدورة الدموية على كل خلية، تمهيداً لفهم الجهازين الهضمي والبولي.",
       "objective": "تحديد مواقع القلب والأوعية الكبرى والقصبة الهوائية والرئتين.",
       "prerequisite": "الهيكل المحوري.",
-      "explanation": "تمتص الرئتان الأكسجين من الهواء الداخل عبر القصبة الهوائية والقصبات. ويضخ القلب ذو الحجرات الأربع الدم المؤكسج عبر الشرايين ويعيده عبر الأوردة.",
+      "explanation": "لا يستطيع جسم الإنسان، المكوّن من مليارات الخلايا، الاعتماد على الانتشار البسيط لإيصال الأكسجين والغذاء؛ بل يحتاج إلى شبكة نقل سريعة ومستمرة. يقوم بهذا الدور تكاملٌ وثيق بين القلب والأوعية الدموية والرئتين. يقع القلب داخل المنصف بين الرئتين ويعمل كمضخة عضلية مزدوجة: يدفع جانبه الأيمن الدم قليل الأكسجين نحو الرئتين، حيث تتبادل الحويصلات الهوائية الأكسجين بثاني أكسيد الكربون. ثم يعود الدم الغني بالأكسجين إلى الجانب الأيسر من القلب، الذي يضخّه عبر الأبهر وشبكة الشرايين إلى الدماغ والعضلات والأحشاء. وبعد أن يزوّد الدم الخلايا بالأكسجين والمغذّيات داخل الشعيرات، تعيده الأوردة إلى القلب في دورة لا تنقطع. وبعد فهم هذا المسار، تنتقل الخطوة التالية إلى دراسة كيفية إمداد الجهاز الهضمي للدم بالمغذّيات وتنقية الجهاز البولي له.",
       "terminology": [
         {
           "term": "شريان",
@@ -118,15 +125,17 @@
       "misconception": "لا يقع القلب بالكامل على اليسار، بل في وسط الصدر مع ميل قمته يساراً.",
       "activityPrompt": "استخدم القص الإكليلي لكشف القلب بين الرئتين.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-digestive-urinary": {
       "title": "الجهازان الهضمي والبولي",
-      "summary": "يوفر الهضم الطاقة وتحافظ الكليتان على نقاء الدم وتوازن السوائل.",
+      "summary": "يمدّ الجهاز الهضمي الدم بالمغذّيات بمعاونة الكبد والبنكرياس، فيما تنقّي الكليتان الدم لصون التوازن الداخلي للجسم.",
       "objective": "تحديد المعدة والكبد والأمعاء والكليتين.",
       "prerequisite": "القلب والرئتان.",
-      "explanation": "يحطّم الجهاز الهضمي الطعام إلى مغذيات بمساعدة الكبد والبنكرياس. ثم تقوم الكليتان بتصفية الدم باستمرار لإنتاج البول الذي يُخزَّن في المثانة.",
+      "explanation": "بعد أن تعرّفنا إلى قدرة الدم على نقل الغازات، يأتي السؤال الطبيعي: كيف يحصل هذا الدم على المغذّيات وكيف يتخلّص من الفضلات؟ يجيب عن ذلك الجهازان الهضمي والبولي معاً. على امتداد القناة الهضمية، ينتقل الطعام من الفم إلى المريء ثم المعدة حيث تبدأ المعالجة الميكانيكية والحمضية. وفي الأمعاء الدقيقة، تُتمّ إنزيمات البنكرياس وصفراء الكبد تفكيك المواد الغذائية لتمتص عبر الجدار المعوي إلى مجرى الدم. وبالتوازي، تنتج الخلايا فضلات نيتروجينية تذوب في البلازما، فتعمل الكليتان على ترشيح الدم باستمرار للحفاظ على توازن الماء والأملاح؛ ويتحوّل الفائض والفضلات إلى بول ينتقل عبر الحالبين إلى المثانة ثم يُطرح خارج الجسم. يحافظ الجهازان معاً على استقرار البيئة الداخلية، تمهيداً لفهم الجهاز العصبي الذي ينسّق عملهما.",
       "terminology": [
         {
           "term": "الكبد",
@@ -142,7 +151,9 @@
       "misconception": "يحدث معظم امتصاص المغذيات في الأمعاء الدقيقة لا في المعدة.",
       "activityPrompt": "انقر على الغدد الهضمية ثم على الكليتين من المنظور الخلفي.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-nervous-sensory": {
@@ -166,7 +177,9 @@
       "misconception": "لا تقتصر وظيفة الأذن الداخلية على السمع بل تتحكم أيضاً في التوازن.",
       "activityPrompt": "صفِّ الجهاز العصبي ثم أعضاء الحواس.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-regulatory-repro": {
@@ -190,8 +203,9 @@
       "misconception": "تختلف الأعضاء التناسلية تشريحياً؛ بدّل النموذج لمشاهدة التركيبين بدقة.",
       "activityPrompt": "بدّل بين النموذج الذكري والأنثوي مع اختيار الجهاز التناسلي.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-skin-layers": {
@@ -215,7 +229,9 @@
       "misconception": "الاسمرار نتيجة الشمس هو دفاع ضد الأشعة فوق البنفسجية وليس دليلاً على صحة الجلد.",
       "activityPrompt": "حدّد نموذج طبقات الجلد النسيجية لاستعراض تدرجها.",
       "references": [
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-axial-joints": {
@@ -239,7 +255,9 @@
       "misconception": "الأقراص بين الفقرات ليست عظاماً بل غضاريف ليفية مرنة.",
       "activityPrompt": "صفِّ المفاصل والأربطة وقرّب الكاميرا نحو الركبة والعمود القطني.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-muscular-chains": {
@@ -263,15 +281,17 @@
       "misconception": "لا تحل عضلات البطن محل الحجاب الحاجز في التنفس الهادئ.",
       "activityPrompt": "اعزل الجهاز العضلي وشاهد الحجاب الحاجز باستخدام القص السهمي.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-heart-chambers": {
       "title": "حجرات القلب الأربع والشريان الأبهر",
-      "summary": "تحافظ المضخة القلبية المزدوجة على إمداد الأعضاء بالأكسجين بضغط فعّال.",
+      "summary": "تفرض الحُجرات الأربع والصمامات الأربعة مساراً أحادي الاتجاه: تؤكسج الدورة الرئوية الدم بضغط منخفض، ثم يدفعه البطين الأيسر السميك إلى الأبهر.",
       "objective": "تتبّع مسار الدم عبر الأذينين والبطينين والأبهر.",
       "prerequisite": "القلب والرئتان (مبتدئ).",
-      "explanation": "يدفع القلب الأيمن الدم قليل الأكسجين إلى الرئتين، بينما يستقبل القلب الأيسر الدم المؤكسج ويضخه عبر الأبهر إلى كامل الجسم؛ لذا فإن جدار البطين الأيسر أسمك بكثير.",
+      "explanation": "بعد أن استعرضنا تكامل عضلات التنفّس مع القوام، ننتقل الآن إلى داخل المنصف الأوسط لنفهم كيف يفرض التركيب الداخلي للقلب اتجاهاً واحداً لا رجعة فيه لتدفّق الدم. يتكوّن القلب من أربع حُجرات مرتّبة في مضختين متلاصقتين: يستقبل الأذينان الأيمن والأيسر الدم بضغط منخفض، بينما يتولى البطينان ضخه. يصل الدم الوريدي من الجسم إلى الأذين الأيمن عبر الوريدين الأجوفين، ويعبر الصمام ثلاثي الشرف إلى البطين الأيمن الذي يدفعه عبر الصمام الرئوي نحو الرئتين. وبعد الأكسجة، يعود الدم إلى الأذين الأيسر، ويمرّ بالصمام المترالي إلى البطين الأيسر ذي الجدار العضلي السميك القادر على مقاومة ضغط الدورة الجهازية وضخ الدم في الأبهر. يمنع هذا الترتيب اختلاط الدم المؤكسج بالدم قليل الأكسجين، ويمهّد مباشرةً لدراسة الشجرة القصبية والأعضاء اللمفاوية الداعمة لوظيفة القلب والرئتين.",
       "terminology": [
         {
           "term": "البطين الأيسر",
@@ -287,7 +307,9 @@
       "misconception": "ينبض جانبا القلب معاً دون أن يختلط الدم المؤكسج بغير المؤكسج لدى البالغ.",
       "activityPrompt": "صفِّ الجهاز القلبي الوعائي ولاحظ الشرايين الحمراء والأوردة الزرقاء.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-respiratory-lymph": {
@@ -311,7 +333,9 @@
       "misconception": "الرئتان ليستا متطابقتين في الحجم أو عدد الفصوص.",
       "activityPrompt": "قارن الجهاز التنفسي بالجهاز اللمفاوي والمناعي.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-digestive-urinary": {
@@ -335,7 +359,9 @@
       "misconception": "تقع الكليتان عالياً في الظهر خلف الصفاق وتحميهما الأضلاع السفلية جزئياً.",
       "activityPrompt": "استخدم القص المحوري على مستوى البطن لرؤية الكبد والمعدة والبنكرياس والكليتين.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-neuro-sensory": {
@@ -359,7 +385,9 @@
       "misconception": "الإبصار يتم في القشرة البصرية بالدماغ لا في العين وحدها.",
       "activityPrompt": "اختر المخيخ ثم الأذن الداخلية ضمن مرشّح الجهاز العصبي والحواس.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-endocrine-repro": {
@@ -383,8 +411,9 @@
       "misconception": "لا تقع الدرقية في الصدر بل في مقدمة الرقبة أسفل الحنجرة.",
       "activityPrompt": "صفِّ الغدد الصماء ثم بدّل بين النموذجين الذكري والأنثوي في الجهاز التناسلي.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-osteology": {
@@ -404,11 +433,13 @@
         }
       ],
       "example": "قد يؤدي الالتواء المفاجئ مع ثبات القدم إلى تمزق الرباط الصليبي الأمامي.",
-      "speciesFact": "يعرض المستوى المتقدم 1643 بنية تشريحية فردية من Z-Anatomy.",
+      "speciesFact": "يتيح المستوى المتقدم استكشاف التقسيمات العظمية والمفصلية والحشوية وفق المصطلحات التشريحية الدولية.",
       "misconception": "الرباط الصليبي الأمامي جزء من وحدة المفاصل وليس من العظام.",
       "activityPrompt": "ابحث عن الرباط الصليبي الأمامي واعزله مع عظم الفخذ.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-myology": {
@@ -432,15 +463,17 @@
       "misconception": "تضم رباعية الرؤوس عضلة ثنائية المفصل تعبر الورك أيضاً.",
       "activityPrompt": "افحص المستقيمة الفخذية والرأس الجانبي للساقية في المستوى المتقدم.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-cardiac-valves": {
       "title": "عضلة القلب والشرايين التاجية وقوس الأبهر",
-      "summary": "تضمن التروية التاجية بقاء المضخة القلبية فعالة دون انقطاع.",
+      "summary": "يضمن الهيكل الليفي والتنظيم الحلزوني لعضلة القلب والتروية التاجية الانبساطية كفاءة الضخ المستمر وتغذية المحور الدماغي.",
       "objective": "توضيح الأهمية السريرية للشريان المنعطف وقوس الأبهر.",
       "prerequisite": "حجرات القلب الأربع (متوسط).",
-      "explanation": "تطلق قوس الأبهر ثلاثة جذوع نحو الرأس والذراعين، وتنشأ الشرايين التاجية من قاعدة الأبهر. يروي الشريان المنعطف الجدار الجانبي والخلفي للقلب الأيسر.",
+      "explanation": "انطلاقاً من العلاقة بين القفص الصدري الحامي والعضلات المحرّكة للتنفّس، تتركز هذه الدراسة المتقدمة على بنية عضلة القلب وصماماته وترويته الخاصة. تلتف الحُزم العضلية البطينية حلزونياً حول الهيكل الليفي القلبي، الذي يثبّت الصمامات الأذينية البطينية والصمامات الهلالية ويعزل الأذينين كهربائياً عن البطينين. وعند جذر الأبهر الصاعد فوق الوريقات الأبهريّة مباشرةً، ينشأ الشريانان التاجيان الأيمن والأيسر لتروية عضلة القلب أساساً خلال الانبساط حين يقل الضغط داخل الجدار البطيني. وإلى الأعلى، يتفرع قوس الأبهر إلى الجذع العضدي الرأسي والشريان السباتي الأصلي الأيسر والشريان تحت الترقوة الأيسر لتغذية الدماغ والطرفين العلويين. يربط هذا التكامل بين النتاج القلبي والتروية التاجية والدماغية، ويهيّئ للدخول في التشريح العصبي العميق والتحكّم الذاتي.",
       "terminology": [
         {
           "term": "الشريان المنعطف",
@@ -452,11 +485,13 @@
         }
       ],
       "example": "تُملأ الشرايين التاجية بالدم بصورة أساسية أثناء انبساط البطينين.",
-      "speciesFact": "تضم وحدة القلب والأوعية 676 عقدة تشريحية مفصّلة في Z-Anatomy.",
+      "speciesFact": "يضم الجهاز القلبي الوعائي الشرايين والأوردة وحُجرات القلب الكبرى وتفرعاتها الإقليمية.",
       "misconception": "لا يغذّي الدم داخل حجرات القلب معظم سُمك عضلة القلب مباشرةً.",
       "activityPrompt": "استخدم القص الإكليلي لتتبع قوس الأبهر والشريان المنعطف.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-neuroanatomy": {
@@ -480,7 +515,9 @@
       "misconception": "تمر كل الحواس بالمهاد باستثناء حاسة الشم المباشرة.",
       "activityPrompt": "استكشف الوحدة العصبية المتقدمة باستخدام القص السهمي.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-hepatobiliary-resp": {
@@ -500,11 +537,13 @@
         }
       ],
       "example": "بخلاف الحصان، يملك الإنسان مرارة ملائمة للوجبات المحتوية على الدهون.",
-      "speciesFact": "تعرض Z-Anatomy الفصوص والقصبات الرئوية بصورة مفصلة.",
+      "speciesFact": "تنتظم الرئتان البشريتان في فصوص وقطع قصبية رئوية تتغذى عبر القصبات الفصية والقطعية.",
       "misconception": "المرارة لا تصنع الصفراء بل تخزّنها وتركّزها فقط.",
       "activityPrompt": "شاهد الاثني عشر والمرارة بعد عزل الجهاز الهضمي.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-lymph-endocrine": {
@@ -528,7 +567,9 @@
       "misconception": "لا تصنع النخامية الخلفية الأوكسيتوسين بل تخزنه وتفرزه.",
       "activityPrompt": "صفِّ الغدد الصماء وحدد النخامية الأمامية عبر القص السهمي الناصف.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-reproductive": {
@@ -552,8 +593,9 @@
       "misconception": "يحدث الإخصاب غالباً داخل قناة فالوب لا داخل تجويف الرحم.",
       "activityPrompt": "بدّل بين النموذج الذكري والأنثوي في القص السهمي للحوض.",
       "references": [
-        "Z-Anatomy / BodyParts3D",
-        "Anatomia Atlas"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-integration-challenge": {
@@ -577,7 +619,9 @@
       "misconception": "لا يعمل أي عضو بمعزل عن بقية أجهزة الجسم.",
       "activityPrompt": "فعّل جميع الأجهزة وحدد قوس الأبهر والعصب المبهم والحجاب الحاجز.",
       "references": [
-        "Z-Anatomy / BodyParts3D"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-bipedal-head-leg": {
@@ -601,8 +645,9 @@
       "misconception": "لا يعتمد ثبات الرأس على العظام وحدها، بل تعمل عضلات العنق باستمرار بالتنسيق مع البصر والأذن الداخلية.",
       "activityPrompt": "في المستكشف ثلاثي الأبعاد، أظهر الحوض ثم فعّل عضلات الرأس والعنق والساق في المنظر الجانبي.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-beg-circulation-senses": {
@@ -626,8 +671,9 @@
       "misconception": "لا تحمل جميع الأوردة دماً فقيراً بالأكسجين: الأوردة الرئوية تعيد الدم المؤكسج من الرئتين إلى القلب.",
       "activityPrompt": "قارن بين الموقع الأمامي للعينين والجانبي للأذنين عبر تدوير الرأس في المنظرين الأمامي والجانبي.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-joints-biomechanics": {
@@ -651,8 +697,9 @@
       "misconception": "المفصل الأوسع حركة ليس الأكثر صلابة بالضرورة؛ فكلما ازداد تعشّق العظام زاد الثبات.",
       "activityPrompt": "فعّل مرشّح المفاصل في المستوى المتوسط وقارن شكل الكتف والورك من زاوية ثلاثية الأرباع.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-int-circulation-renal": {
@@ -676,8 +723,9 @@
       "misconception": "الدم المار داخل حجرات القلب لا يغذي سماكة العضلة القلبية مباشرة؛ بل تتولى ذلك الشرايين التاجية.",
       "activityPrompt": "استخدم مستوى القطع الإكليلي على الصدر لرؤية العلاقة بين القلب والأوعية الرئوية.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-portal-thoracic": {
@@ -701,8 +749,9 @@
       "misconception": "الوريد البابي الكبدي لا ينقل الدم من الكبد إلى القلب، بل يجلبه من الأعضاء الهضمية نحو الكبد.",
       "activityPrompt": "في المستوى المتقدم، اعزل الوريد البابي الكبدي ثم فعّل القطع السهمي لمشاهدة الرغامي أمام المريء.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     },
     "human-adv-clinical-cross-section": {
@@ -726,8 +775,9 @@
       "misconception": "لا يعبر الحالبان بحرية داخل جوف الصفاق، بل يلتصقان بالجدار البطني الخلفي.",
       "activityPrompt": "فعّل القطع السهمي عند 50٪ لتحديد الجسم الثفني، ثم افحص وتر العرقوب عند الكاحل.",
       "references": [
-        "z-anatomy",
-        "bodyparts3d"
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
       ]
     }
   },

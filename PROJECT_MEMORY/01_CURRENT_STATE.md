@@ -1,6 +1,6 @@
 # Current Implementation State
 
-*Last verified via direct codebase audit, `validate-content.mjs`, Node micro-benchmarks, bundle audit, `lint_applet`, and `compile_applet` on 2026-12-19 (Session 9 — Full Performance, Resource & Architecture Optimization).*
+*Last verified via direct codebase audit, `validate-content.mjs`, `audit-educational-content.mjs --strict`, `lint_applet`, and `compile_applet` on 2026-12-19 (Session 11 — Academic, Educational & Learner-Facing Content Transformation).*
 
 ## Verified Implemented Features
 
@@ -20,4 +20,9 @@
 - **3D Viewer & Selection UX (`AnatomyViewerEngine.ts`, `AnatomyViewport.tsx`, `ExplorerView.tsx`)**:
   - Clipped-half raycast filtering (`clipPlane.distanceToPoint(hit.point) < -0.0005`), subtle `LineLoop` cutting-plane outline, SVG leader lines connecting 3D anchors (`anchorX`, `anchorY`) to safe-margin clamped label cards, persistent RTL-safe top-start Selected Structure badge (gated by `showSelectedBadge` in `QuizzesView`), top-end hover/tour banner, and quick Inspector focus/re-center button.
   - Complete FR/AR `human_anatomy.json` cleanup (0 regex corruptions, 0 unbalanced parens, 0 noise tokens, 28 AR bronchus fixes).
+- **Educational Content & Terminology Quality (Session 11 — see `PROJECT_MEMORY/EDUCATIONAL_CONTENT/`)**:
+  - `node scripts/audit-educational-content.mjs --strict`: reduced learner-facing technical-leak candidates from **833 → 0** across all 22 FR/AR locale files (raw enums, `(modèle Z-Anatomy)` tags, source/tool names, triangle/mesh/cache jargon).
+  - Verified academic textbook/nomenclature references attached to **210 / 210 lessons (100%)** in both FR and AR (replacing raw `'z-anatomy'`/`'bodyparts3d'` labels in Human).
+  - **24 flagship lesson entries** (12 lessons × FR/AR across Human, Salmon, and Dog) deeply rewritten for storytelling, species specificity, and 3-level continuity; **186 remaining lessons/lang** cleaned & cited (pending deep prose rewrites); **90 quiz items** still lack `genericWrongFeedback`.
+  - Localized hardcoded English validation badges in `SettingsView.tsx`.
 - **Verification Limitations**: No headless browser (`chromium`, `google-chrome`, `playwright`) is installed in this container. All checks above are code/CLI/Node/build/lint verified; live FPS, FCP/LCP, draw calls, and WebGL VRAM remain `unavailable` pending desktop browser QA.

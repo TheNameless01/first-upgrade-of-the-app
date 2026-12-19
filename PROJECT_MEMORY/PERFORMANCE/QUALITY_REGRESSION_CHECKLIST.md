@@ -10,6 +10,12 @@
 - [x] Educational `LearningLevel`, Visual `QualityLevel`, and Resource `PerformanceProfile` remain cleanly decoupled.
 - [x] `dir="rtl"` preserved for Arabic and `dir="ltr"` preserved for French and Latin scientific names.
 - [x] No UI telemetry overlays, logs, or `backdrop-filter` blur layers over WebGL were introduced.
+- [x] GLB LRU cache verified in Node across `eco` (`0 B`), `balanced` (`24 MiB`), and `high` (`56 MiB`) with real disk GLB byte sizes, concurrent dedup, `slice(0)` isolation, dynamic shrink, and failure recovery.
+- [x] `CREATURE_STRUCTURE_COUNTS` matches `structures.ts` with `0` mismatches across all 7 species × 3 levels.
+- [x] All 23 GLBs pass `glTF` v2 header/size checks; 23/23 registry URLs and 9/9 SW `CORE_ASSETS` exist on disk.
+- [x] `I18nProvider` loaders return `boolean` (`loadedNew`) so cached revisits skip redundant `bundleVersion` bumps; offline rejections caught cleanly.
+- [x] `AnatomyViewerEngine` disposes `ownedByGlbLoader` fallback materials, splits `frameId`/`syncTimerId`, and clears `hoveredStructureId` on level change.
+- [x] `public/sw.js` uses network-first for HTML navigations with cached `/index.html` fallback.
 
 ## Manual Live-Browser Verification (To Run on Target Devices)
 - [ ] **Home First Paint**: Confirm hero Dog plate displays immediately, creature cards show exact structure counts, and `HomeView` opens without downloading Three.js.

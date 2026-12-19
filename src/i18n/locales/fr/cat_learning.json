@@ -16,7 +16,12 @@
         }
       ],
       "example": "Comme un manteau souple qui épouse les mouvements, le pelage protège le chat sans jamais gêner ses sauts.",
-      "limitationNote": "Les moustaches (vibrisses) et les coussinets ne sont pas séparés en maillages distincts dans le modèle."
+      "limitationNote": "Les moustaches (vibrisses) et les coussinets ne sont pas séparés en structures distinctes dans le modèle.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-skeleton": {
       "title": "Introduction au squelette",
@@ -34,7 +39,12 @@
         }
       ],
       "example": "Pensez aux côtes comme à un panier de protection souple qui se soulève légèrement quand le chat respire.",
-      "limitationNote": "Le squelette du chat est issu d'un modèle félin réaliste combinant des scans de crâne et une reconstitution anatomique."
+      "limitationNote": "Le squelette du chat est issu d'un modèle félin réaliste combinant des scans de crâne et une reconstitution anatomique.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-muscles": {
       "title": "Introduction aux muscles",
@@ -52,7 +62,12 @@
         }
       ],
       "example": "Comme des élastiques solides qui tirent une charnière, les muscles travaillent toujours par paires pour plier puis étendre une patte.",
-      "limitationNote": "Au niveau débutant, les petits muscles sont regroupés en grandes régions lisibles."
+      "limitationNote": "Au niveau débutant, les petits muscles sont regroupés en grandes régions lisibles.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-organs": {
       "title": "Découvrir les organes internes",
@@ -70,7 +85,12 @@
         }
       ],
       "example": "En mode Fenêtre cardiaque, les poumons deviennent transparents pour montrer clairement le cœur caché entre eux.",
-      "limitationNote": "Dans le modèle GLB félin, les poumons enveloppent entièrement le cœur : la fenêtre cardiaque est activée par défaut pour rendre le cœur visible et cliquable."
+      "limitationNote": "La fenêtre cardiaque rend les poumons translucides par défaut afin de visualiser clairement le cœur dans le médiastin.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-heart": {
       "title": "Le cœur et la circulation du sang",
@@ -88,7 +108,12 @@
         }
       ],
       "example": "Imaginez une pompe silencieuse et infatigable : à chaque battement, elle pousse le sang jusqu'au bout des oreilles et des pattes.",
-      "limitationNote": "Le cœur est un maillage réel unique positionné entre les côtes 3 à 6 ; ses cavités internes sont expliquées pédagogiquement à partir du niveau intermédiaire."
+      "limitationNote": "La vue 3D montre l’enveloppe externe du cœur située entre les côtes 3 et 6 ; ses cavités internes sont détaillées au niveau intermédiaire.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-lungs": {
       "title": "La respiration et les poumons",
@@ -106,7 +131,12 @@
         }
       ],
       "example": "Les poumons ressemblent à deux éponges roses très légères qui se gonflent d'air à chaque respiration.",
-      "limitationNote": "Les poumons sont présentés en translucidité quand on explore le thorax afin de garder le cœur visible."
+      "limitationNote": "Les poumons sont présentés en translucidité quand on explore le thorax afin de garder le cœur visible.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-digestion": {
       "title": "La digestion",
@@ -124,7 +154,12 @@
         }
       ],
       "example": "L'estomac agit comme un mélangeur qui prépare la nourriture avant que les intestins n'en tirent l'énergie.",
-      "limitationNote": "La cavité buccale, la langue et la vésicule biliaire séparée ne possèdent pas de maillages distincts dans le modèle."
+      "limitationNote": "La cavité buccale, la langue et la vésicule biliaire sont détaillées dans le texte en complément des organes abdominaux principaux.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-review": {
       "title": "Défi de révision — Débutant",
@@ -138,7 +173,12 @@
         }
       ],
       "example": "Repérez en une seule rotation le cerveau, le cœur, les poumons, l'estomac et la colonne vertébrale.",
-      "limitationNote": "Utilisez le bouton Quiz & Défis au niveau Débutant pour enregistrer vos résultats par thème."
+      "limitationNote": "Utilisez le bouton Quiz & Défis au niveau Débutant pour enregistrer vos résultats par thème.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-skeleton": {
       "title": "Divisions du squelette félin",
@@ -156,7 +196,12 @@
         }
       ],
       "example": "Lors d'une course, la région lombaire se fléchit puis s'étend comme un ressort pour allonger chaque foulée.",
-      "limitationNote": "Le modèle comporte les vertèbres C1–C7, T1–T13, L1–L7, le sacrum et Cd1–Cd17."
+      "limitationNote": "Le modèle comporte les vertèbres C1–C7, T1–T13, L1–L7, le sacrum et Cd1–Cd17.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-muscles": {
       "title": "Grands groupes musculaires",
@@ -174,7 +219,12 @@
         }
       ],
       "example": "À l'atterrissage, les extenseurs du membre antérieur freinent la descente progressivement pour protéger les articulations.",
-      "limitationNote": "Les muscles individuels profonds se débloquent au niveau Avancé."
+      "limitationNote": "Les muscles individuels profonds se débloquent au niveau Avancé.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-organs": {
       "title": "Organisation des organes internes",
@@ -192,7 +242,12 @@
         }
       ],
       "example": "Remarquez que le foie se place juste derrière le diaphragme, en contact avec l'estomac.",
-      "limitationNote": "Le lobe droit du pancréas et le rectum sont modélisés de façon illustrative en complément du scan TDM."
+      "limitationNote": "Le lobe droit du pancréas et le rectum sont modélisés de façon illustrative en complément du scan TDM.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-heart": {
       "title": "Cavités cardiaques et circulation",
@@ -214,7 +269,12 @@
         }
       ],
       "example": "Le ventricule gauche a la paroi la plus épaisse car il doit envoyer le sang jusqu'à l'ensemble de l'organisme.",
-      "limitationNote": "Limitation 3D documentée : le maillage du cœur est un volume externe unique. Les 4 cavités et valves ne sont pas encore subdivisées en maillages séparés."
+      "limitationNote": "La vue 3D présente la morphologie externe du cœur ; les quatre cavités et les valves sont décrites dans le texte.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-respiratory": {
       "title": "Anatomie respiratoire et diaphragme",
@@ -232,7 +292,12 @@
         }
       ],
       "example": "Comme le piston d'une seringue qu'on tire, le diaphragme aspire l'air frais à l'intérieur des poumons.",
-      "limitationNote": "Les cavités nasales, le pharynx, le larynx et les bronches séparées ne sont pas isolés en maillages individuels."
+      "limitationNote": "Les voies aériennes supérieures et les subdivisions bronchiques fines sont abordées conceptuellement en complément de la vue d’ensemble.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-digestive": {
       "title": "Anatomie digestive détaillée",
@@ -250,7 +315,12 @@
         }
       ],
       "example": "La rate, située juste à côté de l'estomac à gauche, n'est pas digestive mais immunitaire et sanguine.",
-      "limitationNote": "La vésicule biliaire est incluse dans le volume du foie TDM ; le cæcum et le rectum ne sont pas isolés."
+      "limitationNote": "La vésicule biliaire est incluse dans le volume du foie TDM ; le cæcum et le rectum ne sont pas isolés.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-urinary": {
       "title": "Anatomie urinaire",
@@ -268,7 +338,12 @@
         }
       ],
       "example": "Les chats domestiques concentrent particulièrement bien leur urine, ce qui reflète leur adaptation ancestrale au milieu sec.",
-      "limitationNote": "Les uretères et l'urètre ne sont pas présents en tant que maillages séparés cliquables."
+      "limitationNote": "Le trajet des uretères et de l’urètre est détaillé dans le texte en complément des reins et de la vessie.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-systems": {
       "title": "Relations entre les systèmes",
@@ -282,7 +357,12 @@
         }
       ],
       "example": "Lors d'une course, la demande en oxygène des muscles déclenche une hausse simultanée des fréquences cardiaque et respiratoire.",
-      "limitationNote": "Le système nerveux périphérique et les artères distales ne sont pas modélisés."
+      "limitationNote": "Le système nerveux périphérique et les artères distales ne sont pas modélisés.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-review": {
       "title": "Défi de synthèse — Intermédiaire",
@@ -296,7 +376,12 @@
         }
       ],
       "example": "Comparez les fonctions de l'œsophage (tube digestif) et de la trachée (tube aérien) côte à côte dans le cou.",
-      "limitationNote": "Les résultats du quiz Intermédiaire sont suivis séparément de votre exploration libre."
+      "limitationNote": "Les résultats du quiz Intermédiaire sont suivis séparément de votre exploration libre.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-skeleton": {
       "title": "Ostéologie féline détaillée",
@@ -314,7 +399,12 @@
         }
       ],
       "example": "À la différence du chien (qui possède souvent un os pénien), le squelette du chat mâle ne comporte généralement pas de baculum développé.",
-      "limitationNote": "La clavicule et l'hyoïde du GLB sont modélisés de façon illustrative (RISD scan pour le crâne et la mandibule)."
+      "limitationNote": "La clavicule réduite et l’appareil hyoïdien sont présentés de façon schématique afin de souligner leur rôle fonctionnel auprès du crâne et de la mandibule.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-muscles": {
       "title": "Myologie féline spécialisée",
@@ -332,7 +422,12 @@
         }
       ],
       "example": "La combinaison clavicule flottante + brachioradialis + griffes rétractiles explique la précision des membres antérieurs du chat.",
-      "limitationNote": "Les origines et insertions ne sont affichées dans les fiches que lorsqu'elles sont documentées ; quelques muscles profonds mineurs sont absents de l'écorché."
+      "limitationNote": "Les origines et insertions ne sont affichées dans les fiches que lorsqu'elles sont documentées ; quelques muscles profonds mineurs sont absents de l'écorché.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-thorax": {
       "title": "Anatomie topographique du thorax",
@@ -350,7 +445,12 @@
         }
       ],
       "example": "En clinique, l'auscultation cardiaque féline se réalise autour des 4e à 6e espaces intercostaux.",
-      "limitationNote": "La translucidité par défaut des poumons compense l'absence d'incisure cardiaque large sur le maillage pulmonaire Vet Atlas."
+      "limitationNote": "La fenêtre cardiaque rend les poumons translucides afin de faciliter l’observation directe de la position du cœur dans le médiastin.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-cardio": {
       "title": "Anatomie cardiovasculaire et grands vaisseaux",
@@ -368,7 +468,12 @@
         }
       ],
       "example": "Contrairement aux artères systémiques, l'artère pulmonaire transporte du sang désoxygéné.",
-      "limitationNote": "Limitation importante : l'aorte, les veines caves et les vaisseaux abdominaux sont réunis en un seul maillage (cat_visceral_great-vessels) ; les valves cardiaques et les cavités internes ne sont pas séparées en 3D."
+      "limitationNote": "Les gros vaisseaux thoraciques et abdominaux sont regroupés dans une représentation d’ensemble afin d’illustrer l’axe circulatoire principal ; les valves cardiaques et les cavités internes ne sont pas séparées en 3D.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-respiratory": {
       "title": "Rapports respiratoires et cervicaux",
@@ -386,7 +491,12 @@
         }
       ],
       "example": "Une hernie diaphragmatique déplace des viscères abdominaux (foie, estomac) dans le thorax et comprime directement les poumons.",
-      "limitationNote": "Les lobes thyroïdiens et la trachée/bronches principales sont modélisés de façon illustrative selon les repères squelettiques."
+      "limitationNote": "Les lobes thyroïdiens et la trachée/bronches principales sont modélisés de façon illustrative selon les repères squelettiques.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-digestive": {
       "title": "Topographie digestive abdominale",
@@ -403,8 +513,13 @@
           "definition": "Organe étroit en forme de langue accolé à la grande courbure de l'estomac."
         }
       ],
-      "example": "La source TDM initiale contenait une inversion de libellés rate/pancréas/estomac, corrigée en amont lors de la reconstruction Vet Atlas.",
-      "limitationNote": "Le lobe droit du pancréas et le rectum sont modélisés de façon illustrative ; la vésicule biliaire n'est pas extraite du foie."
+      "example": "Dans le quadrant abdominal crânial, l’estomac se situe à gauche, le pancréas se loge le long du duodénum et la rate longe la grande courbure gastrique.",
+      "limitationNote": "Le lobe droit du pancréas et le rectum sont modélisés de façon illustrative ; la vésicule biliaire n'est pas extraite du foie.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-urogenital": {
       "title": "Anatomie urogénitale",
@@ -422,7 +537,12 @@
         }
       ],
       "example": "Le repérage des reins par rapport aux vertèbres lombaires est essentiel pour l'imagerie abdominale féline.",
-      "limitationNote": "Glandes surrénales, uretères séparés et appareil reproducteur femelle ne figurent pas dans les GLB actuels."
+      "limitationNote": "Les glandes surrénales, le trajet uretéral détaillé et certaines structures reproductrices femelles sont expliqués dans le cours en complément de la vue principale.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-orientation": {
       "title": "Orientation encéphalique et comparée",
@@ -440,7 +560,12 @@
         }
       ],
       "example": "Griffes rétractiles + clavicule vestigiale + cervelet spécialisé illustrent l'adaptation arboricole et prédatrice du chat.",
-      "limitationNote": "Le système nerveux périphérique n'est pas modélisé."
+      "limitationNote": "Le système nerveux périphérique n'est pas modélisé.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-challenge": {
       "title": "Défi intégré d'anatomie féline — Avancé",
@@ -454,7 +579,12 @@
         }
       ],
       "example": "Expliquez pourquoi une lésion diaphragmatique perturbe immédiatement les échanges gazeux pulmonaires.",
-      "limitationNote": "Consultez le panneau de provenance pour vérifier la source exacte de chaque organe avant toute interprétation clinique."
+      "limitationNote": "Consultez le panneau de provenance pour vérifier la source exacte de chaque organe avant toute interprétation clinique.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-paw-agility": {
       "title": "La patte agile du chat",
@@ -468,7 +598,12 @@
         }
       ],
       "example": "Zoomez sur les membres antérieurs et postérieurs pour noter leur finesse.",
-      "speciesFact": "Le chat possède cinq doigts devant et quatre derrière."
+      "speciesFact": "Le chat possède cinq doigts devant et quatre derrière.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-beg-brain-senses": {
       "title": "Cerveau et sens du chat",
@@ -481,7 +616,12 @@
           "definition": "Capacité innée à se retourner en chute libre."
         }
       ],
-      "example": "Passez le crâne en transparence pour localiser le cerveau."
+      "example": "Passez le crâne en transparence pour localiser le cerveau.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-int-tail-claws": {
       "title": "Queue, griffes rétractiles et vision",
@@ -494,7 +634,12 @@
           "definition": "Maintenues rentrées dans leur gaine par un ligament élastique."
         }
       ],
-      "example": "Isolez successivement la queue, les griffes et les yeux."
+      "example": "Isolez successivement la queue, les griffes et les yeux.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     },
     "cat-adv-thyroid-neuro": {
       "title": "Thyroïde, cervelet et spécialisations félines",
@@ -507,7 +652,12 @@
           "definition": "Muscle caudal-fémoral développé chez le chat, absent chez le chien."
         }
       ],
-      "example": "Observez ensemble clavicule flottante, caudofémoral et cervelet."
+      "example": "Observez ensemble clavicule flottante, caudofémoral et cervelet.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
     }
   },
   "quizzes": {
@@ -603,7 +753,7 @@
         "three": "Un cœur à 3 cavités est typique de nombreux amphibiens et reptiles.",
         "five": "Le cœur des mammifères comporte toujours exactement 4 cavités."
       },
-      "limitationNote": "Les 4 cavités sont enseignées conceptuellement ; le maillage 3D du cœur est un volume externe unique."
+      "limitationNote": "Les quatre cavités cardiaques sont présentées dans le texte afin de compléter l’observation externe du cœur."
     },
     "cat-i-q2": {
       "prompt": "Cliquez sur les gros vaisseaux (aorte et veines caves) reliés au cœur.",
@@ -621,7 +771,7 @@
       },
       "correctFeedback": "Parfait ! C'est exactement la double circulation pulmonaire puis systémique.",
       "genericWrongFeedback": "Astuce : le sang arrive toujours dans un atrium avant son ventricule ; il passe par les poumons entre le côté droit et le côté gauche.",
-      "limitationNote": "Le trajet intracardiaque est schématisé pédagogiquement ; le GLB représente l'enveloppe externe du cœur."
+      "limitationNote": "Le trajet intracardiaque complète l’observation de la silhouette externe du cœur."
     },
     "cat-i-q4": {
       "prompt": "Comment le diaphragme permet-il l'entrée d'air dans les poumons lors de l'inspiration ?",
@@ -707,7 +857,7 @@
       },
       "correctFeedback": "Maîtrise complète ! Vous distinguez nettement le retour cave, la boucle pulmonaire et l'éjection systémique.",
       "genericWrongFeedback": "Rappelez-vous : les veines caves alimentent le cœur droit, qui envoie vers la boucle pulmonaire avant le cœur gauche et l'aorte.",
-      "limitationNote": "Les valves et cavités cardiaques internes ne sont pas encore modélisées séparément dans le GLB."
+      "limitationNote": "Les valves et cavités internes sont décrites dans l’explication en complément de la morphologie externe."
     },
     "cat-a-q4": {
       "prompt": "Scénario clinique : lors d'une hernie diaphragmatique post-traumatique chez le chat, quelle conséquence mécanique survient en premier ?",
@@ -767,7 +917,7 @@
         "heart-abdominal": "Le cœur est situé caudalement aux reins dans l'abdomen",
         "kidneys-thoracic": "Les reins se placent devant le cœur sous la clavicule"
       },
-      "correctFeedback": "Exact ! Cette position TDM a été vérifiée et corrigée lors de la construction du GLB viscéral du chat.",
+      "correctFeedback": "Exact ! La rate longe la grande courbure de l’estomac dans la région abdominale crâniale gauche.",
       "wrongFeedback": {
         "liver-pelvic": "Le foie occupe l'abdomen crânial juste derrière le diaphragme.",
         "heart-abdominal": "Le cœur est strictement thoracique (côtes 3 à 6).",
