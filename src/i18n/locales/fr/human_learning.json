@@ -1,0 +1,1102 @@
+{
+  "lessons": {
+    "human-beg-body-skin": {
+      "title": "L'enveloppe du corps humain et la peau",
+      "summary": "La peau protège, régule la température et relie le corps humain à son environnement.",
+      "objective": "Situer le système tégumentaire et expliquer trois fonctions vitales de la peau.",
+      "prerequisite": "Aucun prérequis.",
+      "explanation": "La peau forme la plus vaste barrière protectrice de l'être humain. Elle recouvre les muscles et les organes internes, empêche la déshydratation, bloque de nombreux microbes et contient des récepteurs sensibles au toucher, à la chaleur et à la douleur.",
+      "terminology": [
+        {
+          "term": "Tégument",
+          "definition": "Ensemble de la peau et de ses annexes (ongles, cheveux, poils)."
+        },
+        {
+          "term": "Thermorégulation",
+          "definition": "Maintien de la température corporelle autour de 37 °C."
+        }
+      ],
+      "example": "Lors d'un effort sportif, la transpiration évacue l'excès de chaleur à travers la peau.",
+      "speciesFact": "Chez l'humain adulte, la surface cutanée atteint environ 1,8 m² et représente près de 15 % du poids corporel.",
+      "misconception": "La peau n'est pas une simple enveloppe inerte : elle se renouvelle en permanence et synthétise la vitamine D.",
+      "activityPrompt": "Passez la couche Peau en mode Fantôme pour visualiser le squelette et les organes sous l'enveloppe externe.",
+      "references": [
+        "Z-Anatomy / BodyParts3D",
+        "Anatomia Atlas"
+      ]
+    },
+    "human-beg-skeleton-axial": {
+      "title": "Le squelette axial : crâne, colonne et thorax",
+      "summary": "Le squelette axial protège le système nerveux central et les organes thoraciques vitaux.",
+      "objective": "Identifier le crâne, la colonne vertébrale et la cage thoracique en 3D.",
+      "prerequisite": "Leçon sur l'enveloppe du corps humain.",
+      "explanation": "Le squelette axial comprend le crâne (qui abrite le cerveau), la colonne vertébrale (une chaîne flexible de vertèbres protégeant la moelle épinière) et la cage thoracique (côtes et sternum protégeant le cœur et les poumons).",
+      "terminology": [
+        {
+          "term": "Squelette axial",
+          "definition": "Partie centrale du squelette : tête, cou, rachis et thorax."
+        },
+        {
+          "term": "Cage thoracique",
+          "definition": "Ensemble des côtes, cartilages costaux et sternum."
+        }
+      ],
+      "example": "La double courbure en S de la colonne amortit les chocs lors de la marche debout.",
+      "speciesFact": "Le squelette humain adulte compte 206 os dont 12 paires de côtes.",
+      "misconception": "La colonne vertébrale n'est pas droite : ses courbures naturelles assurent l'équilibre bipède.",
+      "activityPrompt": "Sélectionnez le crâne puis la cage thoracique et activez la vue Latérale pour observer les courbures du dos.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-limbs-joints": {
+      "title": "Membres supérieurs, inférieurs et articulations",
+      "summary": "Les membres inférieurs assurent le soutien bipède tandis que les bras privilégient la dextérité.",
+      "objective": "Distinguer la ceinture pelvienne, les membres supérieurs et les membres inférieurs.",
+      "prerequisite": "Le squelette axial.",
+      "explanation": "Les bras servent à saisir et manipuler grâce à des articulations très mobiles comme l'épaule. Le bassin large et les membres inférieurs robustes supportent tout le poids du corps humain en station verticale.",
+      "terminology": [
+        {
+          "term": "Bipédie",
+          "definition": "Mode de locomotion habituel sur les deux membres inférieurs."
+        },
+        {
+          "term": "Articulation",
+          "definition": "Zone de jonction entre deux os permettant le mouvement."
+        }
+      ],
+      "example": "Le genou et la hanche s'adaptent à la marche, à la course et à la montée d'escaliers.",
+      "speciesFact": "Le fémur est l'os le plus long et le plus résistant du corps humain.",
+      "misconception": "Les os ne se touchent pas à sec : le cartilage et les ligaments protègent chaque articulation.",
+      "activityPrompt": "Isolez le squelette et comparez la longueur du bras et de la jambe.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-muscles": {
+      "title": "Les grands groupes musculaires et la posture",
+      "summary": "Les muscles travaillent par paires antagonistes pour mouvoir le squelette et stabiliser la posture.",
+      "objective": "Repérer les muscles du tronc, du diaphragme, des bras et des cuisses.",
+      "prerequisite": "Membres et articulations.",
+      "explanation": "Plus de 600 muscles squelettiques tirent sur les os pour produire chaque geste. Les muscles des cuisses et du dos maintiennent la station debout, tandis que le diaphragme sépare le thorax de l'abdomen et pilote la respiration.",
+      "terminology": [
+        {
+          "term": "Diaphragme",
+          "definition": "Muscle respiratoire principal en forme de dôme."
+        },
+        {
+          "term": "Muscle squelettique",
+          "definition": "Muscle volontaire attaché aux os."
+        }
+      ],
+      "example": "Pour plier le coude, le muscle antérieur du bras se contracte et se raccourcit.",
+      "speciesFact": "Le muscle grand fessier est le plus volumineux du corps humain et joue un rôle clé dans la marche debout.",
+      "misconception": "Un muscle ne pousse jamais : il ne sait que tirer en se contractant.",
+      "activityPrompt": "Affichez le système musculaire avec le squelette en mode Fantôme.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-cardiorespiratory": {
+      "title": "Le cœur, les vaisseaux et les poumons",
+      "summary": "Cœur et poumons forment un duo vital qui oxygène chaque cellule du corps.",
+      "objective": "Localiser le cœur, les grands vaisseaux, la trachée et les poumons.",
+      "prerequisite": "Le squelette axial.",
+      "explanation": "Les poumons absorbent l'oxygène de l'air inspiré par la trachée et les bronches. Le cœur, une pompe musculaire à quatre cavités, propulse le sang oxygéné dans tout le corps par les artères et récupère le sang pauvre en oxygène par les veines.",
+      "terminology": [
+        {
+          "term": "Artère",
+          "definition": "Vaisseau transportant le sang depuis le cœur."
+        },
+        {
+          "term": "Veine",
+          "definition": "Vaisseau ramenant le sang vers le cœur."
+        }
+      ],
+      "example": "Pendant un sprint, le cœur bat plus vite et la respiration s'accélère pour livrer davantage d'oxygène aux muscles.",
+      "speciesFact": "Au repos, le cœur humain bat environ 100 000 fois par jour.",
+      "misconception": "Le cœur n'est pas tout à fait à gauche : il est centré dans le thorax avec sa pointe inclinée vers la gauche.",
+      "activityPrompt": "Utilisez la coupe coronale pour révéler le cœur entre les deux poumons.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-digestive-urinary": {
+      "title": "Systèmes digestif et urinaire",
+      "summary": "La digestion fournit l'énergie et la filtration rénale maintient l'équilibre hydrique du sang.",
+      "objective": "Situer l'estomac, le foie, les intestins et les reins.",
+      "prerequisite": "Le cœur et les poumons.",
+      "explanation": "Le tube digestif (bouche, œsophage, estomac, intestins) décompose les aliments en nutriments avec l'aide du foie et du pancréas. Les reins filtrent ensuite le sang en continu pour produire l'urine stockée dans la vessie.",
+      "terminology": [
+        {
+          "term": "Foie",
+          "definition": "Glande digestive majeure qui produit la bile et détoxifie le sang."
+        },
+        {
+          "term": "Rein",
+          "definition": "Organe filtreur qui produit l'urine et régule l'eau du corps."
+        }
+      ],
+      "example": "Les nutriments absorbés par l'intestin grêle passent dans le sang pour nourrir tous les organes.",
+      "speciesFact": "Les deux reins filtrent près de 180 litres de liquide sanguin par jour.",
+      "misconception": "L'estomac n'absorbe presque pas les nutriments : la majorité de l'absorption se fait dans l'intestin grêle.",
+      "activityPrompt": "Cliquez sur les glandes digestives puis sur les reins en vue postérieure.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-nervous-sensory": {
+      "title": "Cerveau, moelle épinière et sens",
+      "summary": "Le système nerveux coordonne la pensée, le mouvement et la perception du monde.",
+      "objective": "Identifier le cerveau, la moelle épinière, les yeux et les oreilles.",
+      "prerequisite": "Le squelette axial.",
+      "explanation": "Le cerveau analyse les sensations, contrôle la pensée, la mémoire et les gestes volontaires. La moelle épinière relaie les signaux nerveux le long du dos. Les yeux captent la lumière et les oreilles assurent l'audition et l'équilibre.",
+      "terminology": [
+        {
+          "term": "Système nerveux central",
+          "definition": "Regroupe l'encéphale et la moelle épinière."
+        },
+        {
+          "term": "Organe sensoriel",
+          "definition": "Structure spécialisée qui capte un signal (lumière, son, etc.)."
+        }
+      ],
+      "example": "En entendant un bruit soudain, l'oreille transmet un signal rapide au cerveau qui déclenche un réflexe.",
+      "speciesFact": "Bien qu'il ne pèse que 2 % du corps, le cerveau consomme environ 20 % de l'énergie au repos.",
+      "misconception": "L'oreille interne ne sert pas seulement à entendre : elle gère aussi notre sens de l'équilibre.",
+      "activityPrompt": "Filtrez le sous-système Nerveux puis Organes des sens.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-regulatory-repro": {
+      "title": "Immunité, hormones et reproduction",
+      "summary": "Immunité, hormones et reproduction complètent l'organisation globale des 13 sous-systèmes humains.",
+      "objective": "Différencier les rôles de la rate, de la thyroïde et des appareils reproducteurs.",
+      "prerequisite": "Systèmes digestif et nerveux.",
+      "explanation": "Le système lymphatique défend le corps contre les infections. Les glandes endocrines (comme la thyroïde) envoient des hormones dans le sang. Enfin, les systèmes reproducteurs masculin et féminin assurent la perpétuation de l'espèce.",
+      "terminology": [
+        {
+          "term": "Hormone",
+          "definition": "Messager chimique transporté par le sang."
+        },
+        {
+          "term": "Système lymphatique",
+          "definition": "Réseau immunitaire drainant la lymphe et abritant la rate et les ganglions."
+        }
+      ],
+      "example": "Les ganglions du cou gonflent parfois lors d'une angine car les cellules immunitaires s'activent.",
+      "speciesFact": "Utilisez le sélecteur Masculin/Féminin pour comparer les organes pelviens humains en 3D.",
+      "misconception": "Les systèmes reproducteurs ne sont pas identiques anatomiquement : basculez la variante pour observer les deux modèles.",
+      "activityPrompt": "Basculez entre Masculin et Féminin avec le sous-système Reproducteur sélectionné.",
+      "references": [
+        "Z-Anatomy / BodyParts3D",
+        "Anatomia Atlas"
+      ]
+    },
+    "human-int-skin-layers": {
+      "title": "Histologie de la peau et phanères",
+      "summary": "L'architecture tricouche de la peau combine barrière chimique, élasticité mécanique et isolation thermique.",
+      "objective": "Distinguer les couches cutanées et expliquer la protection kératinisée des ongles et cheveux.",
+      "prerequisite": "Enveloppe du corps humain (Débutant).",
+      "explanation": "La peau comporte trois étages superposés : l'épiderme protecteur en surface, le derme riche en vaisseaux, nerfs et follicules, et l'hypoderme adipeux isolant. Les ongles et les cheveux sont des phanères riches en kératine.",
+      "terminology": [
+        {
+          "term": "Épiderme",
+          "definition": "Couche superficielle imperméable renouvelée en continu."
+        },
+        {
+          "term": "Derme",
+          "definition": "Tissu conjonctif élastique contenant glandes sudoripares et récepteurs nerveux."
+        }
+      ],
+      "example": "Une coupure superficielle n'affecte que l'épiderme et ne saigne pas ; le saignement indique que le derme est atteint.",
+      "speciesFact": "Les ongles des mains poussent environ trois fois plus vite que ceux des orteils.",
+      "misconception": "Le bronzage est une réaction de défense de la peau face aux rayons ultraviolets, pas un signe de santé cutanée.",
+      "activityPrompt": "Sélectionnez le bloc histologique de la peau pour observer ses couches.",
+      "references": [
+        "Anatomia Atlas"
+      ]
+    },
+    "human-int-axial-joints": {
+      "title": "Rachis, disques intervertébraux et genou",
+      "summary": "Cartilages et ligaments équilibrent mobilité et stabilité mécanique tout au long de l'axe corporel.",
+      "objective": "Comparer les vertèbres cervicales, lombaires et identifier le rôle du genou.",
+      "prerequisite": "Squelette axial (Débutant).",
+      "explanation": "Les vertèbres cervicales (7) privilégient la mobilité de la tête, tandis que les lombaires (5) supportent une lourde charge mécanique. Entre elles, les disques intervertébraux absorbent les chocs. Le genou stabilise la station bipède grâce à ses ménisques et ligaments.",
+      "terminology": [
+        {
+          "term": "Disque intervertébral",
+          "definition": "Coussin fibrocartilagineux situé entre deux corps vertébraux."
+        },
+        {
+          "term": "Articulation synoviale",
+          "definition": "Articulation mobile lubrifiée par le liquide synovial."
+        }
+      ],
+      "example": "Se pencher en avant avec le dos rond augmente fortement la pression sur les disques lombaires.",
+      "speciesFact": "Nous sommes légèrement plus grands le matin que le soir car les disques se tassent sous la gravité.",
+      "misconception": "Les disques intervertébraux ne sont pas des os : ce sont des fibrocartilages souples.",
+      "activityPrompt": "Filtrez Articulations et ligaments et zoomez sur le genou puis le rachis lombaire.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-int-muscular-chains": {
+      "title": "Chaînes musculaires antagonistes et diaphragme",
+      "summary": "La précision gestuelle repose sur l'équilibre permanent entre muscles agonistes, antagonistes et stabilisateurs.",
+      "objective": "Expliquer la notion de couple agoniste/antagoniste lors de la flexion du coude et du genou.",
+      "prerequisite": "Grands groupes musculaires (Débutant).",
+      "explanation": "Pour effectuer un mouvement fluide, un muscle agoniste se contracte pendant que son antagoniste se relâche progressivement. Ainsi, le biceps fléchit le coude tandis que le triceps l'étend ; le quadriceps étend le genou face aux ischio-jambiers. Le diaphragme s'abaisse à l'inspiration pour créer une dépression thoracique.",
+      "terminology": [
+        {
+          "term": "Agoniste / Antagoniste",
+          "definition": "Paire de muscles produisant des mouvements opposés."
+        },
+        {
+          "term": "Inspiration",
+          "definition": "Entrée d'air déclenchée par l'abaissement du diaphragme."
+        }
+      ],
+      "example": "Lors d'une frappe de football, le quadriceps se contracte violemment pour étendre le genou.",
+      "speciesFact": "Le diaphragme sépare physiquement les cavités thoracique et abdominale.",
+      "misconception": "Les abdominaux ne remplacent pas le diaphragme dans la respiration calme.",
+      "activityPrompt": "Isolez le sous-système Musculaire et observez le diaphragme par une coupe sagittale.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-int-heart-chambers": {
+      "title": "Les quatre cavités cardiaques et l'aorte",
+      "summary": "La double pompe cardiaque maintient une oxygénation efficace à haute pression vers les organes.",
+      "objective": "Tracer le trajet du sang dans les oreillettes, ventricules et l'aorte.",
+      "prerequisite": "Cœur et poumons (Débutant).",
+      "explanation": "Le cœur droit (oreillette et ventricule droits) propulse le sang pauvre en oxygène vers les poumons. Le cœur gauche (oreillette et ventricule gauches) reçoit le sang oxygéné et l'expulse dans l'aorte vers l'ensemble du corps. Sa paroi musculaire gauche est beaucoup plus épaisse.",
+      "terminology": [
+        {
+          "term": "Ventricule gauche",
+          "definition": "Cavité cardiaque la plus musclée alimentant l'aorte."
+        },
+        {
+          "term": "Aorte",
+          "definition": "Plus grande artère du corps distribuant le sang oxygéné."
+        }
+      ],
+      "example": "La contraction du ventricule gauche génère la pression artérielle systolique mesurée au bras.",
+      "speciesFact": "Le myocarde du ventricule gauche est près de trois fois plus épais que celui du ventricule droit.",
+      "misconception": "Les deux moitiés du cœur battent simultanément mais ne mélangent jamais le sang oxygéné et désoxygéné chez l'adulte.",
+      "activityPrompt": "Filtrez le sous-système Cardiovasculaire et repérez les artères en rouge et les veines en bleu.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-int-respiratory-lymph": {
+      "title": "Arbre bronchique, poumons, rate et thymus",
+      "summary": "Ventilation asymétrique et organes lymphoïdes coopèrent pour oxygéner et défendre l'organisme.",
+      "objective": "Distinguer les poumons droit et gauche et définir le rôle immunitaire de la rate et du thymus.",
+      "prerequisite": "Cœur et poumons (Débutant).",
+      "explanation": "Le larynx et la trachée conduisent l'air jusqu'aux bronches de deux poumons asymétriques (3 lobes à droite, 2 à gauche pour laisser place au cœur). En parallèle, le thymus forme les lymphocytes T dans la jeunesse et la rate filtre le sang et élimine les globules rouges vieillissants.",
+      "terminology": [
+        {
+          "term": "Rate",
+          "definition": "Organe lymphoïde majeur filtrant le sang dans l'hypocondre gauche."
+        },
+        {
+          "term": "Thymus",
+          "definition": "Organe médiastinal où mûrissent les lymphocytes T."
+        }
+      ],
+      "example": "Une asymétrie normale rend le poumon gauche plus étroit grâce à l'incisure cardiaque.",
+      "speciesFact": "La rate stocke aussi une réserve de plaquettes et de sang utile en cas de stress physiologique.",
+      "misconception": "Les poumons droit et gauche n'ont pas exactement la même taille ni le même nombre de lobes.",
+      "activityPrompt": "Comparez le sous-système Respiratoire puis Lymphatique et immunitaire.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-int-digestive-urinary": {
+      "title": "Estomac, foie, pancréas et filtration rénale",
+      "summary": "La synergie hépato-pancréatique et la filtration rénale assurent l'homéostasie chimique du milieu intérieur.",
+      "objective": "Expliquer la complémentarité foie/pancréas et le trajet rein → uretère → vessie.",
+      "prerequisite": "Systèmes digestif et urinaire (Débutant).",
+      "explanation": "L'estomac débute la digestion chimique en milieu acide. Le foie produit la bile pour émulsionner les graisses tandis que le pancréas sécrète à la fois des enzymes digestives et l'insuline. Les reins épurent le plasma sanguin et évacuent l'urine via les uretères vers la vessie.",
+      "terminology": [
+        {
+          "term": "Pancréas",
+          "definition": "Glande mixte (exocrine pour la digestion, endocrine pour la glycémie)."
+        },
+        {
+          "term": "Uretère",
+          "definition": "Conduit musculaire acheminant l'urine du rein à la vessie."
+        }
+      ],
+      "example": "Une baisse d'insuline pancréatique provoque une élévation du glucose sanguin (diabète).",
+      "speciesFact": "Le foie humain est le seul viscère capable de se régénérer de façon notable après une perte tissulaire.",
+      "misconception": "Les reins sont situés haut dans le dos (rétropéritonéaux), partiellement protégés par les dernières côtes.",
+      "activityPrompt": "Activez une coupe axiale à hauteur de l'abdomen pour situer foie, estomac, pancréas et reins.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-int-neuro-sensory": {
+      "title": "Lobes cérébraux, cervelet et organes sensoriels fins",
+      "summary": "Cortex, cervelet et capteurs spécialisés forment un réseau hiérarchisé de traitement de l'information.",
+      "objective": "Associer les lobes cérébraux, le cervelet, l'œil et l'oreille interne à leurs fonctions.",
+      "prerequisite": "Cerveau et sens (Débutant).",
+      "explanation": "Le lobe frontal planifie l'action et le langage ; le cervelet ajuste l'équilibre et la coordination motrice ; le tronc cérébral régule la respiration et le rythme cardiaque. L'œil transforme la lumière en signaux via la rétine, et l'oreille interne héberge la cochlée (audition) et le vestibule (équilibre).",
+      "terminology": [
+        {
+          "term": "Tronc cérébral",
+          "definition": "Zone vitale reliant le cerveau à la moelle épinière."
+        },
+        {
+          "term": "Cochlée",
+          "definition": "Structure spirale de l'oreille interne convertissant les sons en influx nerveux."
+        }
+      ],
+      "example": "Après une atteinte du cervelet, la personne conserve sa force musculaire mais perd la précision de ses gestes.",
+      "speciesFact": "Les canaux semi-circulaires de l'oreille interne sont orientés selon trois plans perpendiculaires.",
+      "misconception": "La vision se réalise dans le cerveau (lobe occipital), pas uniquement dans l'œil.",
+      "activityPrompt": "Sélectionnez le cervelet puis l'oreille interne dans le filtre Nerveux / Organes des sens.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-int-endocrine-repro": {
+      "title": "Axes endocriniens et anatomie reproductive comparée",
+      "summary": "Les régulations hormonales et la différenciation reproductive reposent sur des organes finement vascularisés.",
+      "objective": "Identifier les glandes majeures et comparer les organes reproducteurs masculin et féminin.",
+      "prerequisite": "Immunité, hormones et reproduction (Débutant).",
+      "explanation": "L'hypophyse orchestre de nombreuses glandes périphériques comme la thyroïde (métabolisme) et les surrénales (réponse au stress). Les gonades (testicules chez l'homme, ovaires chez la femme) produisent gamètes et hormones sexuelles ; chez la femme, les trompes utérines conduisent l'ovocyte vers l'utérus.",
+      "terminology": [
+        {
+          "term": "Hypophyse",
+          "definition": "Glande endocrine maîtresse logée à la base du cerveau."
+        },
+        {
+          "term": "Gonades",
+          "definition": "Organes producteurs de gamètes et d'hormones sexuelles (testicules / ovaires)."
+        }
+      ],
+      "example": "En situation de danger, les glandes surrénales libèrent de l'adrénaline qui accélère le cœur.",
+      "speciesFact": "Les ovaires et l'utérus humains sont modélisés dans la variante Féminine grâce au supplément pelvien.",
+      "misconception": "La thyroïde n'est pas située dans le thorax mais à la face antérieure du cou, sous le larynx.",
+      "activityPrompt": "Activez le filtre Endocrinien puis basculez entre variantes Masculine et Féminine sur Reproducteur.",
+      "references": [
+        "Z-Anatomy / BodyParts3D",
+        "Anatomia Atlas"
+      ]
+    },
+    "human-adv-osteology": {
+      "title": "Ostéologie fine et stabilité du genou",
+      "summary": "L'analyse avancée relie directement les repères osseux aux stabilisateurs ligamentaires.",
+      "objective": "Identifier l'os frontal, l'atlas (C1), le manubrium sternal, le fémur et le LCA.",
+      "prerequisite": "Rachis et genou (Intermédiaire).",
+      "explanation": "L'atlas (C1) soutient directement les condyles occipitaux pour le mouvement de flexion-extension de la tête. Le manubrium du sternum s'articule avec la clavicule et la première côte. Au genou, le ligament croisé antérieur (LCA) empêche le tiroir antérieur du tibia sous le fémur.",
+      "terminology": [
+        {
+          "term": "LCA",
+          "definition": "Ligament intra-articulaire limitant la translation antérieure du tibia."
+        },
+        {
+          "term": "Manubrium sternal",
+          "definition": "Partie supérieure élargie du sternum."
+        }
+      ],
+      "example": "Un pivot brusque pied bloqué peut rompre le LCA et provoquer une instabilité du genou.",
+      "speciesFact": "Le modèle avancé expose individuellement les 1 643 structures Z-Anatomy canoniques.",
+      "misconception": "Le ligament croisé antérieur appartient au module Articulations, distinct des os du squelette.",
+      "activityPrompt": "Recherchez « ligament croisé antérieur » puis isolez-le avec le fémur.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-adv-myology": {
+      "title": "Myologie détaillée et bi-articularité",
+      "summary": "Comprendre les muscles bi-articulaires éclaire la mécanique sportive et la rééducation.",
+      "objective": "Expliquer la double action du droit fémoral et du gastrocnémien.",
+      "prerequisite": "Chaînes musculaires (Intermédiaire).",
+      "explanation": "Certains muscles franchissent deux articulations : le droit fémoral fléchit la hanche et étend le genou, tandis que le gastrocnémien fléchit le genou et réalise la flexion plantaire de la cheville. Le grand fessier, extenseur puissant de la hanche, caractérise la station érigée humaine.",
+      "terminology": [
+        {
+          "term": "Muscle bi-articulaire",
+          "definition": "Muscle dont les insertions encadrent deux articulations."
+        },
+        {
+          "term": "Flexion plantaire",
+          "definition": "Mouvement abaissant la pointe du pied (se mettre sur la pointe des pieds)."
+        }
+      ],
+      "example": "Pour étirer efficacement le droit fémoral, il faut associer flexion du genou et extension de la hanche.",
+      "speciesFact": "Le chef latéral du gastrocnémien s'unit au soléaire pour former le tendon calcanéen (d'Achille).",
+      "misconception": "Le quadriceps ne comprend pas uniquement des muscles mono-articulaires : le droit fémoral croise aussi la hanche.",
+      "activityPrompt": "Examinez le droit fémoral et le chef latéral du gastrocnémien en niveau Avancé.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-adv-cardiac-valves": {
+      "title": "Architecture myocardique, coronaire et crosse aortique",
+      "summary": "La perfusion coronaire conditionne en permanence la survie mécanique du cœur.",
+      "objective": "Décrire la vulnérabilité clinique de l'artère circonflexe et le rôle de la crosse aortique.",
+      "prerequisite": "Quatre cavités cardiaques (Intermédiaire).",
+      "explanation": "La crosse aortique émet trois troncs majeurs vers la tête et les membres supérieurs. À la base de l'aorte naissent les artères coronaires : l'artère circonflexe irrigue la paroi latérale et postérieure du cœur gauche. Une occlusion coronaire compromet rapidement la perfusion myocardique.",
+      "terminology": [
+        {
+          "term": "Artère circonflexe",
+          "definition": "Branche de la coronaire gauche courant dans le sillon atrioventriculaire."
+        },
+        {
+          "term": "Crosse aortique",
+          "definition": "Segment courbe de l'aorte thoracique distribuant les troncs supra-aortiques."
+        }
+      ],
+      "example": "Les artères coronaires se remplissent principalement durant la diastole ventriculaire.",
+      "speciesFact": "Le module cardiovasculaire Z-Anatomy contient 676 nœuds vasculaires et cardiaques détaillés.",
+      "misconception": "Le sang à l'intérieur des cavités cardiaques ne nourrit pas directement la majorité de l'épaisseur du myocarde.",
+      "activityPrompt": "Utilisez la coupe coronale sur le cœur avancé pour suivre la crosse aortique et l'artère circonflexe.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-adv-neuroanatomy": {
+      "title": "Neuroanatomie profonde : hippocampe, thalamus et nerf vague",
+      "summary": "Structures profondes et grands nerfs unissent perception, mémoire et régulation viscérale autonome.",
+      "objective": "Définir les fonctions de l'hippocampe, du thalamus, du nerf vague (X) et du nerf sciatique.",
+      "prerequisite": "Lobes cérébraux et cervelet (Intermédiaire).",
+      "explanation": "Le thalamus trie presque toutes les informations sensorielles avant le cortex. L'hippocampe consolide la mémoire déclarative et spatiale. Le bulbe rachidien contrôle les automatismes vitaux tandis que le nerf vague (X) porte la majeure partie de l'innervation parasympathique viscérale.",
+      "terminology": [
+        {
+          "term": "Nerf vague (X)",
+          "definition": "Dixième nerf crânien régulant le cœur, les poumons et le tube digestif."
+        },
+        {
+          "term": "Hippocampe",
+          "definition": "Structure limbique temporale essentielle à la mémorisation."
+        }
+      ],
+      "example": "La stimulation du nerf vague ralentit le rythme cardiaque par voie parasympathique.",
+      "speciesFact": "Le nerf sciatique est le nerf périphérique le plus épais du corps humain.",
+      "misconception": "Toutes les informations sensorielles passent par le thalamus, à l'exception notable de l'olfaction directe.",
+      "activityPrompt": "Explorez le module Nerveux en niveau Avancé avec la coupe sagittale.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-adv-hepatobiliary-resp": {
+      "title": "Carrefour duodéno-pancréatique et lobes pulmonaires",
+      "summary": "Le carrefour duodénal coordonne la digestion enzymatique et lipidique à la sortie gastrique.",
+      "objective": "Expliquer la convergence biliaire et pancréatique dans le duodénum.",
+      "prerequisite": "Estomac, foie et pancréas (Intermédiaire).",
+      "explanation": "La vésicule biliaire concentre et stocke la bile produite par le foie avant de la libérer dans le duodénum, où débouche aussi le suc pancréatique. Au thorax, les lobes supérieurs des poumons droit et gauche se distinguent nettement par leurs scissures et leurs pédicules bronchiques.",
+      "terminology": [
+        {
+          "term": "Duodénum",
+          "definition": "Premier segment de l'intestin grêle en forme de C encadrant la tête du pancréas."
+        },
+        {
+          "term": "Vésicule biliaire",
+          "definition": "Réservoir de bile logé sous la face inférieure du foie."
+        }
+      ],
+      "example": "Contrairement au cheval, l'humain possède une vésicule biliaire adaptée aux repas riches en lipides.",
+      "speciesFact": "Les poumons humains sont segmentés jusqu'aux bronches lobaires et segmentaires dans Z-Anatomy.",
+      "misconception": "La vésicule biliaire ne fabrique pas la bile : elle la stocke et la concentre.",
+      "activityPrompt": "Observez le duodénum et la vésicule biliaire en isolant le sous-système Digestif.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-adv-lymph-endocrine": {
+      "title": "Adénohypophyse, surrénales, thyroïde, pinéale et rate",
+      "summary": "Glandes intracrâniennes, cervicales et rétropéritonéales pilotent rythme biologique, stress et métabolisme.",
+      "objective": "Distinguer l'adénohypophyse de la neurohypophyse et situer la glande pinéale.",
+      "prerequisite": "Axes endocriniens (Intermédiaire).",
+      "explanation": "L'adénohypophyse (lobe antérieur) synthétise ses propres hormones sous contrôle hypothalamique, tandis que la neurohypophyse libère l'ocytocine et l'ADH produites dans l'hypothalamus. La glande pinéale sécrète la mélatonine liée au cycle veille-sommeil, et les glandes surrénales coiffent les pôles supérieurs des reins.",
+      "terminology": [
+        {
+          "term": "Adénohypophyse",
+          "definition": "Partie antérieure glandulaire de l'hypophyse sécrétant TSH, ACTH, GH, FSH/LH."
+        },
+        {
+          "term": "Glande pinéale",
+          "definition": "Glande épiphysaire impliquée dans les rythmes circadiens (mélatonine)."
+        }
+      ],
+      "example": "Une splénectomie (ablation de la rate) accroît la susceptibilité à certaines infections bactériennes encapsulées.",
+      "speciesFact": "Les glandes surrénales sont extrêmement vascularisées par trois groupes d'artères surrénales.",
+      "misconception": "L'hypophyse postérieure ne synthétise pas l'ocytocine : elle la stocke et la libère.",
+      "activityPrompt": "Filtrez Endocrinien et localisez l'adénohypophyse en coupe sagittale médiane.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-adv-reproductive": {
+      "title": "Anatomie reproductive masculine et féminine avancée",
+      "summary": "La coupe sagittale pelvienne éclaire les rapports précis entre appareils urinaire et reproducteur.",
+      "objective": "Identifier les organes reproducteurs profonds et externes des deux variantes humaines.",
+      "prerequisite": "Anatomie reproductive comparée (Intermédiaire).",
+      "explanation": "Chez l'homme, les testicules assurent la spermatogenèse et la prostate entoure l'urètre initial pour enrichir le liquide séminal. Chez la femme, l'utérus s'ouvre par le col dans le vagin ; les trompes utérines captent l'ovocyte au niveau des ovaires et la vulve forme les organes génitaux externes.",
+      "terminology": [
+        {
+          "term": "Prostate",
+          "definition": "Glande masculine située sous la vessie traversée par l'urètre."
+        },
+        {
+          "term": "Col de l'utérus",
+          "definition": "Segment inférieur étroit de l'utérus débouchant dans le vagin."
+        }
+      ],
+      "example": "Une hypertrophie bénigne de la prostate peut comprimer l'urètre et gêner la miction.",
+      "speciesFact": "Les modèles masculin et féminin partagent les 11 autres sous-systèmes et isolent strictement les structures sexe-spécifiques.",
+      "misconception": "La fécondation a normalement lieu dans l'ampoule de la trompe utérine, pas dans la cavité utérine.",
+      "activityPrompt": "Basculez entre Masculin et Féminin en coupe sagittale médiane pelvienne.",
+      "references": [
+        "Z-Anatomy / BodyParts3D",
+        "Anatomia Atlas"
+      ]
+    },
+    "human-adv-integration-challenge": {
+      "title": "Défi clinique intégré : réflexe barorécepteur et audition",
+      "summary": "L'anatomie intégrée démontre l'unité fonctionnelle du corps humain.",
+      "objective": "Relier vascularisation thoracique, commande autonome et perception auditive.",
+      "prerequisite": "Parcours Avancé complet.",
+      "explanation": "Lors d'une inspiration profonde et d'une variation de pression artérielle, les barorécepteurs de la crosse aortique informent le tronc cérébral qui ajuste le cœur via le nerf vague (X). Simultanément, la cochlée transforme les vibrations sonores transmises par l'oreille moyenne en influx auditifs.",
+      "terminology": [
+        {
+          "term": "Barorécepteur",
+          "definition": "Capteur sensible à l'étirement de la paroi artérielle."
+        },
+        {
+          "term": "Système autonome",
+          "definition": "Régulation involontaire des fonctions viscérales (sympathique / parasympathique)."
+        }
+      ],
+      "example": "Une chute brutale de pression déclenche une diminution de l'activité vagale et une accélération cardiaque.",
+      "speciesFact": "Ce défi mobilise les modules Cardiovasculaire, Nerveux et Musculaire simultanément.",
+      "misconception": "Les organes ne fonctionnent jamais isolément : chaque geste intègre circulation, respiration et contrôle nerveux.",
+      "activityPrompt": "Activez tous les systèmes et repérez la crosse aortique, le nerf vague et le diaphragme.",
+      "references": [
+        "Z-Anatomy / BodyParts3D"
+      ]
+    },
+    "human-beg-bipedal-head-leg": {
+      "title": "Bipédie : tête, cou et propulsion de la jambe",
+      "summary": "Comprendre comment les muscles cervicaux et ceux de la jambe maintiennent l’équilibre debout.",
+      "objective": "Associer le bassin, les muscles du cou et ceux du mollet au maintien de la posture verticale.",
+      "prerequisite": "Avoir parcouru la leçon sur les grands groupes musculaires humains.",
+      "explanation": "Chez l’être humain bipède, la tête repose en équilibre au sommet de la colonne vertébrale grâce aux muscles du cou. En bas, le bassin transmet le poids vers les membres inférieurs et les muscles de la jambe et du pied propulsent chaque pas tout en stabilisant la cheville.",
+      "terminology": [
+        {
+          "term": "Bipédie",
+          "definition": "Mode de locomotion debout appuyé uniquement sur les deux membres inférieurs."
+        },
+        {
+          "term": "Équilibre postural",
+          "definition": "Ajustement continu des muscles du tronc, du cou et des jambes pour rester stable."
+        }
+      ],
+      "example": "En montant un escalier, les muscles du mollet et du pied poussent le corps vers le haut tandis que le cou stabilise le regard.",
+      "speciesFact": "Le talon humain forme un levier robuste qui absorbe l’impact de la marche et restitue une partie de l’énergie à chaque foulée.",
+      "misconception": "Tenir la tête droite ne dépend pas uniquement des os : les muscles cervicaux travaillent constamment en synergie avec la vision et l’oreille interne.",
+      "activityPrompt": "Dans l’explorateur 3D, affichez le bassin puis activez les muscles de la tête, du cou et de la jambe en vue latérale.",
+      "references": [
+        "z-anatomy",
+        "bodyparts3d"
+      ]
+    },
+    "human-beg-circulation-senses": {
+      "title": "Grands vaisseaux, vision et audition",
+      "summary": "Découvrir comment les grands vaisseaux alimentent les organes sensoriels de la tête.",
+      "objective": "Repérer les grands vaisseaux sanguins, l’œil et l’oreille dans le corps humain.",
+      "prerequisite": "Connaître le rôle du cœur et du cerveau.",
+      "explanation": "Les artères acheminent le sang riche en oxygène depuis le cœur vers le cerveau, les yeux et les oreilles, tandis que les veines le ramènent. L’œil transforme la lumière en signaux nerveux pour la vision ; l’oreille capte les sons et renseigne aussi le cerveau sur l’équilibre.",
+      "terminology": [
+        {
+          "term": "Artère",
+          "definition": "Vaisseau qui transporte le sang du cœur vers les organes."
+        },
+        {
+          "term": "Veine",
+          "definition": "Vaisseau qui ramène le sang des organes vers le cœur."
+        }
+      ],
+      "example": "Lorsqu’on tourne rapidement la tête, les récepteurs de l’oreille interne et la vision permettent de garder un regard stable.",
+      "speciesFact": "Le cerveau et les yeux consomment une part disproportionnée de l’oxygène circulant même au repos.",
+      "misconception": "Toutes les veines ne transportent pas un sang pauvre en oxygène : les veines pulmonaires ramènent du sang oxygéné des poumons vers le cœur.",
+      "activityPrompt": "Comparez la position antérieure des yeux et latérale des oreilles en faisant pivoter la tête humaine en vue de face et de profil.",
+      "references": [
+        "z-anatomy",
+        "bodyparts3d"
+      ]
+    },
+    "human-int-joints-biomechanics": {
+      "title": "Biomécanique de l’épaule, de la hanche et protection médullaire",
+      "summary": "Analyser le compromis entre mobilité et stabilité dans deux grandes articulations sphéroïdes.",
+      "objective": "Comparer l’articulation de l’épaule et celle de la hanche et situer la moelle épinière dans le canal vertébral.",
+      "prerequisite": "Avoir étudié le squelette axial et les grandes articulations.",
+      "explanation": "L’épaule et la hanche sont toutes deux des énarthroses, mais leurs fonctions divergent : l’épaule privilégie une amplitude maximale pour la manipulation, au prix d’une moindre stabilité osseuse. La hanche, emboîtée profondément dans l’os coxal, supporte tout le poids du tronc lors de la marche. En arrière, la moelle épinière traverse le canal vertébral.",
+      "terminology": [
+        {
+          "term": "Énarthrose",
+          "definition": "Articulation sphéroïde permettant des mouvements dans les trois plans de l’espace."
+        },
+        {
+          "term": "Os coxal",
+          "definition": "Os plat du bassin creusé de l’acétabulum qui reçoit la tête du fémur."
+        }
+      ],
+      "example": "L’épaule permet de lancer un ballon au-dessus de la tête, alors que la hanche reste stable en appui unipodal.",
+      "speciesFact": "La tête fémorale est retenue par une cavité cotyloïde profonde et des ligaments très épais capables de supporter plusieurs fois le poids du corps.",
+      "misconception": "Une articulation très mobile n’est pas forcément plus solide : plus la surface osseuse est emboîtée, plus la stabilité augmente.",
+      "activityPrompt": "Activez le filtre Articulations en mode Intermédiaire et comparez la forme de l’épaule et de la hanche en vue 3/4.",
+      "references": [
+        "z-anatomy",
+        "bodyparts3d"
+      ]
+    },
+    "human-int-circulation-renal": {
+      "title": "Vascularisation coronaire, pulmonaire et voies urinaires",
+      "summary": "Relier les trois circuits vasculaires centraux du thorax à l’évacuation rénale.",
+      "objective": "Différencier artères coronaires, vaisseaux pulmonaires et veines caves, puis tracer l’écoulement urinaire.",
+      "prerequisite": "Maîtriser les quatre cavités cardiaques.",
+      "explanation": "Le myocarde reçoit son propre sang oxygéné par les artères coronaires. Les veines caves ramènent le sang veineux systémique à l’atrium droit, puis les vaisseaux pulmonaires assurent les échanges gazeux dans les poumons. Dans l’abdomen, les bassinets et uretères conduisent l’urine filtrée vers la vessie.",
+      "terminology": [
+        {
+          "term": "Circulation coronaire",
+          "definition": "Réseau d’artères et de veines nourrissant directement le muscle cardiaque."
+        },
+        {
+          "term": "Bassinet rénal",
+          "definition": "Cavité en entonnoir recueillant l’urine avant son entrée dans l’uretère."
+        }
+      ],
+      "example": "Lors d’un effort intense, les artères coronaires se dilatent pour augmenter l’apport d’oxygène au cœur.",
+      "speciesFact": "Les reins filtrent environ 180 litres de plasma par jour pour ne produire qu’environ 1,5 litre d’urine.",
+      "misconception": "Le sang qui traverse les cavités du cœur ne nourrit pas directement l’épaisseur du myocarde : cette tâche revient aux artères coronaires.",
+      "activityPrompt": "Utilisez le plan de coupe coronal sur le thorax humain pour visualiser le rapport entre le cœur et les vaisseaux pulmonaires.",
+      "references": [
+        "z-anatomy",
+        "bodyparts3d"
+      ]
+    },
+    "human-adv-portal-thoracic": {
+      "title": "Système porte hépatique et carrefour thoracique",
+      "summary": "Étudier la disposition anatomique de la veine porte, de la trachée, de l’œsophage et du tronc pulmonaire.",
+      "objective": "Identifier les rapports médiastinaux de la trachée et de l’œsophage et expliquer la fonction de la veine porte hépatique.",
+      "prerequisite": "Maîtriser les organes digestifs, respiratoires et cardiovasculaires intermédiaires.",
+      "explanation": "La veine porte hépatique collecte le sang veineux riche en nutriments provenant du tube digestif et de la rate pour le conduire au foie avant la veine cave inférieure. Dans le médiastin, la trachée se situe immédiatement en avant de l’œsophage, tandis que le tronc pulmonaire émerge du ventricule droit vers les artères pulmonaires.",
+      "terminology": [
+        {
+          "term": "Système porte",
+          "definition": "Système veineux interposé entre deux réseaux capillaires successifs."
+        },
+        {
+          "term": "Médiastin",
+          "definition": "Région centrale du thorax située entre les deux poumons."
+        }
+      ],
+      "example": "Après un repas, le glucose absorbé par l’intestin rejoint d’abord le foie via la veine porte hépatique pour y être régulé.",
+      "speciesFact": "Le foie reçoit un double apport sanguin : environ trois quarts via la veine porte hépatique et un quart via l’artère hépatique propre.",
+      "misconception": "La veine porte hépatique n’apporte pas le sang du foie vers le cœur ; elle apporte au contraire le sang digestif vers le foie.",
+      "activityPrompt": "En mode Avancé, isolez la veine porte hépatique puis activez la coupe sagittale pour situer trachée et œsophage.",
+      "references": [
+        "z-anatomy",
+        "bodyparts3d"
+      ]
+    },
+    "human-adv-clinical-cross-section": {
+      "title": "Défi coupe anatomique : repères nerveux, tendineux et urinaires",
+      "summary": "Intégrer la lecture en trois plans de coupe pour localiser des structures profondes variées.",
+      "objective": "Localiser avec précision le corps calleux, le nerf optique (II), le tendon calcanéen et l’uretère grâce aux plans sagittal et axial.",
+      "prerequisite": "Maîtriser la navigation par plans de coupe et les 13 sous-systèmes humains.",
+      "explanation": "En clinique et en imagerie (IRM, scanner), les repères se lisent en coupes : le corps calleux relie les deux hémisphères cérébraux sur la ligne médiane ; le nerf optique (II) émerge en arrière du globe oculaire ; l’uretère descend en rétropéritonéal vers la vessie ; le tendon calcanéen transmet la force du triceps sural au calcanéus.",
+      "terminology": [
+        {
+          "term": "Commissure interhémisphérique",
+          "definition": "Faisceau d’axones reliant symétriquement les hémisphères cérébraux gauche et droit."
+        },
+        {
+          "term": "Rétropéritonéal",
+          "definition": "Situé en arrière du péritoine pariétal postérieur."
+        }
+      ],
+      "example": "Sur une IRM cérébrale sagittale médiane, le corps calleux apparaît en arc blanc juste au-dessus des ventricules latéraux.",
+      "speciesFact": "Le tendon calcanéen (d’Achille) est le tendon le plus épais et le plus résistant du corps humain.",
+      "misconception": "Les uretères ne traversent pas librement la cavité péritonéale : ils cheminent contre la paroi abdominale postérieure.",
+      "activityPrompt": "Activez une coupe sagittale à 50 % pour repérer le corps calleux, puis inspectez le tendon calcanéen à la cheville.",
+      "references": [
+        "z-anatomy",
+        "bodyparts3d"
+      ]
+    }
+  },
+  "quizzes": {
+    "human-q-beg-01": {
+      "prompt": "Localisez en 3D le groupe osseux qui protège le cerveau (crâne et face).",
+      "correctFeedback": "Exact ! Le crâne constitue la boîte osseuse protégeant l'encéphale et les organes des sens.",
+      "genericWrongFeedback": "Cherchez en haut de l'axe corporel la structure osseuse qui abrite le cerveau."
+    },
+    "human-q-beg-02": {
+      "prompt": "Quel est le rôle principal du cœur humain ?",
+      "options": {
+        "a": "Produire la bile pour digérer les graisses",
+        "b": "Pomper le sang vers les poumons et tout le corps",
+        "c": "Filtrer les déchets liquides pour produire l'urine",
+        "d": "Commander directement les muscles des doigts"
+      },
+      "correctFeedback": "Bravo ! Le cœur propulse le sang dans la circulation pulmonaire et systémique.",
+      "genericWrongFeedback": "Le cœur est une pompe musculaire située au centre du thorax."
+    },
+    "human-q-beg-03": {
+      "prompt": "Vrai ou faux : les poumons permettent à l'oxygène de passer de l'air vers le sang.",
+      "correctFeedback": "Vrai ! Les échanges gazeux apportent l'oxygène au sang et rejettent le dioxyde de carbone.",
+      "genericWrongFeedback": "Les poumons sont bien les organes des échanges gazeux respiratoires."
+    },
+    "human-q-beg-04": {
+      "prompt": "Cliquez en 3D sur les os du membre inférieur qui supportent le poids du corps.",
+      "correctFeedback": "Parfait ! Les membres inférieurs portent la station debout bipède.",
+      "genericWrongFeedback": "Cliquez sur les longs os de la cuisse et de la jambe sous le bassin."
+    },
+    "human-q-beg-05": {
+      "prompt": "Associez chaque structure tégumentaire à son rôle principal :",
+      "pairs": {
+        "p1": {
+          "left": "Peau",
+          "right": "Barrière protectrice et régulation thermique"
+        },
+        "p2": {
+          "left": "Ongles",
+          "right": "Protection de l'extrémité des doigts"
+        },
+        "p3": {
+          "left": "Cheveux",
+          "right": "Isolation crânienne contre le soleil et le froid"
+        }
+      },
+      "correctFeedback": "Excellente association des éléments du système tégumentaire !",
+      "genericWrongFeedback": "Vérifiez la fonction protectrice propre à la peau, aux ongles et aux cheveux."
+    },
+    "human-q-beg-06": {
+      "prompt": "Placez les étapes du trajet alimentaire dans l'ordre exact :",
+      "sequence": {
+        "s1": "Bouche et mastication",
+        "s2": "Œsophage",
+        "s3": "Estomac",
+        "s4": "Intestins"
+      },
+      "correctFeedback": "Parfait ! Les aliments descendent de la bouche vers l'œsophage, l'estomac puis les intestins.",
+      "genericWrongFeedback": "Suivez le trajet de haut en bas depuis la bouche."
+    },
+    "human-q-beg-07": {
+      "prompt": "Quel organe contrôle la pensée, la mémoire et les mouvements volontaires ?",
+      "options": {
+        "a": "Le foie",
+        "b": "La rate",
+        "c": "Le cerveau",
+        "d": "L'estomac"
+      },
+      "correctFeedback": "Exact ! Le cerveau est le centre supérieur du système nerveux central.",
+      "genericWrongFeedback": "Cet organe est protégé à l'intérieur de la boîte crânienne."
+    },
+    "human-q-beg-08": {
+      "prompt": "Vrai ou faux : les reins servent à digérer les protéines du repas.",
+      "correctFeedback": "Bien vu ! Les reins ne digèrent pas les aliments : ils filtrent le sang et produisent l'urine.",
+      "genericWrongFeedback": "Attention, la digestion est assurée par le tube digestif, pas par les reins."
+    },
+    "human-q-beg-09": {
+      "prompt": "Complétez : le principal muscle respiratoire en forme de dôme entre thorax et abdomen est le ______.",
+      "options": {
+        "a": "diaphragme",
+        "b": "sternum",
+        "c": "fémur",
+        "d": "pancréas"
+      },
+      "correctFeedback": "Exact ! Le diaphragme s'abaisse à chaque inspiration.",
+      "genericWrongFeedback": "Il s'agit d'un muscle situé sous les poumons."
+    },
+    "human-q-beg-10": {
+      "prompt": "Comparé à un chien quadrupède, pourquoi le bassin humain est-il plus large et court ?",
+      "options": {
+        "a": "Pour nager plus vite sous l'eau",
+        "b": "Pour produire plus de globules rouges uniquement",
+        "c": "Pour porter les ailes",
+        "d": "Pour soutenir le poids du tronc et équilibrer la marche bipède"
+      },
+      "correctFeedback": "Très bien ! La forme du bassin humain est une adaptation majeure à la bipédie.",
+      "genericWrongFeedback": "Pensez à la posture verticale de l'être humain par rapport au chien."
+    },
+    "human-q-int-01": {
+      "prompt": "Identifiez le fémur en 3D.",
+      "correctFeedback": "Exact ! Le fémur est l'os long de la cuisse, le plus solide du corps humain.",
+      "genericWrongFeedback": "Le fémur est situé entre la hanche et le genou."
+    },
+    "human-q-int-02": {
+      "prompt": "Ordonnez le trajet d'une goutte de sang dans la circulation pulmonaire puis systémique :",
+      "sequence": {
+        "s1": "Oreillette droite",
+        "s2": "Ventricule droit et poumons",
+        "s3": "Oreillette gauche",
+        "s4": "Ventricule gauche et aorte"
+      },
+      "correctFeedback": "Parfait ! Le cœur droit alimente les poumons et le cœur gauche alimente tout le corps via l'aorte.",
+      "genericWrongFeedback": "Commencez par le retour veineux dans le cœur droit."
+    },
+    "human-q-int-03": {
+      "prompt": "Quel est le rôle majeur de la rate dans le système lymphatique ?",
+      "options": {
+        "a": "Produire l'insuline",
+        "b": "Filtrer le sang et éliminer les vieux globules rouges",
+        "c": "Pomper le sang vers la tête",
+        "d": "Transporter l'urine vers la vessie"
+      },
+      "correctFeedback": "Exact ! La rate participe à l'immunité sanguine et au recyclage des globules rouges.",
+      "genericWrongFeedback": "La rate est un organe immunitaire logé dans le quadrant supérieur gauche de l'abdomen."
+    },
+    "human-q-int-04": {
+      "prompt": "Associez chaque glande endocrine à sa localisation :",
+      "pairs": {
+        "p1": {
+          "left": "Hypophyse",
+          "right": "Base du cerveau"
+        },
+        "p2": {
+          "left": "Thyroïde",
+          "right": "Face antérieure du cou"
+        },
+        "p3": {
+          "left": "Glandes surrénales",
+          "right": "Au-dessus des reins"
+        }
+      },
+      "correctFeedback": "Parfait ! Vous maîtrisez la topographie des grandes glandes endocrines.",
+      "genericWrongFeedback": "Reliez chaque glande à sa région : crâne, cou ou rétropéritoine."
+    },
+    "human-q-int-05": {
+      "prompt": "Quelle relation fonctionnelle unit le diaphragme et les poumons à l'inspiration ?",
+      "options": {
+        "a": "Le diaphragme monte pour gonfler les poumons",
+        "b": "Le diaphragme n'intervient qu'à l'effort",
+        "c": "Le diaphragme s'abaisse, créant une dépression qui attire l'air dans les poumons",
+        "d": "Le diaphragme pompe le sang vers les poumons"
+      },
+      "correctFeedback": "Exact ! L'abaissement du diaphragme augmente le volume thoracique et provoque l'inspiration.",
+      "genericWrongFeedback": "Quand un muscle en dôme se contracte, il s'aplatit vers le bas."
+    },
+    "human-q-int-06": {
+      "prompt": "Vrai ou faux : le poumon droit humain possède trois lobes alors que le gauche n'en a que deux.",
+      "correctFeedback": "Vrai ! Le cœur occupe l'incisure cardiaque à gauche, d'où la présence de deux lobes seulement.",
+      "genericWrongFeedback": "Le poumon gauche laisse de la place au cœur."
+    },
+    "human-q-int-07": {
+      "prompt": "Un patient conserve sa force musculaire mais perd son équilibre et la coordination de ses gestes. Quelle zone est probablement atteinte ?",
+      "options": {
+        "a": "Le cervelet",
+        "b": "Le fémur",
+        "c": "La vésicule biliaire",
+        "d": "Le thymus"
+      },
+      "correctFeedback": "Exact ! Le cervelet assure la coordination motrice fine et l'équilibre.",
+      "genericWrongFeedback": "Cherchez la structure située sous les lobes occipitaux qui coordonne les mouvements."
+    },
+    "human-q-int-08": {
+      "prompt": "Localisez l'utérus dans la variante féminine en 3D.",
+      "correctFeedback": "Exact ! L'utérus occupe la loge pelvienne médiane entre la vessie et le rectum.",
+      "genericWrongFeedback": "L'utérus est l'organe musculaire central en forme de poire dans le petit bassin."
+    },
+    "human-q-int-09": {
+      "prompt": "Complétez : le ______ est une glande mixte sécrétant des enzymes digestives et de l'insuline.",
+      "options": {
+        "a": "thymus",
+        "b": "larynx",
+        "c": "poumon",
+        "d": "pancréas"
+      },
+      "correctFeedback": "Parfait ! Le pancréas combine fonction exocrine digestive et fonction endocrine glycémique.",
+      "genericWrongFeedback": "Cette glande se trouve derrière l'estomac, dans le cadre duodénal."
+    },
+    "human-q-int-10": {
+      "prompt": "Nommez en quelques mots le conduit qui relie chaque rein à la vessie.",
+      "acceptedKeywords": [
+        "uretere",
+        "uretère",
+        "ureteres",
+        "uretères"
+      ],
+      "sampleAnswer": "L'uretère relie le bassinet rénal à la vessie.",
+      "correctFeedback": "Exact ! Les deux uretères acheminent l'urine jusqu'à la vessie.",
+      "genericWrongFeedback": "Ne pas confondre avec l'urètre (sortie de la vessie) : c'est l'uretère."
+    },
+    "human-q-adv-01": {
+      "prompt": "Quel déplacement le ligament croisé antérieur (LCA) du genou empêche-t-il principalement ?",
+      "options": {
+        "a": "L'abduction de la hanche",
+        "b": "La translation antérieure du tibia sous le fémur",
+        "c": "La flexion dorsale de la cheville",
+        "d": "La pronation de l'avant-bras"
+      },
+      "correctFeedback": "Exact ! Le LCA contrôle le tiroir antérieur et la stabilité rotatoire du genou.",
+      "genericWrongFeedback": "Pensez à la biomécanique interne de l'articulation du genou."
+    },
+    "human-q-adv-02": {
+      "prompt": "Une occlusion de l'artère circonflexe compromet directement la perfusion de quelle région ?",
+      "options": {
+        "a": "Le lobe supérieur droit du poumon",
+        "b": "Le cortex surrénalien",
+        "c": "La paroi latérale et postérieure du cœur gauche",
+        "d": "Le lobe temporal droit du cerveau"
+      },
+      "correctFeedback": "Très bien ! L'artère circonflexe est une branche majeure de la coronaire gauche.",
+      "genericWrongFeedback": "L'artère circonflexe appartient à la vascularisation coronaire du cœur."
+    },
+    "human-q-adv-03": {
+      "prompt": "Quelle est l'action principale du nerf vague (X) sur le cœur ?",
+      "options": {
+        "a": "Ralentir le rythme cardiaque (effet parasympathique)",
+        "b": "Augmenter directement la force des quadriceps",
+        "c": "Transmettre les images de la rétine",
+        "d": "Stimuler uniquement l'audition cochléaire"
+      },
+      "correctFeedback": "Exact ! Le nerf vague exerce un frein parasympathique permanent sur le nœud sinusal.",
+      "genericWrongFeedback": "Le nerf vague (X) est le grand nerf parasympathique thoraco-abdominal."
+    },
+    "human-q-adv-04": {
+      "prompt": "Ordonnez la transmission mécanique puis nerveuse du son jusqu'au cerveau :",
+      "sequence": {
+        "s1": "Pavillon et conduit auditif externe",
+        "s2": "Tympan et osselets de l'oreille moyenne",
+        "s3": "Cochlée de l'oreille interne",
+        "s4": "Nerf cochléaire et cortex auditif"
+      },
+      "correctFeedback": "Parfait ! L'onde acoustique passe de l'air aux osselets, puis au liquide cochléaire avant le signal nerveux.",
+      "genericWrongFeedback": "Suivez le son de l'extérieur vers l'oreille interne puis le nerf auditif."
+    },
+    "human-q-adv-05": {
+      "prompt": "Vrai ou faux : l'adénohypophyse ne synthétise aucune hormone et ne fait que stocker l'ocytocine.",
+      "correctFeedback": "Bien vu ! C'est la neurohypophyse (lobe postérieur) qui libère l'ocytocine ; l'adénohypophyse synthétise ses propres hormones.",
+      "genericWrongFeedback": "Ne confondez pas adénohypophyse (glandulaire) et neurohypophyse (nerveuse)."
+    },
+    "human-q-adv-06": {
+      "prompt": "Associez chaque structure musculaire à son action spécifique :",
+      "pairs": {
+        "p1": {
+          "left": "Droit fémoral",
+          "right": "Flexion de la hanche et extension du genou"
+        },
+        "p2": {
+          "left": "Grand fessier",
+          "right": "Extension puissante de la hanche"
+        },
+        "p3": {
+          "left": "Gastrocnémien latéral",
+          "right": "Flexion plantaire de la cheville et flexion du genou"
+        }
+      },
+      "correctFeedback": "Maîtrise parfaite de la myologie bi-articulaire du membre inférieur !",
+      "genericWrongFeedback": "Vérifiez quelles articulations franchit chaque muscle."
+    },
+    "human-q-adv-07": {
+      "prompt": "Quelle différence digestive distingue l'être humain du cheval (Equus caballus) concernant la bile ?",
+      "options": {
+        "a": "L'humain ne possède pas de foie",
+        "b": "Le cheval possède trois vésicules biliaires",
+        "c": "L'humain digère la cellulose grâce à un cæcum géant",
+        "d": "L'humain possède une vésicule biliaire pour stocker la bile, alors que le cheval en est dépourvu"
+      },
+      "correctFeedback": "Exact ! La vésicule biliaire concentre la bile humaine entre les repas.",
+      "genericWrongFeedback": "Souvenez-vous de l'anatomie hépatique particulière du cheval."
+    },
+    "human-q-adv-08": {
+      "prompt": "Complétez : la ______ entoure la portion initiale de l'urètre masculin juste sous la vessie.",
+      "options": {
+        "a": "thyroïde",
+        "b": "prostate",
+        "c": "rate",
+        "d": "glande pinéale"
+      },
+      "correctFeedback": "Exact ! Sa position anatomique explique les symptômes urinaires en cas d'hypertrophie.",
+      "genericWrongFeedback": "Il s'agit de la glande masculine située sous la vessie."
+    },
+    "human-q-adv-09": {
+      "prompt": "Après une ablation chirurgicale de la rate (splénectomie), quel risque augmente particulièrement ?",
+      "options": {
+        "a": "Les infections graves à bactéries encapsulées",
+        "b": "L'absence totale de bile dans le duodénum",
+        "c": "La paralysie du nerf sciatique",
+        "d": "La perte d'élasticité du cristallin"
+      },
+      "correctFeedback": "Exact ! La rate joue un rôle immunitaire décisif contre les bactéries encapsulées.",
+      "genericWrongFeedback": "Pensez à la fonction immunitaire filtrante de la rate."
+    },
+    "human-q-adv-10": {
+      "prompt": "Quelle structure limbique temporale est indispensable à la consolidation des nouveaux souvenirs ?",
+      "acceptedKeywords": [
+        "hippocampe",
+        "hippocamp"
+      ],
+      "sampleAnswer": "L'hippocampe assure la consolidation de la mémoire déclarative et spatiale.",
+      "correctFeedback": "Bravo ! L'hippocampe joue un rôle central dans la mémorisation et la navigation spatiale.",
+      "genericWrongFeedback": "Cette structure temporale porte le nom d'un poisson marin."
+    },
+    "human-q-beg-11": {
+      "prompt": "Quel organe de l’appareil reproducteur féminin héberge et protège l’embryon puis le fœtus pendant la grossesse ?",
+      "options": {
+        "a": "La rate",
+        "b": "La vessie",
+        "c": "L’utérus",
+        "d": "L’estomac"
+      },
+      "correctFeedback": "Exact ! L’utérus possède une paroi musculaire épaisse adaptée au développement fœtal.",
+      "genericWrongFeedback": "Observez le bassin féminin en vue interne : l’organe central en forme de poire est l’utérus."
+    },
+    "human-q-beg-12": {
+      "prompt": "Avec quelle paire d’organes les voies aériennes supérieures et la trachée collaborent-elles directement pour les échanges gazeux ?",
+      "options": {
+        "a": "Les poumons",
+        "b": "Les reins",
+        "c": "Le foie et la vésicule biliaire",
+        "d": "Les glandes surrénales"
+      },
+      "correctFeedback": "Bravo ! Les voies aériennes acheminent l’air inspiré jusqu’aux alvéoles pulmonaires.",
+      "genericWrongFeedback": "Pensez au trajet de l’air depuis le nez et la gorge jusque dans la cage thoracique."
+    },
+    "human-q-int-11": {
+      "prompt": "En comparant l’être humain à un quadrupède comme le chien ou le cheval, quelle particularité distingue la hanche humaine ?",
+      "options": {
+        "a": "Elle est dépourvue de capsule articulaire",
+        "b": "Elle s’oriente verticalement pour soutenir tout le poids du tronc en bipédie",
+        "c": "Elle remplace fonctionnellement le genou",
+        "d": "Elle ne contient aucun ligament stabilisateur"
+      },
+      "correctFeedback": "Exact ! La station debout verticale impose à la hanche humaine un emboîtement profond et de puissants stabilisateurs.",
+      "genericWrongFeedback": "Réfléchissez au fait que l’humain porte son poids sur deux membres inférieurs alignés verticalement."
+    },
+    "human-q-int-12": {
+      "prompt": "Si une artère coronaire principale se rétrécit fortement pendant un effort, quelle structure risque de manquer immédiatement d’oxygène ?",
+      "options": {
+        "a": "Le cortex rénal",
+        "b": "La rétine de l’œil",
+        "c": "La muqueuse de l’intestin grêle",
+        "d": "Le myocarde (muscle du cœur)"
+      },
+      "correctFeedback": "Parfait ! Les artères coronaires assurent exclusivement l’oxygénation directe du muscle cardiaque.",
+      "genericWrongFeedback": "Les vaisseaux coronaires forment une couronne autour de la surface externe du cœur."
+    },
+    "human-q-adv-11": {
+      "prompt": "Localisez en 3D la grande commissure de substance blanche qui relie les hémisphères cérébraux gauche et droit (corps calleux).",
+      "correctFeedback": "Exact ! Le corps calleux coordonne l’information entre les deux hémisphères cérébraux.",
+      "genericWrongFeedback": "Utilisez le plan de coupe sagittal près de la ligne médiane du cerveau pour visualiser l’arc interhémisphérique."
+    },
+    "human-q-adv-12": {
+      "prompt": "Ordonnez le trajet normal du sang veineux riche en nutriments depuis l’intestin grêle jusqu’au cœur droit.",
+      "sequence": {
+        "s1": "Capillaires intestinaux",
+        "s2": "Veine porte hépatique",
+        "s3": "Sinusoïdes hépatiques (foie)",
+        "s4": "Veines hépatiques puis veine cave inférieure"
+      },
+      "correctFeedback": "Excellent ! Le sang digestif passe obligatoirement par le filtre métabolique du foie avant de regagner la veine cave inférieure.",
+      "genericWrongFeedback": "Rappelez-vous qu’un système porte traverse un second réseau capillaire (le foie) avant de rejoindre la circulation générale."
+    }
+  }
+}

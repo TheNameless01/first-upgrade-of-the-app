@@ -31,7 +31,10 @@ import type {
   AnatomicalStructureMeta,
   AnatomicalSystemId,
   CameraPreset,
+  ClippingAxis,
   ExplorationMode,
+  HumanSubSystemId,
+  HumanVariant,
   LayerState,
   LayerVisibilityMode,
   LearningLevel,
@@ -67,6 +70,22 @@ const REGION_ORDER: AnatomicalRegionId[] = [
   'urogenital',
   'nervous-sensory',
   'integument',
+];
+
+const HUMAN_SUBSYSTEMS: HumanSubSystemId[] = [
+  'skeletal',
+  'joints',
+  'muscular',
+  'cardiovascular',
+  'lymphatic',
+  'nervous',
+  'respiratory',
+  'digestive',
+  'urinary',
+  'reproductive',
+  'endocrine',
+  'sensory',
+  'integumentary',
 ];
 
 const DEFAULT_LAYERS: LayerState = {
@@ -136,6 +155,10 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
   const [thoracicWindow, setThoracicWindow] = useState(true);
   const [compareNeighbors, setCompareNeighbors] = useState(false);
   const [collapsedRegions, setCollapsedRegions] = useState<Set<AnatomicalRegionId>>(new Set());
+  const [humanVariant, setHumanVariant] = useState<HumanVariant>('male');
+  const [humanSubSystemFilter, setHumanSubSystemFilter] = useState<'all' | HumanSubSystemId>('all');
+  const [clippingAxis, setClippingAxis] = useState<ClippingAxis>('none');
+  const [clippingPosition, setClippingPosition] = useState<number>(0.5);
 
   // Sync guided stage layers when in guided mode
   useEffect(() => {
@@ -169,6 +192,12 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
       const meta = getStructureById(resolvedId);
       if (meta && meta.speciesId === speciesId) {
         setSelectedStructureId(resolvedId);
+        if (speciesId === 'human' && meta.sexVariant) {
+          setHumanVariant(meta.sexVariant);
+        }
+        if (speciesId === 'human' && meta.subSystem) {
+          setHumanSubSystemFilter((prev) => (prev === 'all' || prev === meta.subSystem ? prev : 'all'));
+        }
         setLayerState((prev) => ({
           ...prev,
           [meta.system]: 'visible',
@@ -189,6 +218,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
     setExplodeFactor(0);
     setTourActive(false);
     setCollapsedRegions(new Set());
+    setHumanSubSystemFilter('all');
+    setClippingAxis('none');
+    setClippingPosition(0.5);
     if (!initialStructureId) {
       setSelectedStructureId(null);
     }
@@ -277,6 +309,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
     setGhostedStructureIds([]);
     setCompareNeighbors(false);
     setExplodeFactor(0);
+    setHumanSubSystemFilter('all');
+    setClippingAxis('none');
+    setClippingPosition(0.5);
     setLayerState({ ...DEFAULT_LAYERS });
     setDissectionDepth(100);
     viewportRef.current?.setCameraPreset('iso');
@@ -284,15 +319,21 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
   const filteredStructures = useMemo(() => {
     const q = normalizeSearchText(searchQuery);
-    if (!q) return structures;
     return structures.filter((s) => {
+      if (speciesId === 'human') {
+        if (s.sexVariant && s.sexVariant !== humanVariant) return false;
+        if (humanSubSystemFilter !== 'all' && s.subSystem && s.subSystem !== humanSubSystemFilter) {
+          return false;
+        }
+      }
+      if (!q) return true;
       const text = getStructureText(s.id);
       const hay = normalizeSearchText(
         `${text?.name ?? ''} ${s.scientificName} ${t(`systems.${s.system}`)} ${t(`regions.${s.region}`)}`,
       );
       return hay.includes(q);
     });
-  }, [structures, searchQuery, getStructureText, t]);
+  }, [structures, searchQuery, getStructureText, t, speciesId, humanVariant, humanSubSystemFilter]);
 
   const groupedByRegion = useMemo(() => {
     const map = new Map<AnatomicalRegionId, AnatomicalStructureMeta[]>();
@@ -719,12 +760,98 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             </div>
           )}
 
+          {/* Human-Specific Variant, 13 Sub-System Filter & 3-Axis Clipping Planes */}
+          {speciesId === 'human' && (
+            <div className="space-y-2.5 pb-4 border-b border-slate-200">
+              <div className="space-y-1">
+                <p className="text-[11px] font-semibold text-slate-700">
+                  {t('humanVariant.label')}
+                </p>
+                <div className="grid grid-cols-2 gap-1 p-0.5 bg-slate-100 rounded-lg">
+                  {(['male', 'female'] as HumanVariant[]).map((v) => (
+                    <button
+                      key={v}
+                      type="button"
+                      onClick={() => setHumanVariant(v)}
+                      className={`py-1 text-[11px] font-medium rounded-md transition-colors cursor-pointer ${
+                        humanVariant === v
+                          ? 'bg-white text-teal-800 shadow-sm'
+                          : 'text-slate-600 hover:text-slate-900'
+                      }`}
+                    >
+                      {t(`humanVariant.${v}`)}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-1">
+                <select
+                  value={humanSubSystemFilter}
+                  onChange={(e) =>
+                    setHumanSubSystemFilter(e.target.value as 'all' | HumanSubSystemId)
+                  }
+                  aria-label={t('humanSubSystems.all')}
+                  className="w-full px-2.5 py-1.5 text-xs font-medium bg-slate-50 border border-slate-200 rounded-lg text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-600"
+                >
+                  <option value="all">{t('humanSubSystems.all')}</option>
+                  {HUMAN_SUBSYSTEMS.map((sub) => (
+                    <option key={sub} value={sub}>
+                      {t(`humanSubSystems.${sub}`)}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="space-y-1.5">
+                <p className="text-[11px] font-semibold text-slate-700">
+                  {t('clippingPlanes.label')}
+                </p>
+                <div className="grid grid-cols-4 gap-1">
+                  {(['none', 'sagittal', 'coronal', 'axial'] as ClippingAxis[]).map((ax) => (
+                    <button
+                      key={ax}
+                      type="button"
+                      onClick={() => setClippingAxis(ax)}
+                      className={`py-1 px-1 text-[10px] font-medium rounded transition-colors truncate cursor-pointer ${
+                        clippingAxis === ax
+                          ? 'bg-teal-700 text-white'
+                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                      }`}
+                    >
+                      {t(`clippingPlanes.${ax}`)}
+                    </button>
+                  ))}
+                </div>
+                {clippingAxis !== 'none' && (
+                  <div className="space-y-1 pt-0.5">
+                    <div className="flex items-center justify-between text-[11px] text-slate-600">
+                      <span>{t('clippingPlanes.position')}</span>
+                      <span className="font-mono-tabular">
+                        {Math.round(clippingPosition * 100)}%
+                      </span>
+                    </div>
+                    <input
+                      type="range"
+                      min={0}
+                      max={100}
+                      value={Math.round(clippingPosition * 100)}
+                      onChange={(e) => setClippingPosition(Number(e.target.value) / 100)}
+                      aria-label={t('clippingPlanes.position')}
+                      className="w-full accent-teal-700"
+                    />
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
           {/* Bilingual Search & Region-Grouped Structure Tree */}
           <div className="space-y-2 flex-1 min-h-[190px] flex flex-col">
             <div className="flex items-center justify-between text-[11px] text-slate-500">
               <span className="font-semibold text-slate-700">{t('explorer.treeView')}</span>
               <span className="tabular-nums font-medium text-teal-700">
-                {structures.length} {t('explorer.structureCount')}
+                {filteredStructures.length} {t('explorer.structureCount')}
               </span>
             </div>
 
@@ -828,6 +955,10 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             explodeFactor={explodeFactor}
             quality={quality}
             learningLevel={learningLevel}
+            humanVariant={humanVariant}
+            humanSubSystemFilter={humanSubSystemFilter}
+            clippingAxis={clippingAxis}
+            clippingPosition={clippingPosition}
             onSelectStructure={(id) => {
               setTourActive(false);
               handleSelectStructure(id);
@@ -836,10 +967,10 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             onUserInteraction={() => setTourActive(false)}
           />
 
-          {/* Top-center non-blur hover / tour banner */}
+          {/* Top-end non-blur hover / tour banner (keeps clear of top-start selected badge) */}
           {(hoveredText || tourActive) && (
-            <div className="absolute top-3 left-1/2 -translate-x-1/2 z-10 pointer-events-none max-w-[90%]">
-              <div className="px-3.5 py-1.5 rounded-lg bg-white/95 border border-slate-200 text-xs font-medium text-slate-800 shadow-sm truncate">
+            <div className="absolute top-3 end-3 z-10 pointer-events-none max-w-[46%]">
+              <div className="px-3 py-1.5 rounded-lg bg-white/95 border border-slate-200 text-xs font-medium text-slate-800 shadow-sm truncate">
                 {tourActive ? t('explorer.tourActive') : hoveredText?.name}
               </div>
             </div>
@@ -940,6 +1071,15 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
               {/* Part-level Dissection Actions */}
               <div className="flex flex-wrap items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => viewportRef.current?.focusStructure(selectedMeta.id)}
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100 rounded-lg transition-colors cursor-pointer"
+                >
+                  <Compass className="w-3.5 h-3.5" />
+                  <span>{t('camera.reset')}</span>
+                </button>
+
                 <button
                   type="button"
                   onClick={() =>

@@ -1,5 +1,12 @@
 # Visual Quality and Anatomical Realism Standards
 
+## 3D Labeling, Leader Lines & Cross-Section Readability (Session 8)
+- Selected structure labels must **never** be silently dropped when rotating, zooming, panning, resizing, or slicing with a clipping plane.
+- Render crisp SVG leader lines connecting the projected 3D anchor dot (`anchorX`, `anchorY`) to a safe-margin clamped card (dashed line when clipped or off-screen).
+- Display a persistent top-start RTL-safe Selected Structure readout badge (`showSelectedBadge`, disabled during unanswered `identify-3d` quizzes) opposite the top-end hover/tour banner.
+- When a clipping plane is active (Human `sagittal` / `coronal` / `axial`), display a subtle wireframe cut-plane outline and filter raycast hits on the invisible clipped half so deep internal structures remain clickable.
+- Human skin uses `'human-skin'` surface variant (`roughness: 0.68`, `clearcoat: 0.08`, `sheen: 0.18`); selected tissue structures use teal emissive lift (`0.28`).
+
 ## Acceptable Realism Bar
 - **Mammals (Dog, Cat, future mammals)**: Real scan-reconstructed or veterinary-sculpted multi-layer GLBs aligned to a single coordinate frame (`Y` up, floor `y = 0`, facing `-Z`, animal's left `-X`, metric scale). Do NOT substitute primitive procedural blobs for mammalian species when real open-license models exist.
 - **Fish (Salmon)**: High-detail morphometric lofted geometry with rayed 3D fins, W-shaped myomeres, scale clearcoat texture, and aligned internal organs — honestly labeled `educational-schematic`.

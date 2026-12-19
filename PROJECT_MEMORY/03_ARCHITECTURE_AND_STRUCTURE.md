@@ -1,5 +1,7 @@
 # Architecture and Directory Structure
 
+> **Session 8 Update (2026-12-19)**: Added **Human (*Homo sapiens*)** as the 7th live creature: `src/anatomy/humanAssetMapping.ts`, `humanZaCatalogData.json` (1,643 canonical Z-Anatomy entries), `humanZaCatalog.ts`, `humanMacroSpecs.ts` (153 macro/intermediate nodes), `humanHierarchy.ts`, `src/viewer/humanSupplementBuilder.ts` (procedural skin & female reproductive supplements), `src/education/humanLearningPath.ts` (30 lessons / 36 quizzes), and `src/i18n/locales/{fr,ar}/{human_anatomy,human_learning}.json`. `AnatomyViewerEngine` gained clipping-aware raycasting, a `LineLoop` cut-plane frame helper, lazy module streaming (`public/models/human/*.glb`), and safe-margin `ProjectedAnnotation` anchors (`anchorX`, `anchorY`, `offscreen`, `isClipped`). `AnatomyViewport` gained an SVG leader-line layer and persistent `showSelectedBadge` readout.
+
 ## High-Level Architecture
 Single-page React + TypeScript + Vite application with a decoupled imperative Three.js viewer engine (`AnatomyViewerEngine`), JSON-driven bilingual content, and modular per-species anatomy hierarchies.
 

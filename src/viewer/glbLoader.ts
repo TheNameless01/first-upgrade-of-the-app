@@ -2,14 +2,22 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
-import type { AnatomicalSystemId, TissueKind } from '../types/anatomy';
-import { TissueMaterialCache } from './materials';
+import type {
+  AnatomicalSystemId,
+  HumanSubSystemId,
+  HumanVariant,
+  TissueKind,
+} from '../types/anatomy';
+import { TissueMaterialCache, type TissueSurfaceVariant } from './materials';
 
 export interface ResolvedMeshMeta {
   structureId: string;
   system: AnatomicalSystemId;
+  subSystem?: HumanSubSystemId;
+  sexVariant?: HumanVariant;
   tissueKind?: TissueKind;
   colorHex?: string;
+  surfaceVariant?: TissueSurfaceVariant;
 }
 
 export type MeshMetaResolver = (
@@ -35,8 +43,12 @@ function appendLoadedSceneMeshes(
   materialCache: TissueMaterialCache,
   pooledGlbMaterials: Map<string, THREE.Material>,
   resolver?: MeshMetaResolver,
+  options?: { rotateY180?: boolean },
 ) {
   const collectedMeshes: { mesh: THREE.Mesh; worldMatrix: THREE.Matrix4 }[] = [];
+  const rotY180 = options?.rotateY180
+    ? new THREE.Matrix4().makeRotationY(Math.PI)
+    : null;
   gltfScene.updateMatrixWorld(true);
 
   gltfScene.traverse((child) => {
@@ -52,7 +64,10 @@ function appendLoadedSceneMeshes(
       return;
     }
 
-    collectedMeshes.push({ mesh: child, worldMatrix: child.matrixWorld.clone() });
+    const wm = rotY180
+      ? rotY180.clone().multiply(child.matrixWorld)
+      : child.matrixWorld.clone();
+    collectedMeshes.push({ mesh: child, worldMatrix: wm });
   });
 
   for (const { mesh, worldMatrix } of collectedMeshes) {
@@ -81,6 +96,7 @@ function appendLoadedSceneMeshes(
         resolved.colorHex,
         hasVertexColor,
         hasFibre,
+        resolved.surfaceVariant ?? 'default',
       );
     } else if (!Array.isArray(mesh.material) && mesh.material) {
       const matKey = mesh.material.name || mesh.material.uuid;
@@ -103,11 +119,13 @@ function appendLoadedSceneMeshes(
     mesh.userData.meshName = rawName;
     mesh.userData.structureId = resolved.structureId;
     mesh.userData.system = resolved.system;
+    if (resolved.subSystem) mesh.userData.subSystem = resolved.subSystem;
+    if (resolved.sexVariant) mesh.userData.sexVariant = resolved.sexVariant;
     mesh.userData.tissueKind = resolved.tissueKind;
     mesh.userData.baseColorHex = resolved.colorHex;
     mesh.userData.hasVertexColor = hasVertexColor;
     mesh.userData.hasFibre = hasFibre;
-    mesh.userData.surfaceVariant = 'default';
+    mesh.userData.surfaceVariant = resolved.surfaceVariant ?? 'default';
     mesh.userData.baseMaterial = mesh.material;
     targetRoot.add(mesh);
   }
@@ -150,13 +168,14 @@ export async function loadSystemLayerGLB(
   url: string,
   materialCache: TissueMaterialCache,
   resolver?: MeshMetaResolver,
+  options?: { rotateY180?: boolean; groupName?: string },
 ): Promise<THREE.Group> {
   const { loader, dracoLoader } = configureGLTFLoader();
   const pooledGlbMaterials = new Map<string, THREE.Material>();
   try {
     const gltf = await loader.loadAsync(url);
     const sysGroup = new THREE.Group();
-    sysGroup.name = `layer-${system}`;
+    sysGroup.name = options?.groupName ?? `layer-${system}`;
     appendLoadedSceneMeshes(
       gltf.scene,
       sysGroup,
@@ -164,6 +183,7 @@ export async function loadSystemLayerGLB(
       materialCache,
       pooledGlbMaterials,
       resolver,
+      options,
     );
     return sysGroup;
   } finally {

@@ -1,5 +1,13 @@
 # Known Problems and Things the User Dislikes
 
+## Resolved in Session 8 (2026-12-19 — Human Quality Upgrade)
+- **Missing Human Profile Plate (RESOLVED)**: `src/assets/images/human_anatomy_plate_1797676140197.jpg` existed on disk but was never imported into `src/creatures/registry.ts`; now assigned as `plateImage: humanPlate`.
+- **Dev-Only `/src/assets/` Path in `HomeView` (RESOLVED)**: Replaced hardcoded Dog hero URL with `getCreatureById('dog')?.plateImage` so Vite bundles all editorial plates into `dist/assets/`.
+- **Clipping Plane Raycast Occlusion Bug (RESOLVED)**: `pickStructureAtPointer()` previously intersected invisible clipped-away halves of meshes when a Human clipping plane was active; now skips hits with `clipPlane.distanceToPoint(hit.point) < -0.0005`.
+- **Disappearing 3D Labels (RESOLVED)**: `emitProjectedAnnotations()` previously dropped off-screen pins and omitted anchor/viewport/state keys from `lastProjectedKey`. Now clamps selected pins inside safe margins with SVG leader lines, adds a persistent RTL-safe Selected Structure readout badge (`showSelectedBadge`), refreshes on resize/clipping, and auto-loads `joints`/`lymphatic` GLBs when picked in Beginner mode.
+- **FR/AR `human_anatomy.json` Regex Corruption & Mistranslations (RESOLVED)**: Repaired 1,193 French regex-corrupted strings across 761 entries (`muscleétacarpe`, `latéraléraléral`, `antérieurérieur`, etc.), 67 unbalanced `(` names in FR/AR + 19 in `humanZaCatalogData.json`, 90 `*` markers, `Lat_Fis-*`/`interm_prim-Jensen`, `//`/`''`, and 28 Arabic bronchus mistranslations (`قصبة هوائية` → `شعبة هوائية`).
+- **Human Placeholder Warning (RESOLVED)**: All 7 real Draco Z-Anatomy GLB modules are now registered and validated (`2,322 structures | 0 errors | 0 warnings`).
+
 ## Resolved in Sessions 3–7 (2026-12-18 to 2026-12-19)
 - **Cat Missing Visible Heart (RESOLVED — Session 3)**: Root cause proven via Node Meshopt decode + 3D triangle raycasting — `cat_visceral_heart` (5,002 verts / 10,000 tris) **was present and properly mapped** in `visceral.glb`, but opaque lungs occluded it. Fixed via default **Cardiac Window** translucent lungs (`opacity: 0.24`/`0.22`, `depthWrite: false`), toggle, click-through, and lesson/quiz `ghostStructureIds`.
 - **Editorial Plate Static Bundling (RESOLVED — Session 3)**: Converted `/src/assets/images/*.jpg` paths in `src/creatures/registry.ts` to static ES imports emitted into `dist/assets/`.

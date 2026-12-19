@@ -705,10 +705,21 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                   ? [activeQuestion.targetStructureId]
                   : []
               }
+              showSelectedBadge={
+                answered ||
+                (activeQuestion.type !== 'identify-3d' &&
+                  activeQuestion.autoFocus === 'on-load')
+              }
               thoracicWindow={true}
               explodeFactor={0}
               quality={quality}
               learningLevel={activeLevel}
+              humanVariant={
+                speciesId === 'human' &&
+                getStructureById(activeQuestion.targetStructureId)?.sexVariant === 'female'
+                  ? 'female'
+                  : 'male'
+              }
               onSelectStructure={(id) => {
                 if (activeQuestion.type === 'identify-3d' && id && !answered) {
                   finalizeAnswer(id === activeQuestion.targetStructureId, id);

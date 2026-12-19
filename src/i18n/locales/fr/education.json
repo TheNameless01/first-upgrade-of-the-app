@@ -131,6 +131,28 @@
         "summary": "Superposez la robe et les quatre sabots cornés uniques au-dessus des couches internes translucides.",
         "hint": "Activez le mode Fantôme pour aligner les os distaux à l'intérieur des sabots."
       }
+    },
+    "human": {
+      "1": {
+        "title": "Étape 1 — Squelette et articulations bipèdes",
+        "summary": "Explorez les 206 os humains, la colonne vertébrale en double S et les articulations synoviales porteuses.",
+        "hint": "Utilisez le filtre de sous-système pour isoler les articulations et ligaments."
+      },
+      "2": {
+        "title": "Étape 2 — Musculature et posture verticale",
+        "summary": "Superposez les chaînes musculaires squelettiques, du diaphragme respiratoire aux quadriceps et fessiers.",
+        "hint": "Activez le mode Coupe anatomique (coronale ou sagittale) pour voir les plans profonds."
+      },
+      "3": {
+        "title": "Étape 3 — Viscères, réseaux nerveux et endocriniens",
+        "summary": "Découvrez le cœur, les vaisseaux, le cerveau, les poumons, le système digestif, lymphatique, urinaire et reproducteur.",
+        "hint": "Basculez entre variante Masculine et Féminine pour comparer l'anatomie pelvienne."
+      },
+      "4": {
+        "title": "Étape 4 — Enveloppe tégumentaire",
+        "summary": "Affichez la peau, les phanères (ongles et cheveux) et la coupe histologique au-dessus des couches internes.",
+        "hint": "Passez la peau en mode Fantôme pour situer précisément chaque organe dans le corps."
+      }
     }
   },
   "lessons": {

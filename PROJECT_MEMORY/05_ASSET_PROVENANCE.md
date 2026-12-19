@@ -79,10 +79,23 @@ All three plates are now emitted with content hashes into `dist/assets/` during 
 - **Implementation**: Built multi-layer TypeScript procedural model (`src/viewer/frogBuilder.ts`, `format: 'procedural-ts'`, `accuracyStatus: 'educational-schematic'`, `sourceRefIds: ['ref-procedural']`) adapted from the MIT ranid rig morphometrics (`180°` Y-rotated into Anatomia Atlas `-Z` forward frame, `S = 6.5x`). 257 meshes, 62 sculpted leaf `structureId`s, 30,220 / 42,540 / 68,748 tris (`low` / `medium` / `high`).
 - **Plate**: `src/assets/images/frog_anatomy_plate_1797618859005.jpg` (586 KB bundled into `dist/assets/` via static ES import).
 
-## All 6 Bundled Editorial Plates (`dist/assets/`)
-- `dog_anatomy_plate_1797608773605.jpg` (818 KB)
-- `salmon_anatomy_plate_1797608772675.jpg` (701 KB)
-- `cat_anatomy_plate_1797615742975.jpg` (491 KB)
-- `cow_anatomy_plate_1797617189138.jpg` (649 KB)
-- `horse_anatomy_plate_1797617488120.jpg` (559 KB)
-- `frog_anatomy_plate_1797618859005.jpg` (586 KB)
+## Human (*Homo sapiens*) — `public/models/human/` (19 MB, 2,827 raw nodes, 7 Draco GLBs) + `humanSupplementBuilder.ts`
+- **Source & Mixed Licenses** (documented in `public/models/human/License.txt` and `src/anatomy/manifest.ts`):
+  - `skeletal.glb` (1.8M, 277 nodes), `joints.glb` (901K, 349 nodes), `muscular.glb` (4.3M, 669 nodes), `cardiovascular.glb` (5.4M, 676 nodes), `lymphatic.glb` (410K, 158 nodes), `nervous.glb` (3.7M, 580 nodes), `visceral.glb` (1.8M, 118 nodes).
+  - Upstream origins: Z-Anatomy (`CC-BY-SA 4.0`), BodyParts3D (`CC-BY-SA 2.1 Japan`), University of Dundee CAHID (`CC-BY 4.0` & Inner Ear `CC-BY-NC-SA 4.0`), and lissiecowley Kidney (`CC-BY-NC 4.0`).
+  - Procedural supplements (`human-procedural-supplements`, `MIT`, `educational-schematic`): translucent skin envelope and female reproductive organs (uterus, cervix, uterine tubes, ovaries, vagina, vulva).
+- **Editorial Plate**: `src/assets/images/human_anatomy_plate_1797676140197.jpg` (static ES import `humanPlate` bundled into `dist/assets/`).
+- **Session 8 Repo Re-Audit (via web search)**:
+  - `nqwrc/3d-anatomy`: Verified flattened-graph + `extras.za_name` + shared-material-cloning pattern already aligned with our engine; `systems.json` structure-index sync matches `validate-content.mjs`.
+  - `elvarofficial/teardown`: Confirmed `THREE.Plane` cutaway techniques (our engine already applies clipping planes to active and override materials + `clipShadows = true` and pre-compiles shaders on load). No human 3D assets in repo.
+  - `Ketbome/vet-atlas`: Veterinary species only (`dog`, `cat`, `cow`, `horse`); no human GLBs.
+  - `majidmanzarpour/threejs-procedural-animals`: Procedural non-human animals only (MIT); no human GLBs.
+
+## All 7 Bundled Editorial Plates (`dist/assets/`)
+- `dog_anatomy_plate_1797608773605.jpg` (now ES-imported in `HomeView` hero too)
+- `salmon_anatomy_plate_1797608772675.jpg`
+- `cat_anatomy_plate_1797615742975.jpg`
+- `cow_anatomy_plate_1797617189138.jpg`
+- `horse_anatomy_plate_1797617488120.jpg`
+- `frog_anatomy_plate_1797618859005.jpg`
+- `human_anatomy_plate_1797676140197.jpg`

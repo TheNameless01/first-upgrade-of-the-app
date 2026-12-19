@@ -10,6 +10,7 @@ import { COW_ADAPTIVE_QUIZZES, COW_LEARNING_PATH } from './cowLearningPath';
 import { DOG_ADAPTIVE_QUIZZES, DOG_LEARNING_PATH } from './dogLearningPath';
 import { FROG_ADAPTIVE_QUIZZES, FROG_LEARNING_PATH } from './frogLearningPath';
 import { HORSE_ADAPTIVE_QUIZZES, HORSE_LEARNING_PATH } from './horseLearningPath';
+import { HUMAN_ADAPTIVE_QUIZZES, HUMAN_LEARNING_PATH } from './humanLearningPath';
 import { SALMON_ADAPTIVE_QUIZZES, SALMON_LEARNING_PATH } from './salmonLearningPath';
 
 export const GUIDED_STAGES: Record<number, { layers: LayerState; highlightSystem: 'skeleton' | 'muscles' | 'organs' | 'skin' }> = {
@@ -104,6 +105,16 @@ export const GUIDED_TOURS: Record<string, GuidedTourStep[]> = {
     { structureId: 'frog-org-liver', system: 'organs', preset: 'iso', durationMs: 3200 },
     { structureId: 'frog-skin-webbed-feet', system: 'skin', preset: 'iso', durationMs: 3200 },
   ],
+  human: [
+    { structureId: 'human-skel-cranium', system: 'skeleton', preset: 'front', durationMs: 3200 },
+    { structureId: 'human-skel-femur', system: 'skeleton', preset: 'iso', durationMs: 3200 },
+    { structureId: 'human-joint-knee', system: 'skeleton', preset: 'right', durationMs: 3200 },
+    { structureId: 'human-musc-quadriceps', system: 'muscles', preset: 'front', durationMs: 3200 },
+    { structureId: 'human-cv-left-ventricle', system: 'organs', preset: 'front', durationMs: 3200 },
+    { structureId: 'human-resp-right-lung', system: 'organs', preset: 'iso', durationMs: 3200 },
+    { structureId: 'human-nerv-frontal-lobe', system: 'organs', preset: 'left', durationMs: 3200 },
+    { structureId: 'human-skin-body', system: 'skin', preset: 'iso', durationMs: 3200 },
+  ],
 };
 
 export const LESSONS: LessonModule[] = [
@@ -113,6 +124,7 @@ export const LESSONS: LessonModule[] = [
   ...COW_LEARNING_PATH,
   ...HORSE_LEARNING_PATH,
   ...FROG_LEARNING_PATH,
+  ...HUMAN_LEARNING_PATH,
 ];
 
 export const QUIZZES: QuizQuestion[] = [
@@ -122,6 +134,7 @@ export const QUIZZES: QuizQuestion[] = [
   ...COW_ADAPTIVE_QUIZZES,
   ...HORSE_ADAPTIVE_QUIZZES,
   ...FROG_ADAPTIVE_QUIZZES,
+  ...HUMAN_ADAPTIVE_QUIZZES,
 ];
 
 export const ACHIEVEMENTS: AchievementDef[] = [

@@ -257,6 +257,9 @@
       "sensory": "Système nerveux et sensoriel",
       "skeleton": "Système squelettique",
       "muscles": "Système musculaire",
+      "endocrine": "Système endocrinien",
+      "lymphatic": "Système lymphatique",
+      "reproductive": "Système reproducteur",
       "integration": "Synthèse et intégration"
     }
   },
@@ -290,5 +293,34 @@
     "colLicense": "Licence",
     "colAccuracy": "Exactitude",
     "colStatus": "État"
+  },
+  "humanSubSystems": {
+    "all": "Tous les sous-systèmes (13)",
+    "skeletal": "Squelettique",
+    "joints": "Articulations et ligaments",
+    "muscular": "Musculaire",
+    "cardiovascular": "Cardiovasculaire",
+    "lymphatic": "Lymphatique et immunitaire",
+    "nervous": "Nerveux",
+    "respiratory": "Respiratoire",
+    "digestive": "Digestif",
+    "urinary": "Urinaire",
+    "reproductive": "Reproducteur",
+    "endocrine": "Endocrinien",
+    "sensory": "Organes des sens",
+    "integumentary": "Tégumentaire (peau)"
+  },
+  "humanVariant": {
+    "label": "Variante anatomique",
+    "male": "Masculin",
+    "female": "Féminin"
+  },
+  "clippingPlanes": {
+    "label": "Coupe anatomique",
+    "none": "Aucune",
+    "sagittal": "Sagittale",
+    "coronal": "Coronale",
+    "axial": "Axiale",
+    "position": "Position"
   }
 }

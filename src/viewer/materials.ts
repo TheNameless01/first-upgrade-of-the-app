@@ -415,7 +415,8 @@ export type TissueSurfaceVariant =
   | 'frog-skin'
   | 'frog-eye'
   | 'frog-membrane'
-  | 'wet-organ';
+  | 'wet-organ'
+  | 'human-skin';
 
 export interface TissueMaterialTextures {
   map?: THREE.Texture | null;
@@ -688,6 +689,12 @@ export function createTissueMaterial(
     finish.sheen = 0.12;
     finish.sheenRoughness = 0.6;
     side = THREE.DoubleSide;
+  } else if (surfaceVariant === 'human-skin') {
+    finish.roughness = 0.68;
+    finish.clearcoat = 0.08;
+    finish.clearcoatRoughness = 0.52;
+    finish.sheen = 0.18;
+    finish.sheenRoughness = 0.7;
   } else if (surfaceVariant === 'wet-organ') {
     finish.roughness = 0.42;
     finish.clearcoat = 0.26;

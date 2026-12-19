@@ -12,8 +12,8 @@
     },
     "human": {
       "name": "Être humain",
-      "description": "Primates bipèdes à station verticale. Architecture prête pour intégrer les modèles anatomiques Z-Anatomy / BodyParts3D (licence CC-BY-NC-SA 4.0).",
-      "missingNote": "Les 7 fichiers GLB Z-Anatomy avec Draco ne sont pas encore inclus dans /public/models/humans/."
+      "description": "Anatomie humaine complète issue de Z-Anatomy / BodyParts3D (7 modules Draco : squelette, articulations, muscles, système cardiovasculaire, lymphatique, nerveux et viscères) complétée par l'enveloppe tégumentaire et les organes reproducteurs féminins. Explorez 13 sous-systèmes, basculez entre variantes masculine et féminine et utilisez les coupes anatomiques 3 axes.",
+      "missingNote": ""
     },
     "frog": {
       "name": "Grenouille rousse",

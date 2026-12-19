@@ -257,6 +257,9 @@
       "sensory": "الجهاز العصبي والحسي",
       "skeleton": "الجهاز الهيكلي",
       "muscles": "الجهاز العضلي",
+      "endocrine": "جهاز الغدد الصماء",
+      "lymphatic": "الجهاز اللمفاوي",
+      "reproductive": "الجهاز التناسلي",
       "integration": "التكامل والتوليف"
     }
   },
@@ -290,5 +293,34 @@
     "colLicense": "الترخيص",
     "colAccuracy": "الدقة",
     "colStatus": "الحالة"
+  },
+  "humanSubSystems": {
+    "all": "جميع الأجهزة الفرعية (١٣)",
+    "skeletal": "الجهاز الهيكلي",
+    "joints": "المفاصل والأربطة",
+    "muscular": "الجهاز العضلي",
+    "cardiovascular": "الجهاز القلبي الوعائي",
+    "lymphatic": "الجهاز اللمفاوي والمناعي",
+    "nervous": "الجهاز العصبي",
+    "respiratory": "الجهاز التنفسي",
+    "digestive": "الجهاز الهضمي",
+    "urinary": "الجهاز البولي",
+    "reproductive": "الجهاز التناسلي",
+    "endocrine": "جهاز الغدد الصماء",
+    "sensory": "أعضاء الحواس",
+    "integumentary": "الجهاز الغطائي (الجلد)"
+  },
+  "humanVariant": {
+    "label": "النموذج التشريحي",
+    "male": "ذكري",
+    "female": "أنثوي"
+  },
+  "clippingPlanes": {
+    "label": "مستوى القص التشريحي",
+    "none": "بلا",
+    "sagittal": "سهمي",
+    "coronal": "إكليلي",
+    "axial": "محوري",
+    "position": "الموضع"
   }
 }

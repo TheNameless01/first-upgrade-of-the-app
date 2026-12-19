@@ -31,6 +31,10 @@ try {
   const arAnatomy = readJson('src/i18n/locales/ar/anatomy.json');
   const frEducation = readJson('src/i18n/locales/fr/education.json');
   const arEducation = readJson('src/i18n/locales/ar/education.json');
+  const frHumanAnatomy = readJson('src/i18n/locales/fr/human_anatomy.json');
+  const arHumanAnatomy = readJson('src/i18n/locales/ar/human_anatomy.json');
+  const frHumanLearning = readJson('src/i18n/locales/fr/human_learning.json');
+  const arHumanLearning = readJson('src/i18n/locales/ar/human_learning.json');
 
   // 1. Verify key parity FR <-> AR across all locale files
   const checkKeyParity = (objA, objB, prefix = '') => {
@@ -53,6 +57,8 @@ try {
   checkKeyParity(frCommon, arCommon, 'common');
   checkKeyParity(frAnatomy, arAnatomy, 'anatomy');
   checkKeyParity(frEducation, arEducation, 'education');
+  checkKeyParity(frHumanAnatomy, arHumanAnatomy, 'human_anatomy');
+  checkKeyParity(frHumanLearning, arHumanLearning, 'human_learning');
 
   // 2. Verify structure translations & levels in anatomy.json
   const structures = Object.keys(frAnatomy.structures || {});
@@ -109,6 +115,46 @@ try {
     }
   }
 
+  // 3b. Parse Human macro specs & Z-Anatomy leaf catalog
+  const humanMacroSrc = fs.readFileSync(path.join(root, 'src/anatomy/humanMacroSpecs.ts'), 'utf8');
+  for (const block of humanMacroSrc.split(/\{\s*\n\s*id:\s*'/).slice(1)) {
+    const id = block.slice(0, block.indexOf("'"));
+    if (!id.startsWith('human-')) continue;
+    if (seenIds.has(id)) error(`Duplicate structure ID in humanMacroSpecs: ${id}`);
+    seenIds.add(id);
+    const parentMatch = block.match(/parentId:\s*'([^']+)'/);
+    const visibleMatch = block.match(/visibleInLevels:\s*\[([^\]]+)\]/);
+    const visibleInLevels = visibleMatch
+      ? [...visibleMatch[1].matchAll(/'([^']+)'/g)].map((m) => m[1])
+      : [];
+    structureMap.set(id, { id, parentId: parentMatch ? parentMatch[1] : undefined, visibleInLevels });
+    if (!frHumanAnatomy[id]) error(`Human structure "${id}" missing from FR human_anatomy.json`);
+    if (!arHumanAnatomy[id]) error(`Human structure "${id}" missing from AR human_anatomy.json`);
+  }
+
+  const humanZaEntries = readJson('src/anatomy/humanZaCatalogData.json');
+  for (const entry of humanZaEntries) {
+    const id = entry.id;
+    const parentId = entry.parentId;
+    if (seenIds.has(id)) error(`Duplicate structure ID in humanZaCatalog: ${id}`);
+    seenIds.add(id);
+    structureMap.set(id, { id, parentId, visibleInLevels: ['advanced'] });
+    if (!frHumanAnatomy[id]) error(`Human leaf "${id}" missing from FR human_anatomy.json`);
+    if (!arHumanAnatomy[id]) error(`Human leaf "${id}" missing from AR human_anatomy.json`);
+  }
+
+  for (const [sid, frS] of Object.entries(frHumanAnatomy)) {
+    const arS = arHumanAnatomy[sid];
+    for (const reqField of ['name', 'location', 'function', 'importance']) {
+      if (!frS?.[reqField]) error(`Missing FR field "${reqField}" on human structure ${sid}`);
+      if (!arS?.[reqField]) error(`Missing AR field "${reqField}" on human structure ${sid}`);
+    }
+    for (const lvl of ['beginner', 'intermediate', 'advanced']) {
+      if (!frS?.levels?.[lvl]) error(`Missing FR level "${lvl}" on human structure ${sid}`);
+      if (!arS?.levels?.[lvl]) error(`Missing AR level "${lvl}" on human structure ${sid}`);
+    }
+  }
+
   // Verify parentId integrity
   for (const [id, info] of structureMap.entries()) {
     if (info.parentId && !structureMap.has(info.parentId)) {
@@ -143,6 +189,31 @@ try {
         error(`Quiz "${qid}" targets unknown structure "${targetMatch[1]}"`);
       } else if (!targetInfo.visibleInLevels.includes(lvlMatch[1])) {
         error(`Quiz "${qid}" target "${targetMatch[1]}" is not visible at level "${lvlMatch[1]}"`);
+      }
+    }
+  }
+
+  // 4b. Verify Human lessons & quizzes in humanLearningPath.ts
+  const humanLearnSrc = fs.readFileSync(path.join(root, 'src/education/humanLearningPath.ts'), 'utf8');
+  const humanLessonIds = [...humanLearnSrc.matchAll(/id:\s*'(human-(?:beg|int|adv)-[a-z0-9-]+)'/g)].map((m) => m[1]);
+  for (const lid of humanLessonIds) {
+    if (!frHumanLearning.lessons?.[lid]) error(`Human lesson "${lid}" missing from FR human_learning.json`);
+    if (!arHumanLearning.lessons?.[lid]) error(`Human lesson "${lid}" missing from AR human_learning.json`);
+  }
+  const humanQuizBlocks = humanLearnSrc.split(/id:\s*'(human-q-(?:beg|int|adv)-\d+)'/).slice(1);
+  for (let i = 0; i < humanQuizBlocks.length; i += 2) {
+    const qid = humanQuizBlocks[i];
+    const body = humanQuizBlocks[i + 1] ?? '';
+    if (!frHumanLearning.quizzes?.[qid]) error(`Human quiz "${qid}" missing from FR human_learning.json`);
+    if (!arHumanLearning.quizzes?.[qid]) error(`Human quiz "${qid}" missing from AR human_learning.json`);
+    const lvlMatch = body.match(/level:\s*'([^']+)'/);
+    const targetMatch = body.match(/targetStructureId:\s*'([^']+)'/);
+    if (lvlMatch && targetMatch) {
+      const targetInfo = structureMap.get(targetMatch[1]);
+      if (!targetInfo) {
+        error(`Human quiz "${qid}" targets unknown structure "${targetMatch[1]}"`);
+      } else if (!targetInfo.visibleInLevels.includes(lvlMatch[1])) {
+        error(`Human quiz "${qid}" target "${targetMatch[1]}" is not visible at level "${lvlMatch[1]}"`);
       }
     }
   }

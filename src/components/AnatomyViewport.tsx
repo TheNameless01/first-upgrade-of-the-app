@@ -3,6 +3,9 @@ import { getStructureById } from '../anatomy/structures';
 import { useI18n } from '../i18n/I18nProvider';
 import type {
   CameraPreset,
+  ClippingAxis,
+  HumanSubSystemId,
+  HumanVariant,
   LayerState,
   LearningLevel,
   ProjectedAnnotation,
@@ -28,6 +31,11 @@ interface AnatomyViewportProps {
   explodeFactor: number;
   quality: QualityLevel;
   learningLevel: LearningLevel;
+  humanVariant?: HumanVariant;
+  humanSubSystemFilter?: 'all' | HumanSubSystemId;
+  clippingAxis?: ClippingAxis;
+  clippingPosition?: number;
+  showSelectedBadge?: boolean;
   onSelectStructure: (structureId: string | null) => void;
   onHoverStructure?: (structureId: string | null) => void;
   onUserInteraction?: () => void;
@@ -48,6 +56,11 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
       explodeFactor,
       quality,
       learningLevel,
+      humanVariant = 'male',
+      humanSubSystemFilter = 'all',
+      clippingAxis = 'none',
+      clippingPosition = 0.5,
+      showSelectedBadge = true,
       onSelectStructure,
       onHoverStructure,
       onUserInteraction,
@@ -147,51 +160,127 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
       engineRef.current?.setLearningLevel(learningLevel);
     }, [learningLevel]);
 
+    useEffect(() => {
+      engineRef.current?.setHumanVariant(humanVariant);
+    }, [humanVariant]);
+
+    useEffect(() => {
+      engineRef.current?.setHumanSubSystemFilter(humanSubSystemFilter);
+    }, [humanSubSystemFilter]);
+
+    useEffect(() => {
+      engineRef.current?.setClippingPlane(clippingAxis, clippingPosition);
+    }, [clippingAxis, clippingPosition]);
+
     return (
       <div className="relative w-full h-full bg-[#F1F5F9] overflow-hidden">
         <div ref={mountRef} className="anatomia-viewport-ltr w-full h-full" />
 
-        {/* 3D Projected Anatomical Leader Pins (zero backdrop-filter over WebGL) */}
+        {/* 3D Projected Anatomical Leader Lines & Cards (zero backdrop-filter over WebGL) */}
         {!loading && !errorCode && annotations.length > 0 && (
-          <div className="absolute inset-0 pointer-events-none z-[5] overflow-hidden">
-            {annotations.map((pin) => {
-              const text = getStructureText(pin.structureId);
-              const meta = getStructureById(pin.structureId);
-              if (!text || !meta) return null;
+          <>
+            <svg
+              aria-hidden="true"
+              className="absolute inset-0 w-full h-full pointer-events-none z-[5]"
+            >
+              {annotations.map((pin) => {
+                const ax = pin.anchorX ?? pin.x;
+                const ay = pin.anchorY ?? pin.y;
+                const stroke = pin.isSelected
+                  ? '#0F766E'
+                  : pin.isRelated
+                    ? '#D97706'
+                    : '#475569';
+                const dashed = Boolean(pin.offscreen || pin.isClipped);
+                return (
+                  <g key={`line-${pin.structureId}`}>
+                    <line
+                      x1={ax}
+                      y1={ay}
+                      x2={pin.x}
+                      y2={pin.y}
+                      stroke={stroke}
+                      strokeWidth={pin.isSelected ? 1.8 : 1.1}
+                      strokeDasharray={dashed ? '4 3' : undefined}
+                      strokeOpacity={pin.isSelected ? 0.95 : 0.72}
+                    />
+                    <circle
+                      cx={ax}
+                      cy={ay}
+                      r={pin.isSelected ? 4 : 2.8}
+                      fill={pin.isSelected ? '#0F766E' : stroke}
+                      stroke="#FFFFFF"
+                      strokeWidth={1.4}
+                    />
+                  </g>
+                );
+              })}
+            </svg>
 
-              const stemColor = pin.isSelected
-                ? 'bg-teal-700'
-                : pin.isRelated
-                  ? 'bg-amber-600'
-                  : 'bg-slate-600';
+            <div className="absolute inset-0 pointer-events-none z-[6] overflow-hidden">
+              {annotations.map((pin) => {
+                const text = getStructureText(pin.structureId);
+                const meta = getStructureById(pin.structureId);
+                if (!text || !meta) return null;
 
-              const cardStyle = pin.isSelected
-                ? 'bg-teal-700 text-white border-teal-800 shadow-sm'
-                : pin.isRelated
-                  ? 'bg-amber-50/95 text-amber-950 border-amber-400 shadow-sm'
-                  : 'bg-white/95 text-slate-800 border-slate-300 shadow-sm';
+                const cardStyle = pin.isSelected
+                  ? 'bg-teal-700 text-white border-teal-800 shadow-md ring-2 ring-white/80'
+                  : pin.isRelated
+                    ? 'bg-amber-50/95 text-amber-950 border-amber-400 shadow-sm'
+                    : 'bg-white/95 text-slate-800 border-slate-300 shadow-sm';
 
-              return (
-                <div
-                  key={pin.structureId}
-                  style={{ left: `${pin.x}px`, top: `${pin.y}px` }}
-                  className="absolute -translate-x-1/2 -translate-y-full flex flex-col items-center pointer-events-none"
-                >
-                  <button
-                    type="button"
-                    dir={dir}
-                    onClick={() => onSelectStructure(pin.structureId)}
-                    className={`pointer-events-auto px-2 py-0.5 text-[11px] font-medium rounded border max-w-[170px] truncate transition-colors cursor-pointer ${cardStyle}`}
+                return (
+                  <div
+                    key={pin.structureId}
+                    style={{ left: `${pin.x}px`, top: `${pin.y}px` }}
+                    className="absolute -translate-x-1/2 -translate-y-1/2 pointer-events-none"
                   >
-                    {text.name}
-                  </button>
-                  <div className={`w-px h-3 ${stemColor}`} />
-                  <div className={`w-1.5 h-1.5 rounded-full ${stemColor}`} />
-                </div>
-              );
-            })}
-          </div>
+                    <button
+                      type="button"
+                      dir={dir}
+                      onClick={() => onSelectStructure(pin.structureId)}
+                      title={`${text.name} — ${meta.scientificName}`}
+                      className={`pointer-events-auto px-2.5 py-1 text-[11px] font-semibold rounded-md border max-w-[205px] truncate transition-colors cursor-pointer ${cardStyle} ${
+                        pin.offscreen || pin.isClipped ? 'opacity-95 border-dashed' : ''
+                      }`}
+                    >
+                      {text.name}
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          </>
         )}
+
+        {/* Persistent Selected Structure Readout Badge (never disappears when zoomed, rotated, or clipped) */}
+        {!loading &&
+          !errorCode &&
+          showSelectedBadge &&
+          selectedStructureId &&
+          (() => {
+            const selMeta = getStructureById(selectedStructureId);
+            const selText = getStructureText(selectedStructureId);
+            if (!selMeta || !selText) return null;
+            return (
+              <div
+                dir={dir}
+                className="absolute top-3 start-3 z-[8] max-w-[44%] pointer-events-none"
+              >
+                <div className="px-3 py-1.5 rounded-lg bg-white/95 border border-teal-200 shadow-sm flex flex-col">
+                  <span className="text-xs font-semibold text-teal-900 truncate">
+                    {selText.name}
+                  </span>
+                  <span
+                    dir="ltr"
+                    className="text-[10px] italic text-slate-500 truncate text-start"
+                  >
+                    {selMeta.scientificName}
+                  </span>
+                </div>
+              </div>
+            );
+          })()}
 
         {loading && !errorCode && (
           <div className="absolute inset-0 flex items-center justify-center bg-slate-100/90 z-10 pointer-events-none">

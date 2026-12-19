@@ -17,13 +17,23 @@ import frFrogLearning from './locales/fr/frog_learning.json';
 import arFrogLearning from './locales/ar/frog_learning.json';
 import frHorseLearning from './locales/fr/horse_learning.json';
 import arHorseLearning from './locales/ar/horse_learning.json';
+import frHumanAnatomy from './locales/fr/human_anatomy.json';
+import arHumanAnatomy from './locales/ar/human_anatomy.json';
+import frHumanLearning from './locales/fr/human_learning.json';
+import arHumanLearning from './locales/ar/human_learning.json';
 import frSalmonLearning from './locales/fr/salmon_learning.json';
 import arSalmonLearning from './locales/ar/salmon_learning.json';
 
 export const LOCALE_BUNDLES = {
   fr: {
     common: frCommon,
-    anatomy: frAnatomy,
+    anatomy: {
+      ...frAnatomy,
+      structures: {
+        ...frAnatomy.structures,
+        ...frHumanAnatomy,
+      },
+    },
     education: frEducation,
     dogLearning: frDogLearning,
     salmonLearning: frSalmonLearning,
@@ -31,10 +41,17 @@ export const LOCALE_BUNDLES = {
     cowLearning: frCowLearning,
     horseLearning: frHorseLearning,
     frogLearning: frFrogLearning,
+    humanLearning: frHumanLearning,
   },
   ar: {
     common: arCommon,
-    anatomy: arAnatomy,
+    anatomy: {
+      ...arAnatomy,
+      structures: {
+        ...arAnatomy.structures,
+        ...arHumanAnatomy,
+      },
+    },
     education: arEducation,
     dogLearning: arDogLearning,
     salmonLearning: arSalmonLearning,
@@ -42,6 +59,7 @@ export const LOCALE_BUNDLES = {
     cowLearning: arCowLearning,
     horseLearning: arHorseLearning,
     frogLearning: arFrogLearning,
+    humanLearning: arHumanLearning,
   },
 } as const;
 
@@ -236,6 +254,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         bundle.cowLearning.lessons,
         bundle.horseLearning.lessons,
         bundle.frogLearning.lessons,
+        bundle.humanLearning.lessons,
       ] as Record<string, AdaptiveLessonTranslation>[];
       for (const pool of pools) {
         if (pool[lessonId]) return pool[lessonId];
@@ -254,6 +273,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         bundle.cowLearning.quizzes,
         bundle.horseLearning.quizzes,
         bundle.frogLearning.quizzes,
+        bundle.humanLearning.quizzes,
       ] as Record<string, AdaptiveQuizTranslation>[];
       for (const pool of pools) {
         if (pool[quizId]) return pool[quizId];
@@ -272,6 +292,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         bundle.cowLearning.quizzes,
         bundle.horseLearning.quizzes,
         bundle.frogLearning.quizzes,
+        bundle.humanLearning.quizzes,
       ] as Record<string, AdaptiveQuizTranslation>[];
       for (const pool of pools) {
         if (pool[quizId]?.prompt) return pool[quizId].prompt;

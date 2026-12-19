@@ -1,5 +1,15 @@
 # Creature Catalog and Anatomical Coverage
 
+## 7. Human — *Homo sapiens* (`human`)
+- **Common Names**: FR: Être humain | AR: الإنسان
+- **Plate Image**: `src/assets/images/human_anatomy_plate_1797676140197.jpg` (static ES import `humanPlate` in `src/creatures/registry.ts`).
+- **Model Source**: 7 Draco-compressed Z-Anatomy GLB modules (`public/models/human/{skeletal,joints,muscular,cardiovascular,lymphatic,nervous,visceral}.glb`, 19 MB, 2,827 raw mesh nodes, 0 unmapped) + procedural skin and female reproductive supplements (`src/viewer/humanSupplementBuilder.ts`, `educational-schematic`).
+- **Sub-Systems (13)**: `skeletal` (156), `joints` (204), `muscular` (321), `cardiovascular` (420), `lymphatic` (104), `nervous` (285), `sensory` (35), `respiratory` (45), `digestive` (50), `urinary` (5), `endocrine` (9), `reproductive` (9 male GLB + procedural female supplements), `integumentary` (procedural supplement).
+- **Learning Levels**: Beginner (**34** macro units, omits `joints`/`lymphatic` on initial load and fetches on demand when picked), Intermediate (**118** subdivided structures, loads all 7 GLBs), Advanced (**1,653** individually selectable nodes = 10 procedural/supplemental + 1,643 canonical Z-Anatomy entries).
+- **Educational Content**: **30** progressive lessons (**10/10/10**) and **36** distinct adaptive quizzes (**12/12/12**) across all 10 interactive formats with 100% FR/AR parity.
+- **Interactive Controls**: Male/Female variant toggle, 13-subsystem filter, 3 clipping planes (`sagittal`, `coronal`, `axial`) with wireframe cut-plane guide and clipping-aware raycasting.
+
+
 ## 1. Domestic Dog — *Canis lupus familiaris* (`dog`)
 - **Common Names**: FR: Chien domestique | AR: الكلب المنزلي
 - **Model Source**: Meshopt-compressed CT/scan GLBs from `Ketbome/vet-atlas` (`public/models/dog/*.glb`, 9.1 MB total).

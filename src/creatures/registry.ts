@@ -3,6 +3,7 @@ import cowPlate from '../assets/images/cow_anatomy_plate_1797617189138.jpg';
 import dogPlate from '../assets/images/dog_anatomy_plate_1797608773605.jpg';
 import frogPlate from '../assets/images/frog_anatomy_plate_1797618859005.jpg';
 import horsePlate from '../assets/images/horse_anatomy_plate_1797617488120.jpg';
+import humanPlate from '../assets/images/human_anatomy_plate_1797676140197.jpg';
 import salmonPlate from '../assets/images/salmon_anatomy_plate_1797608772675.jpg';
 import type { CreatureMetadata } from '../types/anatomy';
 
@@ -119,13 +120,33 @@ export const CREATURES: CreatureMetadata[] = [
     id: 'human',
     scientificName: 'Homo sapiens',
     category: 'humans',
-    availability: 'awaiting-assets',
-    availableSystems: [],
+    availability: 'available',
+    plateImage: humanPlate,
+    availableSystems: ['skeleton', 'muscles', 'organs', 'skin'],
     supportedLevels: ['beginner', 'intermediate', 'advanced'],
-    assetIds: ['human-z-anatomy-glb-slot'],
-    glbUrl: '/models/humans/human-anatomy.glb',
-    defaultCameraTarget: [0, 0.9, 0],
-    defaultCameraDistance: 3.0,
+    assetIds: [
+      'human-za-skeletal-glb',
+      'human-za-joints-glb',
+      'human-za-muscular-glb',
+      'human-za-cardiovascular-glb',
+      'human-za-lymphatic-glb',
+      'human-za-nervous-glb',
+      'human-za-visceral-glb',
+      'human-procedural-supplements',
+    ],
+    humanSubGlbUrls: {
+      skeletal: '/models/human/skeletal.glb',
+      joints: '/models/human/joints.glb',
+      muscular: '/models/human/muscular.glb',
+      cardiovascular: '/models/human/cardiovascular.glb',
+      lymphatic: '/models/human/lymphatic.glb',
+      nervous: '/models/human/nervous.glb',
+      visceral: '/models/human/visceral.glb',
+    },
+    rotateY180: true,
+    facing: '-z',
+    defaultCameraTarget: [0, 0.88, 0],
+    defaultCameraDistance: 3.15,
   },
   {
     id: 'frog',

@@ -8,6 +8,7 @@ import { COW_STRUCTURES } from './cowHierarchy';
 import { DOG_STRUCTURES } from './dogHierarchy';
 import { FROG_STRUCTURES } from './frogHierarchy';
 import { HORSE_STRUCTURES } from './horseHierarchy';
+import { HUMAN_STRUCTURES } from './humanHierarchy';
 import { SALMON_STRUCTURES } from './salmonHierarchy';
 
 export const ANATOMICAL_STRUCTURES: AnatomicalStructureMeta[] = [
@@ -17,6 +18,7 @@ export const ANATOMICAL_STRUCTURES: AnatomicalStructureMeta[] = [
   ...HORSE_STRUCTURES,
   ...SALMON_STRUCTURES,
   ...FROG_STRUCTURES,
+  ...HUMAN_STRUCTURES,
 ];
 
 export const LEVEL_RANK: Record<LearningLevel, number> = {

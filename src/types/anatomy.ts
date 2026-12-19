@@ -4,6 +4,34 @@ export type LearningLevel = 'beginner' | 'intermediate' | 'advanced';
 
 export type AnatomicalSystemId = 'skeleton' | 'muscles' | 'organs' | 'skin';
 
+export type HumanSubSystemId =
+  | 'skeletal'
+  | 'joints'
+  | 'muscular'
+  | 'cardiovascular'
+  | 'lymphatic'
+  | 'nervous'
+  | 'respiratory'
+  | 'digestive'
+  | 'urinary'
+  | 'reproductive'
+  | 'endocrine'
+  | 'sensory'
+  | 'integumentary';
+
+export type HumanVariant = 'male' | 'female';
+
+export type ClippingAxis = 'none' | 'sagittal' | 'coronal' | 'axial';
+
+export type HumanGlbModuleKey =
+  | 'skeletal'
+  | 'joints'
+  | 'muscular'
+  | 'cardiovascular'
+  | 'lymphatic'
+  | 'nervous'
+  | 'visceral';
+
 export type ExplorationMode = 'guided' | 'layers' | 'dissection';
 
 export type QualityLevel = 'low' | 'medium' | 'high';
@@ -71,6 +99,8 @@ export interface AnatomicalStructureMeta {
   scientificName: string;
   parentId?: string;
   system: AnatomicalSystemId;
+  subSystem?: HumanSubSystemId;
+  sexVariant?: HumanVariant;
   region: AnatomicalRegionId;
   /** Levels in which this structure is exposed as an individually selectable node. */
   visibleInLevels: LearningLevel[];
@@ -90,8 +120,12 @@ export interface ProjectedAnnotation {
   structureId: string;
   x: number;
   y: number;
+  anchorX?: number;
+  anchorY?: number;
   isSelected: boolean;
   isRelated: boolean;
+  offscreen?: boolean;
+  isClipped?: boolean;
 }
 
 export type TissueKind = 'bone' | 'muscle' | 'organ' | 'skin';
@@ -107,6 +141,8 @@ export interface CreatureMetadata {
   assetIds: string[];
   glbUrl?: string;
   systemGlbUrls?: Partial<Record<AnatomicalSystemId, string>>;
+  humanSubGlbUrls?: Partial<Record<HumanGlbModuleKey, string>>;
+  rotateY180?: boolean;
   facing?: '-z' | '-x';
   defaultCameraTarget: [number, number, number];
   defaultCameraDistance: number;
@@ -150,6 +186,9 @@ export type AdaptiveTopicId =
   | 'sensory'
   | 'skeleton'
   | 'muscles'
+  | 'endocrine'
+  | 'lymphatic'
+  | 'reproductive'
   | 'integration';
 
 export interface QuizQuestion {

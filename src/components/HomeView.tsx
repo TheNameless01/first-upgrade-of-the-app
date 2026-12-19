@@ -1,6 +1,6 @@
 import React from 'react';
 import { Layers, Compass, ArrowRight, ArrowLeft } from 'lucide-react';
-import { CREATURES } from '../creatures/registry';
+import { CREATURES, getCreatureById } from '../creatures/registry';
 import { getStructuresForLevel } from '../anatomy/structures';
 import { useI18n } from '../i18n/I18nProvider';
 import type { LearningLevel } from '../types/anatomy';
@@ -95,7 +95,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="lg:col-span-5 bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col">
           <div className="relative flex-1 min-h-[240px] bg-slate-50">
             <img
-              src="/src/assets/images/dog_anatomy_plate_1797608773605.jpg"
+              src={getCreatureById('dog')?.plateImage}
               alt={getCreatureText('dog').name}
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"

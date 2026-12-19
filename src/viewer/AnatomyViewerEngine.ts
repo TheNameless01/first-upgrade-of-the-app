@@ -5,6 +5,7 @@ import { resolveCatMeshInfo } from '../anatomy/catAssetMapping';
 import { resolveCowMeshInfo } from '../anatomy/cowAssetMapping';
 import { resolveDogMeshInfo } from '../anatomy/dogAssetMapping';
 import { resolveHorseMeshInfo } from '../anatomy/horseAssetMapping';
+import { resolveHumanMeshInfo } from '../anatomy/humanAssetMapping';
 import {
   getBeginnerGroupColor,
   getStructureById,
@@ -17,6 +18,10 @@ import type {
   AnatomicalStructureMeta,
   AnatomicalSystemId,
   CameraPreset,
+  ClippingAxis,
+  HumanGlbModuleKey,
+  HumanSubSystemId,
+  HumanVariant,
   LayerState,
   LearningLevel,
   ProjectedAnnotation,
@@ -38,6 +43,10 @@ import {
   type TissueSurfaceVariant,
 } from './materials';
 import { buildProceduralFrog } from './frogBuilder';
+import {
+  buildHumanFemaleReproductiveSupplement,
+  buildHumanSkinSupplement,
+} from './humanSupplementBuilder';
 import { buildProceduralDog, buildProceduralSalmon } from './proceduralCreatures';
 
 // Reusable math temporaries (zero per-frame GC allocation)
@@ -61,6 +70,8 @@ interface MeshEntry {
   leafStructureId: string;
   structureId: string;
   system: AnatomicalSystemId;
+  subSystem?: HumanSubSystemId;
+  sexVariant?: HumanVariant;
   minMeshLevel?: LearningLevel;
   basePosition: THREE.Vector3;
   worldCenter: THREE.Vector3;
@@ -69,6 +80,32 @@ interface MeshEntry {
   beginnerMaterial: THREE.Material | null;
   overrideMaterial: THREE.Material | null;
 }
+
+const HUMAN_MODULE_DEFAULT_SYSTEM: Record<HumanGlbModuleKey, AnatomicalSystemId> = {
+  skeletal: 'skeleton',
+  joints: 'skeleton',
+  muscular: 'muscles',
+  cardiovascular: 'organs',
+  lymphatic: 'organs',
+  nervous: 'organs',
+  visceral: 'organs',
+};
+
+const HUMAN_SUBSYSTEM_TO_MODULE: Record<HumanSubSystemId, HumanGlbModuleKey | null> = {
+  skeletal: 'skeletal',
+  joints: 'joints',
+  muscular: 'muscular',
+  cardiovascular: 'cardiovascular',
+  lymphatic: 'lymphatic',
+  nervous: 'nervous',
+  sensory: 'nervous',
+  respiratory: 'visceral',
+  digestive: 'visceral',
+  urinary: 'visceral',
+  endocrine: 'visceral',
+  reproductive: 'visceral',
+  integumentary: null,
+};
 
 function detectSoftwareWebGL(): boolean {
   try {
@@ -124,6 +161,18 @@ export class AnatomyViewerEngine {
 
   private loadedSystems = new Set<AnatomicalSystemId>();
   private loadingSystems = new Set<AnatomicalSystemId>();
+  private loadedHumanModules = new Set<HumanGlbModuleKey>();
+  private loadingHumanModules = new Set<HumanGlbModuleKey>();
+  private humanVariant: HumanVariant = 'male';
+  private humanSubSystemFilter: 'all' | HumanSubSystemId = 'all';
+  private clippingAxis: ClippingAxis = 'none';
+  private clippingPosition = 0.5;
+  private clipPlane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0);
+  private clipFrameLine: THREE.LineLoop | null = null;
+  private specimenBox = new THREE.Box3(
+    new THREE.Vector3(-0.35, 0, -0.25),
+    new THREE.Vector3(0.35, 1.75, 0.25),
+  );
   private salmonAdvancedLoaded = false;
   private salmonAdvancedLoading = false;
 
@@ -223,6 +272,7 @@ export class AnatomyViewerEngine {
     this.renderer.setSize(width, height, false);
     this.renderer.shadowMap.enabled = !this.isSoftwareGl;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.renderer.localClippingEnabled = true;
     this.container.appendChild(this.renderer.domElement);
 
     this.scene = new THREE.Scene();
@@ -286,6 +336,19 @@ export class AnatomyViewerEngine {
     gridMat.opacity = 0.5;
     this.scene.add(this.gridHelper);
 
+    const frameGeo = new THREE.BufferGeometry();
+    frameGeo.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(12), 3));
+    const frameMat = new THREE.LineBasicMaterial({
+      color: 0x0f766e,
+      transparent: true,
+      opacity: 0.72,
+      depthWrite: false,
+    });
+    this.clipFrameLine = new THREE.LineLoop(frameGeo, frameMat);
+    this.clipFrameLine.visible = false;
+    this.clipFrameLine.renderOrder = 10;
+    this.scene.add(this.clipFrameLine);
+
     this.raycaster.layers.set(1);
 
     const maxAniso = this.renderer.capabilities.getMaxAnisotropy();
@@ -342,6 +405,8 @@ export class AnatomyViewerEngine {
     this.camera.aspect = width / height;
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(width, height, false);
+    this.lastProjectedKey = '';
+    this.emitProjectedAnnotations();
     this.requestRender();
   }
 
@@ -360,9 +425,13 @@ export class AnatomyViewerEngine {
     const hits = this.raycaster.intersectObjects(visibleMeshes, false);
     if (hits.length === 0) return null;
 
-    // Prefer opaque hits over ghosted/see-through context layers
+    // Prefer opaque, unclipped hits over ghosted/see-through context layers
+    const clipActive = this.activeSpeciesId === 'human' && this.clippingAxis !== 'none';
     let fallbackGhostId: string | null = null;
     for (const hit of hits) {
+      if (clipActive && this.clipPlane.distanceToPoint(hit.point) < -0.0005) {
+        continue;
+      }
       const mesh = hit.object as THREE.Mesh;
       const leafId = (mesh.userData?.leafStructureId as string | undefined) || (mesh.userData?.structureId as string | undefined);
       if (!leafId) continue;
@@ -450,7 +519,10 @@ export class AnatomyViewerEngine {
         leafStructureId,
         structureId: activeStructureId,
         system,
-        minMeshLevel: meta?.minMeshLevel,
+        subSystem: (obj.userData.subSystem as HumanSubSystemId | undefined) ?? meta?.subSystem,
+        sexVariant: (obj.userData.sexVariant as HumanVariant | undefined) ?? meta?.sexVariant,
+        minMeshLevel:
+          (obj.userData.minMeshLevel as LearningLevel | undefined) ?? meta?.minMeshLevel,
         basePosition: obj.position.clone(),
         worldCenter,
         explodeVector: explodeVec,
@@ -491,7 +563,169 @@ export class AnatomyViewerEngine {
           vetAtlasPartId: meshName,
         };
     }
+    if (speciesId === 'human') {
+      return (meshName, defaultSystem) => resolveHumanMeshInfo(meshName, defaultSystem);
+    }
     return undefined;
+  }
+
+  private getNeededHumanModules(): HumanGlbModuleKey[] {
+    const needed = new Set<HumanGlbModuleKey>();
+    if (this.humanSubSystemFilter !== 'all') {
+      const mod = HUMAN_SUBSYSTEM_TO_MODULE[this.humanSubSystemFilter];
+      if (mod) needed.add(mod);
+      return Array.from(needed);
+    }
+    if (this.layerState.skeleton !== 'hidden') {
+      needed.add('skeletal');
+      if (this.learningLevel !== 'beginner') needed.add('joints');
+    }
+    if (this.layerState.muscles !== 'hidden') {
+      needed.add('muscular');
+    }
+    if (this.layerState.organs !== 'hidden') {
+      needed.add('cardiovascular');
+      needed.add('visceral');
+      needed.add('nervous');
+      if (this.learningLevel !== 'beginner') needed.add('lymphatic');
+    }
+    return Array.from(needed);
+  }
+
+  private async ensureHumanModulesLoaded(modules: HumanGlbModuleKey[]) {
+    if (this.disposed || this.activeSpeciesId !== 'human' || !this.activeSpeciesGroup) return;
+    const creature = getCreatureById('human');
+    const urls = creature?.humanSubGlbUrls;
+    if (!urls) return;
+
+    const toFetch = modules.filter(
+      (mod) =>
+        Boolean(urls[mod]) &&
+        !this.loadedHumanModules.has(mod) &&
+        !this.loadingHumanModules.has(mod),
+    );
+    if (toFetch.length === 0) return;
+
+    const seq = this.loadSequence;
+    const resolver = this.getMeshResolver('human');
+    toFetch.forEach((m) => this.loadingHumanModules.add(m));
+
+    try {
+      const results = await Promise.all(
+        toFetch.map(async (mod) => {
+          const url = urls[mod]!;
+          const defaultSys = HUMAN_MODULE_DEFAULT_SYSTEM[mod];
+          const modGroup = await loadSystemLayerGLB(defaultSys, url, this.tissueCache, resolver, {
+            rotateY180: Boolean(creature.rotateY180),
+            groupName: `human-mod-${mod}`,
+          });
+          return { mod, modGroup };
+        }),
+      );
+
+      if (this.disposed || seq !== this.loadSequence || !this.activeSpeciesGroup) {
+        results.forEach(({ modGroup }) => this.disposeGroupGeometries(modGroup));
+        return;
+      }
+
+      for (const { mod, modGroup } of results) {
+        this.loadedHumanModules.add(mod);
+        this.activeSpeciesGroup.add(modGroup);
+        modGroup.updateMatrixWorld(true);
+        this.indexSubtreeMeshes(modGroup);
+      }
+
+      this.syncMaterialClipping();
+      if (!this.isSoftwareGl) {
+        this.renderer.compile(this.scene, this.camera);
+      }
+      this.applyVisualStates();
+      this.requestRender();
+    } catch (err) {
+      console.warn('Lazy human module GLB load failed:', err);
+    } finally {
+      toFetch.forEach((m) => this.loadingHumanModules.delete(m));
+    }
+  }
+
+  private updateClipPlaneFromBounds() {
+    const { min, max } = this.specimenBox;
+    const t = THREE.MathUtils.clamp(this.clippingPosition, 0, 1);
+    const pad = 0.04;
+    const posAttr = this.clipFrameLine?.geometry.getAttribute('position') as
+      | THREE.BufferAttribute
+      | undefined;
+
+    if (this.clippingAxis === 'sagittal') {
+      const x0 = THREE.MathUtils.lerp(max.x, min.x, t);
+      this.clipPlane.set(new THREE.Vector3(-1, 0, 0), x0);
+      if (posAttr) {
+        posAttr.setXYZ(0, x0, min.y, min.z - pad);
+        posAttr.setXYZ(1, x0, max.y + pad, min.z - pad);
+        posAttr.setXYZ(2, x0, max.y + pad, max.z + pad);
+        posAttr.setXYZ(3, x0, min.y, max.z + pad);
+        posAttr.needsUpdate = true;
+      }
+    } else if (this.clippingAxis === 'coronal') {
+      // Anterior faces -Z: sweep from front (min.z) toward back (max.z)
+      const z0 = THREE.MathUtils.lerp(min.z, max.z, t);
+      this.clipPlane.set(new THREE.Vector3(0, 0, 1), -z0);
+      if (posAttr) {
+        posAttr.setXYZ(0, min.x - pad, min.y, z0);
+        posAttr.setXYZ(1, min.x - pad, max.y + pad, z0);
+        posAttr.setXYZ(2, max.x + pad, max.y + pad, z0);
+        posAttr.setXYZ(3, max.x + pad, min.y, z0);
+        posAttr.needsUpdate = true;
+      }
+    } else if (this.clippingAxis === 'axial') {
+      // Sweep from crown (max.y) down to feet (min.y)
+      const y0 = THREE.MathUtils.lerp(max.y, min.y, t);
+      this.clipPlane.set(new THREE.Vector3(0, -1, 0), y0);
+      if (posAttr) {
+        posAttr.setXYZ(0, min.x - pad, y0, min.z - pad);
+        posAttr.setXYZ(1, min.x - pad, y0, max.z + pad);
+        posAttr.setXYZ(2, max.x + pad, y0, max.z + pad);
+        posAttr.setXYZ(3, max.x + pad, y0, min.z - pad);
+        posAttr.needsUpdate = true;
+      }
+    }
+    if (this.clipFrameLine) {
+      this.clipFrameLine.visible =
+        this.activeSpeciesId === 'human' && this.clippingAxis !== 'none';
+      this.clipFrameLine.geometry.computeBoundingSphere();
+    }
+  }
+
+  private syncMaterialClipping() {
+    const active = this.activeSpeciesId === 'human' && this.clippingAxis !== 'none';
+    if (active) {
+      this.updateClipPlaneFromBounds();
+    } else if (this.clipFrameLine) {
+      this.clipFrameLine.visible = false;
+    }
+    const seen = new Set<THREE.Material>();
+    const updateMat = (mat: THREE.Material | null) => {
+      if (!mat || seen.has(mat)) return;
+      seen.add(mat);
+      const current = mat.clippingPlanes ?? [];
+      const hadPlane = current.length > 0;
+      if (active) {
+        if (!hadPlane || current[0] !== this.clipPlane) {
+          mat.clippingPlanes = [this.clipPlane];
+          mat.clipShadows = true;
+          if (!hadPlane) mat.needsUpdate = true;
+        }
+      } else if (hadPlane) {
+        mat.clippingPlanes = [];
+        mat.clipShadows = false;
+        mat.needsUpdate = true;
+      }
+    };
+    for (const entry of this.meshEntries) {
+      updateMat(entry.detailedMaterial);
+      updateMat(entry.beginnerMaterial);
+      updateMat(entry.overrideMaterial);
+    }
   }
 
   private async ensureSpeciesSystemsLoaded(speciesId: string, systems: AnatomicalSystemId[]) {
@@ -610,7 +844,27 @@ export class AnatomyViewerEngine {
     let group: THREE.Group;
     const resolver = this.getMeshResolver(speciesId);
 
-    if (creature.systemGlbUrls) {
+    if (creature.humanSubGlbUrls) {
+      // Eagerly load Human skeletal GLB + procedural integumentary & female reproductive supplements;
+      // stream remaining Z-Anatomy GLB modules asynchronously right after first paint.
+      group = new THREE.Group();
+      group.name = 'human-specimen-root';
+      const skelUrl = creature.humanSubGlbUrls.skeletal;
+      if (skelUrl) {
+        try {
+          const skelGroup = await loadSystemLayerGLB('skeleton', skelUrl, this.tissueCache, resolver, {
+            rotateY180: Boolean(creature.rotateY180),
+            groupName: 'human-mod-skeletal',
+          });
+          group.add(skelGroup);
+          this.loadedHumanModules.add('skeletal');
+        } catch (err) {
+          console.warn('Human skeletal GLB load failed:', err);
+        }
+      }
+      group.add(buildHumanSkinSupplement(this.tissueCache, this.quality));
+      group.add(buildHumanFemaleReproductiveSupplement(this.tissueCache, this.quality));
+    } else if (creature.systemGlbUrls) {
       // Lazy per-system GLB loading: fetch only currently needed systems (always at least skeleton)
       const neededSystems = (Object.keys(creature.systemGlbUrls) as AnatomicalSystemId[]).filter(
         (sys) => sys === 'skeleton' || this.layerState[sys] !== 'hidden',
@@ -648,6 +902,7 @@ export class AnatomyViewerEngine {
 
     // Measure specimen bounds before indexing
     const specimenBox = new THREE.Box3().setFromObject(group);
+    this.specimenBox.copy(specimenBox);
     specimenBox.getCenter(this.specimenCenter);
     const sizeVec = specimenBox.getSize(new THREE.Vector3());
     this.specimenDiagonal = Math.max(0.4, sizeVec.length());
@@ -685,12 +940,20 @@ export class AnatomyViewerEngine {
       this.renderer.compile(this.scene, this.camera);
     }
 
+    this.syncMaterialClipping();
     this.applyVisualStates();
     this.setCameraPreset('iso', true);
     this.renderer.render(this.scene, this.camera);
     this.emitProjectedAnnotations();
     this.callbacks.onLoadingChange?.(false);
     this.requestRender();
+
+    if (speciesId === 'human') {
+      const remaining = this.getNeededHumanModules().filter((m) => m !== 'skeletal');
+      if (remaining.length > 0) {
+        void this.ensureHumanModulesLoaded(remaining);
+      }
+    }
   }
 
   private buildProceduralFallback(speciesId: string): THREE.Group {
@@ -713,6 +976,14 @@ export class AnatomyViewerEngine {
 
   private clearActiveSpecies() {
     for (const entry of this.meshEntries) {
+      if (entry.detailedMaterial.clippingPlanes?.length) {
+        entry.detailedMaterial.clippingPlanes = [];
+        entry.detailedMaterial.needsUpdate = true;
+      }
+      if (entry.beginnerMaterial?.clippingPlanes?.length) {
+        entry.beginnerMaterial.clippingPlanes = [];
+        entry.beginnerMaterial.needsUpdate = true;
+      }
       if (entry.overrideMaterial) {
         entry.overrideMaterial.dispose();
         entry.overrideMaterial = null;
@@ -721,6 +992,8 @@ export class AnatomyViewerEngine {
     this.meshEntries = [];
     this.loadedSystems.clear();
     this.loadingSystems.clear();
+    this.loadedHumanModules.clear();
+    this.loadingHumanModules.clear();
     this.salmonAdvancedLoaded = false;
     this.salmonAdvancedLoading = false;
     if (this.activeSpeciesGroup) {
@@ -738,7 +1011,12 @@ export class AnatomyViewerEngine {
     this.layerState = { ...next };
 
     // Trigger lazy loading of any multi-GLB system that just became visible/ghost
-    if (this.activeSpeciesId) {
+    if (this.activeSpeciesId === 'human') {
+      const needed = this.getNeededHumanModules().filter((m) => !this.loadedHumanModules.has(m));
+      if (needed.length > 0) {
+        void this.ensureHumanModulesLoaded(needed);
+      }
+    } else if (this.activeSpeciesId) {
       const creature = getCreatureById(this.activeSpeciesId);
       if (creature?.systemGlbUrls) {
         const needed = (Object.keys(next) as AnatomicalSystemId[]).filter(
@@ -757,8 +1035,46 @@ export class AnatomyViewerEngine {
     this.requestRender();
   }
 
+  public setHumanVariant(variant: HumanVariant) {
+    if (this.humanVariant === variant) return;
+    this.humanVariant = variant;
+    this.applyVisualStates();
+    this.requestRender();
+  }
+
+  public setHumanSubSystemFilter(filter: 'all' | HumanSubSystemId) {
+    if (this.humanSubSystemFilter === filter) return;
+    this.humanSubSystemFilter = filter;
+    if (this.activeSpeciesId === 'human') {
+      const needed = this.getNeededHumanModules().filter((m) => !this.loadedHumanModules.has(m));
+      if (needed.length > 0) {
+        void this.ensureHumanModulesLoaded(needed);
+      }
+    }
+    this.applyVisualStates();
+    this.requestRender();
+  }
+
+  public setClippingPlane(axis: ClippingAxis, position: number) {
+    const clamped = THREE.MathUtils.clamp(position, 0, 1);
+    if (this.clippingAxis === axis && Math.abs(this.clippingPosition - clamped) < 0.001) return;
+    this.clippingAxis = axis;
+    this.clippingPosition = clamped;
+    this.lastProjectedKey = '';
+    this.syncMaterialClipping();
+    this.emitProjectedAnnotations();
+    this.requestRender();
+  }
+
   public setSelectedStructure(structureId: string | null) {
     this.selectedStructureId = structureId;
+    if (structureId && this.activeSpeciesId === 'human') {
+      const meta = this.structureMetaMap.get(structureId) ?? getStructureById(structureId);
+      const mod = meta?.subSystem ? HUMAN_SUBSYSTEM_TO_MODULE[meta.subSystem] : null;
+      if (mod && !this.loadedHumanModules.has(mod)) {
+        void this.ensureHumanModulesLoaded([mod]);
+      }
+    }
     this.applyVisualStates();
     this.requestRender();
   }
@@ -825,6 +1141,12 @@ export class AnatomyViewerEngine {
 
     if (this.activeSpeciesId === 'salmon' && level === 'advanced' && !this.salmonAdvancedLoaded) {
       void this.ensureSalmonAdvancedDetailsLoaded();
+    }
+    if (this.activeSpeciesId === 'human') {
+      const needed = this.getNeededHumanModules().filter((m) => !this.loadedHumanModules.has(m));
+      if (needed.length > 0) {
+        void this.ensureHumanModulesLoaded(needed);
+      }
     }
 
     this.applyVisualStates();
@@ -923,7 +1245,12 @@ export class AnatomyViewerEngine {
     const meta = this.structureMetaMap.get(structureId) ?? getStructureById(structureId);
     if (!meta) return;
 
-    if (this.activeSpeciesId) {
+    if (this.activeSpeciesId === 'human') {
+      const mod = meta.subSystem ? HUMAN_SUBSYSTEM_TO_MODULE[meta.subSystem] : null;
+      if (mod && !this.loadedHumanModules.has(mod)) {
+        await this.ensureHumanModulesLoaded([mod]);
+      }
+    } else if (this.activeSpeciesId) {
       const creature = getCreatureById(this.activeSpeciesId);
       if (creature?.systemGlbUrls?.[meta.system] && !this.loadedSystems.has(meta.system)) {
         await this.ensureSpeciesSystemsLoaded(this.activeSpeciesId, [meta.system]);
@@ -939,6 +1266,13 @@ export class AnatomyViewerEngine {
     for (const entry of this.meshEntries) {
       if (entry.structureId === activeTargetId || entry.leafStructureId === structureId) {
         if (!isLevelAtLeast(this.learningLevel, entry.minMeshLevel)) continue;
+        if (
+          this.activeSpeciesId === 'human' &&
+          entry.sexVariant &&
+          entry.sexVariant !== this.humanVariant
+        ) {
+          continue;
+        }
         box.expandByObject(entry.mesh);
         found = true;
       }
@@ -976,6 +1310,19 @@ export class AnatomyViewerEngine {
       const { mesh, structureId, system, minMeshLevel, detailedMaterial } = entry;
 
       let isVisible = isLevelAtLeast(this.learningLevel, minMeshLevel);
+      if (isVisible && this.activeSpeciesId === 'human') {
+        if (entry.sexVariant && entry.sexVariant !== this.humanVariant) {
+          isVisible = false;
+        } else if (
+          this.humanSubSystemFilter !== 'all' &&
+          !this.isolatedStructureId &&
+          structureId !== this.selectedStructureId &&
+          entry.subSystem &&
+          entry.subSystem !== this.humanSubSystemFilter
+        ) {
+          isVisible = false;
+        }
+      }
       if (isVisible) {
         if (this.isolatedStructureId) {
           isVisible =
@@ -984,7 +1331,10 @@ export class AnatomyViewerEngine {
         } else {
           if (this.hiddenStructureIds.has(structureId)) {
             isVisible = false;
-          } else if (this.layerState[system] === 'hidden') {
+          } else if (
+            this.layerState[system] === 'hidden' &&
+            !(this.activeSpeciesId === 'human' && this.humanSubSystemFilter !== 'all')
+          ) {
             isVisible = false;
           }
         }
@@ -1056,6 +1406,10 @@ export class AnatomyViewerEngine {
           activeBaseMat.userData?.tissueMeta
             ? cloneTissueMaterial(activeBaseMat)
             : (activeBaseMat as THREE.MeshStandardMaterial).clone();
+        if (this.activeSpeciesId === 'human' && this.clippingAxis !== 'none') {
+          entry.overrideMaterial.clippingPlanes = [this.clipPlane];
+          entry.overrideMaterial.clipShadows = true;
+        }
       }
       const mat = entry.overrideMaterial as THREE.MeshStandardMaterial;
       const src = activeBaseMat as THREE.MeshStandardMaterial;
@@ -1068,16 +1422,16 @@ export class AnatomyViewerEngine {
           setTissueSelected(mat, true);
           setTissueOpacity(mat, 1);
           mat.emissive.setHex(0x0d9488);
-          mat.emissiveIntensity = 0.14;
+          mat.emissiveIntensity = 0.28;
         } else {
           mat.emissive.setHex(0x0d9488);
-          mat.emissiveIntensity = 0.5;
+          mat.emissiveIntensity = 0.56;
           mat.transparent = false;
           mat.opacity = 1;
           mat.depthWrite = true;
         }
         mesh.castShadow = !this.isSoftwareGl;
-        mesh.renderOrder = 2;
+        mesh.renderOrder = 3;
       } else if (isRelated) {
         if (hasTissueShader) {
           setTissueSelected(mat, false);
@@ -1151,8 +1505,18 @@ export class AnatomyViewerEngine {
 
     this.camera.updateMatrixWorld();
 
+    // Safe viewport margins keep pins clear of top badges and bottom camera dock
+    const safeLeft = Math.min(104, width * 0.2);
+    const safeRight = Math.max(safeLeft + 40, width - Math.min(104, width * 0.2));
+    const safeTop = Math.min(68, height * 0.14);
+    const safeBottom = Math.max(safeTop + 40, height - 108);
+    const clipActive = this.activeSpeciesId === 'human' && this.clippingAxis !== 'none';
+
     const rawAnnotations: ProjectedAnnotation[] = [];
     for (const targetId of this.labelTargetIds) {
+      const isSelected = targetId === this.selectedStructureId;
+      const isRelated = !isSelected && this.relatedHighlightIds.has(targetId);
+
       _tmpBox.makeEmpty();
       let found = false;
       for (const entry of this.meshEntries) {
@@ -1165,41 +1529,76 @@ export class AnatomyViewerEngine {
 
       _tmpBox.getCenter(_projVec);
       // Anchor slightly above upper-center of structure for clean leader line
-      _projVec.y = THREE.MathUtils.lerp(_projVec.y, _tmpBox.max.y, 0.55);
+      _projVec.y = THREE.MathUtils.lerp(_projVec.y, _tmpBox.max.y, isSelected ? 0.5 : 0.55);
+
+      const isClipped = clipActive && this.clipPlane.distanceToPoint(_projVec) < -0.002;
       _projVec.project(this.camera);
 
-      if (_projVec.z < -1 || _projVec.z > 1) continue;
-      const sx = ((_projVec.x + 1) * 0.5) * width;
-      const sy = ((1 - _projVec.y) * 0.5) * height;
-      if (sx < 28 || sx > width - 28 || sy < 24 || sy > height - 30) continue;
+      const behindCamera = _projVec.z > 1;
+      let sx = ((_projVec.x + 1) * 0.5) * width;
+      let sy = ((1 - _projVec.y) * 0.5) * height;
+      if (behindCamera) {
+        sx = width - sx;
+        sy = height - sy;
+      }
 
-      const isSelected = targetId === this.selectedStructureId;
-      const isRelated = !isSelected && this.relatedHighlightIds.has(targetId);
+      const outOfBounds =
+        behindCamera ||
+        _projVec.z < -1 ||
+        sx < 16 ||
+        sx > width - 16 ||
+        sy < 16 ||
+        sy > height - 16;
+
+      // Never drop the selected structure's label; clamp smoothly into safe reading area
+      if (outOfBounds && !isSelected) continue;
+
+      const anchorX = Math.round(THREE.MathUtils.clamp(sx, 12, width - 12));
+      const anchorY = Math.round(THREE.MathUtils.clamp(sy, 12, height - 12));
+
+      // Lift selected label slightly above its 3D anchor and push clear of viewport edges
+      const preferredX = isSelected
+        ? THREE.MathUtils.clamp(sx, safeLeft, safeRight)
+        : THREE.MathUtils.clamp(sx, safeLeft * 0.72, width - safeLeft * 0.72);
+      const preferredY = isSelected
+        ? THREE.MathUtils.clamp(sy - (outOfBounds ? 0 : 28), safeTop, safeBottom)
+        : THREE.MathUtils.clamp(sy - 20, safeTop, safeBottom);
+
       rawAnnotations.push({
         structureId: targetId,
-        x: Math.round(sx),
-        y: Math.round(sy),
+        x: Math.round(preferredX),
+        y: Math.round(preferredY),
+        anchorX,
+        anchorY,
         isSelected,
         isRelated,
+        offscreen: outOfBounds,
+        isClipped,
       });
     }
 
-    // Simple vertical collision avoidance so pins remain legible
+    // Prioritize selected structure first so collision avoidance never pushes it aside
+    rawAnnotations.sort((a, b) => (a.isSelected === b.isSelected ? 0 : a.isSelected ? -1 : 1));
+
     const placed: ProjectedAnnotation[] = [];
     for (const pin of rawAnnotations) {
       let py = pin.y;
-      for (const prev of placed) {
-        if (Math.abs(pin.x - prev.x) < 110 && Math.abs(py - prev.y) < 28) {
-          py = prev.y + (py >= prev.y ? 28 : -28);
+      if (!pin.isSelected) {
+        for (const prev of placed) {
+          if (Math.abs(pin.x - prev.x) < 138 && Math.abs(py - prev.y) < 30) {
+            py = prev.y + (py >= prev.y ? 32 : -32);
+          }
         }
+        py = THREE.MathUtils.clamp(py, safeTop, safeBottom);
       }
-      if (py >= 24 && py <= height - 36) {
-        placed.push({ ...pin, y: py });
-      }
+      placed.push({ ...pin, y: Math.round(py) });
     }
 
-    const key = placed
-      .map((a) => `${a.structureId}:${Math.round(a.x / 2)}:${Math.round(a.y / 2)}:${a.isSelected ? 1 : 0}`)
+    const key = `${width}x${height}|` + placed
+      .map(
+        (a) =>
+          `${a.structureId}:${Math.round(a.x / 2)}:${Math.round(a.y / 2)}:${Math.round((a.anchorX ?? 0) / 2)}:${Math.round((a.anchorY ?? 0) / 2)}:${a.isSelected ? 1 : 0}:${a.isRelated ? 1 : 0}:${a.offscreen ? 1 : 0}:${a.isClipped ? 1 : 0}`,
+      )
       .join('|');
 
     if (key !== this.lastProjectedKey) {
@@ -1370,6 +1769,11 @@ export class AnatomyViewerEngine {
     if (this.gridHelper) {
       this.gridHelper.geometry.dispose();
       (this.gridHelper.material as THREE.Material).dispose();
+    }
+    if (this.clipFrameLine) {
+      this.clipFrameLine.geometry.dispose();
+      (this.clipFrameLine.material as THREE.Material).dispose();
+      this.clipFrameLine = null;
     }
     this.controls?.dispose();
     this.renderer?.dispose();
