@@ -1,6 +1,6 @@
 # Anatomia Atlas — File Index
 
-*Updated 2026-12-20 (Session 14).*
+*Updated 2026-12-20 (Session 15).*
 
 ## Project Memory (`PROJECT_MEMORY/`)
 ### Active Core Documents
@@ -14,7 +14,7 @@
 - `05_ASSET_AND_LICENSE_REGISTRY.md` — compact 23-GLB & license summary.
 - `06_VALIDATION_AND_TESTS.md` — CLI, build, lint, and environment QA status.
 - `07_KNOWN_ISSUES.md` — verified open issues & environment limits.
-- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–14).
+- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–15).
 - `09_DEVELOPMENT_RULES.md` — non-negotiable engineering & parity rules.
 - `10_NEXT_STEPS.md` — prioritized roadmap.
 - `SESSION_LOG.md` — concise append-only session log.
@@ -23,9 +23,12 @@
 ### Preserved Legacy Reference Documents
 - `02_REQUIREMENTS_AND_PREFERENCES.md`, `03_ARCHITECTURE_AND_STRUCTURE.md`, `04_CREATURE_CATALOG.md`, `05_ASSET_PROVENANCE.md` (full per-organ provenance), `06_VISUAL_QUALITY_STANDARDS.md`, `07_DESIGN_DECISIONS.md`, `08_KNOWN_ISSUES_AND_REJECTIONS.md`, `09_DEVELOPMENT_HISTORY.md`.
 
-### Specialty Subdirectories (Untouched)
-- `PERFORMANCE/` — Session 9/10 benchmarks, budgets, and stress-test notes.
-- `EDUCATIONAL_CONTENT/` — Session 11 writing standards, reference policy, and FR/AR audits.
+### Specialty Subdirectories
+- `UI_UX/DESIGN_SYSTEM.md`, `UX_AUDIT.md`, `MOTION_DESIGN.md`, `LANGUAGE_SELECTOR.md` — Session 15/16 visual identity, UX audit, motion rules, and `LanguageSelector` architecture.
+- `LEARNING_EXPERIENCE/GUIDED_JOURNEYS.md`, `ENGAGEMENT_AND_PROGRESSION.md` — Session 16 8 trilingual Guided Journeys & ethical XP/rank progression.
+- `SCIENTIFIC_QUALITY/ANATOMY_AUDIT.md` — Session 15 7-species scientific audit, verified fixes, and open editorial items.
+- `PERFORMANCE/` — Session 9/10 benchmarks, budgets, and stress-test notes (untouched).
+- `EDUCATIONAL_CONTENT/` — Session 11 writing standards, reference policy, and FR/AR audits (untouched).
 
 ## Project Skills (`PROJECT_SKILLS/`)
 - `01_`–`25_` — core engineering, 3D integration, RTL, curriculum, QA, and handover guides.
@@ -35,15 +38,15 @@
 - `PERFORMANCE/` & `EDUCATIONAL_CONTENT/` — deep specialty skill packs.
 
 ## Source & Assets
-- `src/types/anatomy.ts` — domain types (`LanguageCode = 'en' | 'fr' | 'ar'`).
-- `src/i18n/I18nProvider.tsx` — lazy locale loader, cache maps, dev-only missing-key warnings.
-- `src/i18n/locales/{en,fr,ar}/` — 33 JSON files (`common`, `education`, `anatomy`, `human_anatomy`, 7 `*_learning` packs per locale).
+- `src/types/anatomy.ts` — domain types (`LanguageCode = 'en' | 'fr' | 'ar'`, `RecentStructureEntry`).
+- `src/i18n/I18nProvider.tsx` — lazy locale loader, atomic zero-flash `setLanguage()`, cache maps, dev-only missing-key warnings.
+- `src/i18n/locales/{en,fr,ar}/` — 33 JSON files (`common` 335 keys, `education`, `anatomy`, `human_anatomy`, 7 `*_learning` packs per locale).
 - `src/anatomy/` — 6 non-human hierarchies, `humanMacroSpecs.ts`, `humanZaCatalogData.json`, `structures.ts`, `structureCounts.ts`, `manifest.ts`.
 - `src/creatures/registry.ts` — 7-species registry + ES-imported editorial plates (`src/assets/images/`).
-- `src/education/` — curriculum definitions & Human learning path.
-- `src/viewer/` — `AnatomyViewerEngine.ts`, `glbLoader.ts`, `salmonBuilder.ts`, `salmonAdvancedBuilder.ts`, `frogBuilder.ts`, `humanSupplementBuilder.ts`.
-- `src/services/` — `performanceProfile.ts`, `contentValidator.ts`, progress storage.
-- `src/components/` — `TopBar.tsx`, `SettingsView.tsx`, explorer/lesson/quiz UI.
+- `src/education/` — curriculum definitions, Human learning path, `journeys.ts` (8 trilingual Guided Journeys).
+- `src/viewer/` — `AnatomyViewerEngine.ts` (dark studio + reduced-motion camera), `glbLoader.ts`, `salmonBuilder.ts`, `salmonAdvancedBuilder.ts`, `frogBuilder.ts`, `humanSupplementBuilder.ts`.
+- `src/services/` — `performanceProfile.ts`, `contentValidator.ts`, `progressService.ts` (ethical XP/ranks + recent discoveries).
+- `src/components/` — `TopBar.tsx`, `LanguageSelector.tsx`, `JourneyPlayer.tsx` (lazy), `ProgressionToast.tsx`, `HomeView.tsx`, `LibraryView.tsx`, `CreatureDetailView.tsx`, `ExplorerView.tsx`, `AnatomyViewport.tsx`, `LearningCenterView.tsx`, `QuizzesView.tsx`, `ProgressView.tsx`, `SettingsView.tsx`.
 - `public/models/` — 23 GLBs (`dog`, `cat`, `cow`, `horse`, `human` + `License.txt`).
 - `public/draco/` — offline Draco decoders; `public/sw.js` — service worker.
 - `scripts/` — `validate-content.mjs`, `audit-en-localization.mjs`, `audit-educational-content.mjs`.

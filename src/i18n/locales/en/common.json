@@ -37,7 +37,15 @@
     "runValidation": "Verify integrity",
     "hideControls": "Hide controls",
     "showControls": "Show controls",
-    "openExplorer": "Open explorer"
+    "openExplorer": "Open explorer",
+    "continueExploring": "Continue exploring",
+    "startJourney": "Start journey",
+    "inspectIn3d": "Show in 3D",
+    "close": "Close",
+    "completeJourney": "Complete journey",
+    "replayJourney": "Replay journey",
+    "nextStep": "Next discovery",
+    "previousStep": "Previous discovery"
   },
   "languages": {
     "label": "Language",
@@ -144,7 +152,16 @@
     "stage3Title": "3. Internal organs",
     "stage3Desc": "The heart, lungs or gills, brain, digestive tract, and regulatory viscera.",
     "stage4Title": "4. Skin & integument",
-    "stage4Desc": "The protective outer envelope of skin, fur, or scales interfacing with the world."
+    "stage4Desc": "The protective outer envelope of skin, fur, or scales interfacing with the world.",
+    "continueKicker": "Welcome back",
+    "dailyTitle": "Discovery of the day",
+    "dailyAction": "Open this discovery",
+    "journeysTitle": "Guided anatomical journeys",
+    "journeysSubtitle": "Optional story-driven paths linking real 3D structures into living systems.",
+    "milestonesTitle": "Your learning snapshot",
+    "viewProgress": "View full progress",
+    "xpLabel": "Learning XP",
+    "exploreFree": "Free exploration"
   },
   "library": {
     "title": "Species library",
@@ -341,5 +358,44 @@
     "coronal": "Coronal",
     "axial": "Axial",
     "position": "Position"
+  },
+  "journeys": {
+    "title": "Guided journeys",
+    "subtitle": "Follow curiosity-driven stories through real 3D anatomy at your own pace.",
+    "stepLabel": "Discovery",
+    "ofLabel": "of",
+    "objectiveLabel": "Journey objective",
+    "observeLabel": "What to observe in 3D",
+    "checkLabel": "Quick discovery check",
+    "completedLabel": "Journey completed",
+    "conclusionLabel": "What connects it all",
+    "xpEarned": "+120 learning XP earned",
+    "minutesLabel": "min",
+    "stepsLabel": "discoveries",
+    "replayHint": "Already completed — replay anytime to review.",
+    "sectionTitle": "Guided journeys for this species",
+    "launchExplorer": "Open in 3D Explorer",
+    "toastCompleted": "Journey completed",
+    "toastAchievement": "Achievement unlocked"
+  },
+  "progression": {
+    "rankLabel": "Mastery rank",
+    "xpUnit": "XP",
+    "nextRankLabel": "Next rank",
+    "maxRankLabel": "Highest rank reached",
+    "ethicalNote": "Every point reflects a real structure explored, lesson finished, journey completed, or question answered — with zero streak pressure.",
+    "recentTitle": "Recently explored structures",
+    "recentEmpty": "Select any structure in the 3D Explorer to start building your discovery history.",
+    "journeysCompleted": "Journeys completed",
+    "lessonsCompleted": "Lessons completed",
+    "correctAnswers": "Correct answers",
+    "ranks": {
+      "observer": "Observer",
+      "student": "Student",
+      "explorer": "Explorer",
+      "anatomist": "Anatomist",
+      "specialist": "Specialist",
+      "curator": "Curator"
+    }
   }
 }

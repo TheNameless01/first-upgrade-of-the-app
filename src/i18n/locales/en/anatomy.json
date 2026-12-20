@@ -2202,25 +2202,25 @@
       }
     },
     "cow-skel-ribs-true": {
-      "name": "True (sternal) ribs (I–VII)",
-      "location": "Anterior half of thorax.",
-      "function": "Articulate directly with the sternum.",
-      "importance": "Frame deep heart and anterior lung lobes.",
+      "name": "True (sternal) ribs (I–VIII)",
+      "location": "Anterior thoracic wall",
+      "function": "Articulate directly with the sternum via costal cartilages.",
+      "importance": "Eight sternal pairs shield the heart, pericardium, and cranial lungs in Bos taurus.",
       "levels": {
-        "beginner": "Front seven rib pairs hooking straight into breastbone.",
-        "intermediate": "Anchor strong pectoral and serratus sling fibers.",
-        "advanced": "Costae verae forming rigid anterior chest shield."
+        "beginner": "The first 8 pairs of ribs attach directly to the sternum to guard the heart.",
+        "intermediate": "Eight sternal rib pairs (I–VIII) join the sternum via costal cartilages.",
+        "advanced": "Costae verae (sternales) I–VIII uniting directly with the bovine sternum (NAV standard)."
       }
     },
     "cow-skel-ribs-false": {
-      "name": "False (asternal) ribs (VIII–XIII)",
-      "location": "Rear half of thorax.",
-      "function": "Join via curving cartilaginous costal arch.",
-      "importance": "Overlie cranial liver, spleen, and rumen dome.",
+      "name": "False (asternal) ribs (IX–XIII)",
+      "location": "Posterior thoracic wall",
+      "function": "Join the costal arch indirectly rather than attaching directly to the sternum.",
+      "importance": "Five asternal pairs shield the diaphragm, liver, spleen, and cranial rumen.",
       "levels": {
-        "beginner": "Back six rib pairs joining softly along lower curve.",
-        "intermediate": "Flex outward smoothly accommodating rumen fullness.",
-        "advanced": "Costae spuriae shielding upper abdominal viscera."
+        "beginner": "The last 5 pairs of ribs curve together to form the lower arch protecting abdominal organs.",
+        "intermediate": "Five asternal rib pairs (IX–XIII) converge into the cartilaginous costal arch.",
+        "advanced": "Costae spuriae (asternales) IX–XIII shaping the expansive bovine arcus costalis over cranial abdominal viscera."
       }
     },
     "cow-skel-sternum": {
@@ -4156,7 +4156,7 @@
       "levels": {
         "beginner": "Giant spongy lungs pulling deep breaths every single stride.",
         "intermediate": "Synchronized 1:1 with galloping stride rhythm.",
-        "advanced": "Unlobated sleek equine pulmones maximizing aerobic uptake."
+        "advanced": "Voluminous equine pulmones with shallow interlobar fissures; grossly lack a distinct right middle lobe, retaining cranial, caudal, and right accessory lobes."
       }
     },
     "horse-org-trachea": {

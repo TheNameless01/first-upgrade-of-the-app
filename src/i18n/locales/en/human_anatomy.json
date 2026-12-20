@@ -5676,7 +5676,7 @@
     }
   },
   "human-za-abdominal-part-of-pectoralis-major-muscle": {
-    "name": "(Abdominal part of pectoralis major muscle)",
+    "name": "Abdominal part of pectoralis major muscle (variable)",
     "location": "Human muscular system (trunk and vertebral axis) — grouped under \"Pectoral and intercostal muscles\"",
     "function": "Generates contractile force to move skeletal levers, stabilize posture, or support regional tissue tension.",
     "importance": "Contributes to coordinated locomotion, joint stability, and upright human posture.",
@@ -5687,7 +5687,7 @@
     }
   },
   "human-za-adductor-minimus": {
-    "name": "(Adductor minimus)",
+    "name": "Adductor minimus (variable)",
     "location": "Human muscular system (lower limb) — grouped under \"Thigh adductors\"",
     "function": "Generates contractile force to move skeletal levers, stabilize posture, or support regional tissue tension.",
     "importance": "Contributes to coordinated locomotion, joint stability, and upright human posture.",
@@ -5698,7 +5698,7 @@
     }
   },
   "human-za-iliopectineal-bursa": {
-    "name": "(Iliopectineal bursa)",
+    "name": "Iliopectineal bursa (variable)",
     "location": "Human muscular system (trunk and vertebral axis) — grouped under \"Back muscles and erector spinae\"",
     "function": "Generates contractile force to move skeletal levers, stabilize posture, or support regional tissue tension.",
     "importance": "Contributes to coordinated locomotion, joint stability, and upright human posture.",
@@ -5709,7 +5709,7 @@
     }
   },
   "human-za-opponens-digiti-minimi-muscle-of-foot": {
-    "name": "(Opponens digiti minimi muscle of foot)",
+    "name": "Opponens digiti minimi muscle of foot (variable)",
     "location": "Human muscular system (lower limb) — grouped under \"Calf, anterior shin, and intrinsic foot muscles\"",
     "function": "Generates contractile force to move skeletal levers, stabilize posture, or support regional tissue tension.",
     "importance": "Contributes to coordinated locomotion, joint stability, and upright human posture.",
@@ -9383,7 +9383,7 @@
     }
   },
   "human-za-deep-branch-of-transverse-cervical-artery": {
-    "name": "(Deep branch of transverse cervical artery)",
+    "name": "Deep branch of transverse cervical artery (variable)",
     "location": "Human cardiovascular system (head and neck) — grouped under \"Carotid and jugular vessels (head and neck)\"",
     "function": "Conveys blood through pulmonary or systemic circuits to deliver oxygen and nutrients and remove metabolic waste.",
     "importance": "Maintains continuous tissue perfusion across the integrated vascular network.",
@@ -9394,7 +9394,7 @@
     }
   },
   "human-za-superficial-branch-of-transverse-cervical-artery": {
-    "name": "(Superficial branch of transverse cervical artery)",
+    "name": "Superficial branch of transverse cervical artery (variable)",
     "location": "Human cardiovascular system (head and neck) — grouped under \"Carotid and jugular vessels (head and neck)\"",
     "function": "Conveys blood through pulmonary or systemic circuits to deliver oxygen and nutrients and remove metabolic waste.",
     "importance": "Maintains continuous tissue perfusion across the integrated vascular network.",
@@ -9405,7 +9405,7 @@
     }
   },
   "human-za-ulnar-recurrent-artery": {
-    "name": "(Ulnar recurrent artery)",
+    "name": "Ulnar recurrent artery (variable)",
     "location": "Human cardiovascular system (upper limb) — grouped under \"Upper limb vessels\"",
     "function": "Conveys blood through pulmonary or systemic circuits to deliver oxygen and nutrients and remove metabolic waste.",
     "importance": "Maintains continuous tissue perfusion across the integrated vascular network.",
@@ -14003,7 +14003,7 @@
     }
   },
   "human-za-anterior-tibial-node": {
-    "name": "(Anterior tibial node)",
+    "name": "Anterior tibial node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14014,7 +14014,7 @@
     }
   },
   "human-za-fibular-node": {
-    "name": "(Fibular node)",
+    "name": "Fibular node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14025,7 +14025,7 @@
     }
   },
   "human-za-intermediate-deep-inguinal-node": {
-    "name": "(Intermediate deep inguinal node)",
+    "name": "Intermediate deep inguinal node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14036,7 +14036,7 @@
     }
   },
   "human-za-lateral-lacunar-node": {
-    "name": "(Lateral lacunar node)",
+    "name": "Lateral lacunar node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14047,7 +14047,7 @@
     }
   },
   "human-za-posterior-tibial-node": {
-    "name": "(Posterior tibial node)",
+    "name": "Posterior tibial node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14058,7 +14058,7 @@
     }
   },
   "human-za-proximal-deep-inguinal-node": {
-    "name": "(Proximal deep inguinal node)",
+    "name": "Proximal deep inguinal node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14069,7 +14069,7 @@
     }
   },
   "human-za-retropyloric-nodes": {
-    "name": "(Retropyloric nodes)",
+    "name": "Retropyloric nodes (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14080,7 +14080,7 @@
     }
   },
   "human-za-subpyloric-nodes": {
-    "name": "(Subpyloric nodes)",
+    "name": "Subpyloric nodes (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -14091,7 +14091,7 @@
     }
   },
   "human-za-suprapyloric-node": {
-    "name": "(Suprapyloric node)",
+    "name": "Suprapyloric node (variable)",
     "location": "Human lymphatic and immune system (trunk and vertebral axis) — grouped under \"Thoracic duct and trunk lymph nodes\"",
     "function": "Drains excess interstitial fluid, filters pathogens, and supports adaptive immune surveillance.",
     "importance": "Protects fluid homeostasis and coordinates immune defense alongside blood circulation.",
@@ -15180,7 +15180,7 @@
     }
   },
   "human-za-communicating-branch-of-median-nerve-with-ulnar-nerve": {
-    "name": "(Communicating branch of median nerve with ulnar nerve)",
+    "name": "Communicating branch of median nerve with ulnar nerve (variable)",
     "location": "Human nervous system (upper limb) — grouped under \"Brachial plexus and upper limb nerves\"",
     "function": "Conducts, integrates, or relays electrochemical signals governing sensation, movement, and autonomic control.",
     "importance": "Coordinates rapid communication between central control hubs and peripheral tissues.",
@@ -17336,14 +17336,14 @@
     }
   },
   "human-za-orbital-part-of-inferior-frontal-gyrus": {
-    "name": "Orbital part of  inferior frontal gyrus",
+    "name": "Orbital part of inferior frontal gyrus",
     "location": "Human nervous system (cranial and neural axis) — grouped under \"Frontal lobe\"",
     "function": "Conducts, integrates, or relays electrochemical signals governing sensation, movement, and autonomic control.",
     "importance": "Coordinates rapid communication between central control hubs and peripheral tissues.",
     "levels": {
-      "beginner": "Orbital part of  inferior frontal gyrus: a distinct part of the \"Frontal lobe\" group within the cranial and neural axis.",
-      "intermediate": "Orbital part of  inferior frontal gyrus (Orbital part of inferior frontal gyrus) belongs to \"Frontal lobe\" in the human nervous system. Conducts, integrates, or relays electrochemical signals governing sensation, movement, and autonomic control.",
-      "advanced": "Orbital part of  inferior frontal gyrus — Terminologia Anatomica: Orbital part of inferior frontal gyrus. Component of \"Frontal lobe\" (cranial and neural axis). Conducts, integrates, or relays electrochemical signals governing sensation, movement, and autonomic control."
+      "beginner": "Orbital part of inferior frontal gyrus: a distinct part of the \"Frontal lobe\" group within the cranial and neural axis.",
+      "intermediate": "Orbital part of inferior frontal gyrus (Orbital part of inferior frontal gyrus) belongs to \"Frontal lobe\" in the human nervous system. Conducts, integrates, or relays electrochemical signals governing sensation, movement, and autonomic control.",
+      "advanced": "Orbital part of inferior frontal gyrus — Terminologia Anatomica: Orbital part of inferior frontal gyrus. Component of \"Frontal lobe\" (cranial and neural axis). Conducts, integrates, or relays electrochemical signals governing sensation, movement, and autonomic control."
     }
   },
   "human-za-orbital-sulci-h-shaped-orbital-sulci": {
@@ -18645,8 +18645,8 @@
     }
   },
   "human-za-accessory-parotid-gland": {
-    "name": "(Accessory parotid gland)",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "name": "Accessory parotid gland (variable)",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -18656,7 +18656,7 @@
     }
   },
   "human-za-anteromedial-basal-segmental-bronchus-of-left-lung": {
-    "name": "(Anteromedial basal segmental bronchus of left lung)",
+    "name": "Anteromedial basal segmental bronchus of left lung (variable)",
     "location": "Human respiratory system (thorax and cardiorespiratory cavity) — grouped under \"Bronchial tree\"",
     "function": "Conducts, conditions, or exchanges respiratory gases to oxygenate blood and clear carbon dioxide.",
     "importance": "Supports continuous aerobic metabolism inside every living tissue.",
@@ -18910,7 +18910,7 @@
   },
   "human-za-gingiva": {
     "name": "Gingiva",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19020,7 +19020,7 @@
   },
   "human-za-laryngopharynx": {
     "name": "Laryngopharynx",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Pharynx and esophagus\"",
+    "location": "Human digestive system (pharynx (head and neck)) — grouped under \"Pharynx and esophagus\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19251,7 +19251,7 @@
   },
   "human-za-nasopharynx": {
     "name": "Nasopharynx",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Pharynx and esophagus\"",
+    "location": "Human digestive system (pharynx (head and neck)) — grouped under \"Pharynx and esophagus\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19273,7 +19273,7 @@
   },
   "human-za-oesophagus": {
     "name": "Oesophagus",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Pharynx and esophagus\"",
+    "location": "Human digestive system (neck, posterior mediastinum (thorax), and upper abdomen) — grouped under \"Pharynx and esophagus\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19295,7 +19295,7 @@
   },
   "human-za-oropharynx": {
     "name": "Oropharynx",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Pharynx and esophagus\"",
+    "location": "Human digestive system (pharynx (head and neck)) — grouped under \"Pharynx and esophagus\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19328,7 +19328,7 @@
   },
   "human-za-parotid-duct": {
     "name": "Parotid duct",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19339,7 +19339,7 @@
   },
   "human-za-parotid-gland": {
     "name": "Parotid gland",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19515,7 +19515,7 @@
   },
   "human-za-soft-palate": {
     "name": "Soft palate",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19537,7 +19537,7 @@
   },
   "human-za-sublingual-gland": {
     "name": "Sublingual gland",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19548,7 +19548,7 @@
   },
   "human-za-submandibular-duct": {
     "name": "Submandibular duct",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19559,7 +19559,7 @@
   },
   "human-za-submandibular-gland": {
     "name": "Submandibular gland",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19669,7 +19669,7 @@
   },
   "human-za-tongue": {
     "name": "Tongue",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {
@@ -19735,7 +19735,7 @@
   },
   "human-za-uvula-of-palate": {
     "name": "Uvula of palate",
-    "location": "Human digestive system (abdomen and digestive tract) — grouped under \"Tongue and salivary glands\"",
+    "location": "Human digestive system (oral cavity and head/neck) — grouped under \"Tongue and salivary glands\"",
     "function": "Processes food mechanically or chemically, absorbs nutrients and water, or eliminates undigested waste.",
     "importance": "Supplies energy and building blocks sustaining growth and cellular maintenance.",
     "levels": {

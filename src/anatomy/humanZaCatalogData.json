@@ -1868,7 +1868,7 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
+    "parentId": "human-skel-cervical-spine",
     "region": "head-neck"
   },
   {
@@ -1881,7 +1881,7 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
+    "parentId": "human-skel-cervical-spine",
     "region": "head-neck"
   },
   {
@@ -1894,7 +1894,7 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
+    "parentId": "human-skel-cervical-spine",
     "region": "head-neck"
   },
   {
@@ -1907,7 +1907,7 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
+    "parentId": "human-skel-cervical-spine",
     "region": "head-neck"
   },
   {
@@ -1920,7 +1920,7 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
+    "parentId": "human-skel-cervical-spine",
     "region": "head-neck"
   },
   {
@@ -1933,8 +1933,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-lumbar-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-l2",
@@ -1946,8 +1946,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-lumbar-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-l3",
@@ -1959,8 +1959,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-lumbar-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-l4",
@@ -1972,8 +1972,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-lumbar-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-l5",
@@ -1985,8 +1985,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-lumbar-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t1",
@@ -1998,8 +1998,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t10",
@@ -2011,8 +2011,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t11",
@@ -2024,8 +2024,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t12",
@@ -2037,8 +2037,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t2",
@@ -2050,8 +2050,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t3",
@@ -2063,8 +2063,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t4",
@@ -2076,8 +2076,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t5",
@@ -2089,8 +2089,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t6",
@@ -2102,8 +2102,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t7",
@@ -2115,8 +2115,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t8",
@@ -2128,8 +2128,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vertebra-t9",
@@ -2141,8 +2141,8 @@
     "moduleKey": "skeletal",
     "system": "skeleton",
     "subSystem": "skeletal",
-    "parentId": "human-skel-cranium",
-    "region": "head-neck"
+    "parentId": "human-skel-thoracic-spine",
+    "region": "trunk-axial"
   },
   {
     "id": "human-za-vomer",
@@ -11850,8 +11850,8 @@
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
-    "parentId": "human-cv-visceral-trunk-vessels",
-    "region": "trunk-axial",
+    "parentId": "human-cv-tricuspid-valve",
+    "region": "cardiorespiratory",
     "vesselPolarity": "mixed"
   },
   {
@@ -12439,7 +12439,7 @@
       "Lateral circumflex femoral veins.l",
       "Lateral circumflex femoral veins.r"
     ],
-    "scientificName": "Venae circumflexae latérales",
+    "scientificName": "Venae circumflexae laterales",
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
@@ -12499,7 +12499,7 @@
       "Lateral plantar veins.l",
       "Lateral plantar veins.r"
     ],
-    "scientificName": "Venae plantares latérales",
+    "scientificName": "Venae plantares laterales",
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
@@ -12529,7 +12529,7 @@
       "Lateral sacral veins.l",
       "Lateral sacral veins.r"
     ],
-    "scientificName": "Venae sacrales latérales",
+    "scientificName": "Venae sacrales laterales",
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
@@ -12704,7 +12704,7 @@
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
-    "parentId": "human-cv-coronary-system",
+    "parentId": "human-cv-aortic-valve",
     "region": "cardiorespiratory",
     "vesselPolarity": "arterial"
   },
@@ -13455,7 +13455,7 @@
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
-    "parentId": "human-cv-coronary-system",
+    "parentId": "human-cv-aortic-valve",
     "region": "cardiorespiratory",
     "vesselPolarity": "arterial"
   },
@@ -13600,7 +13600,7 @@
       "Parietal branches of middle cerebral artery.l",
       "Parietal branches of middle cerebral artery.r"
     ],
-    "scientificName": "Rami pariétales arteriae mediae cerebri",
+    "scientificName": "Rami parietales arteriae mediae cerebri",
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
@@ -14095,8 +14095,8 @@
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
-    "parentId": "human-cv-visceral-trunk-vessels",
-    "region": "trunk-axial",
+    "parentId": "human-cv-mitral-valve",
+    "region": "cardiorespiratory",
     "vesselPolarity": "mixed"
   },
   {
@@ -14502,7 +14502,7 @@
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
-    "parentId": "human-cv-coronary-system",
+    "parentId": "human-cv-aortic-valve",
     "region": "cardiorespiratory",
     "vesselPolarity": "arterial"
   },
@@ -14784,8 +14784,8 @@
     "moduleKey": "cardiovascular",
     "system": "organs",
     "subSystem": "cardiovascular",
-    "parentId": "human-cv-visceral-trunk-vessels",
-    "region": "trunk-axial",
+    "parentId": "human-cv-tricuspid-valve",
+    "region": "cardiorespiratory",
     "vesselPolarity": "mixed"
   },
   {
@@ -16150,7 +16150,7 @@
       "Inferior deep lateral cervical nodes.l",
       "Inferior deep lateral cervical nodes.r"
     ],
-    "scientificName": "Nodi cervicales latérales profundi inferiores",
+    "scientificName": "Nodi cervicales laterales profundi inferiores",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16407,7 +16407,7 @@
     "rawNames": [
       "Lateral aortic nodes"
     ],
-    "scientificName": "Nodi aortici latérales",
+    "scientificName": "Nodi aortici laterales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16421,7 +16421,7 @@
       "Lateral axillary nodes.l",
       "Lateral axillary nodes.r"
     ],
-    "scientificName": "Nodi axillares latérales nodi humerales",
+    "scientificName": "Nodi axillares laterales nodi humerales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16434,7 +16434,7 @@
     "rawNames": [
       "Lateral caval nodes"
     ],
-    "scientificName": "Nodi cavales latérales",
+    "scientificName": "Nodi cavales laterales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16447,7 +16447,7 @@
     "rawNames": [
       "Lateral common iliac nodes"
     ],
-    "scientificName": "Nodi iliaci communes latérales",
+    "scientificName": "Nodi iliaci communes laterales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16460,7 +16460,7 @@
     "rawNames": [
       "Lateral pericardial nodes"
     ],
-    "scientificName": "Nodi pericardiaci latérales",
+    "scientificName": "Nodi pericardiaci laterales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16474,7 +16474,7 @@
       "Lateral sacral nodes.l",
       "Lateral sacral nodes.r"
     ],
-    "scientificName": "Nodi sacrales latérales",
+    "scientificName": "Nodi sacrales laterales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16502,7 +16502,7 @@
       "Lateral vesical nodes.l",
       "Lateral vesical nodes.r"
     ],
-    "scientificName": "Nodi vesicales latérales",
+    "scientificName": "Nodi vesicales laterales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -16731,7 +16731,7 @@
     "rawNames": [
       "Paratracheal cervical nodes"
     ],
-    "scientificName": "Nodi paratrachéales colli",
+    "scientificName": "Nodi paratracheales colli",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",
@@ -17089,7 +17089,7 @@
       "Superficial lateral cervical nodes.l",
       "Superficial lateral cervical nodes.r"
     ],
-    "scientificName": "Nodi cervicales latérales superficiales",
+    "scientificName": "Nodi cervicales laterales superficiales",
     "moduleKey": "lymphatic",
     "system": "organs",
     "subSystem": "lymphatic",

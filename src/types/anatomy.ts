@@ -257,6 +257,12 @@ export interface LevelProgressStats {
   challengesCompleted: number;
 }
 
+export interface RecentStructureEntry {
+  speciesId: string;
+  structureId: string;
+  at: string;
+}
+
 export interface UserProgress {
   exploredStructures: Record<string, string[]>; // speciesId -> structureId[]
   completedGuidedStages: Record<string, number[]>; // speciesId -> stage numbers (1..4)
@@ -266,6 +272,9 @@ export interface UserProgress {
   questionAttempts?: Record<string, QuestionAttemptRecord>;
   levelStats?: Record<string, Partial<Record<LearningLevel, LevelProgressStats>>>;
   masteredTopics?: Record<string, string[]>; // speciesId -> ["beginner:heart", ...]
+  completedJourneys?: string[]; // journey IDs completed
+  recentStructures?: RecentStructureEntry[]; // capped recent exploration history
+  lastActive?: { speciesId: string; structureId?: string; at: string };
 }
 
 export interface ValidationIssue {

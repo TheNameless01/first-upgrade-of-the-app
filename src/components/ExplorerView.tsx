@@ -9,6 +9,7 @@ import {
   Focus,
   GitBranch,
   Layers,
+  Map as MapIcon,
   Play,
   RotateCcw,
   Search,
@@ -25,6 +26,7 @@ import {
 } from '../anatomy/structures';
 import { CREATURES } from '../creatures/registry';
 import { GUIDED_STAGES, GUIDED_TOURS } from '../education/curriculum';
+import { getJourneysForSpecies } from '../education/journeys';
 import { normalizeSearchText, useI18n } from '../i18n/I18nProvider';
 import {
   PERFORMANCE_PROFILES,
@@ -59,6 +61,7 @@ interface ExplorerViewProps {
   onChangeQuality: (quality: QualityLevel) => void;
   onExploreStructure: (speciesId: string, structureId: string) => void;
   onCompleteGuidedStage: (speciesId: string, stage: number) => void;
+  onStartJourney?: (journeyId: string) => void;
 }
 
 const SYSTEMS: AnatomicalSystemId[] = ['skeleton', 'muscles', 'organs', 'skin'];
@@ -121,6 +124,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
   onChangeQuality,
   onExploreStructure,
   onCompleteGuidedStage,
+  onStartJourney,
 }) => {
   const {
     t,
@@ -160,6 +164,11 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
   const availableCreatures = useMemo(
     () => CREATURES.filter((c) => c.availability === 'available'),
     [],
+  );
+
+  const primaryJourney = useMemo(
+    () => getJourneysForSpecies(speciesId)[0] ?? null,
+    [speciesId],
   );
 
   const structures = useMemo(
@@ -503,14 +512,14 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
   return (
     <div className="max-w-[1440px] mx-auto px-3 sm:px-5 py-4 space-y-3">
       {/* Workspace Toolbar */}
-      <div className="bg-white border border-slate-200 rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div className="bg-[#121B25] border border-[rgba(148,179,204,0.14)] rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-3">
           {/* Species Switcher */}
           <select
             value={speciesId}
             onChange={(e) => onChangeSpecies(e.target.value)}
             aria-label={t('quizzes.selectSpecies')}
-            className="px-3 py-1.5 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600"
+            className="px-3 py-1.5 text-xs font-semibold bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-lg text-[#F1F5F9] focus:outline-none focus:ring-2 focus:ring-[#2DD4BF]"
           >
             {availableCreatures.map((c) => (
               <option key={c.id} value={c.id}>
@@ -520,7 +529,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
           </select>
 
           {/* Exploration Mode Switcher */}
-          <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          <div className="flex items-center gap-1 p-1 bg-[#17222F] rounded-lg">
             {(['guided', 'layers', 'dissection'] as ExplorationMode[]).map((m) => (
               <button
                 key={m}
@@ -531,8 +540,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 }}
                 className={`px-3 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   mode === m
-                    ? 'bg-white text-slate-900 shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900'
+                    ? 'bg-[#1E2C3C] text-[#F1F5F9] shadow-sm'
+                    : 'text-[#9EB0C3] hover:text-[#F1F5F9]'
                 }`}
               >
                 {t(`modes.${m}`)}
@@ -548,8 +557,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             onClick={() => setShow3dLabels((v) => !v)}
             className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
               show3dLabels
-                ? 'bg-teal-50 text-teal-800 border border-teal-200'
-                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                ? 'bg-[#0F2426] text-[#5EEAD4] border border-[#2DD4BF]/30'
+                : 'bg-[#17222F] text-[#BCCAD8] hover:bg-[#1E2C3C]'
             }`}
           >
             <Tag className="w-3.5 h-3.5" />
@@ -569,20 +578,35 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             }}
             className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
               tourActive
-                ? 'bg-amber-600 text-white hover:bg-amber-700'
-                : 'bg-slate-100 text-slate-800 hover:bg-slate-200'
+                ? 'bg-[#E2B86B] text-[#1D1608] hover:bg-[#EBC886]'
+                : 'bg-[#17222F] text-[#F1F5F9] border border-[rgba(148,179,204,0.18)] hover:border-[#2DD4BF]/50'
             }`}
           >
             {tourActive ? <Square className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
             <span>{tourActive ? t('actions.stopTour') : t('actions.startTour')}</span>
           </button>
 
+          {/* Guided Story Journey Button */}
+          {onStartJourney && primaryJourney && (
+            <button
+              type="button"
+              onClick={() => {
+                setTourActive(false);
+                onStartJourney(primaryJourney.id);
+              }}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#241E13] text-[#F5DEB0] border border-[#E2B86B]/35 hover:border-[#E2B86B] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <MapIcon className="w-3.5 h-3.5 text-[#E2B86B]" />
+              <span>{t('actions.startJourney')}</span>
+            </button>
+          )}
+
           {/* Learning Level */}
           <select
             value={learningLevel}
             onChange={(e) => handleLevelChange(e.target.value as LearningLevel)}
             aria-label={t('levels.label')}
-            className="px-2.5 py-1.5 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-lg text-slate-800"
+            className="px-2.5 py-1.5 text-xs font-semibold bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-lg text-[#DCE5EF]"
           >
             <option value="beginner">{t('levels.beginner')}</option>
             <option value="intermediate">{t('levels.intermediate')}</option>
@@ -594,7 +618,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             value={quality}
             onChange={(e) => onChangeQuality(e.target.value as QualityLevel)}
             aria-label={t('quality.label')}
-            className="px-2.5 py-1.5 text-xs font-medium bg-slate-50 border border-slate-200 rounded-lg text-slate-800"
+            className="px-2.5 py-1.5 text-xs font-medium bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-lg text-[#DCE5EF]"
           >
             <option value="low">{t('quality.low')}</option>
             <option value="medium">{t('quality.medium')}</option>
@@ -606,11 +630,11 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
       {/* Main 3-Zone Explorer Grid */}
       <div className="grid lg:grid-cols-12 gap-3 items-stretch">
         {/* Start Rail: Controls & Collapsible Region Structure Index */}
-        <aside className="lg:col-span-3 bg-white border border-slate-200 rounded-xl p-4 flex flex-col gap-4 lg:max-h-[calc(100vh-11rem)] overflow-y-auto">
+        <aside className="lg:col-span-3 bg-[#121B25] border border-[rgba(148,179,204,0.14)] rounded-xl p-4 flex flex-col gap-4 lg:max-h-[calc(100vh-11rem)] overflow-y-auto">
           {/* Mode A: Guided Construction */}
           {mode === 'guided' && (
-            <div className="space-y-3 pb-4 border-b border-slate-200">
-              <div className="flex items-center justify-between text-xs font-semibold text-teal-700">
+            <div className="space-y-3 pb-4 border-b border-[rgba(148,179,204,0.14)]">
+              <div className="flex items-center justify-between text-xs font-semibold text-[#2DD4BF]">
                 <span>{t('modes.guided')}</span>
                 <span className="tabular-nums">
                   {t('explorer.guidedStage')} {guidedStage} / 4
@@ -625,10 +649,10 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                     onClick={() => setGuidedStage(st)}
                     className={`py-1.5 text-xs font-semibold rounded-md transition-colors tabular-nums cursor-pointer ${
                       guidedStage === st
-                        ? 'bg-teal-700 text-white'
+                        ? 'bg-[#2DD4BF] text-[#062825]'
                         : st < guidedStage
-                          ? 'bg-teal-50 text-teal-800 border border-teal-200'
-                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                          ? 'bg-[#0F2426] text-[#5EEAD4] border border-[#2DD4BF]/30'
+                          : 'bg-[#17222F] text-[#9EB0C3] hover:bg-[#1E2C3C]'
                     }`}
                   >
                     {st}
@@ -638,9 +662,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
               {guidedText && (
                 <div className="space-y-1.5 text-xs">
-                  <h2 className="text-sm font-semibold text-slate-900">{guidedText.title}</h2>
-                  <p className="text-slate-600 leading-relaxed">{guidedText.summary}</p>
-                  <p className="text-teal-800 bg-teal-50 border border-teal-100 rounded-lg p-2.5">
+                  <h2 className="text-sm font-semibold text-[#F1F5F9]">{guidedText.title}</h2>
+                  <p className="text-[#9EB0C3] leading-relaxed">{guidedText.summary}</p>
+                  <p className="text-[#99F6E4] bg-[#0F2426] border border-[#2DD4BF]/25 rounded-lg p-2.5">
                     {guidedText.hint}
                   </p>
                 </div>
@@ -651,7 +675,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   type="button"
                   disabled={guidedStage <= 1}
                   onClick={() => setGuidedStage((s) => Math.max(1, s - 1))}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-medium bg-slate-100 hover:bg-slate-200 disabled:opacity-40 rounded-lg cursor-pointer"
+                  className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-medium bg-[#17222F] hover:bg-[#1E2C3C] disabled:opacity-40 rounded-lg cursor-pointer"
                 >
                   <PrevIcon className="w-3.5 h-3.5" />
                   <span>{t('actions.previous')}</span>
@@ -660,7 +684,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   type="button"
                   disabled={guidedStage >= 4}
                   onClick={() => setGuidedStage((s) => Math.min(4, s + 1))}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold bg-teal-700 hover:bg-teal-800 text-white disabled:opacity-40 rounded-lg cursor-pointer"
+                  className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold bg-[#2DD4BF] hover:bg-[#5EEAD4] text-[#062825] disabled:opacity-40 rounded-lg cursor-pointer"
                 >
                   <span>{t('actions.next')}</span>
                   <NextIcon className="w-3.5 h-3.5" />
@@ -671,23 +695,23 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
           {/* Mode B: Free Layer Exploration */}
           {mode === 'layers' && (
-            <div className="space-y-3 pb-4 border-b border-slate-200">
+            <div className="space-y-3 pb-4 border-b border-[rgba(148,179,204,0.14)]">
               <div className="flex items-center justify-between">
-                <h2 className="text-xs font-semibold text-slate-900 flex items-center gap-1.5">
-                  <Layers className="w-3.5 h-3.5 text-teal-700" />
+                <h2 className="text-xs font-semibold text-[#F1F5F9] flex items-center gap-1.5">
+                  <Layers className="w-3.5 h-3.5 text-[#2DD4BF]" />
                   <span>{t('modes.layers')}</span>
                 </h2>
                 <button
                   type="button"
                   onClick={restoreAll}
-                  className="text-xs text-teal-700 hover:underline cursor-pointer"
+                  className="text-xs text-[#2DD4BF] hover:underline cursor-pointer"
                 >
                   {t('actions.reset')}
                 </button>
               </div>
 
               <div className="space-y-1">
-                <div className="flex items-center justify-between text-xs text-slate-600">
+                <div className="flex items-center justify-between text-xs text-[#9EB0C3]">
                   <span>{t('camera.dissectionSlider')}</span>
                   <span className="font-mono-tabular">{dissectionDepth}%</span>
                 </div>
@@ -697,7 +721,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   max={100}
                   value={dissectionDepth}
                   onChange={(e) => handleDissectionSlider(Number(e.target.value))}
-                  className="w-full accent-teal-700"
+                  className="w-full accent-[#2DD4BF]"
                 />
               </div>
 
@@ -705,16 +729,16 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 {SYSTEMS.map((sys) => (
                   <div
                     key={sys}
-                    className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2"
+                    className="p-2.5 rounded-lg bg-[#0E151E] border border-[rgba(148,179,204,0.14)] space-y-2"
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-semibold text-slate-800">
+                      <span className="text-xs font-semibold text-[#DCE5EF]">
                         {t(`systems.${sys}`)}
                       </span>
                       <button
                         type="button"
                         onClick={() => isolateSystem(sys)}
-                        className="text-[11px] font-medium text-teal-700 hover:underline cursor-pointer"
+                        className="text-[11px] font-medium text-[#2DD4BF] hover:underline cursor-pointer"
                       >
                         {t('actions.isolate')}
                       </button>
@@ -727,8 +751,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                           onClick={() => setSystemMode(sys, vis)}
                           className={`py-1 text-[11px] font-medium rounded transition-colors cursor-pointer ${
                             layerState[sys] === vis
-                              ? 'bg-teal-700 text-white'
-                              : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
+                              ? 'bg-[#2DD4BF] text-[#062825]'
+                              : 'bg-[#121B25] text-[#BCCAD8] border border-[rgba(148,179,204,0.16)] hover:bg-[#1E2C3C]'
                           }`}
                         >
                           {t(`layerStates.${vis}`)}
@@ -746,8 +770,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                         onClick={() => setThoracicWindow((v) => !v)}
                         className={`w-full mt-1 py-1.5 px-2 text-[11px] font-medium rounded border transition-colors flex items-center justify-between gap-2 cursor-pointer ${
                           thoracicWindow
-                            ? 'bg-teal-50 border-teal-300 text-teal-800'
-                            : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-100'
+                            ? 'bg-[#0F2426] border-[#2DD4BF]/45 text-[#5EEAD4]'
+                            : 'bg-[#121B25] border-[rgba(148,179,204,0.14)] text-[#9EB0C3] hover:bg-[#1E2C3C]'
                         }`}
                       >
                         <span>{t('explorer.cardiacWindow')}</span>
@@ -764,16 +788,16 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
           {/* Mode C Quick Dissection Controls */}
           {mode === 'dissection' && (
-            <div className="space-y-2 pb-4 border-b border-slate-200">
+            <div className="space-y-2 pb-4 border-b border-[rgba(148,179,204,0.14)]">
               <div className="flex items-center justify-between">
-                <h2 className="text-xs font-semibold text-slate-900 flex items-center gap-1.5">
-                  <Compass className="w-3.5 h-3.5 text-teal-700" />
+                <h2 className="text-xs font-semibold text-[#F1F5F9] flex items-center gap-1.5">
+                  <Compass className="w-3.5 h-3.5 text-[#2DD4BF]" />
                   <span>{t('modes.dissection')}</span>
                 </h2>
                 <button
                   type="button"
                   onClick={restoreAll}
-                  className="text-xs text-teal-700 hover:underline cursor-pointer"
+                  className="text-xs text-[#2DD4BF] hover:underline cursor-pointer"
                 >
                   {t('actions.restoreAll')}
                 </button>
@@ -797,10 +821,10 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                       }
                       className={`px-2.5 py-1.5 text-[11px] font-medium rounded-lg border text-start transition-colors cursor-pointer ${
                         isHidden
-                          ? 'bg-slate-100 text-slate-400 border-slate-200'
+                          ? 'bg-[#17222F] text-[#6D8196] border-[rgba(148,179,204,0.14)]'
                           : layerState[sys] === 'ghost'
-                            ? 'bg-amber-50 text-amber-800 border-amber-200'
-                            : 'bg-teal-50 text-teal-800 border-teal-200'
+                            ? 'bg-[#241E13] text-[#F5DEB0] border-[#E2B86B]/35'
+                            : 'bg-[#0F2426] text-[#5EEAD4] border-[#2DD4BF]/30'
                       }`}
                     >
                       {t(`systems.${sys}`)} · {t(`layerStates.${layerState[sys]}`)}
@@ -813,12 +837,12 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
           {/* Human-Specific Variant, 13 Sub-System Filter & 3-Axis Clipping Planes */}
           {speciesId === 'human' && (
-            <div className="space-y-2.5 pb-4 border-b border-slate-200">
+            <div className="space-y-2.5 pb-4 border-b border-[rgba(148,179,204,0.14)]">
               <div className="space-y-1">
-                <p className="text-[11px] font-semibold text-slate-700">
+                <p className="text-[11px] font-semibold text-[#BCCAD8]">
                   {t('humanVariant.label')}
                 </p>
-                <div className="grid grid-cols-2 gap-1 p-0.5 bg-slate-100 rounded-lg">
+                <div className="grid grid-cols-2 gap-1 p-0.5 bg-[#17222F] rounded-lg">
                   {(['male', 'female'] as HumanVariant[]).map((v) => (
                     <button
                       key={v}
@@ -826,8 +850,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                       onClick={() => setHumanVariant(v)}
                       className={`py-1 text-[11px] font-medium rounded-md transition-colors cursor-pointer ${
                         humanVariant === v
-                          ? 'bg-white text-teal-800 shadow-sm'
-                          : 'text-slate-600 hover:text-slate-900'
+                          ? 'bg-[#1E2C3C] text-[#2DD4BF] shadow-sm'
+                          : 'text-[#9EB0C3] hover:text-[#F1F5F9]'
                       }`}
                     >
                       {t(`humanVariant.${v}`)}
@@ -843,7 +867,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                     setHumanSubSystemFilter(e.target.value as 'all' | HumanSubSystemId)
                   }
                   aria-label={t('humanSubSystems.all')}
-                  className="w-full px-2.5 py-1.5 text-xs font-medium bg-slate-50 border border-slate-200 rounded-lg text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-600"
+                  className="w-full px-2.5 py-1.5 text-xs font-medium bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-lg text-[#DCE5EF] focus:outline-none focus:ring-2 focus:ring-[#2DD4BF]"
                 >
                   <option value="all">{t('humanSubSystems.all')}</option>
                   {HUMAN_SUBSYSTEMS.map((sub) => (
@@ -855,7 +879,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
               </div>
 
               <div className="space-y-1.5">
-                <p className="text-[11px] font-semibold text-slate-700">
+                <p className="text-[11px] font-semibold text-[#BCCAD8]">
                   {t('clippingPlanes.label')}
                 </p>
                 <div className="grid grid-cols-4 gap-1">
@@ -866,8 +890,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                       onClick={() => setClippingAxis(ax)}
                       className={`py-1 px-1 text-[10px] font-medium rounded transition-colors truncate cursor-pointer ${
                         clippingAxis === ax
-                          ? 'bg-teal-700 text-white'
-                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                          ? 'bg-[#2DD4BF] text-[#062825]'
+                          : 'bg-[#17222F] text-[#9EB0C3] hover:bg-[#1E2C3C]'
                       }`}
                     >
                       {t(`clippingPlanes.${ax}`)}
@@ -876,7 +900,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 </div>
                 {clippingAxis !== 'none' && (
                   <div className="space-y-1 pt-0.5">
-                    <div className="flex items-center justify-between text-[11px] text-slate-600">
+                    <div className="flex items-center justify-between text-[11px] text-[#9EB0C3]">
                       <span>{t('clippingPlanes.position')}</span>
                       <span className="font-mono-tabular">
                         {Math.round(clippingPosition * 100)}%
@@ -889,7 +913,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                       value={Math.round(clippingPosition * 100)}
                       onChange={(e) => setClippingPosition(Number(e.target.value) / 100)}
                       aria-label={t('clippingPlanes.position')}
-                      className="w-full accent-teal-700"
+                      className="w-full accent-[#2DD4BF]"
                     />
                   </div>
                 )}
@@ -899,21 +923,21 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
           {/* Bilingual Search & Region-Grouped Structure Tree */}
           <div className="space-y-2 flex-1 min-h-[190px] flex flex-col">
-            <div className="flex items-center justify-between text-[11px] text-slate-500">
-              <span className="font-semibold text-slate-700">{t('explorer.treeView')}</span>
-              <span className="tabular-nums font-medium text-teal-700">
+            <div className="flex items-center justify-between text-[11px] text-[#8496AA]">
+              <span className="font-semibold text-[#BCCAD8]">{t('explorer.treeView')}</span>
+              <span className="tabular-nums font-medium text-[#2DD4BF]">
                 {filteredStructures.length} {t('explorer.structureCount')}
               </span>
             </div>
 
             <div className="relative">
-              <Search className="w-3.5 h-3.5 text-slate-400 absolute top-1/2 -translate-y-1/2 start-2.5 pointer-events-none" />
+              <Search className="w-3.5 h-3.5 text-[#6D8196] absolute top-1/2 -translate-y-1/2 start-2.5 pointer-events-none" />
               <input
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={t('explorer.searchPlaceholder')}
-                className="w-full ps-8 pe-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-600"
+                className="w-full ps-8 pe-2.5 py-1.5 text-xs bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2DD4BF]"
               />
             </div>
 
@@ -921,14 +945,14 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
               {groupedByRegion.map(({ region, items }) => {
                 const isCollapsed = !searchQuery && collapsedRegions.has(region);
                 return (
-                  <div key={region} className="border border-slate-100 rounded-lg overflow-hidden">
+                  <div key={region} className="border border-[rgba(148,179,204,0.1)] rounded-lg overflow-hidden">
                     <button
                       type="button"
                       onClick={() => toggleRegion(region)}
-                      className="w-full px-2.5 py-1.5 bg-slate-50 hover:bg-slate-100 flex items-center justify-between text-start text-[11px] font-semibold text-slate-700 cursor-pointer"
+                      className="w-full px-2.5 py-1.5 bg-[#0E151E] hover:bg-[#1E2C3C] flex items-center justify-between text-start text-[11px] font-semibold text-[#BCCAD8] cursor-pointer"
                     >
                       <span className="truncate">{t(`regions.${region}`)}</span>
-                      <span className="flex items-center gap-1.5 text-slate-500 shrink-0 tabular-nums">
+                      <span className="flex items-center gap-1.5 text-[#8496AA] shrink-0 tabular-nums">
                         <span>{items.length}</span>
                         <ChevronDown
                           className={`w-3.5 h-3.5 transition-transform ${
@@ -939,7 +963,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                     </button>
 
                     {!isCollapsed && (
-                      <div className="divide-y divide-slate-100">
+                      <div className="divide-y divide-[rgba(148,179,204,0.08)]">
                         {items.map((st) => {
                           const text = getStructureText(st.id);
                           const isSelected = selectedStructureId === st.id;
@@ -960,20 +984,20 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                                 viewportRef.current?.focusStructure(st.id);
                               }}
                               className={`w-full py-1.5 px-2.5 text-start transition-colors cursor-pointer ${
-                                isSelected ? 'bg-teal-50 text-teal-900' : 'hover:bg-slate-50'
+                                isSelected ? 'bg-[#0F2426] text-[#5EEAD4]' : 'hover:bg-[#17222F]'
                               }`}
                             >
                               <p className="text-xs font-medium truncate">
                                 {text?.name ?? st.id}
                               </p>
-                              <p className="text-[11px] text-slate-500 flex items-center gap-1.5 truncate">
+                              <p className="text-[11px] text-[#8496AA] flex items-center gap-1.5 truncate">
                                 <span>{t(`systems.${st.system}`)}</span>
                                 <span aria-hidden="true">·</span>
                                 <span className="italic truncate" dir="ltr">
                                   {st.scientificName}
                                 </span>
                                 {isHidden && (
-                                  <span className="text-amber-700">
+                                  <span className="text-[#E2B86B]">
                                     ({t('layerStates.hidden')})
                                   </span>
                                 )}
@@ -991,7 +1015,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
         </aside>
 
         {/* Central 3D Viewport */}
-        <section className="lg:col-span-6 relative bg-[#F1F5F9] border border-slate-200 rounded-xl overflow-hidden min-h-[460px] lg:h-[calc(100vh-11rem)]">
+        <section className="lg:col-span-6 relative bg-[#0E1620] border border-[rgba(148,179,204,0.14)] rounded-xl overflow-hidden min-h-[460px] lg:h-[calc(100vh-11rem)]">
           <AnatomyViewport
             ref={viewportRef}
             speciesId={speciesId}
@@ -1022,7 +1046,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
           {/* Top-end non-blur hover / tour banner (keeps clear of top-start selected badge) */}
           {(hoveredText || tourActive) && (
             <div className="absolute top-3 end-3 z-10 pointer-events-none max-w-[46%]">
-              <div className="px-3 py-1.5 rounded-lg bg-white/95 border border-slate-200 text-xs font-medium text-slate-800 shadow-sm truncate">
+              <div className="px-3 py-1.5 rounded-lg bg-[#121B25]/95 border border-[rgba(148,179,204,0.22)] text-xs font-medium text-[#DCE5EF] shadow-sm truncate">
                 {tourActive ? t('explorer.tourActive') : hoveredText?.name}
               </div>
             </div>
@@ -1033,20 +1057,20 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             <button
               type="button"
               onClick={() => setDockVisible((v) => !v)}
-              className="px-3 py-1 rounded-md bg-white/95 border border-slate-200 text-[11px] font-medium text-slate-700 hover:text-slate-900 shadow-sm cursor-pointer"
+              className="px-3 py-1 rounded-md bg-[#121B25]/95 border border-[rgba(148,179,204,0.22)] text-[11px] font-medium text-[#BCCAD8] hover:text-[#F1F5F9] shadow-sm cursor-pointer"
             >
               {dockVisible ? t('actions.hideControls') : t('actions.showControls')}
             </button>
 
             {dockVisible && (
-              <div className="w-full bg-white/95 border border-slate-200 rounded-xl p-2.5 shadow-sm flex flex-wrap items-center justify-between gap-2">
+              <div className="w-full bg-[#121B25]/95 border border-[rgba(148,179,204,0.22)] rounded-xl p-2.5 shadow-sm flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-1">
                   {cameraPresets.map((preset) => (
                     <button
                       key={preset}
                       type="button"
                       onClick={() => viewportRef.current?.setCameraPreset(preset)}
-                      className="px-2 py-1 text-[11px] font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                      className="px-2 py-1 text-[11px] font-medium text-[#BCCAD8] bg-[#17222F] hover:bg-[#1E2C3C] rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                     >
                       {t(`camera.${preset}`)}
                     </button>
@@ -1054,7 +1078,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   <button
                     type="button"
                     onClick={() => viewportRef.current?.setCameraPreset('iso')}
-                    className="px-2 py-1 text-[11px] font-medium text-teal-800 bg-teal-50 hover:bg-teal-100 rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                    className="px-2 py-1 text-[11px] font-medium text-[#5EEAD4] bg-[#0F2426] hover:bg-[#143538] rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                     title={t('camera.reset')}
                   >
                     {t('camera.reset')}
@@ -1062,7 +1086,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 </div>
 
                 <div className="flex items-center gap-2 min-w-[165px]">
-                  <span className="text-[11px] font-medium text-slate-600 whitespace-nowrap">
+                  <span className="text-[11px] font-medium text-[#9EB0C3] whitespace-nowrap">
                     {t('camera.explode')}
                   </span>
                   <input
@@ -1071,7 +1095,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                     max={100}
                     value={Math.round(explodeFactor * 100)}
                     onChange={(e) => setExplodeFactor(Number(e.target.value) / 100)}
-                    className="w-24 accent-teal-700"
+                    className="w-24 accent-[#2DD4BF]"
                     aria-label={t('camera.explode')}
                   />
                 </div>
@@ -1081,12 +1105,12 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
         </section>
 
         {/* End Rail: Contextual Structure Inspector */}
-        <aside className="lg:col-span-3 bg-white border border-slate-200 rounded-xl p-4 flex flex-col justify-between gap-4 lg:max-h-[calc(100vh-11rem)] overflow-y-auto">
+        <aside className="lg:col-span-3 bg-[#121B25] border border-[rgba(148,179,204,0.14)] rounded-xl p-4 flex flex-col justify-between gap-4 lg:max-h-[calc(100vh-11rem)] overflow-y-auto">
           {!selectedMeta || !selectedText ? (
             <div className="flex-1 flex flex-col items-center justify-center text-center p-4 space-y-3">
-              <Focus className="w-8 h-8 text-slate-300" />
-              <p className="text-sm text-slate-600 leading-relaxed">{t('explorer.noSelection')}</p>
-              <p className="text-xs text-slate-400">
+              <Focus className="w-8 h-8 text-[#475B70]" />
+              <p className="text-sm text-[#9EB0C3] leading-relaxed">{t('explorer.noSelection')}</p>
+              <p className="text-xs text-[#6D8196]">
                 {learningLevel === 'beginner'
                   ? t('explorer.presentationNote')
                   : t('explorer.advancedNote')}
@@ -1094,9 +1118,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             </div>
           ) : (
             <div className="space-y-4">
-              <div className="space-y-1 pb-3 border-b border-slate-100">
-                <div className="text-xs text-slate-500 flex flex-wrap items-center gap-1.5">
-                  <span className="font-semibold text-teal-700">
+              <div className="space-y-1 pb-3 border-b border-[rgba(148,179,204,0.1)]">
+                <div className="text-xs text-[#8496AA] flex flex-wrap items-center gap-1.5">
+                  <span className="font-semibold text-[#2DD4BF]">
                     {t(`systems.${selectedMeta.system}`)}
                   </span>
                   <span aria-hidden="true">·</span>
@@ -1106,7 +1130,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 </div>
 
                 {selectedAncestors.length > 0 && (
-                  <p className="text-[11px] text-slate-400 flex flex-wrap items-center gap-1">
+                  <p className="text-[11px] text-[#6D8196] flex flex-wrap items-center gap-1">
                     {selectedAncestors.map((anc) => (
                       <span key={anc.id}>
                         {getStructureText(anc.id)?.name ?? anc.id} ›
@@ -1115,8 +1139,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   </p>
                 )}
 
-                <h2 className="text-lg font-bold text-slate-900">{selectedText.name}</h2>
-                <p className="text-xs italic text-slate-500 inline-block" dir="ltr">
+                <h2 className="text-lg font-bold text-[#F1F5F9]">{selectedText.name}</h2>
+                <p className="text-xs italic text-[#8496AA] inline-block" dir="ltr">
                   {selectedMeta.scientificName}
                 </p>
               </div>
@@ -1126,7 +1150,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 <button
                   type="button"
                   onClick={() => viewportRef.current?.focusStructure(selectedMeta.id)}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100 rounded-lg transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-[#0F2426] text-[#5EEAD4] border border-[#2DD4BF]/30 hover:bg-[#143538] rounded-lg transition-colors cursor-pointer"
                 >
                   <Compass className="w-3.5 h-3.5" />
                   <span>{t('camera.reset')}</span>
@@ -1141,8 +1165,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   }
                   className={`inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg transition-colors cursor-pointer ${
                     isolatedStructureId === selectedMeta.id
-                      ? 'bg-teal-700 text-white'
-                      : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                      ? 'bg-[#2DD4BF] text-[#062825]'
+                      : 'bg-[#17222F] text-[#BCCAD8] hover:bg-[#1E2C3C]'
                   }`}
                 >
                   <Focus className="w-3.5 h-3.5" />
@@ -1160,8 +1184,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                   }}
                   className={`inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg transition-colors cursor-pointer ${
                     ghostedStructureIds.includes(selectedMeta.id)
-                      ? 'bg-amber-600 text-white'
-                      : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                      ? 'bg-[#E2B86B] text-[#1D1608]'
+                      : 'bg-[#17222F] text-[#BCCAD8] hover:bg-[#1E2C3C]'
                   }`}
                 >
                   <Eye className="w-3.5 h-3.5" />
@@ -1174,7 +1198,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                     setHiddenStructureIds((prev) => [...prev, selectedMeta.id]);
                     setSelectedStructureId(null);
                   }}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-[#17222F] text-[#BCCAD8] hover:bg-[#1E2C3C] rounded-lg transition-colors cursor-pointer"
                 >
                   <EyeOff className="w-3.5 h-3.5" />
                   <span>{t('actions.hide')}</span>
@@ -1183,7 +1207,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                 <button
                   type="button"
                   onClick={restoreAll}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-[#17222F] text-[#BCCAD8] hover:bg-[#1E2C3C] rounded-lg transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
                   <span>{t('actions.restoreAll')}</span>
@@ -1193,28 +1217,28 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
               {/* Educational Details adapted to LearningLevel */}
               <div className="space-y-3 text-xs leading-relaxed">
                 <div>
-                  <p className="font-semibold text-slate-500 mb-0.5">
+                  <p className="font-semibold text-[#8496AA] mb-0.5">
                     {t('explorer.descriptionLabel')}
                   </p>
-                  <p className="text-slate-800">{selectedText.levels[learningLevel]}</p>
+                  <p className="text-[#DCE5EF]">{selectedText.levels[learningLevel]}</p>
                 </div>
                 <div>
-                  <p className="font-semibold text-slate-500 mb-0.5">
+                  <p className="font-semibold text-[#8496AA] mb-0.5">
                     {t('explorer.functionLabel')}
                   </p>
-                  <p className="text-slate-700">{selectedText.function}</p>
+                  <p className="text-[#BCCAD8]">{selectedText.function}</p>
                 </div>
                 <div>
-                  <p className="font-semibold text-slate-500 mb-0.5">
+                  <p className="font-semibold text-[#8496AA] mb-0.5">
                     {t('explorer.locationLabel')}
                   </p>
-                  <p className="text-slate-700">{selectedText.location}</p>
+                  <p className="text-[#BCCAD8]">{selectedText.location}</p>
                 </div>
                 <div>
-                  <p className="font-semibold text-slate-500 mb-0.5">
+                  <p className="font-semibold text-[#8496AA] mb-0.5">
                     {t('explorer.importanceLabel')}
                   </p>
-                  <p className="text-slate-700">{selectedText.importance}</p>
+                  <p className="text-[#BCCAD8]">{selectedText.importance}</p>
                 </div>
 
                 {/* Intermediate & Advanced Anatomical Relations */}
@@ -1223,37 +1247,37 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                     selectedText.insertion ||
                     selectedText.innervation ||
                     selectedText.clinicalNote) && (
-                    <div className="pt-2 border-t border-slate-100 space-y-2">
+                    <div className="pt-2 border-t border-[rgba(148,179,204,0.1)] space-y-2">
                       {selectedText.origin && (
                         <div>
-                          <p className="font-semibold text-slate-500">
+                          <p className="font-semibold text-[#8496AA]">
                             {t('explorer.originLabel')}
                           </p>
-                          <p className="text-slate-700">{selectedText.origin}</p>
+                          <p className="text-[#BCCAD8]">{selectedText.origin}</p>
                         </div>
                       )}
                       {selectedText.insertion && (
                         <div>
-                          <p className="font-semibold text-slate-500">
+                          <p className="font-semibold text-[#8496AA]">
                             {t('explorer.insertionLabel')}
                           </p>
-                          <p className="text-slate-700">{selectedText.insertion}</p>
+                          <p className="text-[#BCCAD8]">{selectedText.insertion}</p>
                         </div>
                       )}
                       {learningLevel === 'advanced' && selectedText.innervation && (
                         <div>
-                          <p className="font-semibold text-slate-500">
+                          <p className="font-semibold text-[#8496AA]">
                             {t('explorer.innervationLabel')}
                           </p>
-                          <p className="text-slate-700">{selectedText.innervation}</p>
+                          <p className="text-[#BCCAD8]">{selectedText.innervation}</p>
                         </div>
                       )}
                       {selectedText.clinicalNote && (
-                        <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
-                          <p className="font-semibold text-teal-800 mb-0.5">
+                        <div className="p-2.5 rounded-lg bg-[#0E151E] border border-[rgba(148,179,204,0.14)]">
+                          <p className="font-semibold text-[#5EEAD4] mb-0.5">
                             {t('explorer.clinicalNoteLabel')}
                           </p>
-                          <p className="text-slate-700">{selectedText.clinicalNote}</p>
+                          <p className="text-[#BCCAD8]">{selectedText.clinicalNote}</p>
                         </div>
                       )}
                     </div>
@@ -1262,9 +1286,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
               {/* Finer subdivisions hint if available at higher level */}
               {selectedFinerChildren.length > 0 && (
-                <div className="pt-2 border-t border-slate-100 space-y-1.5">
-                  <p className="text-[11px] font-semibold text-slate-500 flex items-center gap-1">
-                    <GitBranch className="w-3.5 h-3.5 text-teal-700" />
+                <div className="pt-2 border-t border-[rgba(148,179,204,0.1)] space-y-1.5">
+                  <p className="text-[11px] font-semibold text-[#8496AA] flex items-center gap-1">
+                    <GitBranch className="w-3.5 h-3.5 text-[#2DD4BF]" />
                     <span>{t('explorer.subdivisionsHint')}</span>
                   </p>
                   <button
@@ -1274,7 +1298,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                         learningLevel === 'beginner' ? 'intermediate' : 'advanced',
                       )
                     }
-                    className="w-full py-1.5 px-2.5 text-xs font-medium text-teal-800 bg-teal-50 hover:bg-teal-100 border border-teal-200 rounded-lg transition-colors cursor-pointer"
+                    className="w-full py-1.5 px-2.5 text-xs font-medium text-[#5EEAD4] bg-[#0F2426] hover:bg-[#143538] border border-[#2DD4BF]/30 rounded-lg transition-colors cursor-pointer"
                   >
                     {t(
                       learningLevel === 'beginner'
@@ -1288,9 +1312,9 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
 
               {/* Related Structures + Compare Neighbors Highlight */}
               {resolvedRelatedMetas.length > 0 && (
-                <div className="space-y-2 pt-2 border-t border-slate-100">
+                <div className="space-y-2 pt-2 border-t border-[rgba(148,179,204,0.1)]">
                   <div className="flex items-center justify-between gap-2">
-                    <p className="text-xs font-semibold text-slate-500">
+                    <p className="text-xs font-semibold text-[#8496AA]">
                       {t('explorer.relatedLabel')}
                     </p>
                     <button
@@ -1310,8 +1334,8 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                       }}
                       className={`text-[11px] font-medium px-2 py-0.5 rounded transition-colors cursor-pointer ${
                         compareNeighbors
-                          ? 'bg-amber-600 text-white'
-                          : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                          ? 'bg-[#E2B86B] text-[#1D1608]'
+                          : 'bg-[#17222F] text-[#BCCAD8] hover:bg-[#1E2C3C]'
                       }`}
                     >
                       {t('explorer.compareNeighbors')}
@@ -1333,7 +1357,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
                             handleSelectStructure(relMeta.id);
                             viewportRef.current?.focusStructure(relMeta.id);
                           }}
-                          className="px-2.5 py-1 text-xs font-medium bg-slate-100 hover:bg-teal-50 hover:text-teal-800 text-slate-700 rounded-md transition-colors cursor-pointer"
+                          className="px-2.5 py-1 text-xs font-medium bg-[#17222F] hover:bg-[#0F2426] hover:text-[#5EEAD4] text-[#BCCAD8] rounded-md transition-colors cursor-pointer"
                         >
                           {relText.name}
                         </button>
@@ -1344,7 +1368,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
               )}
 
               {/* Honest Accuracy & Source Attribution */}
-              <div className="pt-2 border-t border-slate-100 text-[11px] text-slate-500 space-y-1">
+              <div className="pt-2 border-t border-[rgba(148,179,204,0.1)] text-[11px] text-[#8496AA] space-y-1">
                 <p>
                   <span className="font-medium">{t('explorer.accuracyLabel')}:</span>{' '}
                   {t(`accuracy.${selectedMeta.accuracyStatus}`)}
@@ -1363,7 +1387,7 @@ export const ExplorerView: React.FC<ExplorerViewProps> = ({
             <button
               type="button"
               onClick={() => setSelectedStructureId(null)}
-              className="w-full py-2 text-xs font-medium text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 rounded-lg transition-colors cursor-pointer"
+              className="w-full py-2 text-xs font-medium text-[#9EB0C3] hover:text-[#F1F5F9] bg-[#0E151E] hover:bg-[#1E2C3C] rounded-lg transition-colors cursor-pointer"
             >
               {t('actions.deselect')}
             </button>

@@ -59,7 +59,7 @@ const _tmpVec = new THREE.Vector3();
 const _tmpTarget = new THREE.Vector3();
 const _tmpBox = new THREE.Box3();
 const _projVec = new THREE.Vector3();
-const HOVER_MARK = new THREE.Color('#C8902E');
+const HOVER_MARK = new THREE.Color('#E2B86B');
 
 interface EngineCallbacks {
   onSelectStructure?: (structureId: string | null) => void;
@@ -134,9 +134,9 @@ function createContactShadowTexture(): THREE.CanvasTexture {
   canvas.height = size;
   const ctx = canvas.getContext('2d')!;
   const grad = ctx.createRadialGradient(size / 2, size / 2, 12, size / 2, size / 2, size / 2);
-  grad.addColorStop(0, 'rgba(15, 23, 42, 0.28)');
-  grad.addColorStop(0.52, 'rgba(15, 23, 42, 0.10)');
-  grad.addColorStop(1, 'rgba(15, 23, 42, 0)');
+  grad.addColorStop(0, 'rgba(0, 0, 0, 0.45)');
+  grad.addColorStop(0.52, 'rgba(0, 0, 0, 0.18)');
+  grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, size, size);
   const tex = new THREE.CanvasTexture(canvas);
@@ -304,8 +304,8 @@ export class AnatomyViewerEngine {
     this.container.appendChild(this.renderer.domElement);
 
     this.scene = new THREE.Scene();
-    this.scene.background = new THREE.Color(0xf1f5f9);
-    this.scene.fog = new THREE.FogExp2(0xf1f5f9, 0.035);
+    this.scene.background = new THREE.Color(0x0e1620);
+    this.scene.fog = new THREE.FogExp2(0x0e1620, 0.032);
 
     this.camera = new THREE.PerspectiveCamera(36, width / height, 0.02, 35);
     this.camera.position.set(-1.05, 0.62, -0.95);
@@ -359,19 +359,19 @@ export class AnatomyViewerEngine {
     this.groundShadowMesh.position.y = 0.001;
     this.scene.add(this.groundShadowMesh);
 
-    this.gridHelper = new THREE.GridHelper(3.0, 20, 0xcbd5e1, 0xe2e8f0);
+    this.gridHelper = new THREE.GridHelper(3.0, 20, 0x26384a, 0x162230);
     this.gridHelper.position.y = 0;
     const gridMat = this.gridHelper.material as THREE.Material;
     gridMat.transparent = true;
-    gridMat.opacity = 0.5;
+    gridMat.opacity = 0.55;
     this.scene.add(this.gridHelper);
 
     const frameGeo = new THREE.BufferGeometry();
     frameGeo.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(12), 3));
     const frameMat = new THREE.LineBasicMaterial({
-      color: 0x0f766e,
+      color: 0x2dd4bf,
       transparent: true,
-      opacity: 0.72,
+      opacity: 0.78,
       depthWrite: false,
     });
     this.clipFrameLine = new THREE.LineLoop(frameGeo, frameMat);
@@ -1337,7 +1337,10 @@ export class AnatomyViewerEngine {
     }
 
     const desiredPos = look.clone().add(offset);
-    if (immediate || this.isSoftwareGl) {
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+    if (immediate || this.isSoftwareGl || prefersReducedMotion) {
       this.cameraTransition.active = false;
       this.camera.position.copy(desiredPos);
       this.controls.target.copy(look);
@@ -1410,8 +1413,11 @@ export class AnatomyViewerEngine {
     }
     offsetDir.normalize().multiplyScalar(targetDist);
     const desiredPos = center.clone().add(offsetDir);
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
 
-    if (this.isSoftwareGl) {
+    if (this.isSoftwareGl || prefersReducedMotion) {
       this.cameraTransition.active = false;
       this.camera.position.copy(desiredPos);
       this.controls.target.copy(center);

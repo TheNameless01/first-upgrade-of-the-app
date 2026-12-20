@@ -1,7 +1,51 @@
 import { ACHIEVEMENTS } from '../education/curriculum';
-import type { AdaptiveTopicId, LearningLevel, UserProgress } from '../types/anatomy';
+import type {
+  AdaptiveTopicId,
+  LearningLevel,
+  RecentStructureEntry,
+  UserProgress,
+} from '../types/anatomy';
 
 const PROGRESS_STORAGE_KEY = 'anatomia_user_progress_v1';
+const MAX_RECENT_STRUCTURES = 12;
+
+export type MasteryRankId =
+  | 'observer'
+  | 'student'
+  | 'explorer'
+  | 'anatomist'
+  | 'specialist'
+  | 'curator';
+
+export interface MasteryRankThreshold {
+  id: MasteryRankId;
+  minXp: number;
+}
+
+export const MASTERY_RANKS: readonly MasteryRankThreshold[] = [
+  { id: 'observer', minXp: 0 },
+  { id: 'student', minXp: 150 },
+  { id: 'explorer', minXp: 450 },
+  { id: 'anatomist', minXp: 950 },
+  { id: 'specialist', minXp: 1700 },
+  { id: 'curator', minXp: 2800 },
+] as const;
+
+export interface ProgressionSummary {
+  totalXp: number;
+  rank: MasteryRankId;
+  nextRank: MasteryRankId | null;
+  rankProgressPct: number;
+  xpIntoRank: number;
+  xpForNextRank: number;
+  totalStructures: number;
+  totalStages: number;
+  totalLessons: number;
+  totalJourneys: number;
+  totalCorrectAnswers: number;
+  totalSpeciesExplored: number;
+  totalAchievements: number;
+}
 
 const DEFAULT_PROGRESS: UserProgress = {
   exploredStructures: {},
@@ -12,6 +56,9 @@ const DEFAULT_PROGRESS: UserProgress = {
   questionAttempts: {},
   levelStats: {},
   masteredTopics: {},
+  completedJourneys: [],
+  recentStructures: [],
+  lastActive: undefined,
 };
 
 function evaluateAchievements(progress: UserProgress): string[] {
@@ -51,6 +98,68 @@ function evaluateAchievements(progress: UserProgress): string[] {
   return unlocked;
 }
 
+/**
+ * Pure ethical progression calculator — every XP point reflects a real completed learning activity.
+ * Zero random rewards, zero streak decay, zero punitive mechanics.
+ */
+export function computeProgressionSummary(progress: UserProgress): ProgressionSummary {
+  const totalStructures = Object.values(progress.exploredStructures).reduce(
+    (sum, list) => sum + list.length,
+    0,
+  );
+  const totalStages = Object.values(progress.completedGuidedStages).reduce(
+    (sum, list) => sum + list.length,
+    0,
+  );
+  const totalLessons = progress.completedLessons.length;
+  const totalJourneys = progress.completedJourneys?.length ?? 0;
+  const totalCorrectAnswers = Object.values(progress.questionAttempts ?? {}).filter(
+    (rec) => rec.correct,
+  ).length;
+  const totalSpeciesExplored = Object.values(progress.exploredStructures).filter(
+    (list) => list.length > 0,
+  ).length;
+  const totalAchievements = progress.unlockedAchievements.length;
+
+  const totalXp =
+    totalStructures * 10 +
+    totalStages * 25 +
+    totalLessons * 50 +
+    totalCorrectAnswers * 15 +
+    totalJourneys * 120 +
+    totalAchievements * 75;
+
+  let currentIdx = 0;
+  for (let i = 0; i < MASTERY_RANKS.length; i++) {
+    if (totalXp >= MASTERY_RANKS[i].minXp) {
+      currentIdx = i;
+    }
+  }
+  const current = MASTERY_RANKS[currentIdx];
+  const next = MASTERY_RANKS[currentIdx + 1] ?? null;
+  const xpIntoRank = totalXp - current.minXp;
+  const xpForNextRank = next ? next.minXp - current.minXp : 0;
+  const rankProgressPct = next
+    ? Math.min(100, Math.round((xpIntoRank / xpForNextRank) * 100))
+    : 100;
+
+  return {
+    totalXp,
+    rank: current.id,
+    nextRank: next ? next.id : null,
+    rankProgressPct,
+    xpIntoRank,
+    xpForNextRank,
+    totalStructures,
+    totalStages,
+    totalLessons,
+    totalJourneys,
+    totalCorrectAnswers,
+    totalSpeciesExplored,
+    totalAchievements,
+  };
+}
+
 export function loadProgress(): UserProgress {
   try {
     const raw = localStorage.getItem(PROGRESS_STORAGE_KEY);
@@ -65,6 +174,11 @@ export function loadProgress(): UserProgress {
       questionAttempts: parsed.questionAttempts ?? {},
       levelStats: parsed.levelStats ?? {},
       masteredTopics: parsed.masteredTopics ?? {},
+      completedJourneys: parsed.completedJourneys ?? [],
+      recentStructures: Array.isArray(parsed.recentStructures)
+        ? parsed.recentStructures.slice(0, MAX_RECENT_STRUCTURES)
+        : [],
+      lastActive: parsed.lastActive,
     };
     merged.unlockedAchievements = evaluateAchievements(merged);
     return merged;
@@ -91,14 +205,55 @@ export function recordStructureExplored(
   speciesId: string,
   structureId: string,
 ): UserProgress {
+  const now = new Date().toISOString();
   const existing = current.exploredStructures[speciesId] ?? [];
-  if (existing.includes(structureId)) return current;
+  const nextExplored = existing.includes(structureId)
+    ? existing
+    : [...existing, structureId];
+
+  const prevRecent = current.recentStructures ?? [];
+  const alreadyTop =
+    prevRecent[0]?.speciesId === speciesId && prevRecent[0]?.structureId === structureId;
+
+  if (existing.includes(structureId) && alreadyTop) {
+    return current;
+  }
+
+  const nextRecent: RecentStructureEntry[] = [
+    { speciesId, structureId, at: now },
+    ...prevRecent.filter(
+      (entry) => !(entry.speciesId === speciesId && entry.structureId === structureId),
+    ),
+  ].slice(0, MAX_RECENT_STRUCTURES);
+
   return saveProgress({
     ...current,
     exploredStructures: {
       ...current.exploredStructures,
-      [speciesId]: [...existing, structureId],
+      [speciesId]: nextExplored,
     },
+    recentStructures: nextRecent,
+    lastActive: { speciesId, structureId, at: now },
+  });
+}
+
+export function recordJourneyCompleted(
+  current: UserProgress,
+  journeyId: string,
+  speciesId: string,
+): UserProgress {
+  const prev = current.completedJourneys ?? [];
+  const now = new Date().toISOString();
+  if (prev.includes(journeyId)) {
+    return saveProgress({
+      ...current,
+      lastActive: { speciesId, at: now },
+    });
+  }
+  return saveProgress({
+    ...current,
+    completedJourneys: [...prev, journeyId],
+    lastActive: { speciesId, at: now },
   });
 }
 
@@ -115,6 +270,7 @@ export function recordGuidedStage(
       ...current.completedGuidedStages,
       [speciesId]: [...existing, stage].sort((a, b) => a - b),
     },
+    lastActive: { speciesId, at: new Date().toISOString() },
   });
 }
 
@@ -169,6 +325,7 @@ export function recordQuestionAttempt(
     questionAttempts: attemptsMap,
     levelStats: levelStatsMap,
     masteredTopics: masteredMap,
+    lastActive: { speciesId, at: new Date().toISOString() },
   });
 }
 
@@ -207,6 +364,7 @@ export function recordQuizScore(
       },
     },
     levelStats: levelStatsMap,
+    lastActive: { speciesId, at: new Date().toISOString() },
   });
 }
 
@@ -231,6 +389,9 @@ export function resetAllProgress(): UserProgress {
     questionAttempts: {},
     levelStats: {},
     masteredTopics: {},
+    completedJourneys: [],
+    recentStructures: [],
+    lastActive: undefined,
   };
   saveProgress(fresh);
   return fresh;

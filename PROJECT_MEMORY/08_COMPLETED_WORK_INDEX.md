@@ -1,6 +1,6 @@
 # Completed Work Index
 
-*Chronological milestone index across Sessions 1–14. Full narrative history lives in `09_DEVELOPMENT_HISTORY.md`.*
+*Chronological milestone index across Sessions 1–15. Full narrative history lives in `09_DEVELOPMENT_HISTORY.md`.*
 
 | Session | Milestone | Key Output |
 |---|---|---|
@@ -13,3 +13,4 @@
 | **11** | Academic Content Transformation | Rewrote/enriched 210 FR/AR lessons + 216 quizzes with textbook refs; `0` technical leaks (`PROJECT_MEMORY/EDUCATIONAL_CONTENT/`) |
 | **12** | Human 3D GLB Restoration | Restored all 7 original Z-Anatomy Draco GLBs + `License.txt` (`18.09 MiB`, `2,827/2,827` nodes mapped), re-aligned supplements |
 | **14** | English (`en`) Integration & Memory System | Added complete first-class `en` locale (11/11 files, default LTR), extended `validate-content.mjs` & `contentValidator.ts`, added `audit-en-localization.mjs`, fixed 28 accented Latin names & 1 missing AR term, established compact memory core + skills `26–28` |
+| **15** | Scientific Audit & Language Selector Redesign | Audited all 7 species (2,386 parsed blocks + full `relatedIds` validation), fixed bovine ribs (`I–VIII`/`IX–XIII`), equine lungs, broken `horse-org-left-colon` ref, 14 oral/pharyngeal EN locations, garbled brain gyrus, AR/FR technical & French leaks, restored 86 cow `levels.advanced` prefixes; replaced raw `<select>` with accessible `LanguageSelector.tsx` + atomic zero-flash `setLanguage()` (`entry` `713.7 KB`, `51` chunks) |

@@ -37,7 +37,15 @@
     "runValidation": "Vérifier l'intégrité",
     "hideControls": "Masquer les contrôles",
     "showControls": "Afficher les contrôles",
-    "openExplorer": "Ouvrir l'explorateur"
+    "openExplorer": "Ouvrir l'explorateur",
+    "continueExploring": "Reprendre l’exploration",
+    "startJourney": "Lancer le parcours",
+    "inspectIn3d": "Voir en 3D",
+    "close": "Fermer",
+    "completeJourney": "Terminer le parcours",
+    "replayJourney": "Refaire le parcours",
+    "nextStep": "Découverte suivante",
+    "previousStep": "Découverte précédente"
   },
   "languages": {
     "label": "Langue",
@@ -144,7 +152,16 @@
     "stage3Title": "3. Organes internes",
     "stage3Desc": "Le cœur, les poumons ou branchies, le cerveau et le système digestif.",
     "stage4Title": "4. Peau et tégument",
-    "stage4Desc": "L'enveloppe externe, le pelage ou les écailles qui protègent l'organisme."
+    "stage4Desc": "L'enveloppe externe, le pelage ou les écailles qui protègent l'organisme.",
+    "continueKicker": "Bon retour",
+    "dailyTitle": "Découverte du jour",
+    "dailyAction": "Explorer cette découverte",
+    "journeysTitle": "Parcours anatomiques guidés",
+    "journeysSubtitle": "Des histoires interactives optionnelles reliant les vraies structures 3D.",
+    "milestonesTitle": "Votre progression",
+    "viewProgress": "Voir le suivi complet",
+    "xpLabel": "XP d’apprentissage",
+    "exploreFree": "Exploration libre"
   },
   "library": {
     "title": "Bibliothèque des espèces",
@@ -341,5 +358,44 @@
     "coronal": "Coronale",
     "axial": "Axiale",
     "position": "Position"
+  },
+  "journeys": {
+    "title": "Parcours guidés",
+    "subtitle": "Suivez des récits guidés par la curiosité à travers la vraie anatomie 3D, à votre rythme.",
+    "stepLabel": "Découverte",
+    "ofLabel": "sur",
+    "objectiveLabel": "Objectif du parcours",
+    "observeLabel": "À observer en 3D",
+    "checkLabel": "Vérification rapide",
+    "completedLabel": "Parcours terminé",
+    "conclusionLabel": "Ce qui relie l’ensemble",
+    "xpEarned": "+120 XP d’apprentissage gagnés",
+    "minutesLabel": "min",
+    "stepsLabel": "découvertes",
+    "replayHint": "Déjà terminé — relancez-le à tout moment pour réviser.",
+    "sectionTitle": "Parcours guidés pour cette espèce",
+    "launchExplorer": "Ouvrir dans l’explorateur 3D",
+    "toastCompleted": "Parcours terminé",
+    "toastAchievement": "Succès débloqué"
+  },
+  "progression": {
+    "rankLabel": "Rang de maîtrise",
+    "xpUnit": "XP",
+    "nextRankLabel": "Rang suivant",
+    "maxRankLabel": "Rang maximal atteint",
+    "ethicalNote": "Chaque point reflète un apprentissage réel (structure explorée, leçon, parcours ou bonne réponse), sans pression de série.",
+    "recentTitle": "Structures explorées récemment",
+    "recentEmpty": "Sélectionnez une structure dans l’explorateur 3D pour construire votre historique.",
+    "journeysCompleted": "Parcours terminés",
+    "lessonsCompleted": "Leçons terminées",
+    "correctAnswers": "Bonnes réponses",
+    "ranks": {
+      "observer": "Observateur",
+      "student": "Étudiant",
+      "explorer": "Explorateur",
+      "anatomist": "Anatomiste",
+      "specialist": "Spécialiste",
+      "curator": "Conservateur"
+    }
   }
 }

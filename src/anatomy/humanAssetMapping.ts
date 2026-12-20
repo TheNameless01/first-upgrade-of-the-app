@@ -215,7 +215,7 @@ export function resolveHumanMeshInfo(
           ? 'human-musc-thorax-back-macro'
           : defaultSystem === 'skin'
             ? 'human-skin-body'
-            : 'human-dig-macro',
+            : 'human-dig-upper-macro',
     system: defaultSystem,
     subSystem: fallbackSub,
     tissueKind: styled.tissueKind,

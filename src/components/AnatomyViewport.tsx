@@ -186,7 +186,7 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
     }, [clippingAxis, clippingPosition]);
 
     return (
-      <div className="relative w-full h-full bg-[#F1F5F9] overflow-hidden">
+      <div className="relative w-full h-full bg-[#0E1620] overflow-hidden">
         <div ref={mountRef} className="anatomia-viewport-ltr w-full h-full" />
 
         {/* 3D Projected Anatomical Leader Lines & Cards (zero backdrop-filter over WebGL) */}
@@ -200,10 +200,10 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
                 const ax = pin.anchorX ?? pin.x;
                 const ay = pin.anchorY ?? pin.y;
                 const stroke = pin.isSelected
-                  ? '#0F766E'
+                  ? '#2DD4BF'
                   : pin.isRelated
-                    ? '#D97706'
-                    : '#475569';
+                    ? '#E2B86B'
+                    : '#8496AA';
                 const dashed = Boolean(pin.offscreen || pin.isClipped);
                 return (
                   <g key={`line-${pin.structureId}`}>
@@ -213,7 +213,7 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
                       x2={pin.x}
                       y2={pin.y}
                       stroke={stroke}
-                      strokeWidth={pin.isSelected ? 1.8 : 1.1}
+                      strokeWidth={pin.isSelected ? 1.8 : 1.15}
                       strokeDasharray={dashed ? '4 3' : undefined}
                       strokeOpacity={pin.isSelected ? 0.95 : 0.72}
                     />
@@ -221,9 +221,9 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
                       cx={ax}
                       cy={ay}
                       r={pin.isSelected ? 4 : 2.8}
-                      fill={pin.isSelected ? '#0F766E' : stroke}
-                      stroke="#FFFFFF"
-                      strokeWidth={1.4}
+                      fill={pin.isSelected ? '#2DD4BF' : stroke}
+                      stroke="#0E1620"
+                      strokeWidth={1.5}
                     />
                   </g>
                 );
@@ -237,10 +237,10 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
                 if (!text || !meta) return null;
 
                 const cardStyle = pin.isSelected
-                  ? 'bg-teal-700 text-white border-teal-800 shadow-md ring-2 ring-white/80'
+                  ? 'bg-[#2DD4BF] text-[#062825] border-[#2DD4BF] shadow-md ring-2 ring-[#0E1620]/85'
                   : pin.isRelated
-                    ? 'bg-amber-50/95 text-amber-950 border-amber-400 shadow-sm'
-                    : 'bg-white/95 text-slate-800 border-slate-300 shadow-sm';
+                    ? 'bg-[#1D201A]/95 text-[#F5DEB0] border-[#E2B86B]/55 shadow-sm'
+                    : 'bg-[#121B25]/95 text-[#F1F5F9] border-[rgba(148,179,204,0.28)] shadow-sm hover:border-[#2DD4BF]/50';
 
                 return (
                   <div
@@ -280,13 +280,13 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
                 dir={dir}
                 className="absolute top-3 start-3 z-[8] max-w-[44%] pointer-events-none"
               >
-                <div className="px-3 py-1.5 rounded-lg bg-white/95 border border-teal-200 shadow-sm flex flex-col">
-                  <span className="text-xs font-semibold text-teal-900 truncate">
+                <div className="px-3 py-1.5 rounded-lg bg-[#121B25]/95 border border-[#2DD4BF]/35 shadow-sm flex flex-col">
+                  <span className="text-xs font-semibold text-[#F1F5F9] truncate">
                     {selText.name}
                   </span>
                   <span
                     dir="ltr"
-                    className="text-[10px] italic text-slate-500 truncate text-start"
+                    className="text-[10px] italic text-[#8496AA] truncate text-start"
                   >
                     {selMeta.scientificName}
                   </span>
@@ -296,17 +296,17 @@ export const AnatomyViewport = React.forwardRef<AnatomyViewportHandle, AnatomyVi
           })()}
 
         {loading && !errorCode && (
-          <div className="absolute inset-0 flex items-center justify-center bg-slate-100/90 z-10 pointer-events-none">
-            <div className="px-5 py-3 rounded-xl bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+          <div className="absolute inset-0 flex items-center justify-center bg-[#0E1620]/90 z-10 pointer-events-none">
+            <div className="px-5 py-3 rounded-xl bg-[#121B25] border border-[rgba(148,179,204,0.2)] text-sm font-medium text-[#BCCAD8] shadow-sm">
               {t('explorer.loading')}
             </div>
           </div>
         )}
 
         {errorCode && (
-          <div className="absolute inset-0 flex items-center justify-center bg-slate-100 z-20 p-6">
-            <div className="max-w-md p-6 rounded-xl bg-white border border-slate-200 text-center">
-              <p className="text-sm font-medium text-slate-800">{t('explorer.webglError')}</p>
+          <div className="absolute inset-0 flex items-center justify-center bg-[#0E1620] z-20 p-6">
+            <div className="max-w-md p-6 rounded-xl bg-[#121B25] border border-[rgba(148,179,204,0.2)] text-center">
+              <p className="text-sm font-medium text-[#F1F5F9]">{t('explorer.webglError')}</p>
             </div>
           </div>
         )}

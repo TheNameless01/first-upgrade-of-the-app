@@ -58,7 +58,21 @@ export async function validateAnatomyContent(): Promise<ValidationReport> {
     }
   }
 
-  // 2. Check duplicate Structure IDs, meshIdentifiers, translations, and sourceRefs
+  // 2. Precompute hierarchical mesh coverage (direct meshIdentifiers or mapped descendants)
+  const structureById = new Map(ANATOMICAL_STRUCTURES.map((s) => [s.id, s]));
+  const hasMeshCoverage = new Set<string>();
+  for (const s of ANATOMICAL_STRUCTURES) {
+    if (s.meshIdentifiers.length === 0) continue;
+    let cur: (typeof ANATOMICAL_STRUCTURES)[number] | undefined = s;
+    const visited = new Set<string>();
+    while (cur && !visited.has(cur.id)) {
+      hasMeshCoverage.add(cur.id);
+      visited.add(cur.id);
+      cur = cur.parentId ? structureById.get(cur.parentId) : undefined;
+    }
+  }
+
+  // Check duplicate Structure IDs, meshIdentifiers, translations, and sourceRefs
   const structureIds = new Set<string>();
   for (const s of ANATOMICAL_STRUCTURES) {
     if (structureIds.has(s.id)) {
@@ -80,7 +94,7 @@ export async function validateAnatomyContent(): Promise<ValidationReport> {
       });
     }
 
-    if (s.meshIdentifiers.length === 0) {
+    if (!hasMeshCoverage.has(s.id)) {
       issues.push({
         severity: 'error',
         code: 'MISSING_MESH_IDENTIFIER',
@@ -170,7 +184,6 @@ export async function validateAnatomyContent(): Promise<ValidationReport> {
   }
 
   // 5. Check Quizzes & Lessons reference valid structures at matching learning level
-  const structureById = new Map(ANATOMICAL_STRUCTURES.map((s) => [s.id, s]));
   for (const q of QUIZZES) {
     const target = structureById.get(q.targetStructureId);
     if (!target) {

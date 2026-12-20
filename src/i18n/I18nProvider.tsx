@@ -366,6 +366,7 @@ interface I18nContextValue {
   language: LanguageCode;
   dir: 'ltr' | 'rtl';
   bundleVersion: number;
+  isSwitchingLanguage: boolean;
   setLanguage: (lang: LanguageCode) => void;
   ensureSpeciesAnatomy: (speciesId: string, lang?: LanguageCode) => Promise<void>;
   ensureLearningPack: (speciesId: string, lang?: LanguageCode) => Promise<void>;
@@ -403,7 +404,9 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
     return 'en';
   });
   const [bundleVersion, setBundleVersion] = useState(0);
+  const [isSwitchingLanguage, setIsSwitchingLanguage] = useState(false);
   const mountedRef = useRef(true);
+  const switchSeqRef = useRef(0);
 
   useEffect(() => {
     mountedRef.current = true;
@@ -440,9 +443,40 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
     };
   }, [language, dir, bump]);
 
-  const setLanguage = useCallback((lang: LanguageCode) => {
-    setLanguageState(lang);
-  }, []);
+  const setLanguage = useCallback(
+    (lang: LanguageCode) => {
+      const targetCache = LANG_CACHE[lang];
+      const alreadyLoaded = Boolean(
+        targetCache.common && targetCache.education && targetCache.anatomyLoaded,
+      );
+      if (alreadyLoaded) {
+        switchSeqRef.current += 1;
+        setLanguageState(lang);
+        setIsSwitchingLanguage(false);
+        return;
+      }
+
+      const seq = ++switchSeqRef.current;
+      setIsSwitchingLanguage(true);
+      void Promise.all([loadLanguageCore(lang), loadAnatomyBundle(lang)])
+        .then(() => {
+          if (!mountedRef.current || seq !== switchSeqRef.current) return;
+          setLanguageState(lang);
+          bump();
+        })
+        .catch((err) => {
+          console.warn(`Failed to switch language bundle for "${lang}":`, err);
+          if (!mountedRef.current || seq !== switchSeqRef.current) return;
+          setLanguageState(lang);
+        })
+        .finally(() => {
+          if (mountedRef.current && seq === switchSeqRef.current) {
+            setIsSwitchingLanguage(false);
+          }
+        });
+    },
+    [bump],
+  );
 
   const ensureSpeciesAnatomy = useCallback(
     async (speciesId: string, lang: LanguageCode = language) => {
@@ -633,6 +667,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
         language,
         dir,
         bundleVersion,
+        isSwitchingLanguage,
         setLanguage,
         ensureSpeciesAnatomy,
         ensureLearningPack,

@@ -1,19 +1,21 @@
 # Quick Start for New Sessions — Anatomia Atlas
 
-Start here before editing code. This brief points to single-source-of-truth docs without duplicating them.
+Start here before editing code. Concise pointers to single-source-of-truth docs.
 
 ## 1. Read First
 1. `PROJECT_MEMORY/11_SESSION_HANDOVER.md` — latest verified state and immediate next step.
-2. `PROJECT_MEMORY/FILE_INDEX.md` — complete map of source, assets, scripts, memory docs, and skills.
-3. `PROJECT_MEMORY/04_CONTENT_AND_LOCALIZATION_STATUS.md` — exact EN/FR/AR coverage and curriculum table.
-4. `PROJECT_MEMORY/09_DEVELOPMENT_RULES.md` — non-negotiable engineering, scientific, and parity guardrails.
+2. `PROJECT_MEMORY/UI_UX/DESIGN_SYSTEM.md` — **Deep Specimen Observatory** dark tokens & WebGL rules.
+3. `PROJECT_MEMORY/LEARNING_EXPERIENCE/GUIDED_JOURNEYS.md` — 8 trilingual story journeys (`32` steps).
+4. `PROJECT_MEMORY/FILE_INDEX.md` — complete map of source, assets, scripts, memory docs, and skills.
+5. `PROJECT_MEMORY/09_DEVELOPMENT_RULES.md` — non-negotiable engineering, scientific, and parity guardrails.
 
 ## 2. Core Snapshot
-- **Languages**: `en` (**default**, LTR), `fr` (LTR), `ar` (RTL); selector displays `English | Français | العربية`.
-- **Entry (`src/App.tsx`)**: Frame-0 loads only `en/common.json`, `en/education.json`, and `HomeView` (`index-Jefx_MFn.js` = `777.4 KB` raw, `hasWebGLRenderer: false`). Secondary views, `vendor-three` (`1,595.9 KB`), FR/AR core bundles, anatomy catalogs, and all 21 `*_learning.json` packs load lazily.
-- **Creatures (7)**: Dog, Cat, Cow, Horse (4 GLBs each), Salmon & Frog (procedural TS), Human (7 restored Z-Anatomy Draco GLBs, `18.09 MiB`, 13 subsystems, Male/Female variants, procedural supplements).
-- **Content**: `2,322` validated source IDs (`2,390` localized entries/locale), `210` lessons, `216` adaptive quizzes, `33` locale JSON files.
-- **Decoupled Controls**: `LearningLevel` (pedagogy), `QualityLevel` (rendering), and `PerformanceProfile` (`eco`/`balanced`/`high` resource budgets) are strictly independent.
+- **Design System**: Deep Specimen Observatory (`#0B1117` canvas, `#121B25` surface, `#0E1620` 3D studio backdrop, `#2DD4BF` surgical teal, `#E2B86B` brass gold). Zero `backdrop-filter` over WebGL.
+- **Languages**: `en` (**default**, LTR), `fr` (LTR), `ar` (RTL); `common.json` **335/335/335** keys.
+- **Entry (`src/App.tsx`)**: Frame-0 loads only `en/common.json`, `en/education.json`, and `HomeView` (`index-CJDWIVR1.js` = `797.1 KB` raw, `hasWebGLRenderer: false`). Secondary views, `JourneyPlayer`, FR/AR bundles, anatomy catalogs, and all 21 `*_learning.json` packs load lazily.
+- **Creatures (7)**: Dog, Cat, Cow, Horse (4 GLBs each), Salmon & Frog (procedural TS), Human (7 restored Z-Anatomy Draco GLBs, `18.09 MiB`, 13 subsystems, Male/Female variants).
+- **Content**: `2,322` source IDs (`2,386` verified blocks, `2,390` localized entries/locale), `210` lessons, `216` adaptive quizzes, `8` Guided Journeys (`29/29` real IDs), `33` locale JSON files.
+- **Ethical Progression**: Backward-compatible `anatomia_user_progress_v1` with pure XP + 6 localized mastery ranks (`Observer` → `Curator`), recent discoveries timeline, and non-blocking `ProgressionToast`.
 
 ## 3. Verification Commands
 ```bash
@@ -26,11 +28,11 @@ npm run build    # Vite build into dist/
 In AI Studio, run `lint_applet` and `compile_applet` together on final verification.
 
 ## 4. Key Specialty Folders
-- Performance: `PROJECT_MEMORY/PERFORMANCE/` & `PROJECT_SKILLS/PERFORMANCE/`
-- Educational standards: `PROJECT_MEMORY/EDUCATIONAL_CONTENT/` & `PROJECT_SKILLS/EDUCATIONAL_CONTENT/`
-- Localization & memory skills: `PROJECT_SKILLS/26_english_academic_localization.md`, `27_translation_audit_and_qa.md`, `28_memory_and_handover_maintenance.md`
+- Design, UX & Motion: `PROJECT_MEMORY/UI_UX/` (`DESIGN_SYSTEM.md`, `UX_AUDIT.md`, `MOTION_DESIGN.md`, `LANGUAGE_SELECTOR.md`)
+- Journeys & Progression: `PROJECT_MEMORY/LEARNING_EXPERIENCE/` (`GUIDED_JOURNEYS.md`, `ENGAGEMENT_AND_PROGRESSION.md`)
+- Scientific audit: `PROJECT_MEMORY/SCIENTIFIC_QUALITY/ANATOMY_AUDIT.md`
+- Performance & Education standards: `PROJECT_MEMORY/PERFORMANCE/` & `PROJECT_MEMORY/EDUCATIONAL_CONTENT/`
 
 ## 5. Critical Limits
-- No Chromium binary exists in this container — live visual WebGL QA, FPS, FCP/LCP, and GPU VRAM remain `unavailable`.
-- `public/sw.js` precaches shell, Draco decoders, and Dog GLBs eagerly; all other GLBs cache after first online visit.
-- Preserve all 2,322 IDs, 3 locales, 210 lessons, 216 quizzes, and zero-clutter UI rules (no telemetry overlays, no unrequested AI features).
+- No Chromium binary exists in this container — live visual WebGL QA, hover/focus screenshots, FPS, FCP/LCP, and GPU VRAM remain `unavailable`.
+- Preserve all 2,322 IDs, 3 locales, 210 lessons, 216 quizzes, `.anatomia-viewport-ltr`, and zero `backdrop-filter` over WebGL.

@@ -10,3 +10,5 @@
 5. **Duplicate Draco Assets in Build Output**: Vite emits Draco decoder assets under `dist/assets/` alongside `public/draco/` (`745.5 KB`). Left untouched until live offline decoding is verified.
 6. **Arabic Explanation Depth Variance**: Arabic lesson explanations are concise relative to French/English on Frog (`AR/FR 0.38`) and Dog/Salmon/Human (`0.47–0.49`) — optional future depth expansion.
 7. **Procedural Human Supplements**: Translucent skin envelope and female pelvic reproductive organs are `educational-schematic` procedural models aligned to Z-Anatomy landmarks rather than scanned meshes.
+8. **Garbled FR/AR Z-Anatomy Leaf Names (75+ entries)**: Token-by-token machine-translated strings in `src/i18n/locales/{fr,ar}/human_anatomy.json` (e.g., `"Profond partie de tibial collatéral ligament"`). Tracked in `PROJECT_MEMORY/SCIENTIFIC_QUALITY/ANATOMY_AUDIT.md` for a dedicated TA/domain editorial pass.
+9. **Boilerplate EN `importance` Fields (106 entries)**: Scientifically harmless generic `importance` lines in `src/i18n/locales/en/anatomy.json` (primarily `horse-skel-*`). Optional future enrichment pass.

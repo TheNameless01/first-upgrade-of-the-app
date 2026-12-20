@@ -581,7 +581,7 @@
       "levels": {
         "beginner": "Mandibule : Assure la mastication et la prise des proies par un mouvement principalement vertical.",
         "intermediate": "Mandibule — Ventralement au crâne, articulée à l'os temporal. Assure la mastication et la prise des proies par un mouvement principalement vertical. Son articulation en charnière optimise la force de morsure des carnassières.",
-        "advanced": "Mandibule — Ventralement au crâne, articulée à l'os temporal. Assure la mastication et la prise des proies par un mouvement principalement vertical. Son articulation en charnière optimise la force de morsure des carnassières. Spécimen 439.03 ajusté au crâne félin."
+        "advanced": "Mandibule — Ventralement au crâne, articulée à l’os temporal. Assure la mastication et la prise des proies par un mouvement principalement vertical. Son articulation condylienne en charnière optimise la force des carnassières."
       }
     },
     "cat-skel-hyoid": {
@@ -2077,7 +2077,7 @@
       "levels": {
         "beginner": "Vertèbres cervicales (C1–C7) : Soutient le crâne lourd et permet sa mobilité.",
         "intermediate": "Vertèbres cervicales (C1–C7) — Région de l’encolure. Soutient le crâne lourd et permet sa mobilité.",
-        "advanced": "Vertèbres cervicales (C1–C7) (Vertebrae cervicales (C1–C7)) — Région de l’encolure. Soutient le crâne lourd et permet sa mobilité. Sept vertèbres robustes reliant le crâne au garrot."
+        "advanced": "Vertèbres cervicales (C1–C7) (Vertebrae cervicales) — Région de l’encolure. Soutient le crâne lourd et permet sa mobilité. Sept vertèbres robustes reliant le crâne au garrot."
       }
     },
     "cow-skel-atlas": {
@@ -2088,7 +2088,7 @@
       "levels": {
         "beginner": "Atlas (C1) : Articule le crâne (flexion/extension).",
         "intermediate": "Atlas (C1) — Première vertèbre cervicale. Articule le crâne (flexion/extension).",
-        "advanced": "Atlas (C1) (Atlas (C1)) — Première vertèbre cervicale. Articule le crâne (flexion/extension). Dépourvu de corps vertébral classique."
+        "advanced": "Atlas (C1) — Première vertèbre cervicale. Articule le crâne (flexion/extension). Dépourvu de corps vertébral classique."
       }
     },
     "cow-skel-axis": {
@@ -2099,7 +2099,7 @@
       "levels": {
         "beginner": "Axis (C2) : Permet la rotation latérale de la tête.",
         "intermediate": "Axis (C2) — Deuxième vertèbre cervicale. Permet la rotation latérale de la tête.",
-        "advanced": "Axis (C2) (Axis (C2)) — Deuxième vertèbre cervicale. Permet la rotation latérale de la tête. Possède une dent (processus odontoïde) caractéristique."
+        "advanced": "Axis (C2) — Deuxième vertèbre cervicale. Permet la rotation latérale de la tête. Possède une dent (processus odontoïde) caractéristique."
       }
     },
     "cow-skel-cervical-lower": {
@@ -2110,7 +2110,7 @@
       "levels": {
         "beginner": "Vertèbres cervicales (C3–C7) : Transmet la tension musculaire de l’encolure.",
         "intermediate": "Vertèbres cervicales (C3–C7) — Portion moyenne et caudale du cou. Transmet la tension musculaire de l’encolure.",
-        "advanced": "Vertèbres cervicales (C3–C7) (Vertebrae cervicales (C3–C7)) — Portion moyenne et caudale du cou. Transmet la tension musculaire de l’encolure. C7 s’articule avec la première côte thoracique."
+        "advanced": "Vertèbres cervicales (C3–C7) (Vertebrae cervicales) — Portion moyenne et caudale du cou. Transmet la tension musculaire de l’encolure. C7 s’articule avec la première côte thoracique."
       }
     },
     "cow-skel-thoracolumbar": {
@@ -2132,7 +2132,7 @@
       "levels": {
         "beginner": "Vertèbres thoraciques (T1–T13) : S’articule avec les 13 paires de côtes.",
         "intermediate": "Vertèbres thoraciques (T1–T13) — Dos, au-dessus des poumons et du cœur. S’articule avec les 13 paires de côtes.",
-        "advanced": "Vertèbres thoraciques (T1–T13) (Vertebrae thoracicae (T1–T13)) — Dos, au-dessus des poumons et du cœur. S’articule avec les 13 paires de côtes. Présente de très longs processus épineux antérieurs."
+        "advanced": "Vertèbres thoraciques (T1–T13) (Vertebrae thoracicae) — Dos, au-dessus des poumons et du cœur. S’articule avec les 13 paires de côtes. Présente de très longs processus épineux antérieurs."
       }
     },
     "cow-skel-lumbar": {
@@ -2143,7 +2143,7 @@
       "levels": {
         "beginner": "Vertèbres lombaires (L1–L6) : Soutient le poids de l’abdomen sans côtes.",
         "intermediate": "Vertèbres lombaires (L1–L6) — Région des reins entre thorax et sacrum. Soutient le poids de l’abdomen sans côtes.",
-        "advanced": "Vertèbres lombaires (L1–L6) (Vertebrae lumbales (L1–L6)) — Région des reins entre thorax et sacrum. Soutient le poids de l’abdomen sans côtes. Six vertèbres aux larges processus transverses."
+        "advanced": "Vertèbres lombaires (L1–L6) (Vertebrae lumbales) — Région des reins entre thorax et sacrum. Soutient le poids de l’abdomen sans côtes. Six vertèbres aux larges processus transverses."
       }
     },
     "cow-skel-sacrum-caudal": {
@@ -2176,7 +2176,7 @@
       "levels": {
         "beginner": "Vertèbres caudales (Cd1–Cd18) : Assure le mouvement du fouet caudal.",
         "intermediate": "Vertèbres caudales (Cd1–Cd18) — Squelette de la queue. Assure le mouvement du fouet caudal.",
-        "advanced": "Vertèbres caudales (Cd1–Cd18) (Vertebrae caudales (Cd1–Cd18)) — Squelette de la queue. Assure le mouvement du fouet caudal. Les segments distaux sont modélisés schématiquement."
+        "advanced": "Vertèbres caudales (Cd1–Cd18) (Vertebrae caudales) — Squelette de la queue. Assure le mouvement du fouet caudal. Les segments distaux sont modélisés schématiquement."
       }
     },
     "cow-skel-ribcage": {
@@ -2198,29 +2198,29 @@
       "levels": {
         "beginner": "Côtes (I–XIII) : Délimitent la cavité respiratoire.",
         "intermediate": "Côtes (I–XIII) — Flancs du thorax. Délimitent la cavité respiratoire.",
-        "advanced": "Côtes (I–XIII) (Costae (I–XIII)) — Flancs du thorax. Délimitent la cavité respiratoire. Les côtes bovines sont larges et plates."
+        "advanced": "Côtes (I–XIII) (Costae) — Flancs du thorax. Délimitent la cavité respiratoire. Les côtes bovines sont larges et plates."
       }
     },
     "cow-skel-ribs-true": {
-      "name": "Côtes vraies (I–VII)",
+      "name": "Côtes sternales / vraies (I–VIII)",
       "location": "Moitié antérieure du thorax.",
-      "function": "S’articulent directement au sternum.",
-      "importance": "Encadrent le cœur bovin en profondeur.",
+      "function": "S’articulent directement au sternum par leur cartilage costal.",
+      "importance": "Les 8 paires sternales encadrent et protègent le cœur bovin en profondeur.",
       "levels": {
-        "beginner": "Côtes vraies (I–VII) : S’articulent directement au sternum.",
-        "intermediate": "Côtes vraies (I–VII) — Moitié antérieure du thorax. S’articulent directement au sternum.",
-        "advanced": "Côtes vraies (I–VII) (Costae verae (I–VII)) — Moitié antérieure du thorax. S’articulent directement au sternum. Encadrent le cœur bovin en profondeur."
+        "beginner": "Côtes sternales (I–VIII) : les 8 premières paires s’articulent directement au sternum.",
+        "intermediate": "Côtes sternales (I–VIII) — Moitié antérieure du thorax. S’articulent directement au sternum par leur cartilage costal.",
+        "advanced": "Côtes sternales (I–VIII) — Costae verae (I–VIII). Moitié antérieure du thorax. Les huit premières paires s’unissent directement au sternum et protègent le cœur bovin."
       }
     },
     "cow-skel-ribs-false": {
-      "name": "Côtes asternales (VIII–XIII)",
-      "location": "Moitié arrière du thorax.",
-      "function": "S’unissent via l’arc costal cartilagineux.",
-      "importance": "Recouvrent en partie le foie, la rate et le rumen.",
+      "name": "Côtes asternales / fausses (IX–XIII)",
+      "location": "Moitié postérieure du thorax.",
+      "function": "S’unissent indirectement via l’arc costal cartilagineux.",
+      "importance": "Les 5 paires asternales recouvrent en partie le foie, la rate et le rumen.",
       "levels": {
-        "beginner": "Côtes asternales (VIII–XIII) : S’unissent via l’arc costal cartilagineux.",
-        "intermediate": "Côtes asternales (VIII–XIII) — Moitié arrière du thorax. S’unissent via l’arc costal cartilagineux.",
-        "advanced": "Côtes asternales (VIII–XIII) (Costae spuriae (VIII–XIII)) — Moitié arrière du thorax. S’unissent via l’arc costal cartilagineux. Recouvrent en partie le foie, la rate et le rumen."
+        "beginner": "Côtes asternales (IX–XIII) : les 5 dernières paires forment l’arc costal.",
+        "intermediate": "Côtes asternales (IX–XIII) — Moitié postérieure du thorax. S’unissent via l’arc costal cartilagineux.",
+        "advanced": "Côtes asternales (IX–XIII) — Costae spuriae (IX–XIII). Moitié postérieure du thorax. Les cinq dernières paires forment l’arc costal et recouvrent le diaphragme, le foie, la rate et le rumen."
       }
     },
     "cow-skel-sternum": {
@@ -2231,7 +2231,7 @@
       "levels": {
         "beginner": "Sternum : Relie les côtes sternales et soutient le cœur.",
         "intermediate": "Sternum — Plancher ventral de la cage thoracique. Relie les côtes sternales et soutient le cœur.",
-        "advanced": "Sternum (Sternum) — Plancher ventral de la cage thoracique. Relie les côtes sternales et soutient le cœur. Large et aplati dorso-ventralement chez les bovins."
+        "advanced": "Sternum — Plancher ventral de la cage thoracique. Relie les côtes sternales et soutient le cœur. Large et aplati dorso-ventralement chez les bovins."
       }
     },
     "cow-skel-forelimbs": {
@@ -2253,7 +2253,7 @@
       "levels": {
         "beginner": "Scapula (omoplate) : Point d’attache des muscles de l’épaule.",
         "intermediate": "Scapula (omoplate) — Face latérale crâniale du thorax. Point d’attache des muscles de l’épaule.",
-        "advanced": "Scapula (omoplate) (Scapula) — Face latérale crâniale du thorax. Point d’attache des muscles de l’épaule. Reliée au tronc par syssarcose musculaire."
+        "advanced": "Scapula (omoplate) — Face latérale crâniale du thorax. Point d’attache des muscles de l’épaule. Reliée au tronc par syssarcose musculaire."
       }
     },
     "cow-skel-humerus": {
@@ -2275,7 +2275,7 @@
       "levels": {
         "beginner": "Radius et ulna : Transmettent la charge verticale vers le carpe.",
         "intermediate": "Radius et ulna — Avant-bras. Transmettent la charge verticale vers le carpe.",
-        "advanced": "Radius et ulna (Radius et ulna) — Avant-bras. Transmettent la charge verticale vers le carpe. Radius dominant fusionné partiellement à l’ulna."
+        "advanced": "Radius et ulna — Avant-bras. Transmettent la charge verticale vers le carpe. Radius dominant fusionné partiellement à l’ulna."
       }
     },
     "cow-skel-radius": {
@@ -2286,7 +2286,7 @@
       "levels": {
         "beginner": "Radius : Porte la majorité du poids du membre antérieur.",
         "intermediate": "Radius — Os principal de l’avant-bras. Porte la majorité du poids du membre antérieur.",
-        "advanced": "Radius (Radius) — Os principal de l’avant-bras. Porte la majorité du poids du membre antérieur. S’élargit distalement au-dessus du carpe."
+        "advanced": "Radius — Os principal de l’avant-bras. Porte la majorité du poids du membre antérieur. S’élargit distalement au-dessus du carpe."
       }
     },
     "cow-skel-ulna": {
@@ -2297,7 +2297,7 @@
       "levels": {
         "beginner": "Ulna (cubitus) : L’olécrane sert de levier au triceps brachial.",
         "intermediate": "Ulna (cubitus) — Face caudale de l’avant-bras. L’olécrane sert de levier au triceps brachial.",
-        "advanced": "Ulna (cubitus) (Ulna) — Face caudale de l’avant-bras. L’olécrane sert de levier au triceps brachial. Fusionnée au radius chez l’adulte."
+        "advanced": "Ulna (cubitus) — Face caudale de l’avant-bras. L’olécrane sert de levier au triceps brachial. Fusionnée au radius chez l’adulte."
       }
     },
     "cow-skel-manus": {
@@ -2308,7 +2308,7 @@
       "levels": {
         "beginner": "Manus (carpe, métacarpe, phalanges) : Absorbe les chocs et supporte les deux onglons.",
         "intermediate": "Manus (carpe, métacarpe, phalanges) — Extrémité inférieure du membre antérieur. Absorbe les chocs et supporte les deux onglons.",
-        "advanced": "Manus (carpe, métacarpe, phalanges) (Manus (carpus, metacarpus, phalanges)) — Extrémité inférieure du membre antérieur. Absorbe les chocs et supporte les deux onglons. Métacarpe fusionné en un seul os canon."
+        "advanced": "Manus (carpe, métacarpe, phalanges) — Extrémité inférieure du membre antérieur. Absorbe les chocs et supporte les deux onglons. Métacarpe fusionné en un seul os canon."
       }
     },
     "cow-skel-carpus": {
@@ -2319,7 +2319,7 @@
       "levels": {
         "beginner": "Ossa carpi (carpe) : Six os courts répartis en deux rangées.",
         "intermediate": "Ossa carpi (carpe) — Articulation du « genou » antérieur. Six os courts répartis en deux rangées.",
-        "advanced": "Ossa carpi (carpe) (Ossa carpi) — Articulation du « genou » antérieur. Six os courts répartis en deux rangées. Conforme à la formule carpienne classique des ruminants (six os en deux rangées)."
+        "advanced": "Ossa carpi (carpe) — Articulation du « genou » antérieur. Six os courts répartis en deux rangées. Conforme à la formule carpienne classique des ruminants (six os en deux rangées)."
       }
     },
     "cow-skel-metacarpus": {
@@ -2330,7 +2330,7 @@
       "levels": {
         "beginner": "Métacarpe fusionné (canon III–IV) : Colonne osseuse rigide caractéristique des artiodactyles.",
         "intermediate": "Métacarpe fusionné (canon III–IV) — Entre le carpe et le boulet antérieur. Colonne osseuse rigide caractéristique des artiodactyles.",
-        "advanced": "Métacarpe fusionné (canon III–IV) (Os metacarpale III et IV (canon)) — Entre le carpe et le boulet antérieur. Colonne osseuse rigide caractéristique des artiodactyles. Représente le canon fusionné III–IV typique des bovins adultes."
+        "advanced": "Métacarpe fusionné (canon III–IV) (Os metacarpale III et IV) — Entre le carpe et le boulet antérieur. Colonne osseuse rigide caractéristique des artiodactyles. Représente le canon fusionné III–IV typique des bovins adultes."
       }
     },
     "cow-skel-phalanges-thoracic": {
@@ -2341,7 +2341,7 @@
       "levels": {
         "beginner": "Phalanges thoraciques (III et IV) : Articulent les onglons fendus au sol.",
         "intermediate": "Phalanges thoraciques (III et IV) — Deux doigts porteurs antérieurs. Articulent les onglons fendus au sol.",
-        "advanced": "Phalanges thoraciques (III et IV) (Phalanges thoracicae (III et IV)) — Deux doigts porteurs antérieurs. Articulent les onglons fendus au sol. Trois phalanges par doigt fonctionnel."
+        "advanced": "Phalanges thoraciques (III et IV) (Phalanges thoracicae) — Deux doigts porteurs antérieurs. Articulent les onglons fendus au sol. Trois phalanges par doigt fonctionnel."
       }
     },
     "cow-skel-pelvis": {
@@ -2363,7 +2363,7 @@
       "levels": {
         "beginner": "Os coxae (os iliaque) : Relie le sacrum au fémur.",
         "intermediate": "Os coxae (os iliaque) — Ceinture pelvienne latérale. Relie le sacrum au fémur.",
-        "advanced": "Os coxae (os iliaque) (Os coxae) — Ceinture pelvienne latérale. Relie le sacrum au fémur. Protège vessie, rectum et utérus."
+        "advanced": "Os coxae (os iliaque) — Ceinture pelvienne latérale. Relie le sacrum au fémur. Protège vessie, rectum et utérus."
       }
     },
     "cow-skel-femur": {
@@ -2385,7 +2385,7 @@
       "levels": {
         "beginner": "Patella (rotule) : Agit comme poulie du muscle quadriceps.",
         "intermediate": "Patella (rotule) — Face crâniale du grasset. Agit comme poulie du muscle quadriceps.",
-        "advanced": "Patella (rotule) (Patella) — Face crâniale du grasset. Agit comme poulie du muscle quadriceps. Stabilise l’extension du membre pelvien."
+        "advanced": "Patella (rotule) — Face crâniale du grasset. Agit comme poulie du muscle quadriceps. Stabilise l’extension du membre pelvien."
       }
     },
     "cow-skel-tibia": {
@@ -2396,7 +2396,7 @@
       "levels": {
         "beginner": "Tibia : Supporte le poids entre grasset et jarret.",
         "intermediate": "Tibia — Région de la jambe. Supporte le poids entre grasset et jarret.",
-        "advanced": "Tibia (Tibia) — Région de la jambe. Supporte le poids entre grasset et jarret. La fibula est fortement réduite chez les bovins."
+        "advanced": "Tibia — Région de la jambe. Supporte le poids entre grasset et jarret. La fibula est fortement réduite chez les bovins."
       }
     },
     "cow-skel-pes": {
@@ -2407,7 +2407,7 @@
       "levels": {
         "beginner": "Pes (tarse, métatarse, phalanges) : Forme le jarret, le canon postérieur et les onglons.",
         "intermediate": "Pes (tarse, métatarse, phalanges) — Extrémité inférieure du membre pelvien. Forme le jarret, le canon postérieur et les onglons.",
-        "advanced": "Pes (tarse, métatarse, phalanges) (Pes (tarsus, metatarsus, phalanges)) — Extrémité inférieure du membre pelvien. Forme le jarret, le canon postérieur et les onglons. Appui digitigrade ongulé sur les rayons III et IV."
+        "advanced": "Pes (tarse, métatarse, phalanges) — Extrémité inférieure du membre pelvien. Forme le jarret, le canon postérieur et les onglons. Appui digitigrade ongulé sur les rayons III et IV."
       }
     },
     "cow-skel-tarsus": {
@@ -2418,7 +2418,7 @@
       "levels": {
         "beginner": "Ossa tarsi (jarret) : Fléchit et étend fortement le membre arrière.",
         "intermediate": "Ossa tarsi (jarret) — Articulation du jarret. Fléchit et étend fortement le membre arrière.",
-        "advanced": "Ossa tarsi (jarret) (Ossa tarsi) — Articulation du jarret. Fléchit et étend fortement le membre arrière. Comprend l’os calcanéus servant de levier."
+        "advanced": "Ossa tarsi (jarret) — Articulation du jarret. Fléchit et étend fortement le membre arrière. Comprend l’os calcanéus servant de levier."
       }
     },
     "cow-skel-metatarsus": {
@@ -2429,7 +2429,7 @@
       "levels": {
         "beginner": "Métatarse fusionné (canon III–IV) : Plus long et étroit que le métacarpe antérieur.",
         "intermediate": "Métatarse fusionné (canon III–IV) — Entre le jarret et le boulet postérieur. Plus long et étroit que le métacarpe antérieur.",
-        "advanced": "Métatarse fusionné (canon III–IV) (Os metatarsale III et IV (canon)) — Entre le jarret et le boulet postérieur. Plus long et étroit que le métacarpe antérieur. Fusion des métatarsiens III et IV."
+        "advanced": "Métatarse fusionné (canon III–IV) (Os metatarsale III et IV) — Entre le jarret et le boulet postérieur. Plus long et étroit que le métacarpe antérieur. Fusion des métatarsiens III et IV."
       }
     },
     "cow-skel-phalanges-pelvic": {
@@ -2440,7 +2440,7 @@
       "levels": {
         "beginner": "Phalanges pelviennes (III et IV) : Transmettent la poussée aux sabots postérieurs.",
         "intermediate": "Phalanges pelviennes (III et IV) — Deux doigts porteurs postérieurs. Transmettent la poussée aux sabots postérieurs.",
-        "advanced": "Phalanges pelviennes (III et IV) (Phalanges pelvinae (III et IV)) — Deux doigts porteurs postérieurs. Transmettent la poussée aux sabots postérieurs. Supportent les onglons arrière."
+        "advanced": "Phalanges pelviennes (III et IV) (Phalanges pelvinae) — Deux doigts porteurs postérieurs. Transmettent la poussée aux sabots postérieurs. Supportent les onglons arrière."
       }
     },
     "cow-musc-neck-group": {
@@ -2462,7 +2462,7 @@
       "levels": {
         "beginner": "M. masseter : Ferme la mâchoire et broie les fourrages.",
         "intermediate": "M. masseter — Face latérale de la mandibule. Ferme la mâchoire et broie les fourrages.",
-        "advanced": "M. masseter (M. masseter) — Face latérale de la mandibule. Ferme la mâchoire et broie les fourrages. Très développé chez les herbivores ruminants."
+        "advanced": "M. masseter — Face latérale de la mandibule. Ferme la mâchoire et broie les fourrages. Très développé chez les herbivores ruminants."
       }
     },
     "cow-musc-temporalis": {
@@ -2473,7 +2473,7 @@
       "levels": {
         "beginner": "M. temporalis : Assiste l’élévation de la mandibule.",
         "intermediate": "M. temporalis — Fosse temporale du crâne. Assiste l’élévation de la mandibule.",
-        "advanced": "M. temporalis (M. temporalis) — Fosse temporale du crâne. Assiste l’élévation de la mandibule. Complète le travail du masséter."
+        "advanced": "M. temporalis — Fosse temporale du crâne. Assiste l’élévation de la mandibule. Complète le travail du masséter."
       }
     },
     "cow-musc-brachiocephalicus": {
@@ -2484,7 +2484,7 @@
       "levels": {
         "beginner": "M. brachiocephalicus : Protracte le membre antérieur ou incline le cou.",
         "intermediate": "M. brachiocephalicus — De la tête vers l’humérus. Protracte le membre antérieur ou incline le cou.",
-        "advanced": "M. brachiocephalicus (M. brachiocephalicus) — De la tête vers l’humérus. Protracte le membre antérieur ou incline le cou. Sans clavicule osseuse chez la vache."
+        "advanced": "M. brachiocephalicus — De la tête vers l’humérus. Protracte le membre antérieur ou incline le cou. Sans clavicule osseuse chez la vache."
       }
     },
     "cow-musc-sternocephalicus": {
@@ -2495,7 +2495,7 @@
       "levels": {
         "beginner": "M. sternocephalicus : Fléchit la tête et le cou.",
         "intermediate": "M. sternocephalicus — Face ventrale de l’encolure. Fléchit la tête et le cou.",
-        "advanced": "M. sternocephalicus (M. sternocephalicus) — Face ventrale de l’encolure. Fléchit la tête et le cou. S’insère sur le sternum."
+        "advanced": "M. sternocephalicus — Face ventrale de l’encolure. Fléchit la tête et le cou. S’insère sur le sternum."
       }
     },
     "cow-musc-omotransversarius": {
@@ -2506,7 +2506,7 @@
       "levels": {
         "beginner": "M. omotransversarius : Tire le membre antérieur vers l’avant.",
         "intermediate": "M. omotransversarius — Entre l’atlas et l’épaule. Tire le membre antérieur vers l’avant.",
-        "advanced": "M. omotransversarius (M. omotransversarius) — Entre l’atlas et l’épaule. Tire le membre antérieur vers l’avant. Muscle cervical latéral."
+        "advanced": "M. omotransversarius — Entre l’atlas et l’épaule. Tire le membre antérieur vers l’avant. Muscle cervical latéral."
       }
     },
     "cow-musc-trapezius": {
@@ -2517,7 +2517,7 @@
       "levels": {
         "beginner": "M. trapezius : Élève et stabilise la scapula.",
         "intermediate": "M. trapezius — Garrot et dessus de l’épaule. Élève et stabilise la scapula.",
-        "advanced": "M. trapezius (M. trapezius) — Garrot et dessus de l’épaule. Élève et stabilise la scapula. Soutient la suspension de l’épaule."
+        "advanced": "M. trapezius — Garrot et dessus de l’épaule. Élève et stabilise la scapula. Soutient la suspension de l’épaule."
       }
     },
     "cow-musc-trunk-group": {
@@ -2561,7 +2561,7 @@
       "levels": {
         "beginner": "M. latissimus dorsi : Tire le membre antérieur vers l’arrière.",
         "intermediate": "M. latissimus dorsi — Flanc dorsal derrière l’épaule. Tire le membre antérieur vers l’arrière.",
-        "advanced": "M. latissimus dorsi (M. latissimus dorsi) — Flanc dorsal derrière l’épaule. Tire le membre antérieur vers l’arrière. Large nappe triangulaire."
+        "advanced": "M. latissimus dorsi — Flanc dorsal derrière l’épaule. Tire le membre antérieur vers l’arrière. Large nappe triangulaire."
       }
     },
     "cow-musc-serratus-ventralis": {
@@ -2572,7 +2572,7 @@
       "levels": {
         "beginner": "M. serratus ventralis : Suspend le poids du thorax entre les membres.",
         "intermediate": "M. serratus ventralis — Entre les côtes et la scapula. Suspend le poids du thorax entre les membres.",
-        "advanced": "M. serratus ventralis (M. serratus ventralis) — Entre les côtes et la scapula. Suspend le poids du thorax entre les membres. Écharpe musculaire clé sans clavicule."
+        "advanced": "M. serratus ventralis — Entre les côtes et la scapula. Suspend le poids du thorax entre les membres. Écharpe musculaire clé sans clavicule."
       }
     },
     "cow-musc-pectorales": {
@@ -2583,7 +2583,7 @@
       "levels": {
         "beginner": "Mm. pectorales : Maintiennent et adduisent les membres antérieurs.",
         "intermediate": "Mm. pectorales — Poitrail ventral. Maintiennent et adduisent les membres antérieurs.",
-        "advanced": "Mm. pectorales (Mm. pectorales) — Poitrail ventral. Maintiennent et adduisent les membres antérieurs. Stabilisent la cage thoracique."
+        "advanced": "Mm. pectorales — Poitrail ventral. Maintiennent et adduisent les membres antérieurs. Stabilisent la cage thoracique."
       }
     },
     "cow-musc-obliquus-externus-abdominis": {
@@ -2594,7 +2594,7 @@
       "levels": {
         "beginner": "M. obliquus externus abdominis : Soutient le poids massif du rumen.",
         "intermediate": "M. obliquus externus abdominis — Paroi latérale de l’abdomen. Soutient le poids massif du rumen.",
-        "advanced": "M. obliquus externus abdominis (M. obliquus externus abdominis) — Paroi latérale de l’abdomen. Soutient le poids massif du rumen. Assiste la respiration forcée."
+        "advanced": "M. obliquus externus abdominis — Paroi latérale de l’abdomen. Soutient le poids massif du rumen. Assiste la respiration forcée."
       }
     },
     "cow-musc-rectus-abdominis": {
@@ -2605,7 +2605,7 @@
       "levels": {
         "beginner": "M. rectus abdominis : Fléchit le dos et soutient les viscères.",
         "intermediate": "M. rectus abdominis — Plancher ventral de l’abdomen. Fléchit le dos et soutient les viscères.",
-        "advanced": "M. rectus abdominis (M. rectus abdominis) — Plancher ventral de l’abdomen. Fléchit le dos et soutient les viscères. S’étend du sternum au pubis."
+        "advanced": "M. rectus abdominis — Plancher ventral de l’abdomen. Fléchit le dos et soutient les viscères. S’étend du sternum au pubis."
       }
     },
     "cow-musc-forelimb-group": {
@@ -2627,7 +2627,7 @@
       "levels": {
         "beginner": "M. supraspinatus : Étend et stabilise l’épaule.",
         "intermediate": "M. supraspinatus — Fosse crâniale de la scapula. Étend et stabilise l’épaule.",
-        "advanced": "M. supraspinatus (M. supraspinatus) — Fosse crâniale de la scapula. Étend et stabilise l’épaule. Muscle profond de la ceinture scapulaire."
+        "advanced": "M. supraspinatus — Fosse crâniale de la scapula. Étend et stabilise l’épaule. Muscle profond de la ceinture scapulaire."
       }
     },
     "cow-musc-infraspinatus": {
@@ -2638,7 +2638,7 @@
       "levels": {
         "beginner": "M. infraspinatus : Stabilise latéralement l’articulation scapulo-humérale.",
         "intermediate": "M. infraspinatus — Fosse caudale de la scapula. Stabilise latéralement l’articulation scapulo-humérale.",
-        "advanced": "M. infraspinatus (M. infraspinatus) — Fosse caudale de la scapula. Stabilise latéralement l’articulation scapulo-humérale. Protège contre la luxation."
+        "advanced": "M. infraspinatus — Fosse caudale de la scapula. Stabilise latéralement l’articulation scapulo-humérale. Protège contre la luxation."
       }
     },
     "cow-musc-deltoideus": {
@@ -2649,7 +2649,7 @@
       "levels": {
         "beginner": "M. deltoideus : Fléchit l’articulation de l’épaule.",
         "intermediate": "M. deltoideus — Contour externe de l’épaule. Fléchit l’articulation de l’épaule.",
-        "advanced": "M. deltoideus (M. deltoideus) — Contour externe de l’épaule. Fléchit l’articulation de l’épaule. Muscle superficiel scapulo-huméral."
+        "advanced": "M. deltoideus — Contour externe de l’épaule. Fléchit l’articulation de l’épaule. Muscle superficiel scapulo-huméral."
       }
     },
     "cow-musc-biceps-brachii": {
@@ -2660,7 +2660,7 @@
       "levels": {
         "beginner": "M. biceps brachii : Fléchit le coude et étend l’épaule.",
         "intermediate": "M. biceps brachii — Face crâniale du bras. Fléchit le coude et étend l’épaule.",
-        "advanced": "M. biceps brachii (M. biceps brachii) — Face crâniale du bras. Fléchit le coude et étend l’épaule. Intervient dans l’appareil de soutien."
+        "advanced": "M. biceps brachii — Face crâniale du bras. Fléchit le coude et étend l’épaule. Intervient dans l’appareil de soutien."
       }
     },
     "cow-musc-brachialis": {
@@ -2671,7 +2671,7 @@
       "levels": {
         "beginner": "M. brachialis : Fléchisseur direct du coude.",
         "intermediate": "M. brachialis — Face latérale de l’humérus. Fléchisseur direct du coude.",
-        "advanced": "M. brachialis (M. brachialis) — Face latérale de l’humérus. Fléchisseur direct du coude. Muscle profond sous le biceps."
+        "advanced": "M. brachialis — Face latérale de l’humérus. Fléchisseur direct du coude. Muscle profond sous le biceps."
       }
     },
     "cow-musc-triceps-brachii": {
@@ -2682,7 +2682,7 @@
       "levels": {
         "beginner": "M. triceps brachii : Puissant extenseur du coude.",
         "intermediate": "M. triceps brachii — Face caudale de l’épaule et du bras. Puissant extenseur du coude.",
-        "advanced": "M. triceps brachii (M. triceps brachii) — Face caudale de l’épaule et du bras. Puissant extenseur du coude. Empêche l’affaissement du membre à l’appui."
+        "advanced": "M. triceps brachii — Face caudale de l’épaule et du bras. Puissant extenseur du coude. Empêche l’affaissement du membre à l’appui."
       }
     },
     "cow-musc-extensor-carpi-radialis": {
@@ -2693,7 +2693,7 @@
       "levels": {
         "beginner": "M. extensor carpi radialis : Étend le carpe avant la pose du pied.",
         "intermediate": "M. extensor carpi radialis — Face crâniale de l’avant-bras. Étend le carpe avant la pose du pied.",
-        "advanced": "M. extensor carpi radialis (M. extensor carpi radialis) — Face crâniale de l’avant-bras. Étend le carpe avant la pose du pied. Muscle superficiel avant."
+        "advanced": "M. extensor carpi radialis — Face crâniale de l’avant-bras. Étend le carpe avant la pose du pied. Muscle superficiel avant."
       }
     },
     "cow-musc-extensor-digitorum-communis": {
@@ -2704,7 +2704,7 @@
       "levels": {
         "beginner": "M. extensor digitorum communis : Étend les doigts III et IV.",
         "intermediate": "M. extensor digitorum communis — Face latéro-crâniale de l’avant-bras. Étend les doigts III et IV.",
-        "advanced": "M. extensor digitorum communis (M. extensor digitorum communis) — Face latéro-crâniale de l’avant-bras. Étend les doigts III et IV. Relié aux phalanges distales."
+        "advanced": "M. extensor digitorum communis — Face latéro-crâniale de l’avant-bras. Étend les doigts III et IV. Relié aux phalanges distales."
       }
     },
     "cow-musc-flexor-carpi-ulnaris": {
@@ -2715,7 +2715,7 @@
       "levels": {
         "beginner": "M. flexor carpi ulnaris : Fléchit le carpe pendant la phase de soutien.",
         "intermediate": "M. flexor carpi ulnaris — Face caudale de l’avant-bras. Fléchit le carpe pendant la phase de soutien.",
-        "advanced": "M. flexor carpi ulnaris (M. flexor carpi ulnaris) — Face caudale de l’avant-bras. Fléchit le carpe pendant la phase de soutien. S’insère sur l’os accessoire du carpe."
+        "advanced": "M. flexor carpi ulnaris — Face caudale de l’avant-bras. Fléchit le carpe pendant la phase de soutien. S’insère sur l’os accessoire du carpe."
       }
     },
     "cow-musc-hindlimb-group": {
@@ -2737,7 +2737,7 @@
       "levels": {
         "beginner": "M. gluteus medius : Puissant extenseur de la hanche.",
         "intermediate": "M. gluteus medius — Croupe dorsale. Puissant extenseur de la hanche.",
-        "advanced": "M. gluteus medius (M. gluteus medius) — Croupe dorsale. Puissant extenseur de la hanche. Principale masse musculaire fessière."
+        "advanced": "M. gluteus medius — Croupe dorsale. Puissant extenseur de la hanche. Principale masse musculaire fessière."
       }
     },
     "cow-musc-gluteus-superficialis": {
@@ -2759,7 +2759,7 @@
       "levels": {
         "beginner": "M. tensor fasciae latae : Tend le fascia lata et fléchit la hanche.",
         "intermediate": "M. tensor fasciae latae — Bord crânial de la cuisse. Tend le fascia lata et fléchit la hanche.",
-        "advanced": "M. tensor fasciae latae (M. tensor fasciae latae) — Bord crânial de la cuisse. Tend le fascia lata et fléchit la hanche. Forme le relief latéral de la hanche."
+        "advanced": "M. tensor fasciae latae — Bord crânial de la cuisse. Tend le fascia lata et fléchit la hanche. Forme le relief latéral de la hanche."
       }
     },
     "cow-musc-quadriceps-femoris": {
@@ -2770,7 +2770,7 @@
       "levels": {
         "beginner": "M. quadriceps femoris : Étend fortement le grasset via la rotule.",
         "intermediate": "M. quadriceps femoris — Face crâniale du fémur. Étend fortement le grasset via la rotule.",
-        "advanced": "M. quadriceps femoris (M. quadriceps femoris) — Face crâniale du fémur. Étend fortement le grasset via la rotule. Indispensable à la station debout."
+        "advanced": "M. quadriceps femoris — Face crâniale du fémur. Étend fortement le grasset via la rotule. Indispensable à la station debout."
       }
     },
     "cow-musc-biceps-femoris": {
@@ -2781,7 +2781,7 @@
       "levels": {
         "beginner": "M. biceps femoris : Étend la hanche, le grasset et le jarret.",
         "intermediate": "M. biceps femoris — Face latérale de la cuisse. Étend la hanche, le grasset et le jarret.",
-        "advanced": "M. biceps femoris (M. biceps femoris) — Face latérale de la cuisse. Étend la hanche, le grasset et le jarret. Forme le glutéobiceps avec le fessier superficiel."
+        "advanced": "M. biceps femoris — Face latérale de la cuisse. Étend la hanche, le grasset et le jarret. Forme le glutéobiceps avec le fessier superficiel."
       }
     },
     "cow-musc-semitendinosus": {
@@ -2792,7 +2792,7 @@
       "levels": {
         "beginner": "M. semitendinosus : Assure la propulsion vers l’arrière.",
         "intermediate": "M. semitendinosus — Bord caudal de la cuisse. Assure la propulsion vers l’arrière.",
-        "advanced": "M. semitendinosus (M. semitendinosus) — Bord caudal de la cuisse. Assure la propulsion vers l’arrière. Délimite le contour fessier postérieur."
+        "advanced": "M. semitendinosus — Bord caudal de la cuisse. Assure la propulsion vers l’arrière. Délimite le contour fessier postérieur."
       }
     },
     "cow-musc-semimembranosus": {
@@ -2803,7 +2803,7 @@
       "levels": {
         "beginner": "M. semimembranosus : Étend la hanche et adduit le membre.",
         "intermediate": "M. semimembranosus — Face médio-caudale de la cuisse. Étend la hanche et adduit le membre.",
-        "advanced": "M. semimembranosus (M. semimembranosus) — Face médio-caudale de la cuisse. Étend la hanche et adduit le membre. Large muscle profond de la cuisse."
+        "advanced": "M. semimembranosus — Face médio-caudale de la cuisse. Étend la hanche et adduit le membre. Large muscle profond de la cuisse."
       }
     },
     "cow-musc-sartorius": {
@@ -2814,7 +2814,7 @@
       "levels": {
         "beginner": "M. sartorius : Adduit le membre pelvien.",
         "intermediate": "M. sartorius — Face médiale de la cuisse. Adduit le membre pelvien.",
-        "advanced": "M. sartorius (M. sartorius) — Face médiale de la cuisse. Adduit le membre pelvien. Fine bande musculaire interne."
+        "advanced": "M. sartorius — Face médiale de la cuisse. Adduit le membre pelvien. Fine bande musculaire interne."
       }
     },
     "cow-musc-gracilis": {
@@ -2825,7 +2825,7 @@
       "levels": {
         "beginner": "M. gracilis : Adduit fortement le membre arrière.",
         "intermediate": "M. gracilis — Paroi médiale interne de la cuisse. Adduit fortement le membre arrière.",
-        "advanced": "M. gracilis (M. gracilis) — Paroi médiale interne de la cuisse. Adduit fortement le membre arrière. Stabilise la hanche."
+        "advanced": "M. gracilis — Paroi médiale interne de la cuisse. Adduit fortement le membre arrière. Stabilise la hanche."
       }
     },
     "cow-musc-gastrocnemius": {
@@ -2836,7 +2836,7 @@
       "levels": {
         "beginner": "M. gastrocnemius : Étend le jarret via le tendon d’Achille.",
         "intermediate": "M. gastrocnemius — Face caudale de la jambe. Étend le jarret via le tendon d’Achille.",
-        "advanced": "M. gastrocnemius (M. gastrocnemius) — Face caudale de la jambe. Étend le jarret via le tendon d’Achille. Contrebalance la flexion du boulet."
+        "advanced": "M. gastrocnemius — Face caudale de la jambe. Étend le jarret via le tendon d’Achille. Contrebalance la flexion du boulet."
       }
     },
     "cow-musc-tibialis-cranialis": {
@@ -2847,7 +2847,7 @@
       "levels": {
         "beginner": "M. tibialis cranialis : Fléchit le jarret pendant le lever de patte.",
         "intermediate": "M. tibialis cranialis — Face crâniale du tibia. Fléchit le jarret pendant le lever de patte.",
-        "advanced": "M. tibialis cranialis (M. tibialis cranialis) — Face crâniale du tibia. Fléchit le jarret pendant le lever de patte. Appareil réciproque du membre postérieur."
+        "advanced": "M. tibialis cranialis — Face crâniale du tibia. Fléchit le jarret pendant le lever de patte. Appareil réciproque du membre postérieur."
       }
     },
     "cow-musc-flexor-digitorum-superficialis-pelvic": {
@@ -2858,7 +2858,7 @@
       "levels": {
         "beginner": "M. flexor digitorum superficialis : Fléchit les doigts et étend le jarret.",
         "intermediate": "M. flexor digitorum superficialis — Face caudale de la jambe. Fléchit les doigts et étend le jarret.",
-        "advanced": "M. flexor digitorum superficialis (M. flexor digitorum superficialis) — Face caudale de la jambe. Fléchit les doigts et étend le jarret. Participe à l’appareil de soutien."
+        "advanced": "M. flexor digitorum superficialis — Face caudale de la jambe. Fléchit les doigts et étend le jarret. Participe à l’appareil de soutien."
       }
     },
     "cow-org-brain": {
@@ -2924,7 +2924,7 @@
       "levels": {
         "beginner": "Gros vaisseaux (aorte et veines caves) : Transportent le sang vers et depuis le cœur.",
         "intermediate": "Gros vaisseaux (aorte et veines caves) — Sortie dorsale du cœur le long de la colonne. Transportent le sang vers et depuis le cœur.",
-        "advanced": "Gros vaisseaux (aorte et veines caves) (Vasa magna (aorta et venae cavae)) — Sortie dorsale du cœur le long de la colonne. Transportent le sang vers et depuis le cœur. Ensemble vasculaire représenté de façon synthétique pour illustrer l’axe aortique et les retours caves."
+        "advanced": "Gros vaisseaux (aorte et veines caves) (Vasa magna) — Sortie dorsale du cœur le long de la colonne. Transportent le sang vers et depuis le cœur. Ensemble vasculaire représenté de façon synthétique pour illustrer l’axe aortique et les retours caves."
       }
     },
     "cow-org-lungs": {
@@ -2935,7 +2935,7 @@
       "levels": {
         "beginner": "Poumons : Assurent l’oxygénation sanguine et le rejet de CO₂.",
         "intermediate": "Poumons — Cavité thoracique autour du cœur. Assurent l’oxygénation sanguine et le rejet de CO₂.",
-        "advanced": "Poumons (Pulmones (dexter et sinister)) — Cavité thoracique autour du cœur. Assurent l’oxygénation sanguine et le rejet de CO₂. Translucides par défaut (fenêtre cardiaque) pour révéler le cœur."
+        "advanced": "Poumons (Pulmones) — Pulmones (dexter et sinister) — Cavité thoracique autour du cœur. Assurent l’oxygénation sanguine et le rejet de CO₂. Translucides par défaut (fenêtre cardiaque) pour révéler le cœur."
       }
     },
     "cow-org-trachea": {
@@ -2979,7 +2979,7 @@
       "levels": {
         "beginner": "Estomac ruminant (4 compartiments) : Fermente la cellulose puis digère enzymatiquement.",
         "intermediate": "Estomac ruminant (4 compartiments) — Abdomen gauche et ventral droit. Fermente la cellulose puis digère enzymatiquement.",
-        "advanced": "Estomac ruminant (4 compartiments) (Gaster ruminantium (4 compartiments)) — Abdomen gauche et ventral droit. Fermente la cellulose puis digère enzymatiquement. Estomac composé des ruminants comprenant quatre compartiments spécialisés."
+        "advanced": "Estomac ruminant (4 compartiments) — Abdomen gauche et ventral droit. Fermente la cellulose puis digère enzymatiquement. Estomac composé des ruminants comprenant quatre compartiments spécialisés."
       }
     },
     "cow-org-rumen": {
@@ -2990,7 +2990,7 @@
       "levels": {
         "beginner": "Rumen (panse) : Cuve principale de fermentation microbienne des fibres.",
         "intermediate": "Rumen (panse) — Occupant presque tout le flanc gauche. Cuve principale de fermentation microbienne des fibres.",
-        "advanced": "Rumen (panse) (Rumen (panse)) — Occupant presque tout le flanc gauche. Cuve principale de fermentation microbienne des fibres. Plus grand compartiment de l’estomac bovin."
+        "advanced": "Rumen (panse) — Occupant presque tout le flanc gauche. Cuve principale de fermentation microbienne des fibres. Plus grand compartiment de l’estomac bovin."
       }
     },
     "cow-org-reticulum": {
@@ -3001,7 +3001,7 @@
       "levels": {
         "beginner": "Réticulum (réseau) : Trie les particules denses et lance la rumination.",
         "intermediate": "Réticulum (réseau) — Avant du rumen contre le diaphragme. Trie les particules denses et lance la rumination.",
-        "advanced": "Réticulum (réseau) (Reticulum (réseau)) — Avant du rumen contre le diaphragme. Trie les particules denses et lance la rumination. Sa proximité du cœur explique les risques de corps étranger."
+        "advanced": "Réticulum (réseau) (Reticulum) — Avant du rumen contre le diaphragme. Trie les particules denses et lance la rumination. Sa proximité du cœur explique les risques de corps étranger."
       }
     },
     "cow-org-omasum": {
@@ -3012,7 +3012,7 @@
       "levels": {
         "beginner": "Omasum (feuillet) : Absorbe l’eau et les électrolytes grâce à ses lamelles.",
         "intermediate": "Omasum (feuillet) — Flanc droit, entre réticulum et abomasum. Absorbe l’eau et les électrolytes grâce à ses lamelles.",
-        "advanced": "Omasum (feuillet) (Omasum (feuillet)) — Flanc droit, entre réticulum et abomasum. Absorbe l’eau et les électrolytes grâce à ses lamelles. Compartiment arrondi distinct sur le côté droit."
+        "advanced": "Omasum (feuillet) — Flanc droit, entre réticulum et abomasum. Absorbe l’eau et les électrolytes grâce à ses lamelles. Compartiment arrondi distinct sur le côté droit."
       }
     },
     "cow-org-abomasum": {
@@ -3023,7 +3023,7 @@
       "levels": {
         "beginner": "Abomasum (caillette) : Véritable estomac sécrétant acide et enzymes.",
         "intermediate": "Abomasum (caillette) — Ventralement à droite, relié au duodénum. Véritable estomac sécrétant acide et enzymes.",
-        "advanced": "Abomasum (caillette) (Abomasum (caillette)) — Ventralement à droite, relié au duodénum. Véritable estomac sécrétant acide et enzymes. Sujet au déplacement à gauche (DCG) après le vêlage."
+        "advanced": "Abomasum (caillette) — Ventralement à droite, relié au duodénum. Véritable estomac sécrétant acide et enzymes. Sujet au déplacement à gauche (DCG) après le vêlage."
       }
     },
     "cow-org-liver": {
@@ -3067,7 +3067,7 @@
       "levels": {
         "beginner": "Intestins (grêle et gros) : Absorption des nutriments et réabsorption de l’eau.",
         "intermediate": "Intestins (grêle et gros) — Flanc droit de la cavité abdominale. Absorption des nutriments et réabsorption de l’eau.",
-        "advanced": "Intestins (grêle et gros) (Intestinum (tenue et crassum)) — Flanc droit de la cavité abdominale. Absorption des nutriments et réabsorption de l’eau. Déplacés à droite par le volume du rumen."
+        "advanced": "Intestins (grêle et gros) (Intestinum) — Flanc droit de la cavité abdominale. Absorption des nutriments et réabsorption de l’eau. Déplacés à droite par le volume du rumen."
       }
     },
     "cow-org-small-intestine": {
@@ -3155,7 +3155,7 @@
       "levels": {
         "beginner": "Pis (glande mammaire) : Produit et stocke le lait chez la vache laitière.",
         "intermediate": "Pis (glande mammaire) — Région inguinale ventrale. Produit et stocke le lait chez la vache laitière.",
-        "advanced": "Pis (glande mammaire) (Uber (glandula mammaria)) — Région inguinale ventrale. Produit et stocke le lait chez la vache laitière. Divisé fonctionnellement en quatre quartiers."
+        "advanced": "Pis (glande mammaire) (Uber) — Région inguinale ventrale. Produit et stocke le lait chez la vache laitière. Divisé fonctionnellement en quatre quartiers."
       }
     },
     "cow-skin-horns": {
@@ -3177,7 +3177,7 @@
       "levels": {
         "beginner": "Sabots (onglons) : Protègent les phalanges et assurent l’adhérence.",
         "intermediate": "Sabots (onglons) — Extrémité distale des quatre membres. Protègent les phalanges et assurent l’adhérence.",
-        "advanced": "Sabots (onglons) (Ungulae (bi-ongulées)) — Extrémité distale des quatre membres. Protègent les phalanges et assurent l’adhérence. Chez le bovin vivant, chaque pied repose sur deux onglons distincts (doigts III et IV)."
+        "advanced": "Sabots (onglons) (Ungulae) — Extrémité distale des quatre membres. Protègent les phalanges et assurent l’adhérence. Chez le bovin vivant, chaque pied repose sur deux onglons distincts (doigts III et IV)."
       }
     },
     "horse-skel-skull": {
@@ -4156,7 +4156,7 @@
       "levels": {
         "beginner": "Poumons : Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque).",
         "intermediate": "Poumons (Pulmones (dexter et sinister)). Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque). Intégré dans le système « Cavité viscérale équine ».",
-        "advanced": "Poumons — Pulmones (dexter et sinister). Organes respiratoires massifs entourant le cœur (translucides en fenêtre cardiaque)."
+        "advanced": "Poumons — Pulmones (dexter et sinister). Poumons équins volumineux à scissures interlobaires très peu marquées ; dépourvus macroscopiquement de lobe moyen droit distinct, mais possédant lobes crânial, caudal et accessoire droit."
       }
     },
     "horse-org-trachea": {

@@ -37,7 +37,15 @@
     "runValidation": "فحص سلامة البيانات",
     "hideControls": "إخفاء أدوات التحكم",
     "showControls": "إظهار أدوات التحكم",
-    "openExplorer": "فتح المستكشف"
+    "openExplorer": "فتح المستكشف",
+    "continueExploring": "متابعة الاستكشاف",
+    "startJourney": "بدء الرحلة",
+    "inspectIn3d": "عرض ثلاثي الأبعاد",
+    "close": "إغلاق",
+    "completeJourney": "إكمال الرحلة",
+    "replayJourney": "إعادة الرحلة",
+    "nextStep": "الاكتشاف التالي",
+    "previousStep": "الاكتشاف السابق"
   },
   "languages": {
     "label": "اللغة",
@@ -144,7 +152,16 @@
     "stage3Title": "٣. الأعضاء الداخلية",
     "stage3Desc": "القلب والرئتان أو الخياشيم والدماغ والجهاز الهضمي.",
     "stage4Title": "٤. الجلد والغطاء الخارجي",
-    "stage4Desc": "الغلاف الخارجي والفراء أو القشور التي تحمي الكائن الحي."
+    "stage4Desc": "الغلاف الخارجي والفراء أو القشور التي تحمي الكائن الحي.",
+    "continueKicker": "مرحباً بعودتك",
+    "dailyTitle": "اكتشاف اليوم",
+    "dailyAction": "افتح هذا الاكتشاف",
+    "journeysTitle": "الرحلات التشريحية الموجّهة",
+    "journeysSubtitle": "مسارات قصصية اختيارية تربط البُنى الحقيقية ثلاثية الأبعاد في منظومة حية.",
+    "milestonesTitle": "ملخص تقدمك",
+    "viewProgress": "عرض التقدم الكامل",
+    "xpLabel": "نقاط التعلم",
+    "exploreFree": "الاستكشاف الحر"
   },
   "library": {
     "title": "مكتبة الأنواع الحيّة",
@@ -341,5 +358,44 @@
     "coronal": "إكليلي",
     "axial": "محوري",
     "position": "الموضع"
+  },
+  "journeys": {
+    "title": "الرحلات الموجّهة",
+    "subtitle": "اتبع قصصاً تفاعلية قائمة على الفضول داخل التشريح الحقيقي ثلاثي الأبعاد بالوتيرة التي تناسبك.",
+    "stepLabel": "اكتشاف",
+    "ofLabel": "من",
+    "objectiveLabel": "هدف الرحلة",
+    "observeLabel": "ما ينبغي ملاحظته ثلاثياً",
+    "checkLabel": "تحقق سريع",
+    "completedLabel": "اكتملت الرحلة",
+    "conclusionLabel": "كيف تترابط الصورة الكاملة",
+    "xpEarned": "+120 نقطة تعلم مكتسبة",
+    "minutesLabel": "د",
+    "stepsLabel": "اكتشافات",
+    "replayHint": "مكتملة مسبقاً — يمكنك إعادتها للمراجعة في أي وقت.",
+    "sectionTitle": "الرحلات الموجّهة لهذا النوع",
+    "launchExplorer": "فتح في المستكشف ثلاثي الأبعاد",
+    "toastCompleted": "اكتملت الرحلة",
+    "toastAchievement": "تم فتح إنجاز"
+  },
+  "progression": {
+    "rankLabel": "مرتبة الإتقان",
+    "xpUnit": "نقطة",
+    "nextRankLabel": "المرتبة التالية",
+    "maxRankLabel": "تم الوصول إلى أعلى مرتبة",
+    "ethicalNote": "تعكس كل نقطة نشاطاً تعليمياً حقيقياً دون أي ضغط مرتبط بالسلاسل اليومية أو الإشعارات المصطنعة.",
+    "recentTitle": "البُنى المستكشفة مؤخراً",
+    "recentEmpty": "اختر أي بنية في المستكشف ثلاثي الأبعاد لتبدأ ببناء سجل اكتشافاتك.",
+    "journeysCompleted": "الرحلات المكتملة",
+    "lessonsCompleted": "الدروس المكتملة",
+    "correctAnswers": "الإجابات الصحيحة",
+    "ranks": {
+      "observer": "مراقب",
+      "student": "متعلم",
+      "explorer": "مستكشف",
+      "anatomist": "مشرّح",
+      "specialist": "متخصص",
+      "curator": "قيّم علمي"
+    }
   }
 }

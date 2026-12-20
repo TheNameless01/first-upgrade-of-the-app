@@ -424,16 +424,16 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
     <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-10 space-y-6">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div className="space-y-1">
-          <h1 className="text-2xl sm:text-3xl font-bold text-slate-900">
+          <h1 className="text-2xl sm:text-3xl font-bold text-[#F1F5F9]">
             {t('quizzes.title')}
           </h1>
-          <p className="text-sm text-slate-600">{t('quizzes.subtitle')}</p>
+          <p className="text-sm text-[#9EB0C3]">{t('quizzes.subtitle')}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-3 self-start">
           {/* Level Selector (active in level mode) */}
           {quizMode === 'level' && (
-            <div className="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
+            <div className="inline-flex items-center gap-1 p-1 bg-[#17222F] rounded-lg">
               {(['beginner', 'intermediate', 'advanced'] as LearningLevel[]).map(
                 (lvl) => (
                   <button
@@ -442,8 +442,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                     onClick={() => restartQuiz({ level: lvl })}
                     className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                       learningLevel === lvl
-                        ? 'bg-white text-slate-900 shadow-sm'
-                        : 'text-slate-600 hover:text-slate-900'
+                        ? 'bg-[#1E2C3C] text-[#F1F5F9] shadow-sm'
+                        : 'text-[#9EB0C3] hover:text-[#F1F5F9]'
                     }`}
                   >
                     {t(`levels.${lvl}`)}
@@ -454,7 +454,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
           )}
 
           {/* Species Selector */}
-          <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
+          <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#17222F] rounded-lg">
             {readySpecies.map((c) => (
               <button
                 key={c.id}
@@ -462,8 +462,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 onClick={() => restartQuiz({ speciesId: c.id })}
                 className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   speciesId === c.id
-                    ? 'bg-white text-slate-900 shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900'
+                    ? 'bg-[#1E2C3C] text-[#F1F5F9] shadow-sm'
+                    : 'text-[#9EB0C3] hover:text-[#F1F5F9]'
                 }`}
               >
                 {getCreatureText(c.id).name}
@@ -475,7 +475,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
 
       {/* Mode & System Filter Controls */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
+        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#17222F] rounded-lg">
           {(
             [
               { id: 'level', label: t('quizzes.modeLevel') },
@@ -492,8 +492,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               onClick={() => restartQuiz({ mode: mode.id })}
               className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 quizMode === mode.id
-                  ? 'bg-white text-teal-800 shadow-sm font-semibold'
-                  : 'text-slate-600 hover:text-slate-900'
+                  ? 'bg-[#1E2C3C] text-[#2DD4BF] shadow-sm font-semibold'
+                  : 'text-[#9EB0C3] hover:text-[#F1F5F9]'
               }`}
             >
               {mode.label}
@@ -501,7 +501,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
           ))}
         </div>
 
-        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg">
+        <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#17222F] rounded-lg">
           {SYSTEM_FILTER_OPTIONS.map((sys) => {
             const count =
               sys === 'all'
@@ -518,14 +518,14 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 onClick={() => restartQuiz({ system: sys })}
                 className={`px-2.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 ${
                   systemFilter === sys
-                    ? 'bg-white text-slate-900 shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900'
+                    ? 'bg-[#1E2C3C] text-[#F1F5F9] shadow-sm'
+                    : 'text-[#9EB0C3] hover:text-[#F1F5F9]'
                 }`}
               >
                 <span>
                   {sys === 'all' ? t('quizzes.allSystems') : t(`systems.${sys}`)}
                 </span>
-                <span className="font-mono-tabular text-[11px] text-slate-400">
+                <span className="font-mono-tabular text-[11px] text-[#6D8196]">
                   {count}
                 </span>
               </button>
@@ -535,9 +535,9 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
       </div>
 
       {finished ? (
-        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+        <div className="bg-[#121B25] border border-[rgba(148,179,204,0.14)] rounded-2xl p-6 sm:p-8 space-y-6">
           <div className="text-center space-y-2">
-            <h2 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-[#F1F5F9]">
               {t('quizzes.finishedTitle')} ·{' '}
               {quizMode === 'level'
                 ? t(`levels.${learningLevel}`)
@@ -545,40 +545,40 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                   ? t('quizzes.modeCumulative')
                   : t('quizzes.modeReviewWrong')}
             </h2>
-            <p className="text-3xl font-bold text-teal-700 font-mono-tabular">
+            <p className="text-3xl font-bold text-[#2DD4BF] font-mono-tabular">
               {score} / {speciesQuizzes.length} ({accuracyPct}%)
             </p>
-            <p className="text-xs text-slate-500 max-w-md mx-auto">
+            <p className="text-xs text-[#8496AA] max-w-md mx-auto">
               {t('progress.masteryNote')}
             </p>
           </div>
 
           {topicBreakdown.length > 0 && (
-            <div className="grid md:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
+            <div className="grid md:grid-cols-2 gap-4 pt-2 border-t border-[rgba(148,179,204,0.1)]">
               {/* Per-topic accuracy bars */}
               <div className="space-y-3">
-                <h3 className="text-sm font-semibold text-slate-900">
+                <h3 className="text-sm font-semibold text-[#F1F5F9]">
                   {t('quizzes.topicBreakdown')}
                 </h3>
                 <div className="space-y-2.5">
                   {topicBreakdown.map((item) => (
                     <div key={item.topic} className="space-y-1">
                       <div className="flex items-center justify-between text-xs">
-                        <span className="font-medium text-slate-700">
+                        <span className="font-medium text-[#BCCAD8]">
                           {t(`quizzes.topics.${item.topic}`)}
                         </span>
                         <span
                           className={`font-mono-tabular font-semibold ${
-                            item.pct >= 80 ? 'text-emerald-700' : 'text-amber-700'
+                            item.pct >= 80 ? 'text-[#34D399]' : 'text-[#E2B86B]'
                           }`}
                         >
                           {item.correct}/{item.total} ({item.pct}%)
                         </span>
                       </div>
-                      <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                      <div className="w-full h-2 bg-[#17222F] rounded-full overflow-hidden">
                         <div
                           className={`h-full transition-all ${
-                            item.pct >= 80 ? 'bg-emerald-600' : 'bg-amber-500'
+                            item.pct >= 80 ? 'bg-[#34D399]' : 'bg-[#E2B86B]'
                           }`}
                           style={{ width: `${item.pct}%` }}
                         />
@@ -592,7 +592,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               <div className="space-y-4">
                 {strengths.length > 0 && (
                   <div className="space-y-1.5">
-                    <h3 className="text-xs font-semibold text-emerald-800 flex items-center gap-1.5">
+                    <h3 className="text-xs font-semibold text-[#6EE7B7] flex items-center gap-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5" />
                       <span>{t('quizzes.strengthsLabel')}</span>
                     </h3>
@@ -600,7 +600,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                       {strengths.map((s) => (
                         <span
                           key={s.topic}
-                          className="px-2.5 py-1 text-xs font-medium bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-lg"
+                          className="px-2.5 py-1 text-xs font-medium bg-[#102A22] border border-[#34D399]/35 text-[#A7F3D0] rounded-lg"
                         >
                           {t(`quizzes.topics.${s.topic}`)}
                         </span>
@@ -611,7 +611,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
 
                 {needsRevision.length > 0 && (
                   <div className="space-y-1.5">
-                    <h3 className="text-xs font-semibold text-amber-800 flex items-center gap-1.5">
+                    <h3 className="text-xs font-semibold text-[#E2B86B] flex items-center gap-1.5">
                       <Target className="w-3.5 h-3.5" />
                       <span>{t('quizzes.needsRevisionLabel')}</span>
                     </h3>
@@ -619,7 +619,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                       {needsRevision.map((r) => (
                         <span
                           key={r.topic}
-                          className="px-2.5 py-1 text-xs font-medium bg-amber-50 border border-amber-200 text-amber-900 rounded-lg"
+                          className="px-2.5 py-1 text-xs font-medium bg-[#241E13] border border-[#E2B86B]/35 text-[#F5DEB0] rounded-lg"
                         >
                           {t(`quizzes.topics.${r.topic}`)}
                         </span>
@@ -630,8 +630,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
 
                 {recommendedLessons.length > 0 && (
                   <div className="space-y-2 pt-1">
-                    <h3 className="text-xs font-semibold text-slate-800 flex items-center gap-1.5">
-                      <BookOpen className="w-3.5 h-3.5 text-teal-700" />
+                    <h3 className="text-xs font-semibold text-[#DCE5EF] flex items-center gap-1.5">
+                      <BookOpen className="w-3.5 h-3.5 text-[#2DD4BF]" />
                       <span>{t('quizzes.recommendedLessons')}</span>
                     </h3>
                     <div className="space-y-1.5">
@@ -643,12 +643,12 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                             key={lesson.id}
                             type="button"
                             onClick={() => onGoToLearn?.(speciesId, lesson.level)}
-                            className="w-full text-start px-3 py-2 text-xs bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-teal-300 rounded-xl transition-colors flex items-center justify-between gap-2 cursor-pointer"
+                            className="w-full text-start px-3 py-2 text-xs bg-[#0E151E] hover:bg-[#0F2426] border border-[rgba(148,179,204,0.14)] hover:border-[#2DD4BF]/50 rounded-xl transition-colors flex items-center justify-between gap-2 cursor-pointer"
                           >
-                            <span className="font-medium text-slate-800">
+                            <span className="font-medium text-[#DCE5EF]">
                               {title}
                             </span>
-                            <span className="text-[11px] text-teal-700 shrink-0">
+                            <span className="text-[11px] text-[#2DD4BF] shrink-0">
                               {t(`levels.${lesson.level}`)}
                             </span>
                           </button>
@@ -665,7 +665,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
             <button
               type="button"
               onClick={() => restartQuiz()}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#2DD4BF] hover:bg-[#5EEAD4] text-[#062825] text-sm font-semibold rounded-lg transition-colors cursor-pointer"
             >
               <RotateCcw className="w-4 h-4" />
               <span>{t('actions.retry')}</span>
@@ -674,7 +674,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               <button
                 type="button"
                 onClick={() => restartQuiz({ mode: 'review-wrong', system: 'all' })}
-                className="inline-flex items-center gap-2 px-5 py-2.5 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 text-sm font-semibold rounded-lg transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#17222F] border border-[rgba(148,179,204,0.22)] hover:bg-[#1E2C3C] text-[#DCE5EF] text-sm font-semibold rounded-lg transition-colors cursor-pointer"
               >
                 <span>
                   {t('quizzes.modeReviewWrong')} ({wrongCountForSpecies})
@@ -684,8 +684,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
           </div>
         </div>
       ) : speciesQuizzes.length === 0 ? (
-        <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center space-y-3">
-          <p className="text-sm font-medium text-slate-700">
+        <div className="bg-[#121B25] border border-[rgba(148,179,204,0.14)] rounded-2xl p-10 text-center space-y-3">
+          <p className="text-sm font-medium text-[#BCCAD8]">
             {quizMode === 'review-wrong'
               ? t('quizzes.noWrongQuestions')
               : t('library.empty')}
@@ -693,7 +693,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
           <button
             type="button"
             onClick={() => restartQuiz({ mode: 'level', system: 'all' })}
-            className="inline-flex items-center gap-2 px-4 py-2 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 px-4 py-2 bg-[#2DD4BF] hover:bg-[#5EEAD4] text-[#062825] text-xs font-semibold rounded-lg transition-colors cursor-pointer"
           >
             <span>{t('quizzes.modeLevel')}</span>
           </button>
@@ -701,7 +701,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
       ) : activeQuestion ? (
         <div className="grid lg:grid-cols-12 gap-6 items-stretch">
           {/* Interactive 3D Quiz Viewport */}
-          <div className="lg:col-span-7 bg-[#F1F5F9] border border-slate-200 rounded-2xl overflow-hidden min-h-[380px] h-[440px]">
+          <div className="lg:col-span-7 bg-[#0E1620] border border-[rgba(148,179,204,0.14)] rounded-2xl overflow-hidden min-h-[380px] h-[440px]">
             <AnatomyViewport
               ref={viewportRef}
               speciesId={speciesId}
@@ -740,20 +740,20 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
           </div>
 
           {/* Adaptive Question Panel */}
-          <div className="lg:col-span-5 bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between gap-5">
+          <div className="lg:col-span-5 bg-[#121B25] border border-[rgba(148,179,204,0.14)] rounded-2xl p-6 flex flex-col justify-between gap-5">
             <div className="space-y-4">
-              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#8496AA]">
                 <span className="tabular-nums font-medium">
                   {t('quizzes.questionProgress')} {questionIdx + 1} /{' '}
                   {speciesQuizzes.length} · {t(`levels.${activeLevel}`)}
                 </span>
-                <span className="font-mono-tabular font-semibold text-teal-700">
+                <span className="font-mono-tabular font-semibold text-[#2DD4BF]">
                   {t('quizzes.score')}: {score}
                 </span>
               </div>
 
-              <div className="flex items-center justify-between gap-2 text-[11px] text-slate-500">
-                <span className="font-semibold text-slate-700">
+              <div className="flex items-center justify-between gap-2 text-[11px] text-[#8496AA]">
+                <span className="font-semibold text-[#BCCAD8]">
                   {t(`quizzes.types.${activeQuestion.type}`)}
                 </span>
                 {activeQuestion.difficulty && (
@@ -763,14 +763,14 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 )}
               </div>
 
-              <h2 className="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
+              <h2 className="text-base sm:text-lg font-semibold text-[#F1F5F9] leading-snug">
                 {getQuizPrompt(activeQuestion.id)}
               </h2>
 
               {/* 1. IDENTIFY 3D */}
               {activeQuestion.type === 'identify-3d' && (
                 <div className="space-y-2">
-                  <p className="text-xs text-slate-500">
+                  <p className="text-xs text-[#8496AA]">
                     {t('quizzes.clickTargetPrompt')}
                   </p>
                   {(activeQuestion.options ?? []).map((optId) => {
@@ -778,15 +778,15 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                     const isTarget = optId === activeQuestion.targetStructureId;
                     const isChosen = optId === chosenKey;
                     let btnStyle =
-                      'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100';
+                      'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#DCE5EF] hover:bg-[#1E2C3C]';
                     if (answered) {
                       if (isTarget) {
                         btnStyle =
-                          'bg-emerald-50 border-emerald-500 text-emerald-900';
+                          'bg-[#102A22] border-[#34D399] text-[#A7F3D0]';
                       } else if (isChosen) {
-                        btnStyle = 'bg-rose-50 border-rose-400 text-rose-900';
+                        btnStyle = 'bg-[#2A161A] border-[#F07178] text-[#FECDD3]';
                       } else {
-                        btnStyle = 'bg-slate-50 border-slate-200 text-slate-400';
+                        btnStyle = 'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#6D8196]';
                       }
                     }
 
@@ -800,10 +800,10 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                       >
                         <span>{stText?.name ?? optId}</span>
                         {answered && isTarget && (
-                          <Check className="w-4 h-4 text-emerald-700 shrink-0" />
+                          <Check className="w-4 h-4 text-[#34D399] shrink-0" />
                         )}
                         {answered && isChosen && !isTarget && (
-                          <X className="w-4 h-4 text-rose-700 shrink-0" />
+                          <X className="w-4 h-4 text-[#F07178] shrink-0" />
                         )}
                       </button>
                     );
@@ -823,15 +823,15 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                     const isTarget = key === activeQuestion.correctKey;
                     const isChosen = key === chosenKey;
                     let btnStyle =
-                      'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100';
+                      'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#DCE5EF] hover:bg-[#1E2C3C]';
                     if (answered) {
                       if (isTarget) {
                         btnStyle =
-                          'bg-emerald-50 border-emerald-500 text-emerald-900';
+                          'bg-[#102A22] border-[#34D399] text-[#A7F3D0]';
                       } else if (isChosen) {
-                        btnStyle = 'bg-rose-50 border-rose-400 text-rose-900';
+                        btnStyle = 'bg-[#2A161A] border-[#F07178] text-[#FECDD3]';
                       } else {
-                        btnStyle = 'bg-slate-50 border-slate-200 text-slate-400';
+                        btnStyle = 'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#6D8196]';
                       }
                     }
                     return (
@@ -844,10 +844,10 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                       >
                         <span>{label}</span>
                         {answered && isTarget && (
-                          <Check className="w-4 h-4 text-emerald-700 shrink-0" />
+                          <Check className="w-4 h-4 text-[#34D399] shrink-0" />
                         )}
                         {answered && isChosen && !isTarget && (
-                          <X className="w-4 h-4 text-rose-700 shrink-0" />
+                          <X className="w-4 h-4 text-[#F07178] shrink-0" />
                         )}
                       </button>
                     );
@@ -863,15 +863,15 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                     const isTarget = val === activeQuestion.correctBool;
                     const isChosen = key === chosenKey;
                     let btnStyle =
-                      'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100';
+                      'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#DCE5EF] hover:bg-[#1E2C3C]';
                     if (answered) {
                       if (isTarget) {
                         btnStyle =
-                          'bg-emerald-50 border-emerald-500 text-emerald-900';
+                          'bg-[#102A22] border-[#34D399] text-[#A7F3D0]';
                       } else if (isChosen) {
-                        btnStyle = 'bg-rose-50 border-rose-400 text-rose-900';
+                        btnStyle = 'bg-[#2A161A] border-[#F07178] text-[#FECDD3]';
                       } else {
-                        btnStyle = 'bg-slate-50 border-slate-200 text-slate-400';
+                        btnStyle = 'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#6D8196]';
                       }
                     }
                     return (
@@ -894,7 +894,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 activeQuestion.pairKeys &&
                 adaptive?.pairs && (
                   <div className="space-y-2">
-                    <p className="text-xs text-slate-500">
+                    <p className="text-xs text-[#8496AA]">
                       {t('quizzes.matchPrompt')}
                     </p>
                     <div className="grid grid-cols-2 gap-2">
@@ -912,13 +912,13 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                               className={`w-full px-3 py-2 text-xs font-medium text-start border rounded-lg transition-colors cursor-pointer ${
                                 answered
                                   ? pairOk
-                                    ? 'bg-emerald-50 border-emerald-400 text-emerald-900'
-                                    : 'bg-rose-50 border-rose-300 text-rose-900'
+                                    ? 'bg-[#102A22] border-[#34D399] text-[#A7F3D0]'
+                                    : 'bg-[#2A161A] border-[#F07178]/70 text-[#FECDD3]'
                                   : isMatched
-                                    ? 'bg-teal-50 border-teal-300 text-teal-800'
+                                    ? 'bg-[#0F2426] border-[#2DD4BF]/45 text-[#5EEAD4]'
                                     : isSelectedLeft
-                                      ? 'bg-teal-700 border-teal-700 text-white'
-                                      : 'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100'
+                                      ? 'bg-[#2DD4BF] border-[#2DD4BF] text-[#062825]'
+                                      : 'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#DCE5EF] hover:bg-[#1E2C3C]'
                               }`}
                             >
                               {adaptive.pairs![pk]?.left ?? pk}
@@ -937,10 +937,10 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                               onClick={() => handleRightPairClick(rk)}
                               className={`w-full px-3 py-2 text-xs text-start border rounded-lg transition-colors cursor-pointer ${
                                 used
-                                  ? 'bg-slate-100 border-slate-200 text-slate-400'
+                                  ? 'bg-[#17222F] border-[rgba(148,179,204,0.14)] text-[#6D8196]'
                                   : activeLeftPair
-                                    ? 'bg-white border-teal-300 text-slate-800 hover:bg-teal-50'
-                                    : 'bg-slate-50 border-slate-200 text-slate-600'
+                                    ? 'bg-[#121B25] border-[#2DD4BF]/45 text-[#DCE5EF] hover:bg-[#0F2426]'
+                                    : 'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#9EB0C3]'
                               }`}
                             >
                               {adaptive.pairs![rk]?.right ?? rk}
@@ -957,7 +957,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 activeQuestion.sequenceKeys &&
                 adaptive?.sequence && (
                   <div className="space-y-3">
-                    <p className="text-xs text-slate-500">
+                    <p className="text-xs text-[#8496AA]">
                       {t('quizzes.sequencePrompt')}
                     </p>
                     <div className="space-y-1.5">
@@ -972,13 +972,13 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                             onClick={() => handleSequencePick(sk)}
                             className={`w-full px-3 py-2 text-xs font-medium text-start border rounded-lg flex items-center justify-between gap-2 transition-colors cursor-pointer ${
                               chosen
-                                ? 'bg-teal-50 border-teal-300 text-teal-900'
-                                : 'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100'
+                                ? 'bg-[#0F2426] border-[#2DD4BF]/45 text-[#99F6E4]'
+                                : 'bg-[#0E151E] border-[rgba(148,179,204,0.14)] text-[#DCE5EF] hover:bg-[#1E2C3C]'
                             }`}
                           >
                             <span>{adaptive.sequence![sk] ?? sk}</span>
                             {chosen && (
-                              <span className="font-mono-tabular font-bold text-teal-700">
+                              <span className="font-mono-tabular font-bold text-[#2DD4BF]">
                                 {pos + 1}
                               </span>
                             )}
@@ -992,7 +992,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                         <button
                           type="button"
                           onClick={() => setSelectedOrder([])}
-                          className="px-3 py-1.5 text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-100 rounded-lg cursor-pointer"
+                          className="px-3 py-1.5 text-xs font-medium border border-[rgba(148,179,204,0.14)] text-[#9EB0C3] hover:bg-[#1E2C3C] rounded-lg cursor-pointer"
                         >
                           {t('quizzes.sequenceReset')}
                         </button>
@@ -1003,7 +1003,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                             activeQuestion.sequenceKeys.length
                           }
                           onClick={handleSubmitSequence}
-                          className="flex-1 py-1.5 text-xs font-semibold bg-teal-700 disabled:bg-slate-300 text-white rounded-lg cursor-pointer"
+                          className="flex-1 py-1.5 text-xs font-semibold bg-[#2DD4BF] disabled:bg-[#1E2C3C] disabled:text-[#8496AA] text-[#062825] rounded-lg cursor-pointer"
                         >
                           {t('quizzes.submitAnswer')}
                         </button>
@@ -1021,20 +1021,20 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                     disabled={answered}
                     onChange={(e) => setShortAnswerInput(e.target.value)}
                     placeholder={t('quizzes.shortAnswerPlaceholder')}
-                    className="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-teal-600 focus:bg-white disabled:opacity-70"
+                    className="w-full px-3.5 py-2.5 text-sm bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-xl focus:outline-none focus:border-[#2DD4BF] focus:bg-[#17222F] disabled:opacity-70"
                   />
                   {!answered && (
                     <button
                       type="submit"
                       disabled={!shortAnswerInput.trim()}
-                      className="w-full py-2 text-xs font-semibold bg-teal-700 disabled:bg-slate-300 hover:bg-teal-800 text-white rounded-lg transition-colors cursor-pointer"
+                      className="w-full py-2 text-xs font-semibold bg-[#2DD4BF] disabled:bg-[#1E2C3C] disabled:text-[#8496AA] hover:bg-[#5EEAD4] text-[#062825] rounded-lg transition-colors cursor-pointer"
                     >
                       {t('quizzes.submitAnswer')}
                     </button>
                   )}
                   {answered && adaptive?.sampleAnswer && (
-                    <div className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700">
-                      <span className="font-semibold text-slate-900">
+                    <div className="text-xs bg-[#0E151E] border border-[rgba(148,179,204,0.14)] rounded-xl px-3 py-2 text-[#BCCAD8]">
+                      <span className="font-semibold text-[#F1F5F9]">
                         {t('quizzes.sampleAnswerLabel')}:{' '}
                       </span>
                       <span>{adaptive.sampleAnswer}</span>
@@ -1049,8 +1049,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                   <div
                     className={`p-3 rounded-xl text-xs leading-relaxed border ${
                       isCorrect
-                        ? 'bg-emerald-50 border-emerald-200 text-emerald-950'
-                        : 'bg-rose-50 border-rose-200 text-rose-950'
+                        ? 'bg-[#102A22] border-[#34D399]/35 text-[#D1FAE5]'
+                        : 'bg-[#2A161A] border-[#F07178]/35 text-[#FFE4E6]'
                     }`}
                   >
                     <p className="font-semibold mb-1">
@@ -1061,8 +1061,8 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                   </div>
 
                   {adaptive?.limitationNote && (
-                    <p className="text-[11px] text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5 flex items-start gap-1.5">
-                      <Info className="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-700" />
+                    <p className="text-[11px] text-[#F5DEB0] bg-[#241E13] border border-[#E2B86B]/35 rounded-lg px-2.5 py-1.5 flex items-start gap-1.5">
+                      <Info className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#E2B86B]" />
                       <span>{adaptive.limitationNote}</span>
                     </p>
                   )}
@@ -1074,7 +1074,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
               <button
                 type="button"
                 onClick={handleNext}
-                className="w-full py-2.5 bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer"
+                className="w-full py-2.5 bg-[#2DD4BF] hover:bg-[#5EEAD4] text-[#062825] text-sm font-semibold rounded-lg transition-colors cursor-pointer"
               >
                 {questionIdx + 1 >= speciesQuizzes.length
                   ? t('actions.finish')

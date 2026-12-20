@@ -111,7 +111,7 @@ try {
   for (const rel of hierarchyFiles) {
     const content = fs.readFileSync(path.join(root, rel), 'utf8');
     // Match each structure object header (`id: '...'`) and extract parentId / visibleInLevels / relatedIds nearby
-    const blocks = content.split(/\n\s*\{\s*\n/).slice(1);
+    const blocks = content.split(/\n\s*\{\s*(?=\n|\s*id:)/).slice(1);
     for (const block of blocks) {
       const idMatch = block.match(/^\s*id:\s*'([^']+)'/);
       if (!idMatch) continue;
@@ -182,13 +182,27 @@ try {
     }
   }
 
-  // Verify parentId integrity
+  // Verify parentId and visibleInLevels integrity
   for (const [id, info] of structureMap.entries()) {
     if (info.parentId && !structureMap.has(info.parentId)) {
       error(`Structure "${id}" references unknown parentId "${info.parentId}"`);
     }
     if (info.visibleInLevels.length === 0) {
       error(`Structure "${id}" has empty visibleInLevels`);
+    }
+  }
+
+  // Verify relatedIds integrity across all hierarchy and macro files
+  for (const rel of [...hierarchyFiles, 'src/anatomy/humanMacroSpecs.ts']) {
+    const src = fs.readFileSync(path.join(root, rel), 'utf8');
+    for (const line of src.split('\n')) {
+      const rm = line.match(/relatedIds:\s*\[([^\]]*)\]/);
+      if (!rm) continue;
+      for (const m of rm[1].matchAll(/'([^']+)'/g)) {
+        if (!structureMap.has(m[1])) {
+          error(`Broken relatedIds reference "${m[1]}" in ${rel}`);
+        }
+      }
     }
   }
 

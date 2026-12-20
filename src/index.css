@@ -1,24 +1,124 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* ============================================================================
+ * ANATOMIA ATLAS — DEEP SPECIMEN OBSERVATORY DESIGN SYSTEM (Session 16)
+ * 60% Midnight-Obsidian Canvas · 30% Elevated Slate Surfaces · 10% Scientific Accents
+ * ============================================================================ */
+
 @layer base {
   :root {
+    color-scheme: dark;
+
+    /* Typography (2 + 1 rule) */
     --font-display: 'Outfit', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
     --font-sans: 'DM Sans', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
     --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Canvas & Surface Ladder (dark delta <= 12%) */
+    --bg-canvas: #0B1117;
+    --bg-canvas-elevated: #0E151E;
+    --surface-1: #121B25;
+    --surface-2: #17222F;
+    --surface-3: #1E2C3C;
+    --surface-viewport: #0E1620;
+    --surface-scrim: rgba(11, 17, 23, 0.88);
+
+    /* Hairline Borders */
+    --border-subtle: rgba(148, 179, 204, 0.12);
+    --border-default: rgba(148, 179, 204, 0.18);
+    --border-strong: rgba(148, 179, 204, 0.30);
+
+    /* Text Hierarchy (WCAG AA on #0B1117 / #121B25) */
+    --text-primary: #F1F5F9;
+    --text-secondary: #BCCAD8;
+    --text-muted: #8496AA;
+    --text-disabled: #556578;
+
+    /* Curated Scientific Accents (10% budget) */
+    --accent-primary: #2DD4BF;
+    --accent-primary-hover: #5EEAD4;
+    --accent-primary-press: #14B8A6;
+    --accent-primary-ink: #062825;
+    --accent-primary-soft: rgba(45, 212, 191, 0.12);
+    --accent-primary-border: rgba(45, 212, 191, 0.34);
+
+    /* Brass/Gold — Mastery, Journeys, Milestones */
+    --accent-secondary: #E2B86B;
+    --accent-secondary-hover: #F0CD8A;
+    --accent-secondary-soft: rgba(226, 184, 107, 0.13);
+    --accent-secondary-border: rgba(226, 184, 107, 0.34);
+
+    /* Semantic Feedback (paired with icons & labels, never hue-only) */
+    --status-success: #34D399;
+    --status-success-soft: rgba(52, 211, 153, 0.12);
+    --status-warning: #F5B951;
+    --status-warning-soft: rgba(245, 185, 81, 0.12);
+    --status-error: #F07178;
+    --status-error-soft: rgba(240, 113, 120, 0.12);
+    --status-info: #60A5FA;
+    --status-info-soft: rgba(96, 165, 250, 0.12);
+
+    /* Anatomical System Accents */
+    --sys-skeleton: #E7DFCE;
+    --sys-skeleton-soft: rgba(231, 223, 206, 0.14);
+    --sys-muscles: #E07A6B;
+    --sys-muscles-soft: rgba(224, 122, 107, 0.14);
+    --sys-organs: #E5A95C;
+    --sys-organs-soft: rgba(229, 169, 92, 0.14);
+    --sys-skin: #8FB3B8;
+    --sys-skin-soft: rgba(143, 179, 184, 0.14);
+
+    /* Radius Scale */
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.25rem;
+
+    /* Motion Curves (<= 200ms routine, compositor-only) */
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --duration-fast: 140ms;
+    --duration-base: 190ms;
+    --duration-enter: 280ms;
+
+    /* Focus Ring */
+    --focus-ring: 0 0 0 2px #0B1117, 0 0 0 4px rgba(45, 212, 191, 0.75);
   }
 
   html {
     font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
     scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   html[dir="rtl"] {
     font-family: 'IBM Plex Sans Arabic', 'DM Sans', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    min-height: 100vh;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(45, 212, 191, 0.065), transparent 60%),
+      radial-gradient(ellipse 60% 40% at 90% 10%, rgba(226, 184, 107, 0.035), transparent 55%);
+    background-attachment: fixed;
   }
 
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] .font-display {
+    letter-spacing: 0;
   }
 
   .font-mono-tabular {
@@ -29,6 +129,11 @@
   .tabular-nums {
     font-variant-numeric: tabular-nums;
   }
+
+  ::selection {
+    background: var(--accent-primary);
+    color: var(--accent-primary-ink);
+  }
 }
 
 /* Keep 3D WebGL viewport scientifically consistent in RTL mode */
@@ -36,7 +141,312 @@
   direction: ltr;
 }
 
-/* Custom hairline scrollbars */
+.font-arabic-label {
+  font-family: 'IBM Plex Sans Arabic', var(--font-sans);
+}
+
+/* ============================================================================
+ * REUSABLE OBSERVATORY SURFACES & CONTROLS
+ * ============================================================================ */
+
+@layer components {
+  .atlas-surface {
+    background-color: var(--surface-1);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+  }
+
+  .atlas-surface-elevated {
+    background-color: var(--surface-2);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg);
+  }
+
+  .atlas-card-interactive {
+    background-color: var(--surface-1);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    transition:
+      transform var(--duration-base) var(--ease-out-expo),
+      border-color var(--duration-base) var(--ease-out-expo),
+      background-color var(--duration-base) var(--ease-out-expo);
+  }
+
+  .atlas-card-interactive:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+    background-color: var(--surface-2);
+  }
+
+  .atlas-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--accent-primary);
+    color: var(--accent-primary-ink);
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    transition:
+      background-color var(--duration-fast) var(--ease-out-expo),
+      transform var(--duration-fast) var(--ease-out-expo);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .atlas-btn-primary:hover:not(:disabled) {
+    background-color: var(--accent-primary-hover);
+  }
+
+  .atlas-btn-primary:active:not(:disabled) {
+    transform: scale(0.985);
+    background-color: var(--accent-primary-press);
+  }
+
+  .atlas-btn-primary:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  .atlas-btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .atlas-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--surface-2);
+    color: var(--text-primary);
+    border: 1px solid var(--border-default);
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    transition:
+      background-color var(--duration-fast) var(--ease-out-expo),
+      border-color var(--duration-fast) var(--ease-out-expo),
+      transform var(--duration-fast) var(--ease-out-expo);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .atlas-btn-secondary:hover:not(:disabled) {
+    background-color: var(--surface-3);
+    border-color: var(--border-strong);
+  }
+
+  .atlas-btn-secondary:active:not(:disabled) {
+    transform: scale(0.985);
+  }
+
+  .atlas-btn-secondary:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  .atlas-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 1px solid transparent;
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    transition:
+      background-color var(--duration-fast) var(--ease-out-expo),
+      color var(--duration-fast) var(--ease-out-expo);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .atlas-btn-ghost:hover:not(:disabled) {
+    background-color: var(--surface-2);
+    color: var(--text-primary);
+  }
+
+  .atlas-input {
+    background-color: var(--bg-canvas-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    transition:
+      border-color var(--duration-fast) var(--ease-out-expo),
+      box-shadow var(--duration-fast) var(--ease-out-expo);
+  }
+
+  .atlas-input::placeholder {
+    color: var(--text-muted);
+  }
+
+  .atlas-input:focus {
+    outline: none;
+    border-color: var(--accent-primary-border);
+    box-shadow: 0 0 0 2px rgba(45, 212, 191, 0.18);
+  }
+
+  .atlas-segmented {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    background-color: var(--bg-canvas-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.625rem;
+  }
+
+  .atlas-segmented-item {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: 0.4375rem;
+    color: var(--text-secondary);
+    transition:
+      background-color var(--duration-fast) var(--ease-out-expo),
+      color var(--duration-fast) var(--ease-out-expo);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .atlas-segmented-item:hover {
+    color: var(--text-primary);
+  }
+
+  .atlas-segmented-item[data-active="true"] {
+    background-color: var(--surface-3);
+    color: var(--text-primary);
+  }
+
+  .atlas-progress-track {
+    width: 100%;
+    height: 0.375rem;
+    background-color: var(--surface-3);
+    border-radius: 9999px;
+    overflow: hidden;
+  }
+
+  .atlas-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-primary-press), var(--accent-primary));
+    border-radius: 9999px;
+    transition: width 360ms var(--ease-out-expo);
+  }
+
+  .atlas-progress-fill-gold {
+    height: 100%;
+    background: linear-gradient(90deg, #C79A4A, var(--accent-secondary));
+    border-radius: 9999px;
+    transition: width 360ms var(--ease-out-expo);
+  }
+}
+
+/* ============================================================================
+ * COMPOSITOR-ONLY MOTION PRIMITIVES
+ * ============================================================================ */
+
+@keyframes anatomia-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes anatomia-view-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes anatomia-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes anatomia-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes anatomia-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.anatomia-lang-popover {
+  transform-origin: top right;
+  animation: anatomia-popover-in 150ms var(--ease-out-expo);
+}
+
+html[dir="rtl"] .anatomia-lang-popover {
+  transform-origin: top left;
+}
+
+.atlas-view-enter {
+  animation: anatomia-view-in var(--duration-enter) var(--ease-out-expo);
+}
+
+.atlas-toast-enter {
+  animation: anatomia-toast-in 220ms var(--ease-out-expo);
+}
+
+.atlas-modal-backdrop {
+  animation: anatomia-fade-in 180ms var(--ease-out-expo);
+}
+
+.atlas-modal-panel {
+  animation: anatomia-modal-in 220ms var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .anatomia-lang-popover,
+  .atlas-view-enter,
+  .atlas-toast-enter,
+  .atlas-modal-backdrop,
+  .atlas-modal-panel {
+    animation: none !important;
+  }
+  .atlas-card-interactive,
+  .atlas-card-interactive:hover,
+  .atlas-btn-primary,
+  .atlas-btn-secondary,
+  .atlas-progress-fill,
+  .atlas-progress-fill-gold {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Custom hairline scrollbars tuned for dark obsidian canvas */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -45,9 +455,9 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(100, 116, 139, 0.25);
+  background: rgba(148, 179, 204, 0.2);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(100, 116, 139, 0.45);
+  background: rgba(148, 179, 204, 0.36);
 }
