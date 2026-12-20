@@ -9,7 +9,6 @@ export const MUSIC_TRACK_REGISTRY: Record<MusicalMode, MusicTrackSpec> = {
     slug: 'discovery-mysterious-piano',
     candidateUrls: [
       '/audio/discovery-mysterious-piano/the-unknown.ogg',
-      '/audio/discovery-mysterious-piano/the-unknown.m4a',
       '/audio/discovery-mysterious-piano/the-unknown.mp3',
     ],
     scoreUrl: '/audio/discovery-mysterious-piano/the-unknown.mid',
@@ -27,7 +26,6 @@ export const MUSIC_TRACK_REGISTRY: Record<MusicalMode, MusicTrackSpec> = {
     slug: 'learning-cozy-piano',
     candidateUrls: [
       '/audio/learning-cozy-piano/the-study.ogg',
-      '/audio/learning-cozy-piano/the-study.m4a',
       '/audio/learning-cozy-piano/the-study.mp3',
     ],
     scoreUrl: '/audio/learning-cozy-piano/the-study.mid',
@@ -45,7 +43,6 @@ export const MUSIC_TRACK_REGISTRY: Record<MusicalMode, MusicTrackSpec> = {
     slug: 'quiet-focus-piano',
     candidateUrls: [
       '/audio/quiet-focus-piano/quiet-focus.ogg',
-      '/audio/quiet-focus-piano/quiet-focus.m4a',
       '/audio/quiet-focus-piano/quiet-focus.mp3',
     ],
     scoreUrl: '/audio/quiet-focus-piano/quiet-focus.mid',

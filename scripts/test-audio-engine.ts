@@ -159,12 +159,15 @@ async function runTests() {
     assert.equal(h.decks.length, 0, 'Context changes must not lazy-load audio while disabled');
     assert.equal(h.engine.getSnapshot().activeMode, 'learning');
 
-    // Enable from user gesture -> lazy loads only active mode
+    // Enable from user gesture -> lazy loads only active mode and fades in smoothly over 1400ms
     await h.engine.enable();
     assert.equal(h.decks.length, 1);
     assert.equal(h.engine.getSnapshot().status, 'playing');
     assert.equal(h.activeDecks().length, 1);
     assert.equal(h.activeDecks()[0].src, getTrackForMode('learning').candidateUrls[0]);
+    assert.equal(h.activeDecks()[0].volume, 0, 'Initial fade-in starts smoothly from 0');
+    h.advanceMs(1500);
+    assert.ok(h.activeDecks()[0].volume > 0.45, 'Fade-in ramps cleanly to target volume');
     h.engine.destroy();
   }
 
@@ -283,7 +286,7 @@ async function runTests() {
     h.engine.destroy();
   }
 
-  // 8. Missing audio assets graceful fallback across all candidate URLs (.ogg -> .m4a -> .mp3)
+  // 8. Missing audio assets graceful fallback across candidate URLs (.ogg -> .mp3)
   {
     const h = createHarness({ failAllUrls: true });
     await h.engine.enable();
@@ -291,7 +294,7 @@ async function runTests() {
     assert.equal(snap.status, 'unavailable');
     assert.equal(snap.lastErrorReason, 'asset-unavailable');
     assert.equal(h.activeDecks().length, 0, 'Failed decks cleaned up without leaks');
-    assert.equal(h.decks.length, 3, 'Tried all 3 format candidates (.ogg, .m4a, .mp3) cleanly');
+    assert.equal(h.decks.length, 2, 'Tried all 2 format candidates (.ogg, .mp3) cleanly');
 
     // Context updates still track active atmospheric mode truthfully when assets are unavailable
     await h.engine.syncContext({ section: 'learn' });
@@ -303,21 +306,28 @@ async function runTests() {
     h.engine.destroy();
   }
 
-  // 9. Verify real generated MIDI scores & JSON specs exist cleanly on disk with MThd headers
+  // 9. Verify real generated MIDI scores, specs & rendered OGG/MP3 files exist cleanly on disk
   const expectedDirs = [
-    ['discovery-mysterious-piano', 'the-unknown.mid', 'the-unknown.spec.json'],
-    ['learning-cozy-piano', 'the-study.mid', 'the-study.spec.json'],
-    ['quiet-focus-piano', 'quiet-focus.mid', 'quiet-focus.spec.json'],
-    ['transition-arrangements', 'discovery-to-learning.mid', 'discovery-to-learning.spec.json'],
+    ['discovery-mysterious-piano', 'the-unknown.mid', 'the-unknown.spec.json', 'the-unknown.ogg', 'the-unknown.mp3'],
+    ['learning-cozy-piano', 'the-study.mid', 'the-study.spec.json', 'the-study.ogg', 'the-study.mp3'],
+    ['quiet-focus-piano', 'quiet-focus.mid', 'quiet-focus.spec.json', 'quiet-focus.ogg', 'quiet-focus.mp3'],
   ];
-  for (const [dir, mid, spec] of expectedDirs) {
+  for (const [dir, mid, spec, ogg, mp3] of expectedDirs) {
     const midBuf = fs.readFileSync(path.join(process.cwd(), 'public', 'audio', dir, mid));
     assert.equal(midBuf.subarray(0, 4).toString('ascii'), 'MThd', `Valid MIDI header in ${dir}/${mid}`);
     const specJson = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', 'audio', dir, spec), 'utf8'));
     assert.ok(specJson.id && specJson.bpm > 0);
+    const oggBuf = fs.readFileSync(path.join(process.cwd(), 'public', 'audio', dir, ogg));
+    assert.equal(oggBuf.subarray(0, 4).toString('ascii'), 'OggS', `Valid OGG container in ${dir}/${ogg}`);
+    assert.ok(oggBuf.byteLength > 500_000, `Substantial rendered OGG size in ${dir}/${ogg}`);
+    const mp3Buf = fs.readFileSync(path.join(process.cwd(), 'public', 'audio', dir, mp3));
+    const hasId3OrSync = mp3Buf.subarray(0, 3).toString('ascii') === 'ID3' || (mp3Buf[0] === 0xff && (mp3Buf[1] & 0xe0) === 0xe0);
+    assert.ok(hasId3OrSync, `Valid MP3 header in ${dir}/${mp3}`);
   }
+  const transMid = fs.readFileSync(path.join(process.cwd(), 'public', 'audio', 'transition-arrangements', 'discovery-to-learning.mid'));
+  assert.equal(transMid.subarray(0, 4).toString('ascii'), 'MThd');
 
-  console.log('ALL AUDIO ENGINE & SCORE TESTS PASSED (9 test suites, 0 failures).');
+  console.log('ALL AUDIO ENGINE & RENDERED TRACK TESTS PASSED (9 test suites, 0 failures).');
 }
 
 runTests().catch((err) => {

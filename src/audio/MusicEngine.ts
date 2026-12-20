@@ -588,10 +588,12 @@ export class MusicEngine {
 
     const previousDeck = this.activeDeck;
     const shouldCrossfade = Boolean(previousDeck && !previousDeck.paused && durationMs > 0);
+    const shouldFadeIn = !shouldCrossfade && durationMs > 0;
 
     try {
       incomingDeck.muted = this.prefs.muted;
-      incomingDeck.volume = shouldCrossfade ? 0 : this.effectiveVolumeForMode(nextMode, 1);
+      incomingDeck.volume =
+        shouldCrossfade || shouldFadeIn ? 0 : this.effectiveVolumeForMode(nextMode, 1);
       await incomingDeck.play();
     } catch (err) {
       incomingDeck.dispose();
@@ -608,11 +610,36 @@ export class MusicEngine {
     this.activeDeck = incomingDeck;
     this.activeMode = nextMode;
 
-    if (!shouldCrossfade || !previousDeck) {
+    if (!shouldCrossfade && !shouldFadeIn) {
       if (previousDeck) this.releaseDeck(previousDeck);
       this.status = 'playing';
       this.crossfadeProgress = 0;
       this.emit();
+      return;
+    }
+
+    if (shouldFadeIn) {
+      if (previousDeck) this.releaseDeck(previousDeck);
+      this.outgoingDeck = null;
+      this.status = 'playing';
+      this.crossfadeProgress = 0;
+      this.emit();
+
+      const startedAt = this.deps.now();
+      const fadeStep = () => {
+        if (this.destroyed || token !== this.transitionToken || !this.activeDeck) return;
+        const elapsed = Math.max(0, this.deps.now() - startedAt);
+        const t = Math.min(1, elapsed / durationMs);
+        const { inGain } = equalPowerGains(t);
+        this.activeDeck.muted = this.prefs.muted;
+        this.activeDeck.volume = this.effectiveVolumeForMode(nextMode, inGain);
+        if (t >= 1) {
+          this.fadeHandle = null;
+          return;
+        }
+        this.fadeHandle = this.deps.scheduleFrame(fadeStep);
+      };
+      this.fadeHandle = this.deps.scheduleFrame(fadeStep);
       return;
     }
 
