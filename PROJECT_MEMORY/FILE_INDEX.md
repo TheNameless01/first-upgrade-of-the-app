@@ -14,6 +14,7 @@ Concise map of key directories and files. For architecture and rules, see `PROJE
 - `src/anatomy/structures.ts` — Unified catalog (2,386 structures) with O(1) Maps and memoized hierarchy/color caches.
 - `src/anatomy/structureCounts.ts` — Lightweight exact counts per species/level for `HomeView` (must match `structures.ts`).
 - `src/anatomy/manifest.ts` — Asset provenance, licenses, and anatomical source references.
+- `src/anatomy/humanMacroSpecs.ts` — 153 Human macro/intermediate/supplement specs (reconstructed Session 12; exact `34 / 118 / 1,653` counts).
 - `src/anatomy/*AssetMapping.ts` — Mesh-name → structure metadata resolvers (`dog`, `cat`, `cow`, `horse`, `human`).
 
 ## Localization (`src/i18n/`)
@@ -29,7 +30,7 @@ Concise map of key directories and files. For architecture and rules, see `PROJE
 - `src/viewer/materials.ts` — `TissueMaterialCache`, `SharedAnatomyMaterialPool`, procedural bump/iris/skin textures.
 - `src/viewer/frogBuilder.ts` — Procedural Frog model builder.
 - `src/viewer/salmonBuilder.ts` & `src/viewer/salmonAdvancedBuilder.ts` — Procedural Salmon + lazy advanced LOD details.
-- `src/viewer/humanSupplementBuilder.ts` — Procedural Human skin & female reproductive supplements.
+- `src/viewer/humanSupplementBuilder.ts` — Procedural Human skin & female reproductive supplements (reconstructed & Z-Anatomy landmark-aligned).
 - `src/viewer/proceduralCreatures.ts` — Procedural fallback helpers.
 
 ## UI Components (`src/components/`)
@@ -42,11 +43,11 @@ Concise map of key directories and files. For architecture and rules, see `PROJE
 - `src/components/CreatureDetailView.tsx` & `ProgressView.tsx` — Species overview and learner progress views.
 
 ## Public Assets & Build (`public/`, `scripts/`)
-- `public/models/{dog,cat,cow,horse,human}/*.glb` — 23 Draco GLBs (**46.87 MiB** total).
+- `public/models/{dog,cat,cow,horse,human}/*.glb` — 23 verified `glTF` v2 GLBs (**46.87 MiB** total; Human 7 Draco GLBs + `License.txt` restored from `nqwrc/3d-anatomy`, `18.09 MiB`).
 - `public/draco/` — Offline local Draco WASM decoders (`745.5 KB`).
 - `public/sw.js` — Service worker (network-first HTML nav, cache-first static/assets, Dog + Draco precached).
 - `public/manifest.webmanifest` & `public/icons/` — PWA manifest and app icon.
-- `src/assets/images/` — 7 ES-imported JPEG creature anatomy plates.
+- `src/assets/images/` — 7 ES-imported JPEG creature anatomy plates (Human: `human_anatomy_plate_fullbleed_1797775725602.jpg`, 1200×896).
 - `scripts/validate-content.mjs` — CLI content/locale integrity validator.
 - `scripts/audit-educational-content.mjs` — Context-aware learner-facing technical-leak & quality audit (`--strict` gate).
 - `vite.config.ts` — Vite config including `vendor-three` manual chunk.

@@ -15,9 +15,9 @@ Start here before editing code. This guide points to authoritative docs instead 
 - **3D Pipeline (`src/viewer/`)**:
   - `glbLoader.ts`: Singleton `DRACOLoader` (`/draco/`) + `GLTFLoader` (`MeshoptDecoder`), in-flight fetch dedup, neuter-safe `buffer.slice(0)` parsing, and profile-bounded LRU raw GLB cache.
   - `AnatomyViewerEngine.ts`: Active specimen only on GPU; `structureMeshesMap`, cached `visiblePickMeshes`, O(k) hover fast-path, in-place GLB `setQuality()`, batched Human module concurrency, clipping planes, and strict teardown in `clearActiveSpecies()` / `dispose()`.
-  - Procedural specimens: `salmonBuilder.ts` (+ lazy `salmonAdvancedBuilder.ts`), `frogBuilder.ts`, `humanSupplementBuilder.ts`.
-- **Assets (`public/`)**: 23 Draco GLBs across `dog` (4), `cat` (4), `cow` (4), `horse` (4), `human` (7) = **46.87 MiB**; local Draco decoders (`745.5 KB`); service worker (`public/sw.js`).
-- **Editorial Plates (`src/assets/images/`)**: 7 ES-imported JPEG plates bundled into `dist/assets/`.
+  - Procedural specimens: `salmonBuilder.ts` (+ lazy `salmonAdvancedBuilder.ts`), `frogBuilder.ts`, `humanSupplementBuilder.ts` (reconstructed & Z-Anatomy landmark-aligned).
+- **Assets (`public/`)**: 23 valid `glTF` v2 GLBs across `dog` (4), `cat` (4), `cow` (4), `horse` (4), `human` (7 Draco GLBs + `License.txt`, restored from `nqwrc/3d-anatomy`, `18.09 MiB`) = **46.87 MiB**; local Draco decoders (`745.5 KB`); service worker (`public/sw.js`).
+- **Editorial Plates (`src/assets/images/`)**: 7 ES-imported JPEG plates bundled into `dist/assets/` (Human uses `human_anatomy_plate_fullbleed_1797775725602.jpg`, 1200×896).
 
 ## 3. Decoupled Settings
 Never conflate these three independent controls:
