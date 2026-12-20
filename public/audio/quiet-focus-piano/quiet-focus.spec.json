@@ -1,0 +1,20 @@
+{
+  "id": "quiet-focus",
+  "mode": "quiet-focus",
+  "title": "Quiet Focus",
+  "key": "F Major / Open fifths",
+  "bpm": 48,
+  "timeSignature": "4/4",
+  "bars": 12,
+  "loopDurationSec": 60,
+  "instrumentation": [
+    "Minimal Felt Solo Piano (pp-mp dynamic floor)"
+  ],
+  "targetLoudnessLufs": -21,
+  "targetAudioCandidates": [
+    "quiet-focus.ogg",
+    "quiet-focus.m4a",
+    "quiet-focus.mp3"
+  ],
+  "license": "Original Anatomia Atlas Composition (CC BY 4.0 / Project Native)"
+}

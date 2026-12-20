@@ -28,6 +28,12 @@ node scripts/audit-educational-content.mjs --strict
 ```
 Scans learner-facing text in lessons and quizzes for leftover internal identifiers, GLB filenames, or technical jargon leakage (exits non-zero if any candidate is flagged).
 
+### Adaptive Soundtrack Engine & Score Suite
+```bash
+npx tsx scripts/test-audio-engine.ts
+```
+Runs **9** automated suites verifying equal-power crossfade math (`out² + in² === 1`), context-to-mood mapping (`Discovery` / `Learning` / `Quiet Focus` / `Settings` preservation), first-visit opt-in lazy loading, rapid route cancellation, mute/pause preservation, manual mode locking, `.ogg -> .m4a -> .mp3` fallback recovery, and generated SMF MIDI composition headers.
+
 ### TypeScript Type-Check & Production Build
 ```bash
 npm run lint
@@ -44,8 +50,8 @@ Opening **Settings** runs [`validateAnatomyContent()`](../src/services/contentVa
 ## 3. Interactive Browser & WebGL Verification
 
 Live UI and WebGL checks can be run against `npm run dev` (`http://localhost:3000`) or `npm run preview`:
-- All **14** core application states (`Home`, `Species`, `Detail`, `Explorer`, `Free Layers`, `Learn`, `Lesson Detail`, `Quiz 3D`, `Guided Journey`, `Progress`, `Settings`, `FR LTR`, `AR RTL`) were verified visually at `1440×900` using headless Chromium with SwiftShader WebGL (`0` console errors; see [Screenshot Gallery](SCREENSHOTS.md)).
-- Note: Automated unit-test runners (`vitest`/`jest`) are not configured in `package.json`; verification relies on TypeScript checking, Vite bundling, the three static content/localization/prose audit scripts, runtime validation, and manual/headless browser inspection.
+- All **14** core application states (`Home`, `Species`, `Detail`, `Explorer`, `Free Layers`, `Learn`, `Lesson Detail`, `Quiz 3D`, `Guided Journey`, `Progress`, `Settings`, `FR LTR`, `AR RTL`) plus the adaptive `MusicController` & `Settings` Soundtrack flows were verified across desktop (`1440×900`) and mobile (`390×844` EN/FR/AR RTL) in headless Chromium (`0` console errors; see [Screenshot Gallery](SCREENSHOTS.md)).
+- Note: Audio playback quality itself depends on placing rendered studio `.ogg`/`.m4a`/`.mp3` files in `public/audio/` (see [`public/audio/PROVENANCE.md`](../public/audio/PROVENANCE.md)); unit tests use mock audio decks and browser checks verify error-free fallback and state synchronization.
 
 ---
 

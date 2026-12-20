@@ -190,17 +190,20 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
         aria-label={`${t('languages.label')}: ${currentOption.nativeLabel}`}
         onClick={() => setOpen((prev) => !prev)}
         onKeyDown={handleTriggerKeyDown}
-        className={`inline-flex items-center gap-2 h-9 px-3 rounded-lg border text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2DD4BF] focus-visible:ring-offset-1 focus-visible:ring-offset-[#0B1117] ${
+        className={`inline-flex items-center gap-1 sm:gap-2 h-9 px-2 sm:px-3 rounded-lg border text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2DD4BF] focus-visible:ring-offset-1 focus-visible:ring-offset-[#0B1117] ${
           open
             ? 'bg-[#1E2C3C] border-[rgba(148,179,204,0.34)] text-[#F1F5F9]'
             : 'bg-[#121B25] border-[rgba(148,179,204,0.18)] text-[#BCCAD8] hover:bg-[#17222F] hover:border-[rgba(148,179,204,0.30)] hover:text-[#F1F5F9]'
         } ${isSwitchingLanguage ? 'opacity-70' : 'opacity-100'}`}
       >
         <Globe className="w-3.5 h-3.5 text-[#8496AA] shrink-0" aria-hidden="true" />
+        <span className="sm:hidden font-mono-tabular text-[11px] leading-none">
+          {currentOption.shortCode}
+        </span>
         <span
           lang={currentOption.code}
           dir={currentOption.dir}
-          className={`leading-none ${currentOption.code === 'ar' ? 'font-arabic-label' : ''}`}
+          className={`hidden sm:inline leading-none ${currentOption.code === 'ar' ? 'font-arabic-label' : ''}`}
         >
           {currentOption.nativeLabel}
         </span>

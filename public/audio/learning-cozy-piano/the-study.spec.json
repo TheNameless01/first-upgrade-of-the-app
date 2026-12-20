@@ -1,0 +1,21 @@
+{
+  "id": "the-study",
+  "mode": "learning",
+  "title": "The Study",
+  "key": "F Major (relative major pivot from D minor)",
+  "bpm": 56,
+  "timeSignature": "3/4",
+  "bars": 16,
+  "loopDurationSec": 51.43,
+  "instrumentation": [
+    "Intimate Felt Piano (soft hammer damper)",
+    "Minimal warm air support"
+  ],
+  "targetLoudnessLufs": -18,
+  "targetAudioCandidates": [
+    "the-study.ogg",
+    "the-study.m4a",
+    "the-study.mp3"
+  ],
+  "license": "Original Anatomia Atlas Composition (CC BY 4.0 / Project Native)"
+}

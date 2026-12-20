@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anatomia-atlas-v2';
+const CACHE_NAME = 'anatomia-atlas-v3';
 const CORE_ASSETS = [
   '/',
   '/index.html',
@@ -37,7 +37,7 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(event.request)
         .then((response) => {
-          if (response.ok) {
+          if (response.ok && response.status !== 206) {
             const clone = response.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', clone));
           }
@@ -54,7 +54,8 @@ self.addEventListener('fetch', (event) => {
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
       return fetch(event.request).then((response) => {
-        if (response.ok) {
+        // Cache complete GET assets (GLBs, lazy audio tracks, JSON bundles); skip 206 partial byte-range audio responses.
+        if (response.ok && response.status !== 206) {
           const clone = response.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
         }

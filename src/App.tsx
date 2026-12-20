@@ -1,4 +1,5 @@
-import React, { Suspense, useState, useCallback, lazy, useRef } from 'react';
+import React, { Suspense, useState, useCallback, useEffect, lazy, useRef } from 'react';
+import { MusicProvider, useMusicActions } from './audio/MusicProvider';
 import { HomeView } from './components/HomeView';
 import { ProgressionToast, type ToastNotice } from './components/ProgressionToast';
 import { TopBar, type AppSection } from './components/TopBar';
@@ -63,6 +64,20 @@ function RouteFallback() {
       </div>
     </div>
   );
+}
+
+function MusicContextSync({
+  section,
+  isJourneyOpen,
+}: {
+  section: AppSection;
+  isJourneyOpen: boolean;
+}) {
+  const { syncContext } = useMusicActions();
+  useEffect(() => {
+    syncContext({ section, isJourneyOpen });
+  }, [section, isJourneyOpen, syncContext]);
+  return null;
 }
 
 function AppShell() {
@@ -224,6 +239,7 @@ function AppShell() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#0B1117] text-[#F1F5F9]">
+      <MusicContextSync section={section} isJourneyOpen={Boolean(activeJourneyState)} />
       <TopBar activeSection={section} onNavigate={setSection} />
 
       <main className="flex-1">
@@ -376,7 +392,9 @@ function AppShell() {
 export default function App() {
   return (
     <I18nProvider>
-      <AppShell />
+      <MusicProvider>
+        <AppShell />
+      </MusicProvider>
     </I18nProvider>
   );
 }

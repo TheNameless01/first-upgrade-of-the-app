@@ -1,0 +1,18 @@
+{
+  "id": "discovery-to-learning",
+  "mode": "transition",
+  "title": "Discovery to Learning Pivot",
+  "key": "D minor -> F Major (Dm9 -> Fmaj7/C -> Bbmaj7 -> C6/9sus4)",
+  "bpm": 60,
+  "timeSignature": "4/4",
+  "bars": 4,
+  "loopDurationSec": 16,
+  "crossfadeCurve": "equal-power cosine/sine",
+  "recommendedDurationsMs": {
+    "discoveryToLearning": 8000,
+    "learningToDiscovery": 8000,
+    "learningToQuietFocus": 5500,
+    "quietFocusToDiscovery": 7500
+  },
+  "license": "Original Anatomia Atlas Composition (CC BY 4.0 / Project Native)"
+}

@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { CheckCircle2, ShieldAlert } from 'lucide-react';
+import { CheckCircle2, Music, Pause, Play, ShieldAlert, Volume2, VolumeX } from 'lucide-react';
 import { ASSET_MANIFEST } from '../anatomy/manifest';
+import { useMusic } from '../audio/MusicProvider';
+import { MUSICAL_MODE_ORDER } from '../audio/trackRegistry';
 import { useI18n } from '../i18n/I18nProvider';
 import { validateAnatomyContent } from '../services/contentValidator';
 import { LanguageSelector } from './LanguageSelector';
@@ -25,6 +27,16 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   onChangePerformanceProfile,
 }) => {
   const { t } = useI18n();
+  const {
+    snapshot: music,
+    enable: enableMusic,
+    disable: disableMusic,
+    togglePlayPause,
+    setVolume,
+    toggleMute,
+    setControlMode,
+    selectMode,
+  } = useMusic();
   const [report, setReport] = useState<ValidationReport | null>(null);
   const [validating, setValidating] = useState(false);
 
@@ -142,6 +154,162 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <p className="text-[11px] text-[#8496AA] leading-relaxed">
               {t(`performanceProfile.${performanceProfile}Desc`)}
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Soundtrack & Audio Preferences */}
+      <section className="atlas-surface p-6 space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <Music className="w-4 h-4 text-[#2DD4BF] shrink-0" aria-hidden="true" />
+            <h2 className="font-display text-lg font-semibold text-[#F1F5F9]">
+              {t('music.soundtrack')}
+            </h2>
+          </div>
+          {!music.enabled ? (
+            <button
+              type="button"
+              onClick={() => void enableMusic()}
+              className="atlas-btn-primary px-4 py-2 text-xs"
+            >
+              <Play className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>{t('music.enable')}</span>
+            </button>
+          ) : (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => void togglePlayPause()}
+                className="atlas-btn-secondary px-3.5 py-2 text-xs"
+              >
+                {!music.userPaused && (music.status === 'playing' || music.status === 'crossfading') ? (
+                  <>
+                    <Pause className="w-3.5 h-3.5 text-[#2DD4BF]" aria-hidden="true" />
+                    <span>{t('music.pause')}</span>
+                  </>
+                ) : (
+                  <>
+                    <Play className="w-3.5 h-3.5 text-[#2DD4BF]" aria-hidden="true" />
+                    <span>{t('music.play')}</span>
+                  </>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={toggleMute}
+                aria-label={music.muted ? t('music.unmute') : t('music.mute')}
+                className="atlas-btn-secondary px-3 py-2 text-xs"
+              >
+                {music.muted ? (
+                  <VolumeX className="w-3.5 h-3.5 text-[#E2B86B]" aria-hidden="true" />
+                ) : (
+                  <Volume2 className="w-3.5 h-3.5" aria-hidden="true" />
+                )}
+                <span>{music.muted ? t('music.unmute') : t('music.mute')}</span>
+              </button>
+              <button
+                type="button"
+                onClick={disableMusic}
+                className="atlas-btn-ghost px-3 py-2 text-xs text-[#8496AA]"
+              >
+                {t('music.disable')}
+              </button>
+            </div>
+          )}
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          <div className="space-y-2.5">
+            <span className="text-xs font-medium text-[#8496AA] block">
+              {t('music.controlMode')}
+            </span>
+            <div className="atlas-segmented w-full grid grid-cols-2">
+              <button
+                type="button"
+                data-active={music.controlMode === 'auto'}
+                onClick={() => void setControlMode('auto')}
+                className="atlas-segmented-item text-center"
+              >
+                {t('music.automatic')}
+              </button>
+              <button
+                type="button"
+                data-active={music.controlMode === 'manual'}
+                onClick={() => void setControlMode('manual')}
+                className="atlas-segmented-item text-center"
+              >
+                {t('music.manual')}
+              </button>
+            </div>
+            <p className="text-[11px] text-[#8496AA] leading-relaxed">
+              {music.controlMode === 'auto' ? t('music.autoDesc') : t('music.manualDesc')}
+            </p>
+          </div>
+
+          <div className="space-y-2.5">
+            <span className="text-xs font-medium text-[#8496AA] block">
+              {t('music.modesLabel')}
+            </span>
+            <div
+              className="atlas-segmented w-full grid grid-cols-3"
+              role="radiogroup"
+              aria-label={t('music.modesLabel')}
+            >
+              {MUSICAL_MODE_ORDER.map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  role="radio"
+                  aria-checked={music.activeMode === mode}
+                  data-active={music.activeMode === mode}
+                  onClick={() => void selectMode(mode)}
+                  className="atlas-segmented-item text-center truncate"
+                >
+                  {t(
+                    mode === 'quiet-focus'
+                      ? 'music.modes.quietFocus'
+                      : mode === 'learning'
+                        ? 'music.modes.learning'
+                        : 'music.modes.discovery',
+                  )}
+                </button>
+              ))}
+            </div>
+            <p className="text-[11px] text-[#8496AA] leading-relaxed">
+              {t(
+                music.activeMode === 'quiet-focus'
+                  ? 'music.tracks.quietFocusDesc'
+                  : music.activeMode === 'learning'
+                    ? 'music.tracks.learningDesc'
+                    : 'music.tracks.discoveryDesc',
+              )}
+            </p>
+          </div>
+
+          <div className="space-y-2.5">
+            <div className="flex items-center justify-between text-xs text-[#8496AA]">
+              <label htmlFor="settings-music-vol" className="font-medium">
+                {t('music.volume')}
+              </label>
+              <span className="font-mono-tabular text-[#BCCAD8]">
+                {Math.round(music.volume * 100)}%
+              </span>
+            </div>
+            <input
+              id="settings-music-vol"
+              type="range"
+              min={0}
+              max={100}
+              value={Math.round(music.volume * 100)}
+              onChange={(e) => setVolume(Number(e.target.value) / 100)}
+              className="w-full h-2 rounded-lg appearance-none bg-[#1E2C3C] accent-[#2DD4BF] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2DD4BF]"
+            />
+            {(music.status === 'unavailable' || music.status === 'error') && (
+              <p className="text-[11px] text-[#E2B86B] leading-relaxed">
+                {t('music.status.unavailableDetail')}
+              </p>
+            )}
           </div>
         </div>
       </section>

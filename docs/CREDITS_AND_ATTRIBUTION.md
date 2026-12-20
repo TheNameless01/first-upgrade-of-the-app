@@ -65,12 +65,17 @@ GLB bundle sourced via [`nqwrc/3d-anatomy`](https://github.com/nqwrc/3d-anatomy)
 
 ---
 
-## 2. Scientific Nomenclature & Educational Standards
+## 2. Original Soundtrack Compositions (`public/audio/`)
+
+- Original piano-centered MIDI scores and mastering specifications (*The Unknown*, *The Study*, *Quiet Focus*, and *Discovery-to-Learning Bridge*) generated for Anatomia Atlas via [`scripts/generate-audio-scores.mjs`](../scripts/generate-audio-scores.mjs) and documented in [`public/audio/PROVENANCE.md`](../public/audio/PROVENANCE.md).
+- Studio-rendered `.ogg`/`.m4a`/`.mp3` audio files are not bundled in-repo because neither an external generative audio API key nor a local SoundFont piano synthesizer was available at build time; [`MusicEngine`](../src/audio/MusicEngine.ts) surfaces this transparently when enabled.
+
+## 3. Scientific Nomenclature & Educational Standards
 
 - **Nomina Anatomica Veterinaria (NAV, 6th ed.)** — World Association of Veterinary Anatomists.
 - **Terminologia Anatomica (FIPAT)** and standard comparative/human anatomy references (Standring *Gray's Anatomy*, Evans & de Lahunta *Miller's Anatomy of the Dog*, Dyce/Sack/Wensing, Marieb & Hoehn, FishBase/FAO) cited directly in lesson cards.
 
-## 3. Core Open-Source Libraries & Tooling
+## 4. Core Open-Source Libraries & Tooling
 
 - [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), [Vite 8](https://vite.dev/), [Tailwind CSS v4](https://tailwindcss.com/)
 - [Three.js](https://threejs.org/) (`GLTFLoader`, `DRACOLoader`, `MeshoptDecoder`, `OrbitControls`) + bundled [Google Draco](https://google.github.io/draco/) offline WASM/JS decoders (`public/draco/`)

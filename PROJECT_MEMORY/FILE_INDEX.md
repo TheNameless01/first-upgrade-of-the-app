@@ -48,11 +48,14 @@
 - `src/i18n/locales/{en,fr,ar}/` — 33 JSON files (`common` 335 keys, `education`, `anatomy`, `human_anatomy`, 7 `*_learning` packs per locale).
 - `src/anatomy/` — 6 non-human hierarchies, `humanMacroSpecs.ts`, `humanZaCatalogData.json`, `structures.ts`, `structureCounts.ts`, `manifest.ts`.
 - `src/creatures/registry.ts` — 7-species registry + ES-imported editorial plates (`src/assets/images/`).
+- `src/assets/` — static ES-imported editorial plates (`src/assets/images/`).
+- `src/audio/` — `types.ts`, `trackRegistry.ts`, `contextMapping.ts`, `audioPreferences.ts`, `MusicEngine.ts`, `MusicProvider.tsx` (split actions/snapshot contexts).
 - `src/education/` — curriculum definitions, Human learning path, `journeys.ts` (8 trilingual Guided Journeys).
 - `src/viewer/` — `AnatomyViewerEngine.ts` (dark studio + reduced-motion camera), `glbLoader.ts`, `salmonBuilder.ts`, `salmonAdvancedBuilder.ts`, `frogBuilder.ts`, `humanSupplementBuilder.ts`.
 - `src/services/` — `performanceProfile.ts`, `contentValidator.ts`, `progressService.ts` (ethical XP/ranks + recent discoveries).
-- `src/components/` — `TopBar.tsx`, `LanguageSelector.tsx`, `JourneyPlayer.tsx` (lazy), `ProgressionToast.tsx`, `HomeView.tsx`, `LibraryView.tsx`, `CreatureDetailView.tsx`, `ExplorerView.tsx`, `AnatomyViewport.tsx`, `LearningCenterView.tsx`, `QuizzesView.tsx`, `ProgressView.tsx`, `SettingsView.tsx`.
+- `src/components/` — `TopBar.tsx`, `MusicController.tsx`, `LanguageSelector.tsx`, `JourneyPlayer.tsx` (lazy), `ProgressionToast.tsx`, `HomeView.tsx`, `LibraryView.tsx`, `CreatureDetailView.tsx`, `ExplorerView.tsx`, `AnatomyViewport.tsx`, `LearningCenterView.tsx`, `QuizzesView.tsx`, `ProgressView.tsx`, `SettingsView.tsx`.
+- `public/audio/` — `PROVENANCE.md`, original SMF MIDI scores & JSON specs (`discovery-mysterious-piano/`, `learning-cozy-piano/`, `quiet-focus-piano/`, `transition-arrangements/`).
 - `public/models/` — 23 GLBs (`dog`, `cat`, `cow`, `horse`, `human` + `License.txt`).
-- `public/draco/` — offline Draco decoders; `public/sw.js` — service worker.
-- `scripts/` — `validate-content.mjs`, `audit-en-localization.mjs`, `audit-educational-content.mjs`.
+- `public/draco/` — offline Draco decoders; `public/sw.js` — service worker (`anatomia-atlas-v3`).
+- `scripts/` — `validate-content.mjs`, `audit-en-localization.mjs`, `audit-educational-content.mjs`, `generate-audio-scores.mjs`, `test-audio-engine.ts`.
 - `tmp/emit_human_data.mjs` — pre-existing Human catalog emitter (preserve).

@@ -67,6 +67,13 @@ Open **Progress** to see your local-only learning history (`localStorage`, no ac
 - **Languages:** Switch between **English** (`en`), **Français** (`fr`), and **العربية** (`ar`, full RTL interface mirroring while keeping 3D anatomical left/right coordinates intact).
 - **Display & Performance (`Settings`):** Configure **3D Quality** (`Low`, `Medium`, `High`) and **Performance profile** (`Eco`, `Balanced`, `High`) independently from your learning level.
 
+## 7. Adaptive Piano Soundtrack (`Music`)
+
+- **Opt-In by Default:** Soundtrack playback starts turned **Off** so nothing plays unexpectedly on first visit. Click the **Music** control in the header (or the **Soundtrack** section in **Settings**) to opt in.
+- **Automatic Mode:** Smoothly adapts the piano atmosphere to your active section — mysterious **Discovery** (*The Unknown*) in Home, Species, 3D Explorer, and Guided Journeys; warm, relaxed **Learning** (*The Study*) in the Learning Center and Progress; and sparse minimal **Quiet Focus** during Quizzes — while preserving your active mood when opening Settings.
+- **Manual Override, Pause & Mute:** Switch to **Manual** mode to lock a chosen mood across navigation, adjust volume (`0%–100%`), mute/unmute, or pause/disable at any time without navigation overriding your preference.
+- **Score Archive Status:** Original multi-track MIDI compositions and mastering specs are bundled under [`public/audio/`](../public/audio/PROVENANCE.md); if studio `.ogg`/`.m4a`/`.mp3` master renders are not yet placed in those folders, the player reports **Recording pending** gracefully without interrupting 3D exploration.
+
 ---
 
 ← Back to [README](../README.md) · Next: [Architecture](ARCHITECTURE.md) · [Screenshots](SCREENSHOTS.md)

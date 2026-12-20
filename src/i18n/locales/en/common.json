@@ -397,5 +397,47 @@
       "specialist": "Specialist",
       "curator": "Curator"
     }
+  },
+  "music": {
+    "label": "Music",
+    "soundtrack": "Soundtrack",
+    "enable": "Enable Music",
+    "disable": "Disable Music",
+    "play": "Play",
+    "pause": "Pause",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "muted": "Muted",
+    "volume": "Volume",
+    "automatic": "Automatic",
+    "manual": "Manual",
+    "controlMode": "Mode switching",
+    "autoDesc": "Smoothly adapts between mysterious discovery, cozy study, and quiet focus.",
+    "manualDesc": "Keeps your chosen musical mood active across all views.",
+    "modesLabel": "Musical atmosphere",
+    "modes": {
+      "discovery": "Discovery",
+      "learning": "Learning",
+      "quietFocus": "Quiet Focus"
+    },
+    "tracks": {
+      "discoveryTitle": "The Unknown",
+      "discoveryDesc": "Mysterious cinematic piano for exploration & wonder",
+      "learningTitle": "The Study",
+      "learningDesc": "Slow, warm solo piano for lessons & reading",
+      "quietFocusTitle": "Quiet Focus",
+      "quietFocusDesc": "Minimal sparse piano for quizzes & deep concentration"
+    },
+    "status": {
+      "off": "Off",
+      "loading": "Loading audio",
+      "playing": "Playing",
+      "paused": "Paused",
+      "crossfading": "Transitioning",
+      "muted": "Muted",
+      "unavailable": "Recording pending",
+      "unavailableDetail": "Piano compositions and adaptive engine are active; master audio recordings can be added to the audio folder."
+    }
   }
 }
+

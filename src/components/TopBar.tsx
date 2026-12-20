@@ -2,6 +2,7 @@ import React from 'react';
 import { Settings } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { LanguageSelector } from './LanguageSelector';
+import { MusicController } from './MusicController';
 
 export type AppSection =
   | 'home'
@@ -32,12 +33,12 @@ export const TopBar: React.FC<TopBarProps> = ({ activeSection, onNavigate }) => 
 
   return (
     <header className="sticky top-0 z-30 bg-[#0B1117]/92 backdrop-blur-md border-b border-[rgba(148,179,204,0.12)]">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-6 lg:gap-8">
+      <div className="max-w-[1440px] mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-6 lg:gap-8">
         {/* Zone 1: Single-line display wordmark */}
         <button
           type="button"
           onClick={() => onNavigate('home')}
-          className="font-display text-lg font-bold tracking-tight text-[#F1F5F9] whitespace-nowrap shrink-0 hover:text-[#2DD4BF] transition-colors cursor-pointer"
+          className="font-display text-[15px] sm:text-lg font-bold tracking-tight text-[#F1F5F9] whitespace-nowrap min-w-0 truncate hover:text-[#2DD4BF] transition-colors cursor-pointer"
         >
           {t('app.brand')}
         </button>
@@ -73,7 +74,8 @@ export const TopBar: React.FC<TopBarProps> = ({ activeSection, onNavigate }) => 
         </nav>
 
         {/* Zone 3: Compact utility & primary action */}
-        <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          <MusicController />
           <LanguageSelector variant="header" />
           <button
             type="button"
@@ -91,9 +93,10 @@ export const TopBar: React.FC<TopBarProps> = ({ activeSection, onNavigate }) => 
           <button
             type="button"
             onClick={() => onNavigate('explorer')}
-            className="atlas-btn-primary px-3.5 sm:px-4 h-9 text-xs shrink-0"
+            title={t('actions.openExplorer')}
+            className="atlas-btn-primary px-2.5 sm:px-4 h-9 text-xs shrink-0"
           >
-            {t('actions.openExplorer')}
+            <span className="max-w-[96px] sm:max-w-none truncate">{t('actions.openExplorer')}</span>
           </button>
         </div>
       </div>

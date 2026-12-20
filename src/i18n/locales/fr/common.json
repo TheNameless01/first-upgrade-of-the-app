@@ -397,5 +397,47 @@
       "specialist": "Spécialiste",
       "curator": "Conservateur"
     }
+  },
+  "music": {
+    "label": "Musique",
+    "soundtrack": "Ambiance musicale",
+    "enable": "Activer la musique",
+    "disable": "Désactiver la musique",
+    "play": "Lecture",
+    "pause": "Pause",
+    "mute": "Couper le son",
+    "unmute": "Rétablir le son",
+    "muted": "Muet",
+    "volume": "Volume",
+    "automatic": "Automatique",
+    "manual": "Manuel",
+    "controlMode": "Pilotage musical",
+    "autoDesc": "S’adapte en douceur entre découverte mystérieuse, étude chaleureuse et calme profond.",
+    "manualDesc": "Conserve l’ambiance choisie sur l’ensemble des écrans.",
+    "modesLabel": "Atmosphère musicale",
+    "modes": {
+      "discovery": "Découverte",
+      "learning": "Apprentissage",
+      "quietFocus": "Concentration calme"
+    },
+    "tracks": {
+      "discoveryTitle": "The Unknown",
+      "discoveryDesc": "Piano cinématique mystérieux pour l’exploration",
+      "learningTitle": "The Study",
+      "learningDesc": "Piano solo lent et chaleureux pour les leçons",
+      "quietFocusTitle": "Quiet Focus",
+      "quietFocusDesc": "Piano minimaliste épuré pour les quiz et la concentration"
+    },
+    "status": {
+      "off": "Désactivée",
+      "loading": "Chargement audio",
+      "playing": "En lecture",
+      "paused": "En pause",
+      "crossfading": "Transition en cours",
+      "muted": "Muet",
+      "unavailable": "Enregistrement requis",
+      "unavailableDetail": "Les partitions et le moteur adaptatif sont actifs ; les fichiers audio master peuvent être déposés dans le dossier audio."
+    }
   }
 }
+

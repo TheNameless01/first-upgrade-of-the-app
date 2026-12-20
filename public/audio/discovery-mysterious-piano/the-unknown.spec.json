@@ -1,0 +1,21 @@
+{
+  "id": "the-unknown",
+  "mode": "discovery",
+  "title": "The Unknown",
+  "key": "D Dorian / D minor suspended",
+  "bpm": 66,
+  "timeSignature": "4/4",
+  "bars": 16,
+  "loopDurationSec": 58.18,
+  "instrumentation": [
+    "Felt Grand Piano (close + hall 3.6s)",
+    "Subtle warm low-pass string pad"
+  ],
+  "targetLoudnessLufs": -18,
+  "targetAudioCandidates": [
+    "the-unknown.ogg",
+    "the-unknown.m4a",
+    "the-unknown.mp3"
+  ],
+  "license": "Original Anatomia Atlas Composition (CC BY 4.0 / Project Native)"
+}

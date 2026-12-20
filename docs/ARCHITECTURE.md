@@ -8,6 +8,7 @@
 flowchart TB
   App["App Shell (src/App.tsx)"]
   I18n["I18nProvider (EN eager, FR/AR & *_learning lazy)"]
+  Music["MusicProvider + MusicEngine (lazy audio, dual-deck crossfades)"]
   Home["Home / Library / Detail Views"]
   Edu["Learning Center / Quizzes / Progress / Settings"]
   Journey["JourneyPlayer (lazy)"]
@@ -19,6 +20,7 @@ flowchart TB
   Storage["Browser Storage (localStorage Progress/Settings + Service Worker sw.js)"]
 
   App --> I18n
+  App --> Music
   App --> Home
   App --> Edu
   App --> Journey
@@ -60,10 +62,15 @@ flowchart TB
 - [`src/i18n/I18nProvider.tsx`](../src/i18n/I18nProvider.tsx) eagerly loads only the `en` UI shell (`common.json`, `education.json`).
 - Switching to French or Arabic dynamically imports that locale's shell, anatomy catalogs (`anatomy.json`, `human_anatomy.json`), and per-species `*_learning.json` packs into an in-memory cache, updates `document.documentElement.lang` / `dir` (`ltr` vs `rtl`), and switches atomically once loaded to avoid mixed-language flashes.
 
-### 6. Client-Side State & Local Persistence
+### 6. Adaptive Cinematic Piano Soundtrack (`src/audio/`)
+- [`src/audio/MusicProvider.tsx`](../src/audio/MusicProvider.tsx) separates `MusicActionsContext` from `MusicSnapshotContext` so route-level context synchronization never forces crossfade-tick re-renders across `AppShell` or `ExplorerView`.
+- [`src/audio/MusicEngine.ts`](../src/audio/MusicEngine.ts) manages a single centralized dual-deck audio engine (`enabled: false` by default, zero autoplay), equal-power cosine/sine crossfades (`6–10s` Discovery↔Learning, `4–7s` Learning↔Quiet Focus, `6–10s` Quiet Focus↔Discovery), `.ogg -> .m4a -> .mp3` fallback loading, rapid route cancellation via monotonic `transitionToken`, mute/pause preservation, and graceful `'unavailable'` recovery when master audio files are pending.
+- Route mapping lives in [`src/audio/contextMapping.ts`](../src/audio/contextMapping.ts): *Discovery* (`Home`, `Species`, `Detail`, `Explorer`, or active `Guided Journeys`), *Learning* (`Learn`, `Progress`), *Quiet Focus* (`Quizzes`), and mode preservation on `Settings`.
+
+### 7. Client-Side State & Local Persistence
 - Progress state (`exploredStructures`, `completedGuidedStages`, `quizScores`, `completedLessons`, `unlockedAchievements`, `questionAttempts`, `masteredTopics`, `completedJourneys`, `recentStructures`) persists locally under `localStorage` key `anatomia_user_progress_v1` via [`src/services/progressService.ts`](../src/services/progressService.ts).
-- Learning level, 3D quality, performance profile, and language preference persist under dedicated `localStorage` keys.
-- Offline caching is managed by [`public/sw.js`](../public/sw.js).
+- Learning level, 3D quality, performance profile, audio preferences (`anatomia_audio_preferences_v1`), and language preference persist under dedicated `localStorage` keys.
+- Offline caching is managed by [`public/sw.js`](../public/sw.js) (skipping partial `206` range responses cleanly while caching complete audio assets when present).
 
 ---
 
