@@ -6,6 +6,10 @@ import { TopBar, type AppSection } from './components/TopBar';
 import { getJourneyById } from './education/journeys';
 import { I18nProvider, useI18n } from './i18n/I18nProvider';
 import {
+  loadAmbientPreferences,
+  saveAmbientPreferences,
+} from './services/ambientPreferences';
+import {
   loadPerformanceProfile,
   savePerformanceProfile,
   type PerformanceProfile,
@@ -90,6 +94,9 @@ function AppShell() {
   const [performanceProfile, setPerformanceProfile] = useState<PerformanceProfile>(() =>
     loadPerformanceProfile(),
   );
+  const [ambientEnabled, setAmbientEnabled] = useState<boolean>(
+    () => loadAmbientPreferences().enabled,
+  );
   const [jumpStructureId, setJumpStructureId] = useState<string | null>(null);
   const [learnSpeciesId, setLearnSpeciesId] = useState<string | undefined>(undefined);
   const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
@@ -122,6 +129,11 @@ function AppShell() {
   const handleChangePerformanceProfile = useCallback((next: PerformanceProfile) => {
     setPerformanceProfile(next);
     savePerformanceProfile(next);
+  }, []);
+
+  const handleChangeAmbientEnabled = useCallback((enabled: boolean) => {
+    setAmbientEnabled(enabled);
+    saveAmbientPreferences({ enabled });
   }, []);
 
   const handleOpenExplorer = useCallback(
@@ -248,6 +260,9 @@ function AppShell() {
             <HomeView
               learningLevel={learningLevel}
               progress={progress}
+              performanceProfile={performanceProfile}
+              ambientEnabled={ambientEnabled}
+              isJourneyOpen={Boolean(activeJourneyState)}
               onChangeLevel={setLearningLevel}
               onOpenExplorer={(sid, mode, stId) =>
                 handleOpenExplorer(sid, mode ?? 'guided', stId ?? null)
@@ -360,9 +375,11 @@ function AppShell() {
                 learningLevel={learningLevel}
                 quality={quality}
                 performanceProfile={performanceProfile}
+                ambientEnabled={ambientEnabled}
                 onChangeLevel={setLearningLevel}
                 onChangeQuality={setQuality}
                 onChangePerformanceProfile={handleChangePerformanceProfile}
+                onChangeAmbientEnabled={handleChangeAmbientEnabled}
               />
             </div>
           )}

@@ -1,6 +1,6 @@
 # Session Handover Summary
 
-*Updated 2026-12-20 (End of Session 20 — Original Cinematic Piano Soundtrack & Adaptive Music System).*
+*Updated 2026-12-20 (End of Session 22 — Living Main Screen: Interactive Butterflies & Fireflies).*
 
 ## Read First
 1. `PROJECT_MEMORY/QUICK_START_FOR_NEW_SESSIONS.md`
@@ -10,22 +10,22 @@
 5. `PROJECT_MEMORY/06_VALIDATION_AND_TESTS.md`
 
 ## Verified Current State
-- **Original Piano Compositions & Provenance (`public/audio/`)**: Created deterministic SMF Type-1 MIDI score generator `scripts/generate-audio-scores.mjs` generating original compositions *The Unknown* (66 BPM, 4/4, D Dorian / Dm suspended), *The Study* (56 BPM, 3/4, F Major), *Quiet Focus* (48 BPM, 4/4, sparse F Major open fifths), and *Discovery-to-Learning Bridge*, alongside `.spec.json` mastering specs and `public/audio/PROVENANCE.md`. Neither an external `GEMINI_API_KEY` (Lyria) nor local piano SoundFont renderers exist in-container, so rendered `.ogg`/`.m4a`/`.mp3` master audio files remain pending external DAW/Lyria rendering; synthetic oscillators were deliberately avoided.
-- **Adaptive Music Engine (`src/audio/`)**: Implemented singleton dual-deck `MusicEngine` (`enabled: false` first-visit default, zero autoplay), `.ogg -> .m4a -> .mp3` lazy candidate loading, equal-power cosine/sine crossfades (`8000ms` Discovery↔Learning, `5500ms` Learning↔Quiet Focus, `7500ms` Quiet Focus↔Discovery), monotonic `transitionToken` cancellation on rapid route changes, mute/pause preservation, Automatic-to-Manual active-mode locking, graceful `'unavailable'` recovery, and split `MusicActionsContext` + `MusicSnapshotContext` (`MusicProvider.tsx`) so context sync never re-renders `AppShell` or 3D viewports.
-- **UI, Settings, Localization & Offline Caching**: Built compact TopBar `MusicController.tsx` (responsive mobile + RTL-safe), integrated Settings Soundtrack card with `radiogroup` accessibility, added full `music.*` parity across EN/FR/AR (`common.json` = 374 keys), and updated `public/sw.js` (`anatomia-atlas-v3`, skipping partial `206` range responses). Fixed mobile `TopBar` + `LanguageSelector` widths so `390×844` EN/FR/AR RTL headers fit with zero horizontal overflow.
+- **Rendered Original Piano Soundtrack (`public/audio/` & `src/audio/`)**: `scripts/render-audio-tracks.mjs` rendered all three seamless `48 kHz` stereo tracks (`the-unknown.{ogg,mp3}`, `the-study.{ogg,mp3}`, `quiet-focus.{ogg,mp3}`) using `FluidSynth 2.3.1` + `MuseScore_General_Full.sf3` (`MIT`) + `FFmpeg` EBU R128 mastering (`PROVENANCE.md`), paired with `MusicEngine` fade-in envelope, `.ogg -> .mp3` fallback, and `public/sw.js` `anatomia-atlas-v4` synthesized `206` byte-range audio responses. Live `HTMLAudioElement` playback (`Playing`, `Transitioning`, `Pause`, `Mute`, `Settings` preservation, `Disable`) verified in headless Chromium (`0` errors).
+- **Living Main Screen (`src/ambient/`)**: Added interactive, Observatory-harmonized Canvas2D butterflies ([`butterflyRenderer.ts`](../src/ambient/butterflyRenderer.ts)) and warm glowing fireflies + click ripples ([`fireflyRenderer.ts`](../src/ambient/fireflyRenderer.ts)) mounted **only** on `HomeView` (`pointer-events-none`, DPR `<= 2`, zero duplicate WebGL contexts).
+  - **Physics & Interaction**: Organic curved wing-beat flights with intermittent hovers/turns/exit intervals; pointer swirl/attraction on fireflies and shy/investigation steering on butterflies; expanding light ripples on click that brighten/gather fireflies and gently scatter butterflies.
+  - **Music Sync, Performance & Accessibility**: Subscribes to `useMusic()` and smoothly interpolates behavior across *Discovery*, *Learning*, and *Quiet Focus*; scales particle counts to `PerformanceProfile` (`eco`/`balanced`/`high`) and viewport size; pauses cleanly when hidden or when a Guided Journey modal is open; honors `prefers-reduced-motion: reduce`; persisted opt-out toggle in **Settings** (`anatomia_ambient_life_v1`) localized across EN/FR/AR RTL (`common.json` = 372/372/372 keys).
 
 ## Last Verification Results (All Passing)
-- `npx tsx scripts/test-audio-engine.ts`: **9 test suites | 0 failures** (crossfade law, context mapping, autoplay guard, rapid back-navigation cancellation, mute/pause/manual lock, missing-asset recovery, SMF MIDI headers).
-- Headless Chromium live UI check (`playwright-cli`): Verified initial disabled state, fallback status, route mode transitions (`Home/Species/Explorer/Journey -> Discovery`, `Learn/Progress -> Learning`, `Quizzes -> Quiet Focus`, `Settings` preservation), Manual lock, Mute, Volume, EN/FR/AR RTL desktop (`1440×900`) & mobile (`390×844`, `0` overflow), `0` page/console errors.
+- `npx tsx scripts/test-ambient-atmosphere.ts`: **6 test suites | 0 failures** (mood scaling, profile/viewport budgets, phase scheduler, smooth interpolation, click/pointer physics, localStorage persistence).
+- `npx tsx scripts/test-audio-engine.ts`: **9 test suites | 0 failures** (including real `OggS` & `MP3` file headers & sizes).
+- Headless Chromium live UI & Canvas check (`playwright-cli`): Verified non-blank animated pixels on `HomeView`, `pointerEvents: none`, exclusion from `Learn` / `Quizzes` / `Explorer`, `Settings` `Off`/`Active` toggle persistence, `prefers-reduced-motion: reduce` disablement, desktop `1440×900` & mobile `390×844` EN/FR/AR RTL (`dir="rtl"`, `0` overflow, `0` errors).
 - `npm run validate`: **2,386 structures | 0 errors | 0 warnings**.
 - `node scripts/audit-en-localization.mjs`: **11/11 EN files | 0 errors | 0 warnings**.
 - `node scripts/audit-educational-content.mjs --strict`: **0 candidates**.
 - `lint_applet` (`tsc --noEmit`) & `compile_applet` (`vite build`): **0 errors**.
 
 ## Open Risks / Environment Limits
-- **Pending Studio Audio Masters (`public/audio/`)**: Browser UI, route logic, and mock-deck crossfades passed end-to-end, while final acoustic piano playback quality remains unverified until `.ogg`/`.m4a`/`.mp3` master audio files are rendered externally from the bundled `.mid` + `.spec.json` files and placed into `public/audio/*`.
-- **Hardware GPU Telemetry & Backlog**: Hardware GPU FPS/VRAM, FR/AR Z-Anatomy leaf edits (75+), and NC license clauses remain unchanged.
+- **Hardware GPU Telemetry & Backlog**: Hardware GPU FPS/VRAM, FR/AR Z-Anatomy leaf edits (75+), and NC license clauses remain documented for future specialized passes.
 
 ## Immediate Next Step
-1. Render the 4 bundled `.mid` + `.spec.json` files using Lyria 4 (`GEMINI_API_KEY`) or a studio felt/concert piano VST into `public/audio/{discovery-mysterious-piano,learning-cozy-piano,quiet-focus-piano}/` (`.ogg`, `.m4a`, `.mp3`) and audition crossfade transitions live.
-2. Address remaining backlog items in `PROJECT_MEMORY/10_NEXT_STEPS.md`.
+1. Address optional content/licensing backlog items in `PROJECT_MEMORY/10_NEXT_STEPS.md` as needed.

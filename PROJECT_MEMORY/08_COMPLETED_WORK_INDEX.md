@@ -1,6 +1,6 @@
 # Completed Work Index
 
-*Chronological milestone index across Sessions 1–20. Full narrative history lives in `09_DEVELOPMENT_HISTORY.md`.*
+*Chronological milestone index across Sessions 1–22. Full narrative history lives in `09_DEVELOPMENT_HISTORY.md`.*
 
 | Session | Milestone | Key Output |
 |---|---|---|
@@ -17,4 +17,5 @@
 | **16–17** | Deep Observatory Redesign, Journeys & Human Integrity | Applied Deep Specimen Observatory theme across all views & `AnatomyViewerEngine.ts`, added 8 Guided Journeys (`29/29` IDs), Ethical XP ranks (`Observer`→`Curator`), tactile segmented controls, and resolved all 153 Human validator errors |
 | **18** | Forensic Audit of 153 Human Repairs | Reconciled all 153 `HUMAN_MACRO_SPECS`, clarified `22 + 6 = 28` reparented leaves, built real 3-layer `human-skin-layers` plaque, hardened `validateStructureGraph()` & `validate-content.mjs` (`0/0` errors) |
 | **19** | GitHub Presentation, 14 Live Screenshots & Docs | Authored dual-audience `/README.md`, 11 `/docs/*.md` guides, & 14 verified `1440×900` Chromium WebGL screenshots across EN/FR/AR RTL (`158` local links/anchors verified) |
-| **20** | Original Piano Soundtrack & Adaptive Music Engine | Generated 4 original SMF MIDI scores + specs (`public/audio/`), built dual-deck equal-power crossfade `MusicEngine` & split `MusicProvider`, integrated `MusicController.tsx` & Settings controls across EN/FR/AR RTL, hardened `sw.js` for `206` audio, verified `9/9` unit suites & headless Chromium flows |
+| **20** | Original Piano Soundtrack & Adaptive Music Engine | Authored original SMF MIDI compositions & mastering specs (`public/audio/`), FluidSynth/FFmpeg `48 kHz` stereo `.ogg`/`.mp3` loops (`render-audio-tracks.mjs`), dual-deck equal-power crossfade `MusicEngine` & split `MusicProvider`, `MusicController.tsx` & Settings controls across EN/FR/AR RTL, `sw.js` `v4` (`206` range safety), verified `9/9` unit suites & live `HTMLAudioElement` playback |
+| **22** | Living Main Screen: Butterflies & Fireflies | Built Home-only DPR-capped Canvas2D `LivingObservatoryCanvas` (`src/ambient/`) with veined butterflies, warm glowing fireflies, cursor swirl/scatter, click light ripples, smooth `MusicProvider` mode sync, `PerformanceProfile` scaling, `prefers-reduced-motion` guard, and persisted EN/FR/AR Settings toggle (`test-ambient-atmosphere.ts` `6/6` + Chromium verified) |

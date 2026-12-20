@@ -309,6 +309,10 @@
   "settings": {
     "title": "Paramètres et sources scientifiques",
     "preferencesTitle": "Préférences d'affichage et de confort",
+    "ambientLifeLabel": "Écran d’accueil vivant",
+    "ambientLifeOn": "Activé",
+    "ambientLifeOff": "Désactivé",
+    "ambientLifeDesc": "Affiche sur l’accueil des papillons et lucioles discrets et interactifs, adaptés à l’ambiance musicale et au mode mouvement réduit.",
     "offlineTitle": "Consultation hors ligne",
     "offlineDesc": "Une fois consultés, les leçons, les textes multilingues et les modèles 3D restent accessibles hors ligne pour étudier sereinement sans connexion Internet.",
     "manifestTitle": "Sources anatomiques et licences",

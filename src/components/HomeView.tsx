@@ -8,10 +8,12 @@ import {
   Layers,
   Sparkles,
 } from 'lucide-react';
+import { LivingObservatoryCanvas } from '../ambient/LivingObservatoryCanvas';
 import { getStructureCountForLevel } from '../anatomy/structureCounts';
 import { CREATURES, getCreatureById } from '../creatures/registry';
 import { GUIDED_JOURNEYS, getDailyDiscovery } from '../education/journeys';
 import { useI18n } from '../i18n/I18nProvider';
+import type { PerformanceProfile } from '../services/performanceProfile';
 import { computeProgressionSummary } from '../services/progressService';
 import type { LearningLevel, UserProgress } from '../types/anatomy';
 import type { AppSection } from './TopBar';
@@ -19,6 +21,9 @@ import type { AppSection } from './TopBar';
 interface HomeViewProps {
   learningLevel: LearningLevel;
   progress: UserProgress;
+  performanceProfile?: PerformanceProfile;
+  ambientEnabled?: boolean;
+  isJourneyOpen?: boolean;
   onChangeLevel: (level: LearningLevel) => void;
   onOpenExplorer: (
     speciesId: string,
@@ -32,6 +37,9 @@ interface HomeViewProps {
 export const HomeView: React.FC<HomeViewProps> = ({
   learningLevel,
   progress,
+  performanceProfile = 'balanced',
+  ambientEnabled = true,
+  isJourneyOpen = false,
   onChangeLevel,
   onOpenExplorer,
   onStartJourney,
@@ -64,7 +72,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const completedJourneys = progress.completedJourneys ?? [];
 
   return (
-    <div className="max-w-[1280px] mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-14 sm:space-y-16">
+    <>
+      <LivingObservatoryCanvas
+        enabled={ambientEnabled}
+        performanceProfile={performanceProfile}
+        paused={isJourneyOpen}
+      />
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-14 sm:space-y-16">
       {/* 1. Hero — Invitation to Explore */}
       <section className="grid lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
         <div className="lg:col-span-7 atlas-surface p-7 sm:p-10 flex flex-col justify-between gap-8">
@@ -439,6 +453,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           })}
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 };

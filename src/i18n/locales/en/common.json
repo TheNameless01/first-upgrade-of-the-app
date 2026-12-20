@@ -309,6 +309,10 @@
   "settings": {
     "title": "Settings & scientific sources",
     "preferencesTitle": "Display & performance preferences",
+    "ambientLifeLabel": "Living main screen",
+    "ambientLifeOn": "Active",
+    "ambientLifeOff": "Off",
+    "ambientLifeDesc": "Displays subtle interactive butterflies and fireflies on the home screen that adapt to the musical mood and respect reduced-motion preferences.",
     "offlineTitle": "Offline study",
     "offlineDesc": "Once viewed, lessons, multilingual texts, and 3D models remain available offline so you can keep studying without an Internet connection.",
     "manifestTitle": "Anatomical sources & licenses",

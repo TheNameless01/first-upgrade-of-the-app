@@ -1,6 +1,6 @@
 # Anatomia Atlas — File Index
 
-*Updated 2026-12-20 (Session 19).*
+*Updated 2026-12-20 (Session 22).*
 
 ## GitHub Presentation & Documentation
 - `README.md` — dual-audience repository presentation (overview, screenshots, 7-species matrix, Quick Start, documentation index, honest NC/SA licensing notes, FAQ, roadmap).
@@ -19,7 +19,7 @@
 - `05_ASSET_AND_LICENSE_REGISTRY.md` — compact 23-GLB & license summary.
 - `06_VALIDATION_AND_TESTS.md` — CLI, build, lint, and environment QA status.
 - `07_KNOWN_ISSUES.md` — verified open issues & environment limits.
-- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–18).
+- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–22).
 - `09_DEVELOPMENT_RULES.md` — non-negotiable engineering & parity rules.
 - `10_NEXT_STEPS.md` — prioritized roadmap.
 - `SESSION_LOG.md` — concise append-only session log.
@@ -45,17 +45,17 @@
 ## Source & Assets
 - `src/types/anatomy.ts` — domain types (`LanguageCode = 'en' | 'fr' | 'ar'`, `RecentStructureEntry`).
 - `src/i18n/I18nProvider.tsx` — lazy locale loader, atomic zero-flash `setLanguage()`, cache maps, dev-only missing-key warnings.
-- `src/i18n/locales/{en,fr,ar}/` — 33 JSON files (`common` 335 keys, `education`, `anatomy`, `human_anatomy`, 7 `*_learning` packs per locale).
+- `src/i18n/locales/{en,fr,ar}/` — 33 JSON files (`common` 372 keys, `education`, `anatomy`, `human_anatomy`, 7 `*_learning` packs per locale).
 - `src/anatomy/` — 6 non-human hierarchies, `humanMacroSpecs.ts`, `humanZaCatalogData.json`, `structures.ts`, `structureCounts.ts`, `manifest.ts`.
-- `src/creatures/registry.ts` — 7-species registry + ES-imported editorial plates (`src/assets/images/`).
+- `src/ambient/` — `LivingObservatoryCanvas.tsx`, `ambientMoods.ts`, `ambientSimulation.ts`, `butterflyRenderer.ts`, `fireflyRenderer.ts`, `types.ts` (Home-only interactive butterflies & fireflies).
 - `src/assets/` — static ES-imported editorial plates (`src/assets/images/`).
 - `src/audio/` — `types.ts`, `trackRegistry.ts`, `contextMapping.ts`, `audioPreferences.ts`, `MusicEngine.ts`, `MusicProvider.tsx` (split actions/snapshot contexts).
 - `src/education/` — curriculum definitions, Human learning path, `journeys.ts` (8 trilingual Guided Journeys).
 - `src/viewer/` — `AnatomyViewerEngine.ts` (dark studio + reduced-motion camera), `glbLoader.ts`, `salmonBuilder.ts`, `salmonAdvancedBuilder.ts`, `frogBuilder.ts`, `humanSupplementBuilder.ts`.
-- `src/services/` — `performanceProfile.ts`, `contentValidator.ts`, `progressService.ts` (ethical XP/ranks + recent discoveries).
+- `src/services/` — `performanceProfile.ts`, `contentValidator.ts`, `progressService.ts` (ethical XP/ranks + recent discoveries), `ambientPreferences.ts`.
 - `src/components/` — `TopBar.tsx`, `MusicController.tsx`, `LanguageSelector.tsx`, `JourneyPlayer.tsx` (lazy), `ProgressionToast.tsx`, `HomeView.tsx`, `LibraryView.tsx`, `CreatureDetailView.tsx`, `ExplorerView.tsx`, `AnatomyViewport.tsx`, `LearningCenterView.tsx`, `QuizzesView.tsx`, `ProgressView.tsx`, `SettingsView.tsx`.
-- `public/audio/` — `PROVENANCE.md`, original SMF MIDI scores & JSON specs (`discovery-mysterious-piano/`, `learning-cozy-piano/`, `quiet-focus-piano/`, `transition-arrangements/`).
+- `public/audio/` — `PROVENANCE.md`, original SMF MIDI scores, mastering `.spec.json` files, and FluidSynth/FFmpeg `48 kHz` stereo `.ogg`/`.mp3` loops (`discovery-mysterious-piano/`, `learning-cozy-piano/`, `quiet-focus-piano/`, `transition-arrangements/`).
 - `public/models/` — 23 GLBs (`dog`, `cat`, `cow`, `horse`, `human` + `License.txt`).
-- `public/draco/` — offline Draco decoders; `public/sw.js` — service worker (`anatomia-atlas-v3`).
-- `scripts/` — `validate-content.mjs`, `audit-en-localization.mjs`, `audit-educational-content.mjs`, `generate-audio-scores.mjs`, `test-audio-engine.ts`.
+- `public/draco/` — offline Draco decoders; `public/sw.js` — service worker (`anatomia-atlas-v4`).
+- `scripts/` — `validate-content.mjs`, `audit-en-localization.mjs`, `audit-educational-content.mjs`, `generate-audio-scores.mjs`, `render-audio-tracks.mjs`, `test-audio-engine.ts`, `test-ambient-atmosphere.ts`.
 - `tmp/emit_human_data.mjs` — pre-existing Human catalog emitter (preserve).

@@ -13,18 +13,22 @@ interface SettingsViewProps {
   learningLevel: LearningLevel;
   quality: QualityLevel;
   performanceProfile?: PerformanceProfile;
+  ambientEnabled?: boolean;
   onChangeLevel: (level: LearningLevel) => void;
   onChangeQuality: (quality: QualityLevel) => void;
   onChangePerformanceProfile?: (profile: PerformanceProfile) => void;
+  onChangeAmbientEnabled?: (enabled: boolean) => void;
 }
 
 export const SettingsView: React.FC<SettingsViewProps> = ({
   learningLevel,
   quality,
   performanceProfile = 'balanced',
+  ambientEnabled = true,
   onChangeLevel,
   onChangeQuality,
   onChangePerformanceProfile,
+  onChangeAmbientEnabled,
 }) => {
   const { t } = useI18n();
   const {
@@ -154,6 +158,43 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <p className="text-[11px] text-[#8496AA] leading-relaxed">
               {t(`performanceProfile.${performanceProfile}Desc`)}
             </p>
+          </div>
+        </div>
+
+        <div className="pt-5 border-t border-[rgba(148,179,204,0.12)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div className="space-y-1 max-w-2xl">
+            <span className="text-xs font-medium text-[#F1F5F9] block">
+              {t('settings.ambientLifeLabel')}
+            </span>
+            <p className="text-[11px] text-[#8496AA] leading-relaxed">
+              {t('settings.ambientLifeDesc')}
+            </p>
+          </div>
+          <div
+            className="atlas-segmented shrink-0 grid grid-cols-2 min-w-[176px]"
+            role="radiogroup"
+            aria-label={t('settings.ambientLifeLabel')}
+          >
+            <button
+              type="button"
+              role="radio"
+              aria-checked={ambientEnabled}
+              data-active={ambientEnabled}
+              onClick={() => onChangeAmbientEnabled?.(true)}
+              className="atlas-segmented-item text-center"
+            >
+              {t('settings.ambientLifeOn')}
+            </button>
+            <button
+              type="button"
+              role="radio"
+              aria-checked={!ambientEnabled}
+              data-active={!ambientEnabled}
+              onClick={() => onChangeAmbientEnabled?.(false)}
+              className="atlas-segmented-item text-center"
+            >
+              {t('settings.ambientLifeOff')}
+            </button>
           </div>
         </div>
       </section>
