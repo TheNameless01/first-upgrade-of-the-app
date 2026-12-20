@@ -86,7 +86,7 @@ export const HUMAN_MACRO_SPECS: HumanMacroSpec[] = [
     subSystem: 'integumentary',
     region: 'integument',
     visibleInLevels: ['intermediate', 'advanced'],
-    meshIdentifiers: ['human-skin-body'],
+    meshIdentifiers: ['human-skin-layers'],
     relatedIds: [],
     explodeVector: [0, 0, -0.26],
     cameraFocusOffset: [-0.95, 0.22, -1.6],

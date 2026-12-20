@@ -175,6 +175,33 @@ export function buildHumanSkinSupplement(
     root.add(brow);
   }
 
+  // Schematic 3-layer skin histological cross-section plaque on right lateral thigh
+  // (epidermis outer, dermis middle, hypodermis inner) matching human-skin-layers.
+  const epidermisMat = tissueCache.get('skin', '#D9A789', false, false, 'default');
+  const dermisMat = tissueCache.get('organ', '#CD7F78', false, false, 'default');
+  const hypodermisMat = tissueCache.get('organ', '#E6C26E', false, false, 'default');
+  const layersPlaque = new THREE.Group();
+  layersPlaque.name = 'human-skin-layers-plaque';
+  layersPlaque.position.set(0.168, 0.66, 0.016);
+  layersPlaque.rotation.z = -0.02;
+
+  const hypodermisSlab = new THREE.Mesh(new THREE.BoxGeometry(0.007, 0.052, 0.042), hypodermisMat);
+  hypodermisSlab.position.set(0, 0, 0);
+  tagSupplementMesh(hypodermisSlab, 'human-skin-layers', 'skin', 'integumentary', hypodermisMat);
+  layersPlaque.add(hypodermisSlab);
+
+  const dermisSlab = new THREE.Mesh(new THREE.BoxGeometry(0.005, 0.052, 0.042), dermisMat);
+  dermisSlab.position.set(0.0062, 0, 0);
+  tagSupplementMesh(dermisSlab, 'human-skin-layers', 'skin', 'integumentary', dermisMat);
+  layersPlaque.add(dermisSlab);
+
+  const epidermisSlab = new THREE.Mesh(new THREE.BoxGeometry(0.0026, 0.052, 0.042), epidermisMat);
+  epidermisSlab.position.set(0.0102, 0, 0);
+  tagSupplementMesh(epidermisSlab, 'human-skin-layers', 'skin', 'integumentary', epidermisMat);
+  layersPlaque.add(epidermisSlab);
+
+  root.add(layersPlaque);
+
   return root;
 }
 

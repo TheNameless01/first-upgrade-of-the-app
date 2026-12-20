@@ -1,6 +1,6 @@
 # Completed Work Index
 
-*Chronological milestone index across Sessions 1–15. Full narrative history lives in `09_DEVELOPMENT_HISTORY.md`.*
+*Chronological milestone index across Sessions 1–19. Full narrative history lives in `09_DEVELOPMENT_HISTORY.md`.*
 
 | Session | Milestone | Key Output |
 |---|---|---|
@@ -14,3 +14,6 @@
 | **12** | Human 3D GLB Restoration | Restored all 7 original Z-Anatomy Draco GLBs + `License.txt` (`18.09 MiB`, `2,827/2,827` nodes mapped), re-aligned supplements |
 | **14** | English (`en`) Integration & Memory System | Added complete first-class `en` locale (11/11 files, default LTR), extended `validate-content.mjs` & `contentValidator.ts`, added `audit-en-localization.mjs`, fixed 28 accented Latin names & 1 missing AR term, established compact memory core + skills `26–28` |
 | **15** | Scientific Audit & Language Selector Redesign | Audited all 7 species (2,386 parsed blocks + full `relatedIds` validation), fixed bovine ribs (`I–VIII`/`IX–XIII`), equine lungs, broken `horse-org-left-colon` ref, 14 oral/pharyngeal EN locations, garbled brain gyrus, AR/FR technical & French leaks, restored 86 cow `levels.advanced` prefixes; replaced raw `<select>` with accessible `LanguageSelector.tsx` + atomic zero-flash `setLanguage()` (`entry` `713.7 KB`, `51` chunks) |
+| **16–17** | Deep Observatory Redesign, Journeys & Human Integrity | Applied Deep Specimen Observatory theme across all views & `AnatomyViewerEngine.ts`, added 8 Guided Journeys (`29/29` IDs), Ethical XP ranks (`Observer`→`Curator`), tactile segmented controls, and resolved all 153 Human validator errors |
+| **18** | Forensic Audit of 153 Human Repairs | Reconciled all 153 `HUMAN_MACRO_SPECS`, clarified `22 + 6 = 28` reparented leaves, built real 3-layer `human-skin-layers` plaque, hardened `validateStructureGraph()` & `validate-content.mjs` (`0/0` errors) |
+| **19** | GitHub Presentation, 14 Live Screenshots & Docs | Authored dual-audience `/README.md`, 11 `/docs/*.md` guides, & 14 verified `1440×900` Chromium WebGL screenshots across EN/FR/AR RTL (`158` local links/anchors verified) |

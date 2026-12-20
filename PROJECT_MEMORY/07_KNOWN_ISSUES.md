@@ -3,7 +3,7 @@
 *Compact list of verified open issues. Historical rejections remain in `08_KNOWN_ISSUES_AND_REJECTIONS.md`.*
 
 ## Verified Limitations
-1. **No Live Browser / Chromium in Container**: Visual WebGL rendering, live LTR/RTL layout checks, FPS, frame time, draw calls, FCP/LCP, and GPU VRAM cannot be measured here. Run manual desktop browser QA after deployment.
+1. **Hardware GPU Telemetry Unavailable in Container**: Live UI and WebGL rendering across all 14 views (including EN/FR/AR RTL) were visually verified in headless Chromium (`chrome-headless-shell 155.0.8059.12` via SwiftShader software WebGL in Session 19). Hardware-accelerated FPS, frame time, draw calls, FCP/LCP, and GPU VRAM remain unmeasured here; measure on target desktop GPUs when profiling hardware performance.
 2. **No `.git` Repository in Workspace**: Git history is unavailable inside `/app/applet`. Human `humanMacroSpecs.ts` (153 specs), `humanSupplementBuilder.ts`, and `human_anatomy_plate_fullbleed_1797775725602.jpg` (`1200×896`) are verified reconstructed equivalents (legacy `human_anatomy_plate_1797676140197.jpg` is absent).
 3. **Non-Commercial Asset Clauses**: Dog (`public/models/dog/skeletal.glb`) and Human (`public/models/human/*.glb` — Dundee Inner Ear `CC BY-NC-SA 4.0`, lissiecowley Kidney `CC BY-NC 4.0`) include NC clauses. Resolve licensing before any commercial distribution.
 4. **Offline First-Load Scope**: `public/sw.js` precaches app shell, Draco decoders, and **Dog GLBs only**. Cat, Cow, Horse, Human GLBs (`37.77 MiB`) and unvisited lazy JS chunks require one prior online load before offline use.

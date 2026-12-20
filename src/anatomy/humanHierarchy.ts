@@ -5,8 +5,7 @@ import type {
 import { HUMAN_MACRO_SPECS } from './humanMacroSpecs';
 import { HUMAN_ZA_CATALOG } from './humanZaCatalog';
 
-const SUPPLEMENT_NODE_IDS = new Set<string>([
-  'human-skin-macro',
+export const HUMAN_PROCEDURAL_SUPPLEMENT_MESH_IDS: ReadonlySet<string> = new Set<string>([
   'human-skin-body',
   'human-skin-nails',
   'human-skin-hair',
@@ -17,6 +16,11 @@ const SUPPLEMENT_NODE_IDS = new Set<string>([
   'human-org-uterine-tubes',
   'human-org-ovaries',
   'human-org-vulva',
+]);
+
+const SUPPLEMENT_NODE_IDS = new Set<string>([
+  'human-skin-macro',
+  ...HUMAN_PROCEDURAL_SUPPLEMENT_MESH_IDS,
 ]);
 
 const REGION_EXPLODE_VECTOR: Record<AnatomicalRegionId, [number, number, number]> = {

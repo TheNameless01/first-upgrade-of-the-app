@@ -1,6 +1,11 @@
 # Anatomia Atlas — File Index
 
-*Updated 2026-12-20 (Session 15).*
+*Updated 2026-12-20 (Session 19).*
+
+## GitHub Presentation & Documentation
+- `README.md` — dual-audience repository presentation (overview, screenshots, 7-species matrix, Quick Start, documentation index, honest NC/SA licensing notes, FAQ, roadmap).
+- `docs/assets/screenshots/` — **14** real `1440×900` Playwright/Chromium WebGL screenshots (`01-home-dashboard.png` through `14-arabic-rtl-localization.png`).
+- `docs/` — **12** Markdown guides: `GETTING_STARTED.md`, `USER_GUIDE.md`, `SCREENSHOTS.md`, `ARCHITECTURE.md`, `PROJECT_STRUCTURE.md`, `ANATOMY_ASSET_PIPELINE.md`, `LOCALIZATION.md`, `PERFORMANCE.md`, `VALIDATION_AND_TESTING.md`, `CONTRIBUTING.md`, `CREDITS_AND_ATTRIBUTION.md`, and `TAURI_AND_TESTING.md`.
 
 ## Project Memory (`PROJECT_MEMORY/`)
 ### Active Core Documents
@@ -14,7 +19,7 @@
 - `05_ASSET_AND_LICENSE_REGISTRY.md` — compact 23-GLB & license summary.
 - `06_VALIDATION_AND_TESTS.md` — CLI, build, lint, and environment QA status.
 - `07_KNOWN_ISSUES.md` — verified open issues & environment limits.
-- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–15).
+- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–18).
 - `09_DEVELOPMENT_RULES.md` — non-negotiable engineering & parity rules.
 - `10_NEXT_STEPS.md` — prioritized roadmap.
 - `SESSION_LOG.md` — concise append-only session log.
@@ -26,7 +31,7 @@
 ### Specialty Subdirectories
 - `UI_UX/DESIGN_SYSTEM.md`, `UX_AUDIT.md`, `MOTION_DESIGN.md`, `LANGUAGE_SELECTOR.md` — Session 15/16 visual identity, UX audit, motion rules, and `LanguageSelector` architecture.
 - `LEARNING_EXPERIENCE/GUIDED_JOURNEYS.md`, `ENGAGEMENT_AND_PROGRESSION.md` — Session 16 8 trilingual Guided Journeys & ethical XP/rank progression.
-- `SCIENTIFIC_QUALITY/ANATOMY_AUDIT.md` — Session 15 7-species scientific audit, verified fixes, and open editorial items.
+- `SCIENTIFIC_QUALITY/ANATOMY_AUDIT.md`, `HUMAN_INTEGRITY_RECONCILIATION.md` — Session 15 7-species scientific audit & Session 18 reconciliation of 153 Human errors, 22+6 reparentings, procedural supplements, and validator hardening.
 - `PERFORMANCE/` — Session 9/10 benchmarks, budgets, and stress-test notes (untouched).
 - `EDUCATIONAL_CONTENT/` — Session 11 writing standards, reference policy, and FR/AR audits (untouched).
 

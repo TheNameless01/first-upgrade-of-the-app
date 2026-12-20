@@ -96,21 +96,29 @@ try {
     }
   }
 
-  // 3. Parse structures from dogHierarchy.ts & salmonHierarchy.ts
+  // Helper: extract single-quoted strings from an array literal `[ ... ]` inside a block
+  const extractArrayStrings = (block, fieldName) => {
+    const re = new RegExp(`${fieldName}:\\s*\\[([\\s\\S]*?)\\]`);
+    const m = block.match(re);
+    if (!m) return [];
+    return [...m[1].matchAll(/'([^']*)'/g)].map((x) => x[1]);
+  };
+
+  // 3. Parse structures from all 6 non-human hierarchy files
   const hierarchyFiles = [
-    'src/anatomy/dogHierarchy.ts',
-    'src/anatomy/catHierarchy.ts',
-    'src/anatomy/cowHierarchy.ts',
-    'src/anatomy/horseHierarchy.ts',
-    'src/anatomy/salmonHierarchy.ts',
-    'src/anatomy/frogHierarchy.ts',
+    ['dog', 'src/anatomy/dogHierarchy.ts'],
+    ['cat', 'src/anatomy/catHierarchy.ts'],
+    ['cow', 'src/anatomy/cowHierarchy.ts'],
+    ['horse', 'src/anatomy/horseHierarchy.ts'],
+    ['salmon', 'src/anatomy/salmonHierarchy.ts'],
+    ['frog', 'src/anatomy/frogHierarchy.ts'],
   ];
   const seenIds = new Set();
   const structureMap = new Map();
+  const directChildrenCount = new Map();
 
-  for (const rel of hierarchyFiles) {
+  for (const [speciesId, rel] of hierarchyFiles) {
     const content = fs.readFileSync(path.join(root, rel), 'utf8');
-    // Match each structure object header (`id: '...'`) and extract parentId / visibleInLevels / relatedIds nearby
     const blocks = content.split(/\n\s*\{\s*(?=\n|\s*id:)/).slice(1);
     for (const block of blocks) {
       const idMatch = block.match(/^\s*id:\s*'([^']+)'/);
@@ -120,15 +128,22 @@ try {
       seenIds.add(id);
 
       const parentMatch = block.match(/parentId:\s*'([^']+)'/);
-      const visibleMatch = block.match(/visibleInLevels:\s*\[([^\]]+)\]/);
-      const visibleInLevels = visibleMatch
-        ? [...visibleMatch[1].matchAll(/'([^']+)'/g)].map((m) => m[1])
-        : [];
+      const parentId = parentMatch ? parentMatch[1] : undefined;
+      if (parentId) {
+        directChildrenCount.set(parentId, (directChildrenCount.get(parentId) ?? 0) + 1);
+      }
+
+      const visibleInLevels = extractArrayStrings(block, 'visibleInLevels');
+      const meshIdentifiers = extractArrayStrings(block, 'meshIdentifiers');
 
       structureMap.set(id, {
         id,
-        parentId: parentMatch ? parentMatch[1] : undefined,
+        speciesId,
+        parentId,
         visibleInLevels,
+        meshIdentifiers,
+        accuracyStatus: undefined,
+        isProceduralFlagged: false,
       });
 
       if (!enAnatomy.structures[id]) error(`Structure "${id}" missing from EN anatomy.json`);
@@ -137,19 +152,69 @@ try {
     }
   }
 
-  // 3b. Parse Human macro specs & Z-Anatomy leaf catalog
+  // 3b. Parse Human procedural allowlist directly from humanSupplementBuilder.ts & humanHierarchy.ts
+  const supplementBuilderSrc = fs.readFileSync(
+    path.join(root, 'src/viewer/humanSupplementBuilder.ts'),
+    'utf8',
+  );
+  const builtSupplementIds = new Set(
+    [...supplementBuilderSrc.matchAll(/tagSupplementMesh\([^,]+,\s*'([^']+)'/g)].map((m) => m[1]),
+  );
+
+  const humanHierarchySrc = fs.readFileSync(path.join(root, 'src/anatomy/humanHierarchy.ts'), 'utf8');
+  const allowlistBlock = humanHierarchySrc.match(
+    /HUMAN_PROCEDURAL_SUPPLEMENT_MESH_IDS[\s\S]*?new Set<string>\(\[([\s\S]*?)\]\)/,
+  );
+  const allowlistSupplementIds = new Set(
+    allowlistBlock ? [...allowlistBlock[1].matchAll(/'([^']+)'/g)].map((m) => m[1]) : [],
+  );
+
+  if (builtSupplementIds.size === 0) {
+    error('No procedural supplement meshes found in src/viewer/humanSupplementBuilder.ts');
+  }
+  for (const bid of builtSupplementIds) {
+    if (!allowlistSupplementIds.has(bid)) {
+      error(`Builder emits procedural mesh "${bid}" missing from HUMAN_PROCEDURAL_SUPPLEMENT_MESH_IDS`);
+    }
+  }
+  for (const aid of allowlistSupplementIds) {
+    if (!builtSupplementIds.has(aid)) {
+      error(`HUMAN_PROCEDURAL_SUPPLEMENT_MESH_IDS lists "${aid}" which has no mesh in humanSupplementBuilder.ts`);
+    }
+  }
+
+  // 3c. Parse Human macro specs & Z-Anatomy leaf catalog
   const humanMacroSrc = fs.readFileSync(path.join(root, 'src/anatomy/humanMacroSpecs.ts'), 'utf8');
   for (const block of humanMacroSrc.split(/\{\s*\n\s*id:\s*'/).slice(1)) {
     const id = block.slice(0, block.indexOf("'"));
     if (!id.startsWith('human-')) continue;
     if (seenIds.has(id)) error(`Duplicate structure ID in humanMacroSpecs: ${id}`);
     seenIds.add(id);
+
     const parentMatch = block.match(/parentId:\s*'([^']+)'/);
-    const visibleMatch = block.match(/visibleInLevels:\s*\[([^\]]+)\]/);
-    const visibleInLevels = visibleMatch
-      ? [...visibleMatch[1].matchAll(/'([^']+)'/g)].map((m) => m[1])
-      : [];
-    structureMap.set(id, { id, parentId: parentMatch ? parentMatch[1] : undefined, visibleInLevels });
+    const parentId = parentMatch ? parentMatch[1] : undefined;
+    if (parentId) {
+      directChildrenCount.set(parentId, (directChildrenCount.get(parentId) ?? 0) + 1);
+    }
+
+    const visibleInLevels = extractArrayStrings(block, 'visibleInLevels');
+    const meshIdentifiers = extractArrayStrings(block, 'meshIdentifiers');
+    const accMatch = block.match(/accuracyStatus:\s*'([^']+)'/);
+    const isProceduralFlagged =
+      id === 'human-skin-macro' ||
+      allowlistSupplementIds.has(id) ||
+      accMatch?.[1] === 'educational-schematic';
+
+    structureMap.set(id, {
+      id,
+      speciesId: 'human',
+      parentId,
+      visibleInLevels,
+      meshIdentifiers,
+      accuracyStatus: accMatch?.[1],
+      isProceduralFlagged,
+    });
+
     if (!enHumanAnatomy[id]) error(`Human structure "${id}" missing from EN human_anatomy.json`);
     if (!frHumanAnatomy[id]) error(`Human structure "${id}" missing from FR human_anatomy.json`);
     if (!arHumanAnatomy[id]) error(`Human structure "${id}" missing from AR human_anatomy.json`);
@@ -161,7 +226,18 @@ try {
     const parentId = entry.parentId;
     if (seenIds.has(id)) error(`Duplicate structure ID in humanZaCatalog: ${id}`);
     seenIds.add(id);
-    structureMap.set(id, { id, parentId, visibleInLevels: ['advanced'] });
+    if (parentId) {
+      directChildrenCount.set(parentId, (directChildrenCount.get(parentId) ?? 0) + 1);
+    }
+    structureMap.set(id, {
+      id,
+      speciesId: 'human',
+      parentId,
+      visibleInLevels: ['advanced'],
+      meshIdentifiers: Array.isArray(entry.rawNames) ? entry.rawNames : [],
+      accuracyStatus: 'ct-reconstructed',
+      isProceduralFlagged: false,
+    });
     if (!enHumanAnatomy[id]) error(`Human leaf "${id}" missing from EN human_anatomy.json`);
     if (!frHumanAnatomy[id]) error(`Human leaf "${id}" missing from FR human_anatomy.json`);
     if (!arHumanAnatomy[id]) error(`Human leaf "${id}" missing from AR human_anatomy.json`);
@@ -182,18 +258,97 @@ try {
     }
   }
 
-  // Verify parentId and visibleInLevels integrity
+  // 3d. Verify parentId, cross-species parents, cycles, visibleInLevels, procedural parity, and upward mesh coverage
+  const cycleBrokenIds = new Set();
   for (const [id, info] of structureMap.entries()) {
-    if (info.parentId && !structureMap.has(info.parentId)) {
-      error(`Structure "${id}" references unknown parentId "${info.parentId}"`);
+    if (info.parentId) {
+      const parent = structureMap.get(info.parentId);
+      if (!parent) {
+        error(`Structure "${id}" references unknown parentId "${info.parentId}"`);
+      } else if (parent.speciesId !== info.speciesId) {
+        error(
+          `Structure "${id}" (${info.speciesId}) references cross-species parent "${info.parentId}" (${parent.speciesId})`,
+        );
+      } else {
+        const visited = new Set([id]);
+        let cur = parent;
+        while (cur?.parentId) {
+          if (visited.has(cur.id)) {
+            cycleBrokenIds.add(id);
+            error(`Structure "${id}" has a circular parentId chain`);
+            break;
+          }
+          visited.add(cur.id);
+          const next = structureMap.get(cur.parentId);
+          if (!next || next.speciesId !== cur.speciesId) break;
+          cur = next;
+        }
+      }
     }
     if (info.visibleInLevels.length === 0) {
       error(`Structure "${id}" has empty visibleInLevels`);
     }
   }
 
+  const validDirectMappedIds = new Set();
+  const hasMeshCoverage = new Set();
+  for (const [id, info] of structureMap.entries()) {
+    if (info.meshIdentifiers.some((m) => !m || m.trim().length === 0)) {
+      error(`Structure "${id}" contains an empty or whitespace-only meshIdentifier`);
+      continue;
+    }
+
+    if (info.isProceduralFlagged && id !== 'human-skin-macro') {
+      const validProcedural =
+        allowlistSupplementIds.has(id) &&
+        info.meshIdentifiers.length === 1 &&
+        info.meshIdentifiers[0] === id;
+      if (!validProcedural) {
+        error(
+          `Procedural structure "${id}" must be in HUMAN_PROCEDURAL_SUPPLEMENT_MESH_IDS and map directly to "${id}"`,
+        );
+        continue;
+      }
+    }
+
+    if (info.meshIdentifiers.length > 0) {
+      validDirectMappedIds.add(id);
+      if (cycleBrokenIds.has(id)) {
+        hasMeshCoverage.add(id);
+        continue;
+      }
+      let cur = info;
+      const visited = new Set();
+      while (cur && !visited.has(cur.id)) {
+        hasMeshCoverage.add(cur.id);
+        visited.add(cur.id);
+        if (!cur.parentId) break;
+        const parent = structureMap.get(cur.parentId);
+        if (!parent || parent.speciesId !== cur.speciesId) break;
+        cur = parent;
+      }
+    }
+  }
+
+  for (const [id, info] of structureMap.entries()) {
+    if (info.speciesId !== 'human') {
+      if (!validDirectMappedIds.has(id)) {
+        error(`Non-human structure "${id}" (${info.speciesId}) has no direct mapped meshIdentifier`);
+      }
+      continue;
+    }
+    if (info.meshIdentifiers.length === 0) {
+      const childCount = directChildrenCount.get(id) ?? 0;
+      if (childCount === 0 || !hasMeshCoverage.has(id)) {
+        error(
+          `Human structure "${id}" has empty meshIdentifiers without valid mapped descendants (children=${childCount})`,
+        );
+      }
+    }
+  }
+
   // Verify relatedIds integrity across all hierarchy and macro files
-  for (const rel of [...hierarchyFiles, 'src/anatomy/humanMacroSpecs.ts']) {
+  for (const rel of [...hierarchyFiles.map(([, p]) => p), 'src/anatomy/humanMacroSpecs.ts']) {
     const src = fs.readFileSync(path.join(root, rel), 'utf8');
     for (const line of src.split('\n')) {
       const rm = line.match(/relatedIds:\s*\[([^\]]*)\]/);
@@ -263,7 +418,7 @@ try {
     }
   }
 
-  // 5. Verify referenced GLB files in registry/manifest
+  // 5. Verify referenced GLB files in registry/manifest + Human GLB node/mesh parity
   const manifestTs = fs.readFileSync(path.join(root, 'src/anatomy/manifest.ts'), 'utf8');
   const localPaths = [...manifestTs.matchAll(/localPath:\s*'([^']+)'/g)].map((m) => m[1]);
   for (const lp of localPaths) {
@@ -273,8 +428,47 @@ try {
     }
   }
 
+  // Verify every Human Z-Anatomy rawName exists in the 7 bundled Human GLBs
+  const humanGlbNames = new Set();
+  for (const glbName of [
+    'skeletal.glb',
+    'joints.glb',
+    'muscular.glb',
+    'cardiovascular.glb',
+    'lymphatic.glb',
+    'nervous.glb',
+    'visceral.glb',
+  ]) {
+    const glbPath = path.join(root, 'public/models/human', glbName);
+    if (!fs.existsSync(glbPath)) {
+      error(`Missing required Human GLB: public/models/human/${glbName}`);
+      continue;
+    }
+    const buf = fs.readFileSync(glbPath);
+    const jsonChunkLen = buf.readUInt32LE(12);
+    const jsonChunkType = buf.readUInt32LE(16);
+    if (jsonChunkType !== 0x4e4f534a) {
+      error(`Invalid GLB JSON chunk header in public/models/human/${glbName}`);
+      continue;
+    }
+    const gltf = JSON.parse(buf.slice(20, 20 + jsonChunkLen).toString('utf8'));
+    for (const node of gltf.nodes || []) {
+      if (node.name) humanGlbNames.add(node.name);
+    }
+    for (const mesh of gltf.meshes || []) {
+      if (mesh.name) humanGlbNames.add(mesh.name);
+    }
+  }
+  for (const entry of humanZaEntries) {
+    const rawNames = Array.isArray(entry.rawNames) ? entry.rawNames : [];
+    const matched = rawNames.some((n) => humanGlbNames.has(n));
+    if (!matched) {
+      error(`Human Z-Anatomy entry "${entry.id}" rawNames [${rawNames.join(', ')}] not found in bundled Human GLBs`);
+    }
+  }
+
   console.log(
-    `\nValidation finished: ${seenIds.size} structures checked (EN/FR/AR, 7 learning packs) | ${errors} errors | ${warnings} warnings.`,
+    `\nValidation finished: ${seenIds.size} structures checked (${hasMeshCoverage.size} covered, ${builtSupplementIds.size} procedural, ${humanZaEntries.length} Z-Anatomy GLB leaves) | ${errors} errors | ${warnings} warnings.`,
   );
   if (errors > 0) process.exit(1);
 } catch (err) {
