@@ -4,7 +4,7 @@
       "title": "Découvrir la grenouille rousse (Rana temporaria)",
       "objective": "Reconnaître la silhouette amphibienne sans cou, les plis dorsolatéraux et le rôle vital de la peau humide.",
       "prerequisite": "Aucun prérequis.",
-      "explanation": "La grenouille rousse est un amphibien anoure (sans queue à l'âge adulte) capable de vivre sur terre et dans l'eau. Son corps compact est dépourvu de cou pour résister aux chocs de l'atterrissage. Sa peau fine, nue et humide présente deux plis dorsolatéraux clairs caractéristiques et participe directement à la respiration.",
+      "explanation": "La grenouille rousse (Rana temporaria) est un amphibien anoure (« sans queue » à l'âge adulte) vivant entre deux mondes : l'eau douce et la terre ferme. Son corps court et aplati porte une peau mince, nue et constamment humide qui ne sert pas seulement de bouclier protecteur : c'est aussi un véritable organe respiratoire qui complète les poumons. En examinant d'abord cette silhouette amphibienne unique — tronc ramassé, pattes avant courtes et longues pattes arrière repliées — vous posez les repères nécessaires pour comprendre son squelette sans côtes, son cœur à trois chambres et sa métamorphose remarquable.",
       "terminology": [
         {
           "term": "Anoure",
@@ -29,7 +29,7 @@
       "title": "Yeux dorés, tympans et pieds palmés",
       "objective": "Identifier les organes sensoriels saillants et les membres postérieurs palmés.",
       "prerequisite": "Leçon 1 (Introduction).",
-      "explanation": "Ses grands yeux dorés à pupille horizontale dépassent sur le dessus de la tête afin de voir hors de l'eau tout en restant cachée. Juste derrière chaque œil, un disque rond et plat — la membrane tympanique — capte les sons. Les pattes arrière possèdent cinq longs orteils reliés par des palmures pour propulser la grenouille dans l'eau.",
+      "explanation": "La tête et les membres de la grenouille traduisent une vie partagée entre l'affût terrestre et la nage. Ses deux grands yeux dorés saillants offrent une vision presque panoramique pour repérer les proies en mouvement et peuvent même s'abaisser dans la bouche pour aider à avaler. Juste derrière chaque œil affleure un disque plat circulaire, le tympan, qui capte les vibrations sonores et les transmet à l'oreille interne sans pavillon externe. À l'arrière, des membranes cutanées relient les longs orteils en pieds palmés efficaces pour la propulsion aquatique, tandis que la peau humide capte en permanence la température et l'oxygène ambiant.",
       "terminology": [
         {
           "term": "Tympan",
@@ -53,7 +53,7 @@
       "title": "Le squelette léger et sans côtes",
       "objective": "Comprendre l'organisation générale du crâne plat et de la colonne vertébrale courte.",
       "prerequisite": "Leçon 1.",
-      "explanation": "Activez la couche Squelette : le crâne est très large et aplati, offrant de vastes orbites pour les yeux. La colonne vertébrale est remarquablement courte (seulement 9 vertèbres + l'urostyle) et totalement dépourvue de vraies côtes formant une cage thoracique fermée.",
+      "explanation": "Contrairement aux mammifères et aux poissons que nous avons explorés, le squelette de la grenouille a été radicalement allégé et raccourci pour absorber le saut. Le tronc ne comprend qu'un petit nombre de vertèbres dorsales et présente un trait surprenant : l'absence de côtes thoraciques. Un simple sternum ventral et la ceinture pectorale protègent alors le cœur et les poumons. Plus en arrière, les vertèbres caudales de la larve ont fusionné en une tige osseuse rigide appelée urostyle, offrant une poutre axiale solide entre les hanches qui encaisse la poussée violente des membres postérieurs.",
       "terminology": [
         {
           "term": "Cage thoracique absente",
@@ -76,7 +76,7 @@
       "title": "Os des membres : le ressort du saut",
       "objective": "Comparer les membres antérieurs courts et amortisseurs aux membres postérieurs allongés.",
       "prerequisite": "Leçon 3.",
-      "explanation": "Au repos, les longues pattes arrière sont repliées en Z contre le corps. Elles possèdent un bassin très allongé, un long fémur, un os de jambe fusionné et un pied très long agissant comme un triple levier explosif lors de l'extension. Les membres avant sont courts et solides pour absorber l'impact de la réception.",
+      "explanation": "Si le tronc est raccourci, les pattes arrière fonctionnent comme un véritable ressort articulé. Trois segments osseux longs se replient en Z au repos : le fémur, le tibiofibula (issu de la fusion du tibia et de la fibula) et des os du tarse exceptionnellement allongés qui ajoutent un troisième levier de détente. Au moment du bond, ces segments s'alignent brutalement et multiplient la portée du saut. À l'avant, les membres courts mais solides — soutenus par le radio-ulna fusionné — préparent la réception amortie qui protège la tête et le thorax lors de l'atterrissage.",
       "terminology": [
         {
           "term": "Posture en Z",
@@ -98,7 +98,7 @@
       "title": "Des muscles faits pour bondir",
       "objective": "Localiser les puissantes masses musculaires des cuisses et des mollets.",
       "prerequisite": "Leçon 4.",
-      "explanation": "La plus grande partie de la masse musculaire de la grenouille est concentrée dans ses cuisses et ses mollets. Ces muscles stockent et libèrent rapidement de l'énergie mécanique pour étendre simultanément les deux pattes arrière.",
+      "explanation": "Pour actionner cette charpente en ressort, la grenouille concentre la majeure partie de sa masse musculaire dans les cuisses et les mollets. Au repos, les tendons élastiques emmagasinent une partie de l'énergie mécanique ; lors de la détente, le triceps fémoral et le gastrocnémien se contractent de façon explosive pour déplier hanche, genou et cheville presque simultanément. De l'autre côté de la ceinture pelvienne, les muscles pectoraux et ceux des pattes antérieures jouent le rôle d'amortisseurs actifs afin d'absorber le choc de la réception sur le sol ou sur l'eau.",
       "terminology": [
         {
           "term": "Muscle propulseur",
@@ -117,7 +117,7 @@
       "title": "Un cœur à trois chambres",
       "objective": "Localiser le cœur entre les poumons et retenir qu'il possède 3 chambres (2 oreillettes, 1 ventricule).",
       "prerequisite": "Leçon 1.",
-      "explanation": "Contrairement aux mammifères (4 chambres) et aux poissons (2 chambres), la grenouille possède un cœur à 3 chambres : deux oreillettes en haut et un seul ventricule musculeux en bas. La fenêtre cardiaque rend les poumons translucides pour que vous puissiez inspecter le cœur directement.",
+      "explanation": "Entre les poumons de la grenouille bat un organe fascinant qui occupe une place charnière dans l'évolution des vertébrés : un cœur à trois chambres. Il comprend deux oreillettes (atrium droit recevant le sang appauvri venu du corps et atrium gauche recevant le sang oxygéné venu des poumons et de la peau) qui se vident toutes deux dans un ventricule unique. Grâce à des replis musculaires internes et à un minutage fin des contractions, le sang oxygéné et le sang désoxygéné se mélangent beaucoup moins qu'on ne le croit, offrant un compromis efficace adapté à la vie amphibie.",
       "terminology": [
         {
           "term": "Oreillette droite",
@@ -145,7 +145,7 @@
       "title": "Respirer par les poumons ET par la peau",
       "objective": "Expliquer la double respiration pulmonaire et cutanée.",
       "prerequisite": "Leçon 6.",
-      "explanation": "La grenouille adulte combine deux surfaces d'échange : deux poumons sacculaires simples (en forme de sacs creux à paroi fine) et toute la surface de sa peau humide irriguée par de nombreux capillaires. Les deux systèmes apportent de l'oxygène au sang.",
+      "explanation": "Pourquoi la grenouille se contente-t-elle de petits poumons simples en forme de sacs et d'un cœur à trois chambres ? Parce qu'elle combine au moins deux surfaces respiratoires. En l'absence de côtes et de diaphragme, elle avale l'air en pompant avec le plancher de sa bouche (pompe buccale). Mais une part majeure des échanges gazeux — surtout l'élimination du dioxyde de carbone et toute la respiration hivernale sous l'eau — s'effectue directement à travers sa peau fine, humide et richement irriguée (respiration cutanée).",
       "terminology": [
         {
           "term": "Respiration cutanée",
@@ -168,7 +168,7 @@
       "title": "De la langue collante à l'intestin",
       "objective": "Suivre le trajet des aliments : langue, estomac, foie et intestins.",
       "prerequisite": "Leçon 1.",
-      "explanation": "La grenouille est carnivore insectivore. Sa langue bifide et collante est attachée à l'AVANT de la mâchoire inférieure : elle bascule vers l'extérieur comme un fouet. Les proies entrent entières dans un estomac en J, aidé par un grand foie brun à trois lobes, puis passent dans un intestin replié.",
+      "explanation": "La grenouille adulte est un prédateur insectivore qui avale souvent ses proies entières. Sa langue collante, fixée à l'avant du plancher buccal, se projette rapidement vers l'extérieur pour capturer un insecte. La proie descend par un œsophage court et extensible jusque dans l'estomac où débute la digestion acide et enzymatique, aidée par le clignement des yeux qui s'enfoncent pour pousser le bol vers le pharynx. Le chyme traverse ensuite l'intestin grêle, reçoit la bile du foie et les sécrétions pancréatiques, puis atteint le court gros intestin qui débouche dans le cloaque.",
       "terminology": [
         {
           "term": "Langue bifide",
@@ -191,7 +191,7 @@
       "title": "Reins et organes reproducteurs",
       "objective": "Identifier les reins dorsaux plats et la présence d'organes reproducteurs distincts selon le sexe.",
       "prerequisite": "Leçon 8.",
-      "explanation": "Plaques allongées brun foncé contre le dos, les deux reins filtrent le sang. Tout près se situent les organes reproducteurs : testicules chez le mâle, ovaires chargés d'œufs et oviductes chez la femelle. Ce modèle pédagogique présente côte à côte les organes homologues des deux sexes pour faciliter la comparaison.",
+      "explanation": "Plaqués dorsalement contre la voûte lombaire se trouvent deux reins allongés de couleur brun-rouge qui filtrent le sang et maintiennent l'équilibre hydrique dans un milieu tantôt sec, tantôt aquatique. Juste en avant des reins s'étendent des franges jaunes très visibles, les corps adipeux, véritables réserves énergétiques soutenant l'hibernation et la reproduction printanière. Chez la femelle, les ovaires et les oviductes occupent largement l'abdomen en saison de ponte ; chez le mâle, les testicules et les canaux excréteurs débouchent vers le cloaque commun.",
       "terminology": [
         {
           "term": "Reins dorsaux",
@@ -214,7 +214,7 @@
       "title": "Défi : du têtard à la grenouille adulte",
       "objective": "Relier les grandes transformations anatomiques de la métamorphose.",
       "prerequisite": "Leçons 1 à 9.",
-      "explanation": "La grenouille commence sa vie en têtard aquatique : queue natatoire, branchies externes puis internes, cœur à 2 chambres et long intestin d'herbivore. Pendant la métamorphose, les pattes poussent, la queue se résorbe, les poumons remplacent les branchies et le cœur se divise en 3 chambres.",
+      "explanation": "Aucune leçon sur la grenouille n'est complète sans rappeler sa métamorphose, qui relie directement l'anatomie des poissons à celle des vertébrés terrestres. Le têtard aquatique respire par des branchies, nage grâce à une longue queue musclée et possède un intestin long adapté aux algues. En quelques semaines, les branchies régressent au profit des poumons et de la peau vasculaire, les pattes arrière puis avant poussent, la queue est résorbée et le tube digestif se raccourcit pour un régime carnivore : la grenouille adulte devient un pont vivant entre le saumon et les mammifères.",
       "terminology": [
         {
           "term": "Métamorphose",
@@ -237,7 +237,7 @@
       "title": "Crâne dicondyle et mandibule édentée",
       "objective": "Analyser la légèreté du crâne aplati et la différence entre mâchoire supérieure et inférieure.",
       "prerequisite": "Parcours Débutant.",
-      "explanation": "Le crâne large des ranidés possède de très grandes fenêtres orbitaires séparées par le frontopariétal. La mâchoire supérieure porte de minuscules dents maxillaires servant à retenir les proies, tandis que la mandibule inférieure est entièrement dépourvue de dents.",
+      "explanation": "Au niveau Intermédiaire, l'étude du crâne révèle des adaptations mécaniques précises. L'arrière du crâne porte deux condyles occipitaux (crâne dicondyle) qui s'articulent sur l'unique vertèbre cervicale (atlas), assurant une assise stable lors des sauts tout en limitant les rotations latérales du cou. La voûte crânienne est ajourée de vastes orbites séparées par une étroite barre frontopariétale. Enfin, tandis que la mâchoire supérieure porte de petites dents fines destinées à retenir les proies glissantes, la mandibule inférieure est entièrement édentée : la grenouille immobilise et avale plutôt qu'elle ne mâche.",
       "terminology": [
         {
           "term": "Dicondyle",
@@ -259,7 +259,7 @@
       "title": "Vertèbres sans côtes, sacrum et urostyle",
       "objective": "Expliquer le rôle mécanique de l'urostyle et des processus transverses.",
       "prerequisite": "Leçon intermédiaire 1.",
-      "explanation": "Les vertèbres II à VIII portent de larges processus transverses latéraux, mais pas de côtes sternales. La 9e vertèbre sacrée s'articule largement avec le bassin. À l'arrière, l'urostyle forme une tige osseuse rigide née de la fusion des vertèbres caudales larvaires.",
+      "explanation": "Le rachis de la grenouille ne comporte classiquement que neuf vertèbres distinctes prolongées par l'urostyle : une vertèbre atlas portant le crâne, sept vertèbres du tronc dépourvues de vraies côtes mais dotées de larges processus transverses protecteurs, et une vertèbre sacrée reliant la colonne aux longs ilions du bassin. La fusion des vertèbres caudales en un urostyle rigide empêche toute torsion inutile du dos au moment de la propulsion : toute l'énergie produite par les pattes arrière est transmise en ligne droite vers le centre de gravité.",
       "terminology": [
         {
           "term": "Vertèbre sacrée (IX)",
@@ -281,7 +281,7 @@
       "title": "Fusions osseuses : radio-ulna, tibiofibula et tarse allongé",
       "objective": "Relier la fusion des os longs et l'allongement de l'astragale/calcanéum à la biomécanique du saut.",
       "prerequisite": "Leçon intermédiaire 2.",
-      "explanation": "Pour résister aux fortes contraintes sans casser ni alourdir le squelette, le radius et l'ulna fusionnent en un seul **radio-ulna**, et le tibia et la fibula en un **tibiofibula**. Plus remarquable encore : deux os de la cheville (astragale et calcanéum) s'allongent en parallèle pour ajouter un segment propulsif supplémentaire !",
+      "explanation": "La consolidation osseuse des membres constitue la signature biomécanique des anoures. À l'avant-bras, le radius et l'ulna fusionnent en un seul os robuste, le radio-ulna, capable d'encaisser la réception symétrique sans luxation. À la jambe, le tibia et la fibula forment le tibiofibula allongé et cylindrique. Plus distalement, deux os du tarse — l'astragale (tibiale) et le calcanéum (fibulare) — s'allongent spectaculairement pour créer un segment supplémentaire articulé, allongeant le temps d'accélération avant que les pieds ne quittent le sol.",
       "terminology": [
         {
           "term": "Radioulna",
@@ -307,7 +307,7 @@
       "title": "Triceps fémoral, gastrocnémien et amortissement pectoral",
       "objective": "Associer chaque grand groupe musculaire à sa phase du saut (détente ou atterrissage).",
       "prerequisite": "Leçon intermédiaire 3.",
-      "explanation": "La détente repose sur le vaste complexe de la cuisse (triceps fémoral, semi-membraneux, gracilis) et sur le puissant **gastrocnémien** (plantaris longus) tirant sur le tarse via le tendon d'Achille. À l'arrivée, les muscles pectoraux et du bras absorbent le choc sur la ceinture pectorale.",
+      "explanation": "Les muscles du saut fonctionnent en chaîne séquentielle proximale–distale. Le volumineux triceps fémoral (regroupant trois chefs couvrant l'avant et le côté de la cuisse) étend le genou, soutenu par les extenseurs de la hanche issus du pelvis et de l'urostyle. Simultanément, le muscle gastrocnémien du mollet tire sur le tendon calcanéen pour déplier la cheville et le levier tarsien. À l'atterrissage, la ceinture pectorale solidement haubanée et les muscles de l'épaule absorbent l'énergie cinétique et évitent la transmission du choc aux viscères.",
       "terminology": [
         {
           "term": "Gastrocnémien",
@@ -329,7 +329,7 @@
       "title": "La pompe buccale à pression positive",
       "objective": "Décrire comment la grenouille fait entrer l'air sans côtes ni diaphragme.",
       "prerequisite": "Leçon intermédiaire 1.",
-      "explanation": "Sans cage thoracique ni diaphragme, la grenouille respire par **pression positive**. En abaissant le plancher buccal (muscle mylohyoïdien), elle aspire l'air par les narines. Puis elle ferme les narines, ouvre la glotte et soulève le plancher de la bouche pour pousser activement l'air dans les poumons !",
+      "explanation": "Dépourvue de côtes et de diaphragme, la grenouille est incapable de créer une dépression thoracique comme un mammifère. Elle emploie donc une pompe buccale à pression positive en quatre temps : d'abord elle abaisse le plancher buccal narines ouvertes pour aspirer l'air frais ; puis elle ouvre la glotte pour laisser l'air vicié des poumons s'échapper ; ensuite elle ferme les narines et relève brusquement le plancher buccal pour pousser l'air frais sous pression jusque dans les sacs pulmonaires ; enfin elle referme la glotte pour piéger l'air et favoriser les échanges gazeux.",
       "terminology": [
         {
           "term": "Pression positive",
@@ -352,7 +352,7 @@
       "title": "Les deux oreillettes, le ventricule unique et les grands vaisseaux",
       "objective": "Distinguer le trajet du sang oxygéné et du sang désoxygéné dans les 3 chambres.",
       "prerequisite": "Leçon Débutant 6.",
-      "explanation": "L'oreillette droite (plus sombre et légèrement plus grande) reçoit le sang veineux du corps. L'oreillette gauche (rouge vif) reçoit le sang oxygéné des poumons ET de la peau via les veines pulmonaires. Les deux se vident dans l'unique ventricule musculeux, d'où partent les arcs aortiques et les **artères pulmocutanées**.",
+      "explanation": "Vue en détail, la mécanique cardiaque de la grenouille repose sur l'enchaînement sinus veineux → atrium droit → ventricule unique → cône artériel, en parallèle avec le retour pulmonaire et cutané vers l'atrium gauche. Les deux oreillettes se contractent presque successivement et orientent leurs flux respectifs dans des poches musculaires spongieuses du ventricule unique (trabécules) qui freinent le mélange. Au départ du cône artériel, une valvule spirale dirige préférentiellement le sang pauvre vers les arcs pulmocutanés (poumons et peau) et le sang riche vers les arcs systémiques et carotidiens.",
       "terminology": [
         {
           "term": "Artère pulmocutanée",
@@ -374,7 +374,7 @@
       "title": "Vésicule biliaire, intestin et cloaque",
       "objective": "Relier chaque segment digestif au carrefour terminal appelé cloaque.",
       "prerequisite": "Leçon Débutant 8.",
-      "explanation": "De l'œsophage court, les proies passent dans l'estomac en J situé à gauche. La bile produite par le foie est stockée dans la petite **vésicule biliaire verte**. Après l'absorption dans l'intestin grêle enroulé et le court gros intestin, les résidus arrivent dans le **cloaque**, chambre commune où débouchent aussi l'urine et les gamètes.",
+      "explanation": "Le carrefour digestif postérieur de la grenouille diffère nettement de celui des mammifères placentaires. Entre les lobes du foie brun-rouge niche une vésicule biliaire sphérique verdâtre qui stocke la bile destinée au duodénum. Le pancréas logé dans l'anse duodénale complète l'action enzymatique. L'intestin grêle enroulé absorbe les nutriments issus des invertébrés digérés, puis se prolonge par un court gros intestin débouchant dans le cloaque — chambre terminale commune aux voies digestives, urinaires et reproductrices.",
       "terminology": [
         {
           "term": "Vésicule biliaire",
@@ -396,7 +396,7 @@
       "title": "Reins mésonéphriques, corps adipeux et vessie bilobée",
       "objective": "Comprendre le rôle des corps adipeux jaunes et de la vessie dans l'économie d'eau.",
       "prerequisite": "Leçon Débutant 9.",
-      "explanation": "En avant des reins dorsaux plats s'étendent des digitations jaune vif très caractéristiques : les **corps adipeux** (*corpora adiposa*). Ils servent de réserves énergétiques vitales pour la maturation des gamètes et l'hibernation. La vessie urinaire bilobée stocke une urine très diluée que la grenouille peut réabsorber par temps sec.",
+      "explanation": "Chez les amphibiens adultes, les reins sont des reins mésonéphriques (opisthonéphros) aplatis contre la paroi dorsale de l'abdomen. Ils filtrent le sang en continu et évacuent les déchets azotés sous forme d'urée vers la vessie bilobée située ventralement au cloaque : cette vessie joue même un rôle précieux de réservoir d'eau réabsorbable en période sèche. À l'extrémité antérieure des reins se rattachent les corps adipeux digitiformes, qui se gonflent de lipides à la fin de l'été avant de s'épuiser durant l'hibernation et la maturation des gamètes.",
       "terminology": [
         {
           "term": "Corps adipeux",
@@ -418,7 +418,7 @@
       "title": "Dimorphisme sexuel, sac vocal et gonades",
       "objective": "Reconnaître les différences externes et internes entre grenouille mâle et femelle.",
       "prerequisite": "Leçon intermédiaire 8.",
-      "explanation": "À l'extérieur, le mâle se distingue par un tympan souvent plus grand que l'œil, un sac vocal gulaire amplifiant le chant nuptial et des avant-bras musclés. À l'intérieur, les **testicules** ovales crème sont accolés aux reins, tandis que les **ovaires** femelles forment des grappes d'ovocytes sombres.",
+      "explanation": "En saison de reproduction, la grenouille rousse présente un dimorphisme sexuel marqué directement visible sur sa morphologie externe et interne. Les mâles développent des sacs vocaux internes amplifiant leur chant nuptial ainsi que des callosités nuptiales rugueuses sur les pouces (doigts internes) pour maintenir la femelle lors de l'amplexus. À l'intérieur, les deux testicules compacts sont reliés aux reins, tandis que chez la femelle les ovaires bourrés d'ovocytes pigmentés et les longs oviductes blancs pelotonnés occupent une grande part de la cavité abdominale.",
       "terminology": [
         {
           "term": "Sac vocal",
@@ -440,7 +440,7 @@
       "title": "Défi : cerveau à grands lobes optiques et moelle épinière",
       "objective": "Expliquer pourquoi la vision domine la neuroanatomie de la grenouille.",
       "prerequisite": "Leçons intermédiaires 1 à 9.",
-      "explanation": "Le cerveau de la grenouille est étroit et allongé. Les hémisphères cérébraux restent modestes comparés aux mammifères, mais les **lobes optiques** (mésencéphale) sont remarquablement grands et arrondis : ils traitent instantanément le mouvement des insectes et déclenchent la projection réflexe de la langue. La moelle épinière se prolonge par de gros nerfs sciatiques commandant le saut.",
+      "explanation": "L'encéphale de la grenouille reflète clairement la hiérarchie sensorielle d'un chasseur visuel. Contrairement au chien dominé par les bulbes olfactifs, ce sont les lobes optiques (tectum optique) qui atteignent chez la grenouille un volume proportionnel remarquable afin de détecter instantanément le mouvement rapide d'un insecte. En avant s'étendent les lobes olfactifs et les hémisphères cérébraux lisses ; en arrière, un cervelet relativement compact suffit à un animal dont le répertoire locomoteur est stéréotypé (saut et nage), relié à une courte moelle épinière enfermée dans le canal rachidien.",
       "terminology": [
         {
           "term": "Lobes optiques",
@@ -462,7 +462,7 @@
       "title": "Appareil hyoïdien, atlas et mécanique crânienne",
       "objective": "Analyser la relation fonctionnelle entre l'os hyoïde cartilagineux, la langue et la pompe buccale.",
       "prerequisite": "Parcours Intermédiaire.",
-      "explanation": "L'appareil hyoïdien cartilagineux (visible en niveau Avancé) s'étale sous le plancher buccal et se relie au crâne par des cornes postérieures. Il sert de point d'ancrage mobile au muscle mylohyoïdien, à la langue protrusible et au larynx. L'atlas, unique vertèbre cervicale en anneau, s'articule aux deux condyles occipitaux sans autoriser de véritable rotation du cou.",
+      "explanation": "À l'échelle crânienne avancée, l'absence de palais secondaire osseux sépare à peine la cavité buccale des orbites, ce qui explique pourquoi les globes oculaires s'abaissent directement vers la bouche lors de la déglutition. Sous le plancher buccal s'étire l'appareil hyoïdien cartilagineux en plaque élargie : il sert d'ancrage à la langue protrusible, aux muscles puissants de la pompe buccale et au larynx. Articulé sur l'atlas par ses deux condyles occipitaux, ce complexe crânio-hyoïdien coordonne respiration, chant et capture alimentaire.",
       "terminology": [
         {
           "term": "Appareil hyoïdien",
@@ -484,7 +484,7 @@
       "title": "Autopodes : 4 doigts avant, 5 orteils arrière et levier tarsien",
       "objective": "Modéliser la chaîne cinématique du saut jusqu'aux phalanges terminales.",
       "prerequisite": "Leçon avancée 1.",
-      "explanation": "Les mains comptent 4 doigts (le pouce vestigial est absent chez la plupart des ranidés) tandis que les pieds comptent 5 orteils, dont le **4e orteil est le plus long**. Associé à l'astragale et au calcanéum allongés et à l'urostyle soudé au bassin, l'autopode prolonge la poussée au sol sur une fraction de seconde supplémentaire.",
+      "explanation": "L'analyse des autopodes anoures met en évidence une asymétrie fonctionnelle stricte entre l'avant et l'arrière. Les mains portent quatre doigts fonctionnels (II à V, le premier étant très réduit ou portant la callosité nuptiale chez le mâle) tournés légèrement vers l'intérieur pour stabiliser l'atterrissage. Les pieds possèdent cinq longs orteils reliés par la palmure et prolongés par le levier tarsien (astragale–calcanéum allongés). Pendant l'extension, la succession hanche → genou → cheville → métatarse décuple l'accélération et l'efficacité de la poussée dans l'air comme dans l'eau.",
       "terminology": [
         {
           "term": "Autopode",
@@ -506,7 +506,7 @@
       "title": "Myologie détaillée : puissance et contrôle du vol",
       "objective": "Distinguer les rôles antagonistes du gastrocnémien, du tibial antérieur long et des extenseurs dorsaux.",
       "prerequisite": "Leçon avancée 2.",
-      "explanation": "Lors de la préparation du bond, le **tibial antérieur long** maintient la flexion du tarse tandis que les puissants extenseurs de la cuisse et le gastrocnémien mettent en tension les tendons élastiques. Pendant le vol, les muscles dorsaux (longissimus dorsi) alignent le dos pour une réception équilibrée sur les pattes avant.",
+      "explanation": "Les performances balistiques de la grenouille dépassent ce que permettrait la simple contraction musculaire directe. Des mesures biomécaniques montrent que les muscles du membre postérieur se contractent d'abord en chargeant élastiquement les tendons aponévrotiques du jarret et du tarse comme un ressort bandé ; la libération brutale de cette énergie élastique multiplie la puissance instantanée du décollage. Simultanément, la musculature abdominale stabilise le tronc autour de l'urostyle pour maintenir la trajectoire aérienne.",
       "terminology": [
         {
           "term": "M. tibialis anticus longus",
@@ -528,7 +528,7 @@
       "title": "Sinus veineux, cône artériel et valvule spirale",
       "objective": "Expliquer comment la valvule spirale réduit le mélange sanguin malgré un ventricule unique.",
       "prerequisite": "Leçon intermédiaire 6.",
-      "explanation": "En vue dorsale du cœur, le **sinus veineux** triangulaire recueille le sang pauvre en O₂ des veines caves avant l'oreillette droite. En face ventrale, le sang quitte le ventricule par le **cône artériel** (*conus arteriosus*), muni d'une **valvule spirale** interne qui oriente le sang le moins oxygéné vers les artères pulmocutanées et le sang le plus riche en O₂ vers les arcs aortiques et carotides.",
+      "explanation": "L'architecture cardiaque fine des amphibiens explique comment un ventricule unique évite un mélange anarchique. Le sinus veineux contractile reçoit les veines caves et initie le rythme avant de transmettre le sang désoxygéné à l'atrium droit. À la sortie du ventricule s'élève le cône artériel (conus arteriosus) cloisonné longitudinalement par la valvule spirale : lors de la systole ventriculaire, la géométrie et la différence de pression entre la voie pulmocutanée (basse résistance) et la voie systémique (plus haute résistance) orientent sélectivement chaque flux vers les bons arcs aortiques.",
       "terminology": [
         {
           "term": "Sinus veineux",
@@ -550,7 +550,7 @@
       "title": "Physiologie de la respiration cutanée et hibernation",
       "objective": "Analyser la répartition des échanges O₂ / CO₂ entre poumons et peau selon la température.",
       "prerequisite": "Leçon avancée 4.",
-      "explanation": "À température ambiante, les poumons assurent la majorité de l'absorption d'O₂ tandis que la **peau élimine la plus grande part du CO₂** grâce à la forte solubilité du CO₂ dans l'eau et à la riche vascularisation cutanée (artères et veines pulmocutanées). En eau froide hivernale, le métabolisme chute et la peau suffit presque intégralement.",
+      "explanation": "La respiration cutanée de Rana temporaria exige une peau exceptionnellement mince, dépourvue d'écailles cornées épaisses, maintenue humide par des glandes muqueuses afin de permettre la dissolution de l'oxygène gazeux avant sa diffusion vers un réseau capillaire sous-épidermique très dense. En hiver, lorsque le métabolisme chute fortement dans l'eau froide ou la vase, la diffusion cutanée couvre presque la totalité des besoins respiratoires tandis que les poumons restent quasi inactifs — une flexibilité impossible chez les mammifères endothermes.",
       "terminology": [
         {
           "term": "Artère pulmocutanée",
@@ -572,7 +572,7 @@
       "title": "Pancréas, rate, foie et carrefour cloacal",
       "objective": "Identifier les glandes digestives annexes et l'organe lymphoïde (rate).",
       "prerequisite": "Leçon intermédiaire 7.",
-      "explanation": "Entre l'estomac et le duodénum court le fin ruban crème du **pancréas**, qui déverse ses enzymes digestives et régule la glycémie. Plus en arrière dans le mésentère, la petite **rate** sphérique rouge sombre participe au recyclage des globules rouges et aux défenses immunitaires.",
+      "explanation": "Les viscères annexes complètent l'intégration métabolique et immunitaire de l'amphibien. Le foie, proportionnellement vaste et composé de plusieurs lobes sombres, stocke d'importantes réserves de glycogène indispensables à l'hibernation et à la vitellogenèse ; sa vésicule biliaire déverse la bile via le canal cholédoque traversant le pancréas vers le duodénum. La rate, petite sphère rouge sombre suspendue dans le mésentère, filtre le sang et assure l'immunité cellulaire. Enfin, le cloaque unifie le contrôle terminal de l'excrétion urinaire, de la digestion et de l'émission des gamètes.",
       "terminology": [
         {
           "term": "Pancréas",
@@ -594,7 +594,7 @@
       "title": "Uretères, oviductes et callosités nuptiales",
       "objective": "Analyser la convergence des conduits urinaires et reproducteurs vers le cloaque.",
       "prerequisite": "Leçon intermédiaire 9.",
-      "explanation": "Chez la grenouille, les **uretères** (canaux mésonéphriques) acheminent l'urine des reins au cloaque — et transportent aussi les spermatozoïdes chez le mâle ! Chez la femelle, les ovocytes pondus par les ovaires transitent par de longs **oviductes** sinueux qui les enrobent de gelée protectrice. Au printemps, le mâle développe des **callosités nuptiales** rugueuses et sombres sur le doigt interne pour l'amplexus.",
+      "explanation": "Chez la grenouille mâle, les reins mésonéphriques conservent une double fonction urogénitale héritée des vertébrés ancestraux : les fins canaux efférents des testicules traversent le rein et empruntent le canal de Wolff (uretère primaire) pour conduire à la fois les spermatozoïdes et l'urine jusqu'au cloaque. Chez la femelle, les voies restent séparées : l'uretère transporte l'urine tandis que les longs oviductes indépendants (canaux de Müller) captent les ovocytes libérés dans la cavité cœlomique et les enrobent de gangue gélatineuse avant la ponte.",
       "terminology": [
         {
           "term": "Canal mésonéphrique",
@@ -617,7 +617,7 @@
       "title": "Neuroanatomie complète : lobes olfactifs à la moelle épinière",
       "objective": "Cartographier les 5 grandes subdivisions encéphaliques de l'amphibien.",
       "prerequisite": "Leçon intermédiaire 10.",
-      "explanation": "D'avant en arrière, l'encéphale regroupe : les **lobes olfactifs** (odorat), les **hémisphères cérébraux** allongés, les **lobes optiques** volumineux (vision), un **cervelet** très réduit (posture stable sans vol rapide) et le **bulbe rachidien** se continuant par la moelle épinière.",
+      "explanation": "En vue dorsale complète, l'encéphale amphibien aligne des structures hautement conservées : lobes olfactifs antérieurs, hémisphères télencéphaliques allongés, diencéphale coiffé de l'organe pinéal photosensible (intervenant dans les rythmes saisonniers), volumineux lobes optiques du mésencéphale, mince bandeau cérébelleux et bulbe rachidien ouvert par la fosse rhomboïde avant la moelle épinière. La comparaison avec le chien ou l'humain montre combien l'expansion du néocortex et du cervelet s'est accélérée chez les mammifères.",
       "terminology": [
         {
           "term": "Lobes olfactifs",
@@ -639,7 +639,7 @@
       "title": "Anatomie comparée : têtard vs grenouille adulte",
       "objective": "Synthétiser les remaniements hormonaux et morphologiques de la métamorphose.",
       "prerequisite": "Leçons avancées 1 à 8.",
-      "explanation": "Sous le contrôle des hormones thyroïdiennes (T₃/T₄), le têtard aquatique subit une réorganisation totale : résorption de la queue et formation de l'urostyle, perte des branchies et de la ligne latérale, développement des poumons et des paupières, passage d'un cœur à 2 chambres à 3 chambres, et raccourcissement spectaculaire de l'intestin.",
+      "explanation": "La métamorphose de la grenouille représente l'un des remodelages anatomiques les plus radicaux du règne animal, déclenché par les hormones thyroïdiennes. Tous les appareils se réorganisent simultanément : les branchies externes puis internes disparaissent tandis que les poumons et la circulation pulmocutanée se déploient ; la queue larvaire est résorbée par apoptose alors que l'urostyle et les membres sauteurs s'ossifient ; l'intestin long en spirale d'un têtard herbivore se raccourcit drastiquement pour devenir le tube digestif carnivore de l'adulte.",
       "terminology": [
         {
           "term": "Apoptose caudale",
@@ -661,7 +661,7 @@
       "title": "Défi de synthèse : la grenouille parmi les vertébrés",
       "objective": "Comparer l'organisation de Rana temporaria avec le saumon et les mammifères de l'atlas.",
       "prerequisite": "Leçons avancées 1 à 9.",
-      "explanation": "La grenouille occupe une position évolutive charnière dans Anatomia Atlas : elle partage avec le **saumon** l'absence de diaphragme, l'ectothermie et la fécondation externe, mais innove comme tétrapode terrestre avec ses 4 membres, ses poumons, son tympan et son cœur à **3 chambres** (intermédiaire entre 2 chez le saumon et 4 chez les mammifères).",
+      "explanation": "Replacer Rana temporaria entre le saumon et les mammifères éclaire tout l'arbre évolutif des vertébrés présents dans cet atlas. Du poisson, la grenouille conserve la dépendance à l'eau pour la reproduction, le stade larvaire branchial et le rein mésonéphrique ; vers les mammifères, elle esquisse la vie terrestre grâce aux quatre membres tétrapodes, aux poumons, au tympan aérien et au cloisonnement auriculaire complet. Son cœur à trois chambres, sa pompe buccale et sa peau respiratoire forment ainsi une synthèse vivante de la transition aquatique–terrestre.",
       "terminology": [
         {
           "term": "Tétrapode anamniote",

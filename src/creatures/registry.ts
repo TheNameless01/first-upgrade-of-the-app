@@ -3,7 +3,7 @@ import cowPlate from '../assets/images/cow_anatomy_plate_1797617189138.jpg';
 import dogPlate from '../assets/images/dog_anatomy_plate_1797608773605.jpg';
 import frogPlate from '../assets/images/frog_anatomy_plate_1797618859005.jpg';
 import horsePlate from '../assets/images/horse_anatomy_plate_1797617488120.jpg';
-import humanPlate from '../assets/images/human_anatomy_plate_1797676140197.jpg';
+import humanPlate from '../assets/images/human_anatomy_plate_fullbleed_1797775725602.jpg';
 import salmonPlate from '../assets/images/salmon_anatomy_plate_1797608772675.jpg';
 import type { CreatureMetadata } from '../types/anatomy';
 

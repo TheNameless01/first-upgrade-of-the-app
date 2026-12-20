@@ -5,7 +5,7 @@
       "summary": "La peau protège, régule la température et relie le corps humain à son environnement.",
       "objective": "Situer le système tégumentaire et expliquer trois fonctions vitales de la peau.",
       "prerequisite": "Aucun prérequis.",
-      "explanation": "La peau forme la plus vaste barrière protectrice de l'être humain. Elle recouvre les muscles et les organes internes, empêche la déshydratation, bloque de nombreux microbes et contient des récepteurs sensibles au toucher, à la chaleur et à la douleur.",
+      "explanation": "Avant d'explorer l'intérieur du corps humain (Homo sapiens), il faut comprendre sa première frontière vivante : la peau. Bien plus qu'une simple enveloppe passive, le tégument est un organe étendu qui protège les tissus profonds contre les microbes, les chocs et la déshydratation. Grâce aux glandes sudoripares et aux variations du flux sanguin cutané, il participe directement au maintien d'une température corporelle stable autour de 37 °C. Il abrite également des millions de récepteurs tactiles, thermiques et douloureux qui renseignent le cerveau en permanence. Enfin, observer la silhouette humaine debout permet de poser les plans anatomiques fondamentaux — antérieur, postérieur, supérieur et inférieur — utilisés dans toutes les leçons suivantes.",
       "terminology": [
         {
           "term": "Tégument",
@@ -31,7 +31,7 @@
       "summary": "Le squelette axial protège le système nerveux central et les organes thoraciques vitaux.",
       "objective": "Identifier le crâne, la colonne vertébrale et la cage thoracique en 3D.",
       "prerequisite": "Leçon sur l'enveloppe du corps humain.",
-      "explanation": "Le squelette axial comprend le crâne (qui abrite le cerveau), la colonne vertébrale (une chaîne flexible de vertèbres protégeant la moelle épinière) et la cage thoracique (côtes et sternum protégeant le cœur et les poumons).",
+      "explanation": "À l'intérieur du tronc et de la tête s'organise la charpente centrale du corps : le squelette axial. Il réunit le crâne, qui forme un coffre osseux protecteur autour de l'encéphale et des organes sensoriels de la face ; la colonne vertébrale, empilement articulé de vertèbres courbées qui soutient la posture verticale tout en protégeant la moelle épinière ; et la cage thoracique, enceinte de douze paires de côtes reliées en avant au sternum. Contrairement aux quadrupèdes dont le rachis porte les organes comme un pont horizontal, le squelette axial humain canalise le poids verticalement de la tête jusqu'au bassin. Cette architecture rigide et flexible prépare l'étude des membres qui assurent la marche et la préhension.",
       "terminology": [
         {
           "term": "Squelette axial",
@@ -57,7 +57,7 @@
       "summary": "Les membres inférieurs assurent le soutien bipède tandis que les bras privilégient la dextérité.",
       "objective": "Distinguer la ceinture pelvienne, les membres supérieurs et les membres inférieurs.",
       "prerequisite": "Le squelette axial.",
-      "explanation": "Les bras servent à saisir et manipuler grâce à des articulations très mobiles comme l'épaule. Le bassin large et les membres inférieurs robustes supportent tout le poids du corps humain en station verticale.",
+      "explanation": "Autour du squelette axial s'articulent les membres supérieurs et inférieurs, formant le squelette appendiculaire. Chez l'être humain, la bipédie a libéré les bras de la fonction portante : la ceinture scapulaire (clavicule et scapula) offre une mobilité remarquable à l'épaule, et la main dotée d'un pouce opposable autorise la manipulation fine d'outils. À l'inverse, les membres inférieurs sont taillés pour la stabilité : le bassin solide relie le rachis aux fémurs, et les os longs transfèrent tout le poids vers les genoux, les chevilles et les pieds plantigrades. Entre ces segments osseux, les articulations — mobiles comme l'épaule ou le genou, semi-mobiles comme les vertèbres — transforment les os en véritables leviers.",
       "terminology": [
         {
           "term": "Bipédie",
@@ -83,7 +83,7 @@
       "summary": "Les muscles travaillent par paires antagonistes pour mouvoir le squelette et stabiliser la posture.",
       "objective": "Repérer les muscles du tronc, du diaphragme, des bras et des cuisses.",
       "prerequisite": "Membres et articulations.",
-      "explanation": "Plus de 600 muscles squelettiques tirent sur les os pour produire chaque geste. Les muscles des cuisses et du dos maintiennent la station debout, tandis que le diaphragme sépare le thorax de l'abdomen et pilote la respiration.",
+      "explanation": "Un squelette articulé ne peut ni se tenir debout ni se mouvoir sans moteur actif : c'est le rôle du système musculaire squelettique. Attachés aux os par des tendons fibreux, les muscles produisent une force en se raccourcissant. Ils fonctionnent toujours en couples coordonnés — lorsqu'un muscle fléchit une articulation, son antagoniste se relâche puis contrôle le retour. Chez l'humain debout, les muscles cervicaux et spinaux maintiennent l'axe vertical, les abdominaux gainent les viscères, les quadriceps et les fessiers stabilisent la station bipède et assurent la marche, tandis que les muscles des bras et des avant-bras orchestrent des gestes précis. Cette enveloppe motrice entoure directement les cavités thoracique et abdominale.",
       "terminology": [
         {
           "term": "Diaphragme",
@@ -161,7 +161,7 @@
       "summary": "Le système nerveux coordonne la pensée, le mouvement et la perception du monde.",
       "objective": "Identifier le cerveau, la moelle épinière, les yeux et les oreilles.",
       "prerequisite": "Le squelette axial.",
-      "explanation": "Le cerveau analyse les sensations, contrôle la pensée, la mémoire et les gestes volontaires. La moelle épinière relaie les signaux nerveux le long du dos. Les yeux captent la lumière et les oreilles assurent l'audition et l'équilibre.",
+      "explanation": "Pour coordonner les muscles, les organes internes et les perceptions du monde extérieur, le corps humain s'appuie sur le système nerveux. Son centre de commande — l'encéphale protégé par le crâne et la moelle épinière logée dans le canal vertébral — forme le système nerveux central. De là partent les nerfs périphériques qui transmettent en une fraction de seconde les signaux moteurs vers les muscles et remontent les informations sensorielles (toucher, vision, audition, odorat, goût, équilibre). Cette communication électrique rapide maintient aussi des fonctions vitales automatiques comme la respiration et le rythme cardiaque, sans intervention consciente.",
       "terminology": [
         {
           "term": "Système nerveux central",
@@ -187,7 +187,7 @@
       "summary": "Immunité, hormones et reproduction complètent l'organisation globale des 13 sous-systèmes humains.",
       "objective": "Différencier les rôles de la rate, de la thyroïde et des appareils reproducteurs.",
       "prerequisite": "Systèmes digestif et nerveux.",
-      "explanation": "Le système lymphatique défend le corps contre les infections. Les glandes endocrines (comme la thyroïde) envoient des hormones dans le sang. Enfin, les systèmes reproducteurs masculin et féminin assurent la perpétuation de l'espèce.",
+      "explanation": "À côté du système nerveux rapide, l'organisme dispose d'une régulation chimique durable : le système endocrinien. Des glandes comme l'hypophyse, la thyroïde et les surrénales libèrent des hormones dans le sang pour équilibrer la croissance, le métabolisme et la réponse au stress. Parallèlement, le système lymphatique et immunitaire (rate, thymus, ganglions lymphatiques) draine l'excès de liquide tissulaire et défend le corps contre les infections. Enfin, l'appareil reproducteur, anatomiquement distinct entre les variantes masculine et féminine, assure la continuité de l'espèce. Tous ces systèmes montrent qu'aucun organe humain ne travaille seul.",
       "terminology": [
         {
           "term": "Hormone",
@@ -213,7 +213,7 @@
       "summary": "L'architecture tricouche de la peau combine barrière chimique, élasticité mécanique et isolation thermique.",
       "objective": "Distinguer les couches cutanées et expliquer la protection kératinisée des ongles et cheveux.",
       "prerequisite": "Enveloppe du corps humain (Débutant).",
-      "explanation": "La peau comporte trois étages superposés : l'épiderme protecteur en surface, le derme riche en vaisseaux, nerfs et follicules, et l'hypoderme adipeux isolant. Les ongles et les cheveux sont des phanères riches en kératine.",
+      "explanation": "Au niveau Intermédiaire, la peau révèle une architecture stratifiée de trois plans complémentaires. En surface, l'épiderme renouvelé en continu forme une barrière kératinisée imperméable où siègent les mélanocytes protecteurs contre les rayons ultraviolets. Dessous, le derme conjonctif riche en fibres de collagène et d'élastine confère résistance et souplesse tout en hébergeant les vaisseaux sanguins, les terminaisons nerveuses, les glandes sudoripares et les follicules pileux. Plus profondément, l'hypoderme graisseux isole thermiquement le corps, amortit les chocs mécaniques et stocke des réserves énergétiques.",
       "terminology": [
         {
           "term": "Épiderme",
@@ -239,7 +239,7 @@
       "summary": "Cartilages et ligaments équilibrent mobilité et stabilité mécanique tout au long de l'axe corporel.",
       "objective": "Comparer les vertèbres cervicales, lombaires et identifier le rôle du genou.",
       "prerequisite": "Squelette axial (Débutant).",
-      "explanation": "Les vertèbres cervicales (7) privilégient la mobilité de la tête, tandis que les lombaires (5) supportent une lourde charge mécanique. Entre elles, les disques intervertébraux absorbent les chocs. Le genou stabilise la station bipède grâce à ses ménisques et ligaments.",
+      "explanation": "La colonne vertébrale humaine associe quatre courbures physiologiques (lordoses cervicale et lombaire, cyphoses thoracique et sacrée) qui fonctionnent comme un ressort vertical amortissant la marche. Entre chaque paire de vertèbres s'interposent les disques intervertébraux, formés d'un anneau fibreux résistant entourant un noyau pulpeux hydraté qui répartit les charges en compression. Plus bas, le genou constitue une articulation charnière complexe stabilisée par des ménisques amortisseurs et des ligaments croisés et collatéraux : il doit à la fois autoriser la flexion ample et supporter l'intégralité du poids corporel à l'appui.",
       "terminology": [
         {
           "term": "Disque intervertébral",
@@ -265,7 +265,7 @@
       "summary": "La précision gestuelle repose sur l'équilibre permanent entre muscles agonistes, antagonistes et stabilisateurs.",
       "objective": "Expliquer la notion de couple agoniste/antagoniste lors de la flexion du coude et du genou.",
       "prerequisite": "Grands groupes musculaires (Débutant).",
-      "explanation": "Pour effectuer un mouvement fluide, un muscle agoniste se contracte pendant que son antagoniste se relâche progressivement. Ainsi, le biceps fléchit le coude tandis que le triceps l'étend ; le quadriceps étend le genou face aux ischio-jambiers. Le diaphragme s'abaisse à l'inspiration pour créer une dépression thoracique.",
+      "explanation": "Les muscles squelettiques ne s'activent presque jamais isolément : ils s'organisent en chaînes musculaires antagonistes et synergiques. Au membre supérieur, le biceps brachial fléchit le coude tandis que le triceps brachial l'étend ; au tronc, les muscles abdominaux équilibrent l'action des muscles érecteurs du rachis pour préserver la posture droite. Entre les deux grandes cavités troncales, le diaphragme forme un dôme musculaire central : en se contractant vers le bas, il agrandit la cage thoracique pour aspirer l'air dans les poumons tout en augmentant légèrement la pression abdominale. Respiration et posture partagent donc les mêmes leviers musculaires.",
       "terminology": [
         {
           "term": "Agoniste / Antagoniste",
@@ -317,7 +317,7 @@
       "summary": "Ventilation asymétrique et organes lymphoïdes coopèrent pour oxygéner et défendre l'organisme.",
       "objective": "Distinguer les poumons droit et gauche et définir le rôle immunitaire de la rate et du thymus.",
       "prerequisite": "Cœur et poumons (Débutant).",
-      "explanation": "Le larynx et la trachée conduisent l'air jusqu'aux bronches de deux poumons asymétriques (3 lobes à droite, 2 à gauche pour laisser place au cœur). En parallèle, le thymus forme les lymphocytes T dans la jeunesse et la rate filtre le sang et élimine les globules rouges vieillissants.",
+      "explanation": "L'air inspiré emprunte une arborisation géométrique rigoureuse : nez et pharynx → larynx → trachée renforcée d'anneaux cartilagineux → bronches principales, lobaires et segmentaires → bronchioles → sacs alvéolaires où s'effectue la diffusion de l'oxygène et du CO₂. En parallèle de cette voie aérienne, le thorax abrite un acteur essentiel du système immunitaire, le thymus, qui permet la maturation des lymphocytes T dans le médiastin supérieur. Plus bas dans l'abdomen gauche, sous les dernières côtes, la rate filtre le sang, recycle les globules rouges vieillis et coordonne les réponses immunitaires circulantes.",
       "terminology": [
         {
           "term": "Rate",
@@ -343,7 +343,7 @@
       "summary": "La synergie hépato-pancréatique et la filtration rénale assurent l'homéostasie chimique du milieu intérieur.",
       "objective": "Expliquer la complémentarité foie/pancréas et le trajet rein → uretère → vessie.",
       "prerequisite": "Systèmes digestif et urinaire (Débutant).",
-      "explanation": "L'estomac débute la digestion chimique en milieu acide. Le foie produit la bile pour émulsionner les graisses tandis que le pancréas sécrète à la fois des enzymes digestives et l'insuline. Les reins épurent le plasma sanguin et évacuent l'urine via les uretères vers la vessie.",
+      "explanation": "Dans l'abdomen humain, digestion et épuration sanguine forment une chaîne continue. L'estomac en J brasse le bol alimentaire et amorce la digestion protéique en milieu acide. Le foie (le plus volumineux viscère interne) reçoit le sang portal venu de l'intestin, régule la glycémie et sécrète la bile stockée dans la vésicule biliaire ; le pancréas apporte enzymes digestives et hormones glycémiques (insuline et glucagon) vers le duodénum. Après l'absorption intestinale, les deux reins rétropéritonéaux filtrent le plasma sanguin pour excréter l'urée et ajuster précisément l'eau et les électrolytes via les uretères et la vessie.",
       "terminology": [
         {
           "term": "Pancréas",
@@ -369,7 +369,7 @@
       "summary": "Cortex, cervelet et capteurs spécialisés forment un réseau hiérarchisé de traitement de l'information.",
       "objective": "Associer les lobes cérébraux, le cervelet, l'œil et l'oreille interne à leurs fonctions.",
       "prerequisite": "Cerveau et sens (Débutant).",
-      "explanation": "Le lobe frontal planifie l'action et le langage ; le cervelet ajuste l'équilibre et la coordination motrice ; le tronc cérébral régule la respiration et le rythme cardiaque. L'œil transforme la lumière en signaux via la rétine, et l'oreille interne héberge la cochlée (audition) et le vestibule (équilibre).",
+      "explanation": "L'encéphale humain répartit ses tâches entre des régions hautement spécialisées. Les hémisphères cérébraux plissés se divisent en quatre lobes majeurs : frontal (mouvement volontaire, langage et décision), pariétal (sensibilité somatique et espace), temporal (audition et mémoire) et occipital (vision). Sous les lobes occipitaux, le cervelet règle la précision et l'équilibre des mouvements. Enfin, les organes sensoriels fins — rétine oculaire, cochlée et canaux semi-circulaires de l'oreille interne, muqueuse olfactive — convertissent la lumière, les sons et les molécules en influx nerveux interprétés par le cortex.",
       "terminology": [
         {
           "term": "Tronc cérébral",
@@ -395,7 +395,7 @@
       "summary": "Les régulations hormonales et la différenciation reproductive reposent sur des organes finement vascularisés.",
       "objective": "Identifier les glandes majeures et comparer les organes reproducteurs masculin et féminin.",
       "prerequisite": "Immunité, hormones et reproduction (Débutant).",
-      "explanation": "L'hypophyse orchestre de nombreuses glandes périphériques comme la thyroïde (métabolisme) et les surrénales (réponse au stress). Les gonades (testicules chez l'homme, ovaires chez la femme) produisent gamètes et hormones sexuelles ; chez la femme, les trompes utérines conduisent l'ovocyte vers l'utérus.",
+      "explanation": "La régulation hormonale s'organise selon des axes hiérarchisés reliant le cerveau au corps entier. L'hypothalamus commande l'hypophyse nichée sous le cerveau, qui orchestre à son tour la thyroïde cervicale (métabolisme), les glandes surrénales posées sur les reins (stress et équilibre sodé) et les gonades. En anatomie comparée humaine, les variantes masculine (testicules, prostate entourant l'urètre, canaux déférents) et féminine (ovaires, trompes utérines, utérus médian dorsal à la vessie, vagin) partagent la même logique pelvienne étroitement adossée à la vessie et au rectum.",
       "terminology": [
         {
           "term": "Hypophyse",
@@ -421,7 +421,7 @@
       "summary": "L'analyse avancée relie directement les repères osseux aux stabilisateurs ligamentaires.",
       "objective": "Identifier l'os frontal, l'atlas (C1), le manubrium sternal, le fémur et le LCA.",
       "prerequisite": "Rachis et genou (Intermédiaire).",
-      "explanation": "L'atlas (C1) soutient directement les condyles occipitaux pour le mouvement de flexion-extension de la tête. Le manubrium du sternum s'articule avec la clavicule et la première côte. Au genou, le ligament croisé antérieur (LCA) empêche le tiroir antérieur du tibia sous le fémur.",
+      "explanation": "À l'échelle ostéologique fine, la stabilité du genou illustre la synergie entre os, cartilage et ligaments. La trochlée fémorale guide le glissement de la patella (rotule), os sésamoïde qui amplifie le bras de levier du quadriceps. Entre les condyles fémoraux arrondis et le plateau tibial presque plat s'intercalent les ménisques médial et latéral, fibrocartilages en croissant répartissant les contraintes compressives. À l'intérieur de l'échancrure intercondylaire se croisent les ligaments croisés antérieur et postérieur empêchant le tiroir antéro-postérieur lors des changements de direction.",
       "terminology": [
         {
           "term": "LCA",
@@ -447,7 +447,7 @@
       "summary": "Comprendre les muscles bi-articulaires éclaire la mécanique sportive et la rééducation.",
       "objective": "Expliquer la double action du droit fémoral et du gastrocnémien.",
       "prerequisite": "Chaînes musculaires (Intermédiaire).",
-      "explanation": "Certains muscles franchissent deux articulations : le droit fémoral fléchit la hanche et étend le genou, tandis que le gastrocnémien fléchit le genou et réalise la flexion plantaire de la cheville. Le grand fessier, extenseur puissant de la hanche, caractérise la station érigée humaine.",
+      "explanation": "La myologie humaine avancée souligne l'importance des muscles bi-articulaires, qui franchissent deux articulations consécutives pour transférer l'énergie mécanique d'un segment à l'autre. Le droit fémoral (chef du quadriceps) fléchit la hanche et étend le genou ; les ischio-jambiers étendent la hanche et fléchissent le genou ; et le gastrocnémien croise à la fois le genou et la cheville. Cette architecture améliore le rendement de la marche et de la course, tout en exposant ces tendons et ventres musculaires aux lésions lorsque deux mouvements opposés sont demandés simultanément.",
       "terminology": [
         {
           "term": "Muscle bi-articulaire",
@@ -499,7 +499,7 @@
       "summary": "Structures profondes et grands nerfs unissent perception, mémoire et régulation viscérale autonome.",
       "objective": "Définir les fonctions de l'hippocampe, du thalamus, du nerf vague (X) et du nerf sciatique.",
       "prerequisite": "Lobes cérébraux et cervelet (Intermédiaire).",
-      "explanation": "Le thalamus trie presque toutes les informations sensorielles avant le cortex. L'hippocampe consolide la mémoire déclarative et spatiale. Le bulbe rachidien contrôle les automatismes vitaux tandis que le nerf vague (X) porte la majeure partie de l'innervation parasympathique viscérale.",
+      "explanation": "En profondeur sous le néocortex s'articulent les noyaux gris et circuits vitaux du cerveau humain. Le thalamus agit comme une gare de relais filtrant presque toutes les informations sensorielles avant leur projection corticale. Dans la face médiale du lobe temporal, l'hippocampe orchestre la consolidation des souvenirs spatiaux et épisodiques. Plus bas, le tronc cérébral donne naissance aux nerfs crâniens, dont le nerf vague (X), principale autoroute parasympathique qui descend dans le cou, le thorax et l'abdomen pour ralentir le cœur et stimuler la motricité digestive.",
       "terminology": [
         {
           "term": "Nerf vague (X)",
@@ -525,7 +525,7 @@
       "summary": "Le carrefour duodénal coordonne la digestion enzymatique et lipidique à la sortie gastrique.",
       "objective": "Expliquer la convergence biliaire et pancréatique dans le duodénum.",
       "prerequisite": "Estomac, foie et pancréas (Intermédiaire).",
-      "explanation": "La vésicule biliaire concentre et stocke la bile produite par le foie avant de la libérer dans le duodénum, où débouche aussi le suc pancréatique. Au thorax, les lobes supérieurs des poumons droit et gauche se distinguent nettement par leurs scissures et leurs pédicules bronchiques.",
+      "explanation": "Le carrefour duodéno-pancréatique constitue un nœud anatomique et clinique majeur. Encastrée dans la concavité du duodénum, la tête du pancréas est traversée par le canal cholédoque venu du foie et de la vésicule biliaire ; leur réunion à l'ampoule hépatopancréatique (papille duodénale majeure) contrôle l'arrivée coordonnée de la bile et des enzymes pancréatiques. Dans le thorax au-dessus du diaphragme, les poumons présentent une asymétrie fonctionnelle nette : trois lobes à droite et deux lobes à gauche, creusés par l'incisure cardiaque pour ménager la place de l'apex du cœur.",
       "terminology": [
         {
           "term": "Duodénum",
@@ -551,7 +551,7 @@
       "summary": "Glandes intracrâniennes, cervicales et rétropéritonéales pilotent rythme biologique, stress et métabolisme.",
       "objective": "Distinguer l'adénohypophyse de la neurohypophyse et situer la glande pinéale.",
       "prerequisite": "Axes endocriniens (Intermédiaire).",
-      "explanation": "L'adénohypophyse (lobe antérieur) synthétise ses propres hormones sous contrôle hypothalamique, tandis que la neurohypophyse libère l'ocytocine et l'ADH produites dans l'hypothalamus. La glande pinéale sécrète la mélatonine liée au cycle veille-sommeil, et les glandes surrénales coiffent les pôles supérieurs des reins.",
+      "explanation": "Le réseau neuro-endocrinien et immunitaire réunit des structures petites mais physiologiquement décisives. Logée dans la selle turcique sous l'encéphale, l'adénohypophyse contrôle les grandes glandes périphériques ; en arrière du diencéphale, la glande pinéale sécrète la mélatonine régulant le cycle veille–sommeil ; au cou, la thyroïde module la dépense énergétique ; et au pôle supérieur de chaque rein, les glandes surrénales produisent cortisol, aldostérone et catécholamines. En parallèle, la rate dans l'hypochondre gauche assure l'épuration sanguine et la surveillance immunitaire.",
       "terminology": [
         {
           "term": "Adénohypophyse",
@@ -577,7 +577,7 @@
       "summary": "La coupe sagittale pelvienne éclaire les rapports précis entre appareils urinaire et reproducteur.",
       "objective": "Identifier les organes reproducteurs profonds et externes des deux variantes humaines.",
       "prerequisite": "Anatomie reproductive comparée (Intermédiaire).",
-      "explanation": "Chez l'homme, les testicules assurent la spermatogenèse et la prostate entoure l'urètre initial pour enrichir le liquide séminal. Chez la femme, l'utérus s'ouvre par le col dans le vagin ; les trompes utérines captent l'ovocyte au niveau des ovaires et la vulve forme les organes génitaux externes.",
+      "explanation": "L'anatomie reproductive avancée met en évidence des rapports pelviens précis essentiels en clinique. Chez l'homme, les testicules logés dans le scrotum produisent spermatozoïdes et testostérone ; les conduits déférents contournent la vessie jusqu'aux vésicules séminales et à la prostate, qui encercle l'urètre prostatique sous le col vésical. Chez la femme, les ovaires latéraux libèrent les ovocytes captés par les pavillons des trompes utérines vers l'utérus antéversé situé entre la vessie en avant et le rectum en arrière, soutenu par le plancher pelvien.",
       "terminology": [
         {
           "term": "Prostate",
@@ -603,7 +603,7 @@
       "summary": "L'anatomie intégrée démontre l'unité fonctionnelle du corps humain.",
       "objective": "Relier vascularisation thoracique, commande autonome et perception auditive.",
       "prerequisite": "Parcours Avancé complet.",
-      "explanation": "Lors d'une inspiration profonde et d'une variation de pression artérielle, les barorécepteurs de la crosse aortique informent le tronc cérébral qui ajuste le cœur via le nerf vague (X). Simultanément, la cochlée transforme les vibrations sonores transmises par l'oreille moyenne en influx auditifs.",
+      "explanation": "Ce défi final illustre comment des systèmes distincts coopèrent en temps réel. Lorsque la pression artérielle chute brutalement en se levant, des barorécepteurs situés dans l'arc aortique et les sinus carotidiens alertent instantanément le tronc cérébral ; celui-ci freine le nerf vague et active le système sympathique pour accélérer le cœur et resserrer les vaisseaux, maintenant ainsi la perfusion du cerveau et des organes de l'audition et de l'équilibre. Cette boucle complète couronne l'intégration anatomique et physiologique de Homo sapiens.",
       "terminology": [
         {
           "term": "Barorécepteur",
@@ -629,7 +629,7 @@
       "summary": "Comprendre comment les muscles cervicaux et ceux de la jambe maintiennent l’équilibre debout.",
       "objective": "Associer le bassin, les muscles du cou et ceux du mollet au maintien de la posture verticale.",
       "prerequisite": "Avoir parcouru la leçon sur les grands groupes musculaires humains.",
-      "explanation": "Chez l’être humain bipède, la tête repose en équilibre au sommet de la colonne vertébrale grâce aux muscles du cou. En bas, le bassin transmet le poids vers les membres inférieurs et les muscles de la jambe et du pied propulsent chaque pas tout en stabilisant la cheville.",
+      "explanation": "La station verticale humaine transforme simultanément le sommet et la base du corps. Au sommet, le crâne repose en équilibre sur le haut de la colonne cervicale grâce au foramen magnum centré sous la boîte crânienne, réduisant l'effort permanent des muscles de la nuque. En bas, le membre inférieur déploie une puissance exceptionnelle : le grand fessier (gluteus maximus) maintient le tronc redressé, le quadriceps fémoral verrouille le genou et le triceps sural (mollet) soulève le talon pour propulser la marche bipède. Cet alignement vertical économise l'énergie sur de longues distances.",
       "terminology": [
         {
           "term": "Bipédie",
@@ -655,7 +655,7 @@
       "summary": "Découvrir comment les grands vaisseaux alimentent les organes sensoriels de la tête.",
       "objective": "Repérer les grands vaisseaux sanguins, l’œil et l’oreille dans le corps humain.",
       "prerequisite": "Connaître le rôle du cœur et du cerveau.",
-      "explanation": "Les artères acheminent le sang riche en oxygène depuis le cœur vers le cerveau, les yeux et les oreilles, tandis que les veines le ramènent. L’œil transforme la lumière en signaux nerveux pour la vision ; l’oreille capte les sons et renseigne aussi le cerveau sur l’équilibre.",
+      "explanation": "Cette leçon relie le transport interne aux deux sens humains les plus sollicités pour explorer l'environnement. Les gros vaisseaux — l'aorte distribuant le sang oxygéné et les veines caves le ramenant au cœur — assurent un flux sanguin constant vers la tête malgré la gravité verticale. Cet approvisionnement soutient l'activité intense des yeux, organes de la vision stéréoscopique et des couleurs logés dans les orbites, ainsi que celle des oreilles qui captent les ondes sonores et hébergent les organes de l'équilibre. Toute chute de pression artérielle vers la tête se traduit immédiatement par un vertige, soulignant l'étroite dépendance des sens envers la circulation.",
       "terminology": [
         {
           "term": "Artère",
@@ -681,7 +681,7 @@
       "summary": "Analyser le compromis entre mobilité et stabilité dans deux grandes articulations sphéroïdes.",
       "objective": "Comparer l’articulation de l’épaule et celle de la hanche et situer la moelle épinière dans le canal vertébral.",
       "prerequisite": "Avoir étudié le squelette axial et les grandes articulations.",
-      "explanation": "L’épaule et la hanche sont toutes deux des énarthroses, mais leurs fonctions divergent : l’épaule privilégie une amplitude maximale pour la manipulation, au prix d’une moindre stabilité osseuse. La hanche, emboîtée profondément dans l’os coxal, supporte tout le poids du tronc lors de la marche. En arrière, la moelle épinière traverse le canal vertébral.",
+      "explanation": "L'opposition fonctionnelle entre l'épaule et la hanche résume la biomécanique humaine. L'articulation de l'épaule (gléno-humérale) privilégie une mobilité exceptionnelle grâce à une cavité glénoïde peu profonde, au prix d'une stabilité dépendante des muscles de la coiffe des rotateurs. À l'inverse, la hanche (coxo-fémorale) emboîte profondément la tête fémorale dans l'acétabulum pour privilégier la solidité portante pendant la marche bipède. Au centre du tronc, les arcs vertébraux superposés constituent enfin un étui protecteur rigide tout autour de la moelle épinière et des racines nerveuses.",
       "terminology": [
         {
           "term": "Énarthrose",
@@ -707,7 +707,7 @@
       "summary": "Relier les trois circuits vasculaires centraux du thorax à l’évacuation rénale.",
       "objective": "Différencier artères coronaires, vaisseaux pulmonaires et veines caves, puis tracer l’écoulement urinaire.",
       "prerequisite": "Maîtriser les quatre cavités cardiaques.",
-      "explanation": "Le myocarde reçoit son propre sang oxygéné par les artères coronaires. Les veines caves ramènent le sang veineux systémique à l’atrium droit, puis les vaisseaux pulmonaires assurent les échanges gazeux dans les poumons. Dans l’abdomen, les bassinets et uretères conduisent l’urine filtrée vers la vessie.",
+      "explanation": "Même le cœur a besoin de ses propres artères pour se nourrir : les artères coronaires naissent juste au-dessus de la valve aortique pour irriguer le myocarde exigeant en oxygène. Le circuit pulmonaire amène ensuite le sang veineux du ventricule droit aux poumons via le tronc pulmonaire avant son retour vers l'atrium gauche. En aval sur le circuit systémique, les reins reçoivent une fraction remarquable du débit cardiaque afin d'assurer la filtration glomérulaire constante, conduisant l'urine formée à travers les uretères jusqu'à la vessie et l'urètre.",
       "terminology": [
         {
           "term": "Circulation coronaire",
@@ -733,7 +733,7 @@
       "summary": "Étudier la disposition anatomique de la veine porte, de la trachée, de l’œsophage et du tronc pulmonaire.",
       "objective": "Identifier les rapports médiastinaux de la trachée et de l’œsophage et expliquer la fonction de la veine porte hépatique.",
       "prerequisite": "Maîtriser les organes digestifs, respiratoires et cardiovasculaires intermédiaires.",
-      "explanation": "La veine porte hépatique collecte le sang veineux riche en nutriments provenant du tube digestif et de la rate pour le conduire au foie avant la veine cave inférieure. Dans le médiastin, la trachée se situe immédiatement en avant de l’œsophage, tandis que le tronc pulmonaire émerge du ventricule droit vers les artères pulmonaires.",
+      "explanation": "Deux grands carrefours vasculaires dominent la physiologie interne humaine. Dans l'abdomen, le système porte hépatique collecte tout le sang veineux issu de l'estomac, de l'intestin, du pancréas et de la rate pour le diriger vers les sinusoïdes du foie avant son retour à la veine cave inférieure : le foie inspecte et transforme ainsi chaque nutriment ou toxine absorbé avant sa diffusion systémique. Dans le thorax, le médiastin rassemble cœur, crosse aortique, veine cave supérieure, trachée, œsophage et nerfs phréniques et vagues dans un espace étroitement solidaire.",
       "terminology": [
         {
           "term": "Système porte",
@@ -759,7 +759,7 @@
       "summary": "Intégrer la lecture en trois plans de coupe pour localiser des structures profondes variées.",
       "objective": "Localiser avec précision le corps calleux, le nerf optique (II), le tendon calcanéen et l’uretère grâce aux plans sagittal et axial.",
       "prerequisite": "Maîtriser la navigation par plans de coupe et les 13 sous-systèmes humains.",
-      "explanation": "En clinique et en imagerie (IRM, scanner), les repères se lisent en coupes : le corps calleux relie les deux hémisphères cérébraux sur la ligne médiane ; le nerf optique (II) émerge en arrière du globe oculaire ; l’uretère descend en rétropéritonéal vers la vessie ; le tendon calcanéen transmet la force du triceps sural au calcanéus.",
+      "explanation": "La lecture en coupe anatomique (sagittale, coronale ou axiale) forme le langage quotidien de l'imagerie médicale moderne. En coupe axiale du thorax, on repère d'avant en arrière le sternum, le cœur au centre-gauche entouré des poumons, l'aorte descendante et l'œsophage juste devant la vertèbre. En coupe abdominale, le foie occupe l'hypochondre droit, l'estomac et la rate le côté gauche, tandis que les reins se plaquent contre la paroi postérieure. Relier ces coupes aux plans de coupe interactifs ancre une maîtrise clinique durable.",
       "terminology": [
         {
           "term": "Commissure interhémisphérique",

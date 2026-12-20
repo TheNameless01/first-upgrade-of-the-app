@@ -17,15 +17,17 @@
   2. `src/viewer/glbLoader.ts` & `src/viewer/AnatomyViewerEngine.ts`: Tagged/disposed `ownedByGlbLoader` fallback materials in `clearActiveSpecies()`, split `syncTimerId` from `frameId`, and cleared stale `hoveredStructureId` in `setLearningLevel()`.
   3. `src/components/SettingsView.tsx`: Added `.catch()` handlers around async validation for offline resilience.
   4. `public/sw.js`: Switched HTML navigations to network-first with cached `/index.html` fallback (still precaches only shell + Draco + Dog GLBs; other species/chunks cache lazily after first online visit).
-- **Session 11 Educational Transformation Summary** (`PROJECT_MEMORY/EDUCATIONAL_CONTENT/` & `PROJECT_SKILLS/EDUCATIONAL_CONTENT/`):
-  1. Built `scripts/audit-educational-content.mjs` (`--strict` gate + scientific allowlist); reduced learner-facing technical-leak candidates from **833 → 0** across all 22 FR/AR locale files.
-  2. Stripped raw enums (`ct-reconstructed`, `veterinary-verified`, `educational-schematic`), 156 `(modèle Z-Anatomy)` tags from `fr/human_anatomy.json`, and software/source/triangle/mesh/cache jargon from `common.json`, `anatomy.json`, and all 14 `*_learning.json` packs. Localized validation badges in `src/components/SettingsView.tsx`.
-  3. Added verified academic textbook/nomenclature references to **210 / 210 lessons (100%)** in both FR and AR (replacing raw `'z-anatomy'`/`'bodyparts3d'` labels in Human).
-  4. Deeply rewrote **12 flagship lessons × 2 languages = 24 entries** (`human`, `salmon`, `dog`), **10 creature profiles**, and **9 key veterinary structure descriptions**.
-  5. Created **11 reusable educational skills** (`PROJECT_SKILLS/EDUCATIONAL_CONTENT/09_`–`19_`) and **10 educational memory docs** (`PROJECT_MEMORY/EDUCATIONAL_CONTENT/`).
+- **Session 11 Educational Transformation Summary — Completed** (`PROJECT_MEMORY/EDUCATIONAL_CONTENT/` & `PROJECT_SKILLS/EDUCATIONAL_CONTENT/`):
+  1. Built `scripts/audit-educational-content.mjs` (`--strict` gate + scientific allowlist); reduced learner-facing technical-leak candidates from **833 → 0**, plus removed **23 additional subtle source/scan strings** across anatomy, education, and learning JSONs (`0` remaining).
+  2. Stripped raw enums, 156 `(modèle Z-Anatomy)` tags, and software/source/triangle/mesh/cache jargon; localized validation badges in `src/components/SettingsView.tsx`.
+  3. Added verified academic textbook/nomenclature references to **210 / 210 lessons (100%)** in both FR and AR.
+  4. **210 / 210 lessons in BOTH FR & AR (420 entries)** rewritten/enriched with cohesive storytelling, species specificity, and 3-level continuity (Cow `844/551`, Horse `761/417`, Cat `644/357`, Human `682/336`, Dog `614/288`, Salmon `589/286`, Frog `572/217` avg chars).
+  5. **90 / 90 missing quiz `genericWrongFeedback` entries completed** in both FR and AR (Cow `+20`, Horse `+19`, Dog `+18`, Salmon `+18`, Cat `+15`) → **`216/216` (100%) complete**, with 100% FR/AR ID parity and 4 FR/AR proofread typos fixed.
+  6. Created **11 reusable educational skills** (`PROJECT_SKILLS/EDUCATIONAL_CONTENT/09_`–`19_`) and **10 educational memory docs** (`PROJECT_MEMORY/EDUCATIONAL_CONTENT/`).
 - **Unresolved / Known Limits**:
-  - **186 lessons/lang** are cleaned & referenced but still await deep storytelling rewrites (priority: Cow, Horse, Cat).
-  - **90 quizzes** lack `genericWrongFeedback` (`cow` 20, `horse` 19, `dog` 18, `salmon` 18, `cat` 15); distractors across all 216 quizzes await systematic academic audit.
+  - Arabic explanations are concise relative to French on **Frog** (`AR/FR 0.38`) and **Dog/Salmon/Human** (`0.47–0.49`) — optional future expansion toward `0.55–0.65`.
+  - Non-leaked individual structure descriptions (`anatomy.json` / `human_anatomy.json`) and MCQ distractors await optional editorial review; no Chromium/Playwright browser exists for live WebGL/RTL visual QA.
+  - **Container Snapshot Blocker (Pre-Existing)**: Four Human paths (`src/anatomy/humanMacroSpecs.ts`, `src/viewer/humanSupplementBuilder.ts`, `src/assets/images/human_anatomy_plate_1797676140197.jpg`, `public/models/human/`) are absent from the mounted workspace snapshot, causing `tsc`, Vite build, and `validate-content.mjs` to fail until restored. None were modified during Session 11 content edits.
   - `dist/assets/draco_decoder-fzg4nYZr.js` (`702.5 KB`) is also emitted alongside `public/draco/` (low-priority follow-up).
   - Non-Dog GLBs (`37.77 MiB`) and unvisited lazy JS chunks require one prior online load before offline use.
   - No Chromium/Playwright binary exists in `/app/applet` — live FPS, FCP/LCP, draw calls, Draco WASM decode timing, and WebGL VRAM remain `unavailable`.

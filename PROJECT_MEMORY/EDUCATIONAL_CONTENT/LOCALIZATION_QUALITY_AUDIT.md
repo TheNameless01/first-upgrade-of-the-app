@@ -1,36 +1,29 @@
 # Localization Quality Audit — French (LTR) & Arabic (RTL)
 
-*Session 11 audit covering `src/i18n/locales/fr/` (11 files), `src/i18n/locales/ar/` (11 files), and learner-facing UI microcopy in `src/components/`.*
+*Updated 2026-12-20 following the Session 11 completion pass across all 22 FR/AR locale files.*
 
-## 1. Structural & Technical-Leak Parity
-- **22/22 JSON files** parse cleanly and pass `node scripts/audit-educational-content.mjs --strict` (**0** leaks in FR, **0** leaks in AR).
-- **`ar/human_anatomy.json`**: Audited cleanly with **0** technical-leak candidates (previously cleaned in Session 8 with 0 regex corruptions and 28 AR bronchus fixes).
-- **`fr/human_anatomy.json`**: **156** `(modèle Z-Anatomy)` source tags removed while preserving legitimate anatomical terms (`nœud lymphatique`, `nœud sinusal`, `triangles cervicaux`).
-- **`fr/common.json` & `ar/common.json`**: Rewrote technical `settings.*`, `explorer.*`, `performanceProfile`, `availability`, `accuracy`, `library`, and `detail` labels into natural, learner-facing French and Modern Standard Arabic.
-- **`src/components/SettingsView.tsx`**: Localized previously hardcoded English validation labels (`PASS`/`FAIL` → `Conforme`/`À vérifier` in FR, `محتوى متسق`/`يتطلب مراجعة` in AR; plus `Creatures`/`Structures`/`Assets`/`Errors`/`Warnings`).
+## 1. Parity & Technical-Leak Status
+- **22/22 JSON files** parse cleanly, maintain **100% FR/AR ID parity** (`210` lessons, `216` quizzes), pass `node scripts/audit-educational-content.mjs --strict` (**0** candidates), and pass the Session 11 subtle-leak check (**0** remaining `scan`/`مسح CT`/`29,952 مثلثاً`/`shiftstudio`/`Édimbourg` leaks).
+- **Editorial proofread catches fixed**: `ressort articulated → ressort articulé` (`fr/cat_learning.json`), `capillaire mammaires → capillaires mammaires` (`fr/cow_learning.json`), `épuration sanguines → épuration sanguine` (`fr/human_learning.json`), and `تربط هذه الدرس → يربط هذا الدرس` (`ar/human_learning.json`).
 
-## 2. False-Positive Prevention in Automated Audit
-During `scripts/audit-educational-content.mjs` development, scientific FR/AR expressions were protected via context-aware boundaries and an explicit allowlist:
-- French `"vite"` (fast) vs case-sensitive `"Vite"` (build tool).
-- French `"tris"` inside `"maîtrisé"` (mastered) via word boundaries.
-- Legitimate terms: `"polygone de Willis"`, `"corps de Nissl"`, `"triangles cervicaux"`, `"triangle de Scarpa"`, `"nœud lymphatique"`, `"nœud sinusal"`.
-- Arabic `"معرفة"` (knowledge) and `"مثلث"` (triangular anatomical shapes such as scapula).
+## 2. Final FR vs AR Explanation Length Ratios (All 30 Lessons per Species)
 
-## 3. Depth & Equivalence Observations
-- **Current FR vs AR average explanation length** (all 30 lessons per species):
-  - Human: `384` FR / `254` AR chars (ratio `0.66`, normal for concise Arabic script).
-  - Frog: `316` FR / `208` AR chars (`0.66`).
-  - Cat: `233` FR / `157` AR chars (`0.67`).
-  - Horse: `200` FR / `135` AR chars (`0.68`).
-  - Cow: `175` FR / `115` AR chars (`0.66`).
-  - Dog: `246` FR / `143` AR chars (`0.58`).
-  - Salmon: `231` FR / `139` AR chars (`0.60`).
-- **Interpretation**: FR/AR ratios are consistent (`0.58–0.68`, reflecting Arabic morphological density). Where `dog` and `salmon` sit slightly lower (`0.58–0.60`), future deep-rewrite sessions should expand concise AR explanations alongside the remaining FR lessons.
+| Species | FR Avg Chars | AR Avg Chars | AR/FR Ratio | Assessment |
+| --- | ---: | ---: | ---: | --- |
+| **Cow** | 844 | 551 | **0.65** | Balanced academic parity |
+| **Horse** | 761 | 417 | **0.55** | Strong parity (concise Arabic) |
+| **Cat** | 644 | 357 | **0.55** | Strong parity (concise Arabic) |
+| **Human** | 682 | 336 | **0.49** | Accurate, slightly tighter AR |
+| **Salmon** | 589 | 286 | **0.49** | Accurate, slightly tighter AR |
+| **Dog** | 614 | 288 | **0.47** | Accurate, slightly tighter AR |
+| **Frog** | 572 | 217 | **0.38** | Scientifically accurate; prime candidate for fuller AR prose expansion |
 
-## 4. Remaining Localization Priorities
-1. Deep FR/AR prose alignment for **Cow**, **Horse**, and **Cat** (all 30 lessons each), then the remaining **26** lessons each of **Human**, **Dog**, and **Salmon**.
-2. Author localized `genericWrongFeedback` in **both FR and AR** for the **90** quizzes missing it (`cow` 20, `horse` 19, `dog` 18, `salmon` 18, `cat` 15).
-3. Perform visual RTL browser verification (punctuation, Latin `<bdi>` species names, badge alignment, and leader lines) once desktop browser access is available.
+## 3. Quiz Feedback Parity
+- **216 / 216** quizzes in **both French and Arabic** now include instructive `correctFeedback` and `genericWrongFeedback` explaining the underlying anatomical concept and avoiding `"Try again"` filler.
+
+## 4. Remaining Priorities
+1. Optional Arabic prose expansion for **Frog**, **Dog**, **Salmon**, and **Human** to raise AR/FR ratios toward `0.55–0.65`.
+2. Desktop browser RTL visual verification (punctuation, `<bdi>` Latin species names, leader lines, badges) once Chromium/WebGL browser QA is available.
 
 ## 5. Related Documents
 - `PROJECT_MEMORY/EDUCATIONAL_CONTENT/ANATOMICAL_TERMINOLOGY_STANDARD.md`

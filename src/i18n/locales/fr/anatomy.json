@@ -2315,22 +2315,22 @@
       "name": "Ossa carpi (carpe)",
       "location": "Articulation du « genou » antérieur.",
       "function": "Six os courts répartis en deux rangées.",
-      "importance": "Complété via scans de wapiti (même formule ruminante).",
+      "importance": "Conforme à la formule carpienne classique des ruminants (six os en deux rangées).",
       "levels": {
         "beginner": "Ossa carpi (carpe) : Six os courts répartis en deux rangées.",
         "intermediate": "Ossa carpi (carpe) — Articulation du « genou » antérieur. Six os courts répartis en deux rangées.",
-        "advanced": "Ossa carpi (carpe) (Ossa carpi) — Articulation du « genou » antérieur. Six os courts répartis en deux rangées. Complété via scans de wapiti (même formule ruminante)."
+        "advanced": "Ossa carpi (carpe) (Ossa carpi) — Articulation du « genou » antérieur. Six os courts répartis en deux rangées. Conforme à la formule carpienne classique des ruminants (six os en deux rangées)."
       }
     },
     "cow-skel-metacarpus": {
       "name": "Métacarpe fusionné (canon III–IV)",
       "location": "Entre le carpe et le boulet antérieur.",
       "function": "Colonne osseuse rigide caractéristique des artiodactyles.",
-      "importance": "Scan issu d’un bœuf adulte (PRINMA).",
+      "importance": "Représente le canon fusionné III–IV typique des bovins adultes.",
       "levels": {
         "beginner": "Métacarpe fusionné (canon III–IV) : Colonne osseuse rigide caractéristique des artiodactyles.",
         "intermediate": "Métacarpe fusionné (canon III–IV) — Entre le carpe et le boulet antérieur. Colonne osseuse rigide caractéristique des artiodactyles.",
-        "advanced": "Métacarpe fusionné (canon III–IV) (Os metacarpale III et IV (canon)) — Entre le carpe et le boulet antérieur. Colonne osseuse rigide caractéristique des artiodactyles. Scan issu d’un bœuf adulte (PRINMA)."
+        "advanced": "Métacarpe fusionné (canon III–IV) (Os metacarpale III et IV (canon)) — Entre le carpe et le boulet antérieur. Colonne osseuse rigide caractéristique des artiodactyles. Représente le canon fusionné III–IV typique des bovins adultes."
       }
     },
     "cow-skel-phalanges-thoracic": {
@@ -3162,22 +3162,22 @@
       "name": "Cornes",
       "location": "Sommet du crâne frontal.",
       "function": "Étui kératinisé recouvrant les processus cornus.",
-      "importance": "La corne droite scannée est dupliquée par symétrie à gauche.",
+      "importance": "Étui corné symétrique prolongeant les processus cornus du crâne frontal.",
       "levels": {
         "beginner": "Cornes : Étui kératinisé recouvrant les processus cornus.",
         "intermediate": "Cornes — Sommet du crâne frontal. Étui kératinisé recouvrant les processus cornus.",
-        "advanced": "Cornes (Cornua) — Sommet du crâne frontal. Étui kératinisé recouvrant les processus cornus. La corne droite scannée est dupliquée par symétrie à gauche."
+        "advanced": "Cornes (Cornua) — Sommet du crâne frontal. Étui kératinisé recouvrant les processus cornus. Étui corné symétrique prolongeant les processus cornus du crâne frontal."
       }
     },
     "cow-skin-hooves": {
       "name": "Sabots (onglons)",
       "location": "Extrémité distale des quatre membres.",
       "function": "Protègent les phalanges et assurent l’adhérence.",
-      "importance": "Les deux onglons ne sont pas fendus dans le scan source.",
+      "importance": "Chez le bovin vivant, chaque pied repose sur deux onglons distincts (doigts III et IV).",
       "levels": {
         "beginner": "Sabots (onglons) : Protègent les phalanges et assurent l’adhérence.",
         "intermediate": "Sabots (onglons) — Extrémité distale des quatre membres. Protègent les phalanges et assurent l’adhérence.",
-        "advanced": "Sabots (onglons) (Ungulae (bi-ongulées)) — Extrémité distale des quatre membres. Protègent les phalanges et assurent l’adhérence. Les deux onglons ne sont pas fendus dans le scan source."
+        "advanced": "Sabots (onglons) (Ungulae (bi-ongulées)) — Extrémité distale des quatre membres. Protègent les phalanges et assurent l’adhérence. Chez le bovin vivant, chaque pied repose sur deux onglons distincts (doigts III et IV)."
       }
     },
     "horse-skel-skull": {

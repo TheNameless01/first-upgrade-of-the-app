@@ -2,9 +2,9 @@
   "lessons": {
     "horse-beg-discover": {
       "title": "Découvrir le cheval domestique",
-      "objective": "Reconnaître la morphologie externe du cheval (Equus caballus) et son adaptation à la course : silhouette élancée et sabots uniques.",
+      "objective": "Identifier la morphologie externe du cheval domestique (Equus caballus) et comprendre comment sa silhouette reflète l'adaptation à la course.",
       "prerequisite": "Aucune connaissance préalable requise.",
-      "explanation": "Le cheval domestique est un grand mammifère herbivore non ruminant (périssodactyle) bâti pour la vitesse et l'endurance. Chaque membre repose sur un seul doigt fonctionnel protégé par un sabot corné massif.",
+      "explanation": "Le cheval domestique (Equus caballus) est un grand mammifère herbivore périssodactyle façonné pour la vitesse et l'endurance. Sa tête allongée et légère prolonge une encolure souple qui sert de balancier pendant le galop. Son thorax profond ménage un volume considérable au cœur et aux poumons, véritables moteurs de l'effort athlétique. En arrière, le tronc arrondi loge un intestin postérieur volumineux indispensable à la digestion des fibres végétales. Enfin, ses quatre membres élancés concentrent la masse musculaire près du tronc et s'achèvent chacune sur un sabot unique corné. Observer d'abord ces proportions externes éclaire immédiatement l'architecture du squelette, des muscles et des viscères équins.",
       "terminology": [
         {
           "term": "Equus caballus",
@@ -15,7 +15,7 @@
           "definition": "Animal marchant sur un seul sabot par membre (doigt III)."
         }
       ],
-      "example": "Observez le profil externe : l'absence de cornes, le poitrail profond et les quatre sabots uniques distinguent aussitôt le cheval des bovins.",
+      "example": "Examinez le modèle de profil : repérez la longueur de l'encolure, la profondeur du thorax derrière le coude et la finesse des extrémités des membres reposant sur un seul sabot.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -24,9 +24,9 @@
     },
     "horse-beg-skeleton": {
       "title": "Introduction au squelette équin",
-      "objective": "Identifier les cinq grands ensembles osseux du cheval : crâne, colonne vertébrale, cage thoracique, membres antérieurs et bassin.",
+      "objective": "Repérer les grands ensembles osseux équins et relier la longueur des membres distaux à la foulée rapide.",
       "prerequisite": "Découvrir le cheval domestique.",
-      "explanation": "Le squelette équin agit comme un pont élastique rigide qui transmet la propulsion des postérieurs vers l'avant. Il possède 18 paires de côtes, une longue encolure et des membres inférieurs affinés.",
+      "explanation": "Sous la silhouette élégante du cheval se cache une charpente osseuse remarquablement spécialisée. L'axe central associe un crâne long — abritant de puissantes dents broyeuses adaptées à l'herbe —, une colonne vertébrale rigide sur le dos pour transmettre l'impulsion des membres postérieurs, et une vaste cage thoracique composée de dix-huit paires de côtes. Les membres équins illustrent un principe mécanique fondamental : en allongeant les segments distaux (canon et phalanges) et en réduisant le nombre de doigts à un seul rayon porteur, l'animal augmente la longueur de sa foulée tout en allégeant l'extrémité qui oscille vite à chaque pas. Ces os fournissent désormais les leviers exacts sur lesquels s'ancrent les muscles propulseurs.",
       "terminology": [
         {
           "term": "Columna vertebralis",
@@ -37,7 +37,7 @@
           "definition": "Enceinte de 18 paires de côtes protégeant le cœur et les poumons."
         }
       ],
-      "example": "Comparez le nombre de côtes du cheval (18 paires) avec celui de la vache (13 paires) dans le squelette.",
+      "example": "Sélectionnez successivement le crâne, la colonne thoracolombaire, la cage costale et les os canons des membres pour suivre l'axe de transmission des forces.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -46,9 +46,9 @@
     },
     "horse-beg-muscles": {
       "title": "Les grands groupes musculaires",
-      "objective": "Repérer les masses musculaires majeures de l'encolure, du tronc, des épaules et de la croupe.",
+      "objective": "Identifier les masses musculaires proximales de l'encolure, de l'épaule et de la croupe qui propulsent le cheval.",
       "prerequisite": "Introduction au squelette équin.",
-      "explanation": "La puissance du galop vient surtout de la musculature proximale (croupe et épaules). Les parties basses des membres sont allégées et dominées par des tendons longs servant de ressorts.",
+      "explanation": "Pour courir vite sans gaspiller d'énergie, le cheval concentre la quasi-totalité de ses muscles puissants près du tronc. Les muscles de l'encolure équilibrent et abaissent la tête ; ceux de l'épaule et du poitrail suspendent et déplacent le membre antérieur, car le cheval est dépourvu de clavicule osseuse ; et les masses volumineuses de la croupe et de la cuisse agissent comme le principal moteur de propulsion vers l'avant. À l'inverse, en dessous du genou (carpe) et du jarret (tarse), les membres ne contiennent pratiquement plus de ventres musculaires : ils sont prolongés par de longs tendons solides et légers qui transmettent l'effort jusqu'au sabot comme des câbles élastiques. Cette organisation prépare directement l'étude de l'appareil de soutien au niveau Intermédiaire.",
       "terminology": [
         {
           "term": "Appareil de soutien",
@@ -59,7 +59,7 @@
           "definition": "Cloison musculaire séparant le thorax de l'abdomen."
         }
       ],
-      "example": "Observez comment le volume musculaire diminue brusquement sous le genou (carpe) et le jarret (tarse).",
+      "example": "Comparez l'épaisseur musculaire de la croupe et de l'épaule avec la finesse des régions inférieures du membre où seuls les os et les tendons assurent le mouvement.",
       "limitationNote": "Les muscles et tendons 3D sont modélisés de façon schématique sur les repères osseux équins.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
@@ -69,9 +69,9 @@
     },
     "horse-beg-organs": {
       "title": "Découvrir les organes internes",
-      "objective": "Localiser le cœur, les poumons, le foie, l'estomac simple et le grand côlon dans le tronc du cheval.",
+      "objective": "Localiser les deux grandes cavités viscérales du cheval et situer cœur, poumons, estomac, intestins et foie.",
       "prerequisite": "Les grands groupes musculaires.",
-      "explanation": "Le thorax loge un cœur très volumineux et de grands poumons. L'abdomen contient un petit estomac simple suivi d'un intestin postérieur immense (cæcum et grand côlon) dédié à la fermentation des fibres.",
+      "explanation": "En masquant la peau, les muscles et les côtes, les organes vitaux du cheval apparaissent répartis de part et d'autre du diaphragme. Dans le thorax antérieur résident les organes cardiorespiratoires de haute capacité : deux grands poumons encadrant un cœur volumineux adapté à l'effort soutenu. Dans l'abdomen postérieur, la disposition est tout autre que chez la vache : au lieu d'un rumen géant à gauche, le cheval possède un estomac simple relativement petit placé haut sous le diaphragme, suivi d'un long intestin grêle et surtout d'un immense gros intestin (cæcum et grand côlon) qui occupe la majorité de la cavité abdominale. Comprendre cette répartition explique à la fois la rapidité de course du cheval et sa sensibilité particulière aux troubles digestifs.",
       "terminology": [
         {
           "term": "Fermenteur postérieur",
@@ -82,7 +82,7 @@
           "definition": "Cavité digestive majeure remplie en grande partie par le grand côlon."
         }
       ],
-      "example": "Notez le contraste avec la vache : chez le cheval, l'estomac est petit et la grande cuve de fermentation se trouve en aval.",
+      "example": "Observez successivement le volume du cœur et des poumons dans le thorax, puis la place considérable occupée par le grand côlon et le cæcum dans l'abdomen.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -91,9 +91,9 @@
     },
     "horse-beg-heart": {
       "title": "Le cœur athlétique du cheval",
-      "objective": "Situer le cœur du cheval entre les poumons et comprendre son rôle d'endurance cardiovasculaire.",
+      "objective": "Repérer le cœur athlétique du cheval dans le médiastin et comprendre pourquoi son volume soutient un effort intense.",
       "prerequisite": "Découvrir les organes internes.",
-      "explanation": "Le cœur équin est une pompe musculaire puissante adaptée à l'effort soutenu. Son volume et sa masse reflètent les besoins circulatoires élevés d’un mammifère coureur d’endurance.",
+      "explanation": "Lorsqu'un cheval passe du repos au galop, ses muscles réclament brusquement beaucoup plus d'oxygène et de nutriments. Le cœur équin répond à cette exigence grâce à une capacité de pompage exceptionnelle. Placé ventralement dans le médiastin, légèrement incliné vers le gauche entre les poumons, cet organe musculaire creux comprend quatre cavités fonctionnant en double pompe : le côté droit adresse le sang veineux aux poumons pour le réoxygéner, tandis que le côté gauche propulse le sang oxygéné vers les muscles moteurs et les viscères. Comparativement à d'autres mammifères de taille similaire, le cœur du cheval développe un grand volume et un rythme cardiaque très adaptable, formant avec les poumons un tandem indispensable à l'endurance.",
       "terminology": [
         {
           "term": "Cor",
@@ -104,8 +104,8 @@
           "definition": "Mode translucide des poumons permettant d'examiner le cœur en place."
         }
       ],
-      "example": "Activez la fenêtre cardiaque dans le panneau Organes pour voir le cœur entouré par les lobes pulmonaires.",
-      "limitationNote": "La vue 3D présente la silhouette externe du cœur ; l’organisation des cavités et des valves est approfondie dans le texte.",
+      "example": "Activez la fenêtre cardiaque pour rendre les poumons translucides et observer l'inclinaison du cœur entre les premières côtes équines.",
+      "limitationNote": "La représentation tridimensionnelle montre la morphologie externe du cœur ; les cavités internes et les valves sont décrites dans le texte.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -114,16 +114,16 @@
     },
     "horse-beg-lungs": {
       "title": "Respirer avec les poumons",
-      "objective": "Localiser les poumons droit et gauche dans le thorax équin et comprendre leur rôle respiratoire.",
+      "objective": "Localiser les poumons équins autour du cœur et comprendre leur adaptation à la respiration pendant la course.",
       "prerequisite": "Le cœur athlétique du cheval.",
-      "explanation": "Les poumons équins possèdent une grande capacité d'échange gazeux pour alimenter les muscles en oxygène au galop. Leur mouvement est étroitement coordonné avec le diaphragme et la foulée.",
+      "explanation": "Un cœur puissant resterait inutile sans une surface respiratoire capable d'alimenter le sang en oxygène à chaque foulée. Les poumons du cheval occupent la plus grande partie de la cage thoracique, de part et d'autre du cœur et jusqu'aux dernières côtes dorsales. Leur parenchyme élastique abrite des millions d'alvéoles où l'oxygène inhalé traverse la paroi vers les capillaires sanguins tandis que le dioxyde de carbone est expulsé. Fait fascinant propre au cheval : au galop, la respiration se synchronise naturellement avec la foulée (une inspiration–expiration par foulée), aidée par le mouvement des viscères abdominaux contre le diaphragme. Cet équilibre entre souffle et effort dépend étroitement de la bonne santé du système digestif situé juste derrière le diaphragme.",
       "terminology": [
         {
           "term": "Pulmones",
           "definition": "Organes pairs chargés d'absorber l'oxygène et d'éliminer le CO₂."
         }
       ],
-      "example": "Observez l'espace qu'occupent les poumons jusqu'aux dernières côtes dorsales.",
+      "example": "Affichez les poumons en opacité normale pour apprécier leur volume dans la cage thoracique à dix-huit côtes, puis en transparence pour voir leur contact avec le cœur.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -132,9 +132,9 @@
     },
     "horse-beg-hindgut": {
       "title": "Estomac simple, cæcum et grand côlon",
-      "objective": "Distinguer les trois acteurs majeurs de la digestion des fibres chez le cheval.",
+      "objective": "Comprendre la différence fondamentale entre le cheval (fermenteur postérieur) et la vache (ruminant à quatre compartiments).",
       "prerequisite": "Respirer avec les poumons.",
-      "explanation": "Contrairement à la vache, le cheval n'a qu'un seul petit estomac. Les fibres végétales descendent vite vers l'intestin grêle puis fermentent longuement dans le cæcum (en virgule) et le grand côlon en double U.",
+      "explanation": "Comment un herbivore dépourvu de rumen peut-il digérer de l'herbe et du foin riches en cellulose ? Le cheval a adopté la stratégie évolutive inverse de celle de la vache : c'est un fermenteur postérieur. À l'avant, il ne possède qu'un petit estomac simple et acide incapable de stocker des masses énormes de fourrage. L'essentiel de la dégradation microbienne des fibres se déroule donc loin en aval, après l'intestin grêle, dans deux immenses réservoirs complémentaires : le cæcum (grande poche en forme de virgule située à droite) et le grand côlon (long tube replié en double fer à cheval occupant le plancher abdominal). Cette organisation permet un transit relativement rapide mais expose le cheval à des déséquilibres si son régime alimentaire change brusquement.",
       "terminology": [
         {
           "term": "Caecum",
@@ -145,8 +145,8 @@
           "definition": "Grand côlon replié occupant une grande part du plancher abdominal."
         }
       ],
-      "example": "Comparez la taille réduite de l'estomac à celle du grand côlon .",
-      "limitationNote": "L'estomac et le grand côlon sont des scans réels ; le cæcum est une géométrie illustrative alignée.",
+      "example": "Comparez visuellement la petite taille de l'estomac simple haut placé avec le volume imposant du cæcum à droite et du grand côlon replié dans l'abdomen.",
+      "limitationNote": "Le cæcum est présenté en continuité anatomique avec l'estomac simple et le grand côlon.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -155,16 +155,16 @@
     },
     "horse-beg-digestion": {
       "title": "Le parcours digestif complet",
-      "objective": "Suivre le trajet des aliments depuis l'estomac jusqu'au grand côlon et situer le foie.",
+      "objective": "Suivre le parcours complet d'une bouchée de fourrage depuis l'estomac simple jusqu'à l'évacuation par le petit côlon.",
       "prerequisite": "Estomac simple, cæcum et grand côlon.",
-      "explanation": "Une digestion équine saine repose sur de petits repas fréquents riches en fourrage, afin d'alimenter en continu l'estomac simple et la flore microbienne du cæcum et du grand côlon.",
+      "explanation": "En reliant les organes découverts précédemment, le transit digestif équin dessine une véritable chaîne séquentielle. Les aliments mâchés et imprégnés de salive descendent par l'œsophage jusqu'au petit estomac simple où commence la digestion acide et enzymatique. Ils passent ensuite rapidement dans l'intestin grêle, site majeur de l'absorption des sucres solubles, des lipides et des protéines grâce aux sécrétions du foie (dépourvu de vésicule biliaire chez le cheval) et du pancréas. Les fibres végétales non digérées pénètrent alors dans le cæcum puis dans le grand côlon, où des milliards de bactéries les fermentent en acides gras volatils fournisseurs d'énergie. Enfin, le petit côlon récupère l'eau et façonne les crottins caractéristiques avant leur sortie par le rectum.",
       "terminology": [
         {
           "term": "Hepar",
           "definition": "Foie : glande digestive et métabolique majeure (le cheval n'a pas de vésicule biliaire)."
         }
       ],
-      "example": "Suivez en 3D la chaîne estomac → foie → cæcum → grand côlon.",
+      "example": "Suivez dans l'ordre l'estomac simple → les anses de l'intestin grêle → le cæcum en virgule → le grand côlon replié → le petit côlon.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -173,16 +173,16 @@
     },
     "horse-beg-review": {
       "title": "Défi synthèse — Niveau Débutant",
-      "objective": "Repérer rapidement le cœur, les poumons, le cæcum, le grand côlon et les sabots du cheval.",
+      "objective": "Synthétiser les grands caractères anatomiques du cheval avant d'aborder l'étude régionale et biomécanique Intermédiaire.",
       "prerequisite": "Tous les modules Débutant.",
-      "explanation": "Ce défi résume les repères essentiels qui distinguent le cheval : un seul doigt par membre (sabot), un cœur puissant caché entre les poumons et une fermentation postérieure dans le cæcum et le grand côlon.",
+      "explanation": "Vous maîtrisez désormais la logique biologique qui unit toutes les régions du cheval : un squelette à sabot unique optimisé pour la vitesse, des muscles massifs regroupés près du tronc, un cœur et des poumons volumineux soutenant le galop, et un appareil digestif à petit estomac simple mais vaste fermentation postérieure (cæcum et grand côlon). Au niveau Intermédiaire, nous préciserons la formule vertébrale équine, le principe fascinant de l'appareil de soutien qui permet au cheval de dormir debout, la vascularisation thoracique et l'anatomie détaillée des segments intestinaux.",
       "terminology": [
         {
           "term": "Périssodactyle",
           "definition": "Mammifère à nombre impair de doigts porteurs (1 chez le cheval)."
         }
       ],
-      "example": "Vérifiez chaque structure en mode transparence avant de passer au niveau Intermédiaire.",
+      "example": "Parcourez de mémoire l'enchaînement : sabot unique → muscles proximaux → cœur et poumons → petit estomac → cæcum et grand côlon, puis lancez le quiz Débutant.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -191,9 +191,9 @@
     },
     "horse-int-skeletal": {
       "title": "Crâne, rachis et main équine",
-      "objective": "Identifier le crâne CT, la mandibule, les régions vertébrales et le membre antérieur distal.",
+      "objective": "Relier le crâne allongé, la formule rachidienne C7–T18–L6–S5–Cd15–21 et la main monodactyle à la biomécanique équine.",
       "prerequisite": "Niveau Débutant validé.",
-      "explanation": "Le crâne équin (CT Université d'Édimbourg) présente de longues mâchoires adaptées au broyage continu de l'herbe. Le rachis thoracolombaire rigide transmet efficacement l'impulsion des postérieurs.",
+      "explanation": "Au niveau Intermédiaire, la charpente équine révèle des proportions très distinctives par rapport aux bovins ou aux carnivores. Le rachis suit la formule caractéristique C7–T18–L6–S5–Cd15–21 : notez les dix-huit vertèbres thoraciques (contre treize chez la vache et le chien), qui confèrent un dos allongé et solidement soutenu par des côtes arquées. Le crâne présente une face particulièrement longue ménageant un espace édenté (barre ou diastème) entre les incisives et les molaires hypsodontes qui poussent continuellement pour compenser l'usure liée à l'herbe siliceuse. Au membre antérieur, la « main » équine concentre l'appui sur un unique os métacarpien III (canon) encadré de deux fins métacarpiens rudimentaires (os rudimentaires II et IV), transmettant intégralement la charge vers les trois phalanges du doigt III.",
       "terminology": [
         {
           "term": "Diastème",
@@ -204,8 +204,8 @@
           "definition": "Ensemble carpe, métacarpe (canon) et phalanges du membre antérieur."
         }
       ],
-      "example": "Isolez le crâne et la mandibule pour observer la longueur de la face équine.",
-      "limitationNote": "Crâne et mandibule sont issus de CT ; le squelette post-crânien est une sculpture anatomique calibrée.",
+      "example": "Comparez le nombre de côtes (18 paires) à celui de la vache (13), puis repérez le diastème dentaire sur le profil du crâne et le rayon unique III dans le membre antérieur.",
+      "limitationNote": "Le crâne et la mandibule présentent une morphologie ostéologique détaillée ; le reste du squelette reproduit fidèlement les proportions équines de référence.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -214,9 +214,9 @@
     },
     "horse-int-muscular": {
       "title": "Muscles de l'encolure et de la croupe",
-      "objective": "Localiser le brachiocéphalique, le trapèze, le fessier moyen et le biceps fémoral.",
+      "objective": "Associer les principaux muscles cervicaux, scapulaires et fessiers à la posture, au balancier de l'encolure et à la propulsion.",
       "prerequisite": "Crâne, rachis et main équine.",
-      "explanation": "Le muscle brachiocéphalique avance le membre antérieur et fléchit l'encolure, tandis que le fessier moyen et le biceps fémoral fournissent l'extension explosive de la hanche au galop.",
+      "explanation": "La dynamique musculaire équine repose sur un dialogue constant entre l'avant et l'arrière du tronc. Les muscles dorsaux et latéraux de l'encolure (notamment le splénius et le brachiocéphalique) agissent avec le puissant ligament nucal élastique pour suspendre la tête lourde sans dépense musculaire permanente et pour projeter le membre antérieur en avant. Au-dessus de l'épaule, le trapèze et le grand dorsal stabilisent la jonction musculo-squelettique du membre thoracique. En région pelvienne, le fessier moyen atteint un développement spectaculaire : c'est le principal extenseur de la hanche, générant la poussée explosive du galop et du saut, relayé par les ischio-jambiers et le quadriceps fémoral. Cette musculature proximale travaille de concert avec les cordons tendineux passifs du membre distal.",
       "terminology": [
         {
           "term": "M. gluteus medius",
@@ -227,7 +227,7 @@
           "definition": "Muscle long reliant la tête au bras."
         }
       ],
-      "example": "Sélectionnez le fessier moyen pour visualiser la masse principale de la croupe.",
+      "example": "Sélectionnez successivement les muscles de l'encolure, le grand dorsal et le volumineux muscle fessier moyen pour visualiser l'axe de propulsion caudo-crânial.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -236,9 +236,9 @@
     },
     "horse-int-stay-apparatus": {
       "title": "Introduction à l'appareil de soutien",
-      "objective": "Repérer le ligament suspenseur du boulet et les tendons fléchisseurs profonds et superficiels.",
+      "objective": "Comprendre comment l'appareil de soutien passif permet au cheval de rester debout et même de somnoler sans épuiser ses muscles.",
       "prerequisite": "Muscles de l'encolure et de la croupe.",
-      "explanation": "L'appareil de soutien passif verrouille les articulations du cheval debout grâce à un système de câbles fibreux : le muscle interosseux moyen (ligament suspenseur) et les tendons fléchisseurs.",
+      "explanation": "L'une des inventions biomécaniques les plus étonnantes du cheval est son appareil de soutien passif (stay apparatus). Dans la nature, un herbivore proie doit pouvoir fuir instantanément ; s'allonger longtemps représente une vulnérabilité. Grâce à un réseau de ligaments et de tendons fibreux inextensibles disposés le long des membres, le cheval peut verrouiller ses articulations en station debout presque sans contraction musculaire active. Au membre antérieur, des cordons fibreux soutiennent l'épaule, le coude et surtout le boulet afin d'éviter son affaissement vers le sol. Au membre postérieur, un mécanisme de verrouillage rotulien couplé à une liaison tendineuse entre le grasset et le jarret immobilise toute la colonne articulaire. Le cheval peut ainsi reposer alternativement un membre postérieur et sommeiller debout avec une dépense énergétique minimale.",
       "terminology": [
         {
           "term": "M. interosseus medius",
@@ -249,7 +249,7 @@
           "definition": "Fléchisseur superficiel (SDFT) et profond (DDFT) longeant l'arrière du canon."
         }
       ],
-      "example": "Observez le trajet vertical des tendons à l'arrière du métacarpe III.",
+      "example": "Suivez l'alignement vertical des os du membre antérieur (épaule, bras, avant-bras, canon et paturon) et du membre postérieur (hanche, grasset, jarret, canon) pour repérer les angles stabilisés par les tendons.",
       "limitationNote": "Les structures tendineuses de l'appareil de soutien sont modélisées de manière illustrative.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
@@ -259,9 +259,9 @@
     },
     "horse-int-heart": {
       "title": "Cœur et gros vaisseaux thoraciques",
-      "objective": "Visualiser le cœur en relation directe avec les gros vaisseaux (aorte, veines caves).",
+      "objective": "Relier le cœur équin aux gros vaisseaux thoraciques (aorte, tronc pulmonaire et veines caves) et comprendre son débit élevé.",
       "prerequisite": "Introduction à l'appareil de soutien.",
-      "explanation": "Le cœur équin propulse le sang oxygéné dans l'aorte et reçoit le sang veineux par les veines caves. Sa position légèrement gauche dans le médiastin ventral est bien visible grâce à la fenêtre cardiaque.",
+      "explanation": "Chez le cheval adulte, le cœur représente près de 0,7 à 1 % de la masse corporelle — davantage encore chez certains pur-sang — afin d'irriguer une masse musculaire considérable. Depuis sa base dorsale s'organisent les gros vaisseaux thoraciques : le tronc pulmonaire quitte le ventricule droit vers les poumons, l'aorte s'élance du ventricule gauche et s'incurve vers le rachis thoracique pour alimenter le corps entier, tandis que les veines caves crâniale et caudale ramènent le sang désoxygéné vers l'atrium droit. L'élasticité remarquable de la paroi aortique amortit chaque pic de pression systolique et maintient un flux continu vers les organes abdominaux et les membres même pendant la diastole.",
       "terminology": [
         {
           "term": "Aorta",
@@ -272,8 +272,8 @@
           "definition": "Grands vaisseaux ramenant le sang désoxygéné vers l'atrium droit."
         }
       ],
-      "example": "Observez le départ dorsal des gros vaisseaux à la base du cœur.",
-      "limitationNote": "La vue 3D présente la morphologie externe du cœur ainsi qu’un schéma synthétique des gros vaisseaux.",
+      "example": "Avec la fenêtre cardiaque activée, identifiez l'émergence dorsale de l'aorte et le retour des veines caves juste au-dessus de la base du cœur.",
+      "limitationNote": "Les gros vaisseaux thoraciques sont illustrés de façon synthétique afin de clarifier leurs connexions avec la base du cœur.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -282,9 +282,9 @@
     },
     "horse-int-respiratory": {
       "title": "Trachée, poumons et diaphragme",
-      "objective": "Relier la trachée aux poumons et au diaphragme dans la mécanique respiratoire.",
+      "objective": "Décrire le trajet trachée–poumons et le couplage mécanique entre diaphragme, respiration et mouvement des viscères.",
       "prerequisite": "Cœur et gros vaisseaux thoraciques.",
-      "explanation": "La longue trachée cartilagineuse conduit l'air vers les poumons. Lors de l'inspiration, le diaphragme en dôme se contracte vers l'arrière, élargissant le thorax malgré la masse des viscères abdominaux.",
+      "explanation": "L'oxygénation d'un organisme équin en plein effort dépend d'un passage aérien ample et dégagé. L'air aspiré par les naseaux traverse les fosses nasales et le larynx (le cheval est un respirateur nasal exclusif : il ne peut pas respirer par la bouche pendant l'effort) puis descend par la trachée renforcée d'anneaux cartilagineux jusqu'aux bronches pulmonaires. Le diaphragme, cloison musculaire oblique entre thorax et abdomen, joue un rôle moteur essentiel : sa contraction augmente le volume thoracique et attire l'air frais vers les poumons. Au galop, le va-et-vient des volumineux viscères digestifs contre la face caudale du diaphragme agit comme un piston synchronisé avec la foulée, rendant indissociables santé respiratoire et confort abdominal.",
       "terminology": [
         {
           "term": "Trachea",
@@ -295,7 +295,7 @@
           "definition": "Muscle respiratoire principal formant une voûte convexe vers l'avant."
         }
       ],
-      "example": "Observez comment le diaphragme s'insère jusqu'à la 18e côte du cheval.",
+      "example": "Observez la longue courbe oblique du diaphragme entre les dix-huit côtes et les viscères digestifs (foie, estomac et grand côlon).",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -304,9 +304,9 @@
     },
     "horse-int-stomach-si": {
       "title": "Œsophage, estomac et intestin grêle",
-      "objective": "Suivre le transit enzymatique initial avant la fermentation colique.",
+      "objective": "Décrire le couple œsophage–estomac simple–intestin grêle et expliquer ses conséquences nutritionnelles et cliniques.",
       "prerequisite": "Trachée, poumons et diaphragme.",
-      "explanation": "L'estomac équin ne représente qu'environ 8 à 10 % du volume digestif total et ne permet pratiquement pas au cheval de vomir. L'intestin grêle absorbe les sucres simples, protéines et lipides avant d'atteindre le cæcum.",
+      "explanation": "Chez le cheval, l'œsophage pénètre obliquement dans un estomac simple remarquablement petit (environ 8 à 15 litres chez un adulte), fermé par un sphincter cardiaque musculaire si puissant qu'il empêche pratiquement le vomissement. Cette particularité anatomique impose de distribuer des repas fractionnés et modérés afin d'éviter la surcharge ou la rupture gastrique. L'estomac comprend une zone non glandulaire dorsale et une zone glandulaire ventrale acide, séparées par une crête visible (margo plicatus). À la sortie du pylore, le chyme traverse l'intestin grêle long d'une vingtaine de mètres (duodénum, jéjunum, iléon), où la digestion enzymatique et l'absorption rapide des glucides et des protéines s'achèvent avant l'entrée dans le gros intestin fermentaire.",
       "terminology": [
         {
           "term": "Ventriculus",
@@ -317,18 +317,19 @@
           "definition": "Intestin grêle d'environ 20 mètres de long chez l'adulte."
         }
       ],
-      "example": "Comparez le volume modeste de l'estomac (shiftstudio) à l'abdomen entier.",
+      "example": "Localisez l'estomac simple haut placé sous le diaphragme puis comparez sa faible capacité au volume des segments intestinaux suivants.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
         "Nomina Anatomica Veterinaria (ICVGAN)"
-      ]
+      ],
+      "limitationNote": "Le contraste entre la faible capacité gastrique et l'ampleur du gros intestin est essentiel pour comprendre la sensibilité digestive équine."
     },
     "horse-int-cecum-colon": {
       "title": "Cæcum, grand côlon et petit côlon",
-      "objective": "Distinguer les trois segments du gros intestin équin.",
+      "objective": "Distinguer le cæcum, le grand côlon et le petit côlon et relier leur organisation topographique à la fermentation postérieure.",
       "prerequisite": "Œsophage, estomac et intestin grêle.",
-      "explanation": "Le cæcum (à droite) reçoit les digesta de l'intestin grêle pour lancer la fermentation microbienne. Le grand côlon (double fer à cheval avec bosselures/haustrations) poursuit la fermentation, et le petit côlon récupère l'eau pour former les crottins.",
+      "explanation": "Au sortir de l'intestin grêle, les fibres alimentaires atteignent le véritable centre énergétique du cheval : le gros intestin. Il débute à droite par le cæcum, immense cul-de-sac en forme de virgule pouvant contenir jusqu'à trente litres de digesta et de flore symbiotique. Le contenu passe ensuite dans le grand côlon (côlon ascendant), tube très volumineux et long d'environ trois à quatre mètres qui se replie sur lui-même en deux couches superposées en forme de fer à cheval (côlons ventraux droit et gauche, courbure pelvienne, côlons dorsaux gauche et droit). Cette géométrie complexe comporte plusieurs rétrécissements brusques — notamment à la courbure pelvienne — propices aux accumulations fibreuses. Enfin, le petit côlon (côlon descendant) réabsorbe l'eau restante et moule les crottins.",
       "terminology": [
         {
           "term": "Haustrations",
@@ -339,8 +340,8 @@
           "definition": "Petit côlon moulant les matières fécales sphériques."
         }
       ],
-      "example": "Pivotez de droite à gauche pour suivre le cæcum puis le grand côlon .",
-      "limitationNote": "L’accent est mis sur le volume caractéristique du grand côlon en double U, accompagné d’une vue schématique du cæcum et du petit côlon.",
+      "example": "Pivotez à droite pour repérer le cæcum en virgule puis examinez la face ventrale de l'abdomen pour suivre les courbures repliées du grand côlon.",
+      "limitationNote": "La forme du cæcum est présentée de manière schématique en continuité anatomique avec le grand côlon.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -349,9 +350,9 @@
     },
     "horse-int-accessory": {
       "title": "Foie, pancréas et rate",
-      "objective": "Localiser les glandes digestives annexes et la rate dans l'abdomen crânial.",
+      "objective": "Situer le foie (dépourvu de vésicule biliaire), le pancréas et la rate et comprendre leur rôle métabolique et circulatoire.",
       "prerequisite": "Cæcum, grand côlon et petit côlon.",
-      "explanation": "Le cheval ne possède pas de vésicule biliaire : la bile s'écoule en continu du foie vers le duodénum. La rate, grande et falciforme sur le côté gauche, sert de réservoir sanguin mobilisable pendant l'effort.",
+      "explanation": "Trois organes annexes complètent l'économie digestive et sanguine du cheval. Plaqué obliquement contre le diaphragme surtout à droite, le foie produit la bile, filtre le sang portal issu de l'intestin et stocke le glycogène nécessaire à l'effort musculaire. Fait remarquable de l'anatomie équine : le cheval ne possède pas de vésicule biliaire ! En accord avec une alimentation herbagère presque continue, la bile s'écoule directement et régulièrement vers le duodénum par le canal cholédoque. Le pancréas sécrète les enzymes digestives et les bicarbonates vers l'intestin grêle. Enfin, la rate, vaste organe falciforme logé contre le flanc gauche, stocke une importante réserve de globules rouges qu'elle libère massivement dans la circulation lors d'une course intense.",
       "terminology": [
         {
           "term": "Lien (rate)",
@@ -362,7 +363,7 @@
           "definition": "Particularité hépatique équine liée au broutage continu."
         }
       ],
-      "example": "Repérez la rate contre le bord latéral gauche de la cavité abdominale.",
+      "example": "Repérez le foie oblique contre le diaphragme à droite, le pancréas au voisinage du duodénum et la rate plate longeant le côté gauche.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -371,9 +372,9 @@
     },
     "horse-int-urogenital": {
       "title": "Reins, vessie et utérus",
-      "objective": "Repérer l'appareil urinaire et l'utérus dans la région dorsale et pelvienne.",
+      "objective": "Localiser les reins dorsaux, la vessie pelvienne et l'utérus de la jument et comprendre leurs rapports avec les intestins.",
       "prerequisite": "Foie, pancréas et rate.",
-      "explanation": "Les reins filtrent le sang en position sous-lombaire (le rein droit a une forme de cœur typique chez le cheval). La vessie et l'utérus occupent la cavité pelvienne.",
+      "explanation": "En arrière des grands réservoirs digestifs, sous la voûte des vertèbres lombaires, les reins filtrent le plasma sanguin afin d'éliminer les déchets azotés et d'ajuster l'équilibre hydrique — crucial après une sudation intense à l'effort. Chez le cheval, le rein droit rappelle classiquement la forme d'un cœur de carte à jouer, tandis que le rein gauche présente un profil en haricot plus allongé. L'urine gagne par les uretères la vessie logée dans la cavité pelvienne. Chez la jument, l'utérus bicorne (corps et deux cornes divergentes) repose juste dorsalement à la vessie et ventralement au rectum, dans une zone étroitement encadrée par les anses intestinales.",
       "terminology": [
         {
           "term": "Renes",
@@ -384,7 +385,7 @@
           "definition": "Vessie pelvienne stockant l'urine."
         }
       ],
-      "example": "Masquez le grand côlon pour dégager les reins et l'utérus en profondeur.",
+      "example": "Masquez le grand côlon pour exposer les deux reins sous le plafond lombaire, puis repérez la vessie et l'utérus en avant du bassin.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -393,16 +394,16 @@
     },
     "horse-int-integration": {
       "title": "Défi clinique — Niveau Intermédiaire",
-      "objective": "Intégrer thorax, diaphragme et fermentation postérieure dans une vue complète.",
+      "objective": "Intégrer appareil de soutien, cœur athlétique, foie sans vésicule biliaire et fermentation postérieure dans un raisonnement clinique.",
       "prerequisite": "Tous les modules Intermédiaire.",
-      "explanation": "En médecine équine, la distension gazeuse du cæcum ou du grand côlon peut comprimer le diaphragme vers l'avant et gêner la respiration et le retour veineux cardiaque.",
+      "explanation": "Cette synthèse Intermédiaire met en lumière l'unité fonctionnelle du cheval. Un seul défaut dans un maillon retentit sur tout l'organisme : un changement alimentaire brutal déséquilibre la flore du cæcum et du grand côlon, provoquant gaz et douleurs abdominales (coliques) ; la pression du côlon distendu refoule le diaphragme et gêne la respiration ; et la station debout prolongée mobilise en continu l'appareil de soutien des membres. Fort de ces liens entre squelette, tendons, thorax et abdomen, vous êtes prêt pour le niveau Avancé, où nous analyserons l'ostéologie monodactyle précise, l'appareil réciproque, la cinétique fermentaire et la topographie des coliques.",
       "terminology": [
         {
           "term": "Compression diaphragmatique",
           "definition": "Gêne respiratoire causée par la pression abdominale excessive."
         }
       ],
-      "example": "Visualisez la proximité entre grand côlon, diaphragme et cœur.",
+      "example": "Révisez mentalement trois spécificités équines majeures (absence de vésicule biliaire, petit estomac incapable de vomir, cæcum et grand côlon fermentaires) puis passez au quiz Intermédiaire.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -411,9 +412,9 @@
     },
     "horse-adv-axial": {
       "title": "Squelette axial spécialisé",
-      "objective": "Différencier atlas, axis, vertèbres thoraciques (18), lombaires (6) et fausses côtes.",
+      "objective": "Analyser la spécialisation du squelette axial équin : 18 côtes thoraciques, dos semi-rigide, ligament nucal et crâne hypsodonte.",
       "prerequisite": "Niveau Intermédiaire validé.",
-      "explanation": "Les apophyses épineuses hautes des premières vertèbres thoraciques forment le garrot (point de mesure de la taille au garrot). La région lombaire courte et rigide transfère la poussée des postérieurs.",
+      "explanation": "Le squelette axial du cheval traduit un compromis mécanique entre rigidité propulsive et mobilité de l'encolure. Avec dix-huit vertèbres thoraciques portant de hauts processus épineux au garrot et seulement six vertèbres lombaires courtes et larges, la poutre thoracolombaire transmet efficacement l'impulsion des membres postérieurs sans perte d'énergie par flexion excessive du dos. À l'avant, les sept vertèbres cervicales forment un levier souple en forme de S tendu par le puissant ligament nucal élastique (corde et lame), reliant l'occiput aux sommets du garrot pour soutenir passivement le poids du crâne allongé. La longueur de la face et les dents hypsodontes à table plate assurent enfin un broyage abrasif durable tout au long de la vie.",
       "terminology": [
         {
           "term": "Garrot",
@@ -424,18 +425,19 @@
           "definition": "Bord ventral formé par les cartilages des fausses côtes (9–18)."
         }
       ],
-      "example": "Comparez la hauteur des processus épineux thoraciques au garrot et en région lombaire.",
+      "example": "Observez le profil du garrot (processus épineux thoraciques antérieurs), la longueur du rachis à dix-huit côtes et l'étendue des dents jugales sur la mandibule.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
         "Nomina Anatomica Veterinaria (ICVGAN)"
-      ]
+      ],
+      "limitationNote": "La morphologie fine du crâne et de la mandibule illustre l'architecture hypsodonte équine ; le reste du squelette suit les proportions anatomiques de référence."
     },
     "horse-adv-single-digit": {
       "title": "Ostéologie monodactyle (rayon III)",
-      "objective": "Identifier carpe, métacarpe III (canon), métatarse III et phalanges uniques.",
+      "objective": "Maîtriser l'ostéologie monodactyle du cheval (rayon III unique, métacarpiens rudimentaires II et IV et sésamoïdes).",
       "prerequisite": "Squelette axial spécialisé.",
-      "explanation": "Évolution remarquable des équidés : seuls les rayons centraux III (métacarpe/métatarse et phalanges proximale, moyenne et distale) portent le poids. C'est une différence majeure avec la vache qui fusionne III et IV.",
+      "explanation": "Chez les périssodactyles équidés, l'évolution a porté l'appui sur l'axe central mésaxonial : seul le troisième doigt atteint la pleine fonction portante. L'os canon antérieur correspond exclusivement au métacarpien III, cylindrique et dense, terminé par une crête sagittale marquée qui guide précisément la flexion–extension du boulet et empêche la luxation latérale à grande vitesse. De part et d'autre de sa face palmaire s'appliquent les deux os métacarpiens rudimentaires II et IV (os styloïdes ou « petits os de la canon »), vestiges des doigts latéraux maintenus par de solides ligaments interosseux. Distalement s'alignent la première phalange (paturon), la deuxième (couronne) et la troisième phalange (os du pied) enfermée dans le sabot, complétées par les os sésamoïdes proximaux et l'os naviculaire (sésamoïde distal) servant de poulie tendineuse.",
       "terminology": [
         {
           "term": "Os canon (Mc/Mt III)",
@@ -446,7 +448,7 @@
           "definition": "Paturon (P1), couronne (P2) et os du pied / phalange distale (P3)."
         }
       ],
-      "example": "Isoler le métacarpe III pour le comparer au canon bovin fusionné (III+IV).",
+      "example": "Comparez le métacarpien III unique et lisse du cheval à l'os canon fusionné III–IV de la vache pour ancrer la distinction périssodactyle / artiodactyle.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -455,9 +457,9 @@
     },
     "horse-adv-forelimb-stay": {
       "title": "Appareil de soutien du membre antérieur",
-      "objective": "Analyser le rôle combiné du ligament suspenseur, des brides carpienne/radiale et des fléchisseurs.",
+      "objective": "Analyser les leviers fibreux de l'appareil de soutien du membre antérieur (lacertus fibrosus et ligaments accessoires).",
       "prerequisite": "Ostéologie monodactyle (rayon III).",
-      "explanation": "Les brides de renforcement (check ligaments) ancrent les tendons fléchisseurs directement sur l'os afin de supporter le poids sans contraction musculaire continue. Ce mécanisme emmagasine aussi l'énergie élastique à chaque foulée.",
+      "explanation": "Au membre antérieur, l'appareil de soutien passif forme une chaîne mécanique continue qui s'oppose à la gravité de l'épaule jusqu'au sabot. Le biceps brachial contient un épais ruban interne tendineux qui se prolonge distalement par le lacertus fibrosus : ce cordon couple mécaniquement la flexion–extension de l'épaule et du coude à celle du carpe. Plus bas, les ligaments accessoires (bride radiale pour le fléchisseur superficiel et bride carpienne pour le fléchisseur profond) ancrent directement les tendons fléchisseurs sur les os de l'avant-bras et du carpe. Ainsi, lorsque le poids du corps tend à affaisser le boulet vers le sol, ces brides fibreuses mettent automatiquement les tendons sous tension passive et verrouillent la colonne osseuse sans fatigue musculaire.",
       "terminology": [
         {
           "term": "Check ligaments",
@@ -468,7 +470,7 @@
           "definition": "Restitution mécanique d'énergie tendineuse pendant la phase de soutien du galop."
         }
       ],
-      "example": "Affichez le ligament suspenseur et les brides de renforcement le long du métacarpe.",
+      "example": "Visualisez le trajet d'une charge verticale descendant de l'épaule vers le coude, le carpe, le canon III et le boulet en imaginant la tension passive des brides radiale et carpienne.",
       "limitationNote": "Tendons et ligaments de soutien représentés par des faisceaux illustratifs alignés sur le squelette.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
@@ -478,9 +480,9 @@
     },
     "horse-adv-reciprocal": {
       "title": "Appareil réciproque du postérieur",
-      "objective": "Expliquer le couplage mécanique grasset–jarret via le muscle péronier tertiaire et le gastrocnémien.",
+      "objective": "Expliquer le couplage mécanique grasset–jarret de l'appareil réciproque du membre postérieur (peroneus tertius et verrou rotulien).",
       "prerequisite": "Appareil de soutien du membre antérieur.",
-      "explanation": "Chez le cheval, la corde fémoro-métatarsienne (peroneus tertius) en avant et le fléchisseur superficiel en arrière solidarisent mécaniquement l'extension et la flexion du grasset et du jarret.",
+      "explanation": "Au membre postérieur, deux mécanismes fibreux complémentaires permettent le verrouillage debout et la synchronisation dynamique de la course. Premièrement, le verrouillage rotulien : la rotule (patella) peut être accrochée légèrement au-dessus de la lèvre médiale de la trochlée fémorale grâce à la boucle formée par les ligaments patellaires médial et intermédiaire, immobilisant le grasset sans effort actif. Deuxièmement, l'appareil réciproque : un cordon purement tendineux en position crâniale, le muscle péronier tertiaire (peroneus tertius), et le tendon du fléchisseur superficiel en position caudale relient le fémur distal au jarret. Conséquence mécanique absolue : le grasset et le jarret fléchissent et s'étendent toujours ensemble. Si le grasset est verrouillé, le jarret ne peut plus fléchir, soutenant passivement tout le membre postérieur.",
       "terminology": [
         {
           "term": "Peroneus tertius",
@@ -491,7 +493,7 @@
           "definition": "Système biomécanique synchronisant automatiquement deux articulations du postérieur."
         }
       ],
-      "example": "Repérez le peroneus tertius sur la face crâniale du tibia et le gastrocnémien en arrière.",
+      "example": "Repérez sur le membre pelvien l'angle du grasset et celui du jarret : tracez la liaison tendineuse antérieure (peroneus tertius) et postérieure qui impose leur flexion et leur extension simultanées.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -500,34 +502,35 @@
     },
     "horse-adv-cardiopulmonary": {
       "title": "Physiologie cardiopulmonaire avancée",
-      "objective": "Synthétiser l'interaction entre cœur, gros vaisseaux, trachée et lobes pulmonaires.",
+      "objective": "Expliquer les adaptations cardiopulmonaires de l'effort équin : volume systolique, réserve splénique et couplage locomotion–respiration.",
       "prerequisite": "Appareil réciproque du postérieur.",
-      "explanation": "Au galop, le cheval couple strictement une respiration par foulée (couplage locomoteur-respiratoire). La masse viscérale agissant comme un piston aide à vider puis remplir les poumons à travers une trachée large.",
+      "explanation": "Le cheval est l'un des athlètes naturels les plus performants du monde mammifère. Entre le repos et le galop maximal, sa consommation d'oxygène peut être multipliée par plus de trente grâce à la synergie de trois adaptations majeures : un cœur volumineux dont le débit augmente à la fois par la fréquence cardiaque et le volume éjecté ; une rate contractile qui libère une réserve massive d'hématies dans la circulation, augmentant fortement la capacité de transport de l'oxygène (hématocrite) ; et des poumons à très grande surface alvéolaire dont le rythme ventilatoire se verrouille sur la foulée (couplage 1:1 au galop). Cette perfection physiologique s'accompagne toutefois de contraintes sévères, telles que les pressions capillaires pulmonaires très élevées durant l'effort intense.",
       "terminology": [
         {
           "term": "Couplage 1:1",
           "definition": "Synchronisation stricte d'un cycle respiratoire par foulée de galop."
         }
       ],
-      "example": "Utilisez la fenêtre cardiaque pour visualiser la densité du cœur entre les poumons.",
+      "example": "Visualisez conjointement la grande taille du cœur, l'amplitude thoracique à dix-huit côtes et la proximité de la rate sur le flanc gauche pour relier réserve sanguine et ventilation.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
         "Nomina Anatomica Veterinaria (ICVGAN)"
-      ]
+      ],
+      "limitationNote": "Le cœur est présenté en vue externe : ses valves et ses chambres internes ne sont pas segmentées individuellement."
     },
     "horse-adv-fermentation-kinetics": {
       "title": "Cinétique de fermentation postérieure",
-      "objective": "Maîtriser la séquence complète : œsophage, estomac, intestin grêle, cæcum, grand côlon et petit côlon.",
+      "objective": "Comparer la cinétique de fermentation postérieure équine à la fermentation antérieure ruminante en termes de rendement et de transit.",
       "prerequisite": "Physiologie cardiopulmonaire avancée.",
-      "explanation": "La digestion enzymatique précède la fermentation microbienne chez le cheval. Les sucres rapides sont digérés et absorbés dans l'intestin grêle, tandis que les fibres structurales nourrissent la flore du cæcum et du grand côlon.",
+      "explanation": "Dans le cæcum et le grand côlon équins, une flore microbienne comparable à celle du rumen hydrolyse les fibres végétales en acides gras volatils (acétate, propionate et butyrate), absorbés directement à travers la muqueuse colique pour couvrir une large part des besoins énergétiques. Cependant, placer la cuve de fermentation en aval de l'intestin grêle crée une différence métabolique décisive avec la vache : les sucres simples et protéines solubles sont digérés et absorbés directement par les enzymes de l'hôte avant d'atteindre les microbes, ce qui évite les pertes fermentaires sur ces nutriments nobles. En revanche, les protéines microbiennes synthétisées dans le gros intestin ne bénéficient plus d'une digestion enzymatique ultérieure comparable à celle de l'abomasum ruminant. Le cheval compense un rendement fibré légèrement inférieur par un transit global plus rapide et une ingestion plus soutenue.",
       "terminology": [
         {
           "term": "AGV (acides gras volatils)",
           "definition": "Principale source d'énergie produite par la fermentation dans le gros intestin."
         }
       ],
-      "example": "Parcourez en séquence 3D les six étages du tube digestif équin.",
+      "example": "Tracez mentalement la frontière fonctionnelle entre digestion enzymatique (estomac et intestin grêle) et fermentation microbienne (cæcum et grand côlon).",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -536,9 +539,9 @@
     },
     "horse-adv-colon-colic": {
       "title": "Topographie du grand côlon et coliques",
-      "objective": "Comprendre pourquoi le grand côlon mobile et le cæcum exposent le cheval aux coliques.",
+      "objective": "Relier la topographie mobile du grand côlon, la courbure pelvienne et les rétrécissements de calibre à la pathogénie des coliques équines.",
       "prerequisite": "Cinétique de fermentation postérieure.",
-      "explanation": "Le grand côlon équin forme quatre segments repliés en deux étages et n'est fixé qu'en un point dorsal étroit. Les rétrécissements (courbure pelvienne) favorisent les impactions et les déplacements ou torsions à l'origine des coliques.",
+      "explanation": "Les coliques (douleurs abdominales aiguës) constituent l'urgence médicale majeure du cheval, et leurs causes plongent directement dans l'anatomie du grand côlon. Contrairement au cæcum ou au côlon dorsal droit partiellement fixés à la paroi dorsale, les segments gauches du grand côlon reposent librement dans l'abdomen sans large attache mésentérique stable : ils peuvent donc se déplacer ou subir une torsion complète autour de leur axe vasculaire. De plus, à la courbure pelvienne — située près de l'entrée du bassin à gauche — le diamètre du tube se rétrécit brusquement et change de direction de 180°, formant un goulet d'étranglement classique pour les obstructions sèches (impactions). Reconnaître ces repères topographiques explique pourquoi le contrôle alimentaire et l'hydratation sont essentiels chez le cheval.",
       "terminology": [
         {
           "term": "Colique équine",
@@ -549,18 +552,19 @@
           "definition": "Zone de rétrécissement entre côlon ventral gauche et dorsal gauche sujette aux bouchons."
         }
       ],
-      "example": "Repérez le grand côlon et la rate gauche (rapport clé lors du déplacement néphrosplénique).",
+      "example": "Observez sur le modèle la masse importante du grand côlon, sa proximité avec le plancher abdominal et la zone étroite de transition correspondant à la courbure pelvienne à gauche.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
         "Nomina Anatomica Veterinaria (ICVGAN)"
-      ]
+      ],
+      "limitationNote": "Les segments internes fins du mésentère et des bandes coliques sont décrits dans le texte en complément de la topographie principale."
     },
     "horse-adv-neuro": {
       "title": "Encéphale et glande thyroïde",
-      "objective": "Distinguer télencéphale, cervelet, tronc cérébral et thyroïde cervicale.",
+      "objective": "Situer l'encéphale protégé par la boîte crânienne et la glande thyroïde cervicale et relier leur rôle au contrôle locomoteur et métabolique.",
       "prerequisite": "Topographie du grand côlon et coliques.",
-      "explanation": "Le cervelet coordonne avec précision l'équilibre quadrupède à grande vitesse, tandis que le tronc cérébral pilote la respiration et le rythme cardiaque automatiques. La thyroïde est située sur la trachée crâniale.",
+      "explanation": "La coordination de membres aussi élancés et rapides exige un contrôle nerveux d'une précision remarquable. Protégé à l'arrière du long crâne équin, l'encéphale intègre les informations sensorielles (vision latérale étendue, audition mobile, proprioception des sabots) et orchestre via le cervelet et la moelle épinière le rythme exact des différentes allures — pas, trot et galop. En région cervicale crâniale, immédiatement en arrière du larynx et plaquée de chaque côté des premiers anneaux de la trachée, se trouve la glande thyroïde bilobée. Ses hormones régulent le métabolisme basal, la thermogenèse et la maturation squelettique, illustrant le dialogue constant entre système nerveux, appareil endocrinien et performance locomotrice.",
       "terminology": [
         {
           "term": "Cerebellum",
@@ -571,7 +575,7 @@
           "definition": "Glande endocrine régulant le métabolisme basal."
         }
       ],
-      "example": "Activez la transparence du crâne pour explorer les trois subdivisions cérébrales.",
+      "example": "Repérez la position caudale et relativement modeste de la boîte crânienne derrière la longue face dentaire, puis imaginez les deux lobes thyroïdiens contre la trachée haute.",
       "limitationNote": "L'encéphale équin et la thyroïde sont des géométries illustratives placées aux repères anatomiques.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
@@ -581,9 +585,9 @@
     },
     "horse-adv-repro": {
       "title": "Anatomie urogénitale de la jument",
-      "objective": "Localiser reins, vessie, utérus bicorne et ovaires.",
+      "objective": "Préciser la topographie pelvo-abdominale des reins, de la vessie, de l'utérus bicorne et des ovaires de la jument.",
       "prerequisite": "Encéphale et glande thyroïde.",
-      "explanation": "La jument possède un utérus en forme de Y (corps et deux cornes divergentes) suspendu dorsalement à la vessie, relié à deux ovaires situés plus crânialement en région sous-lombaire.",
+      "explanation": "Chez la jument, l'anatomie urogénitale s'organise dans un espace étroitement contraint par les anses du gros intestin. Sous les vertèbres lombaires siègent les deux reins asymétriques (droit cordiforme, gauche en haricot) et les uretères conduisant l'urine vers la vessie pelvienne. Dorsalement à cette dernière s'étend le tractus génital : col utérin, corps utérin court et deux cornes divergentes suspendues par les ligaments larges vers les ovaires. Fait anatomique singulier des équidés : l'ovaire de la jument présente une organisation inversée par rapport aux autres mammifères, avec un cortex ovigène central et une fosse d'ovulation unique où s'effectue la libération de l'ovocyte.",
       "terminology": [
         {
           "term": "Uterus bicornis",
@@ -594,7 +598,7 @@
           "definition": "Ovaires (structure en haricot chez la jument avec fosse d'ovulation)."
         }
       ],
-      "example": "Observez l'agencement dorso-ventral reins → ovaires → utérus → vessie.",
+      "example": "Isolez la région lombaire et pelvienne en masquant les intestins pour aligner les reins, la vessie, l'utérus bicorne et l'emplacement latéral des ovaires.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -603,16 +607,16 @@
     },
     "horse-adv-synthesis": {
       "title": "Synthèse vétérinaire — Niveau Avancé",
-      "objective": "Relier adaptation athlétique (cœur, canon III, appareil de soutien) et fragilité digestive (grand côlon).",
+      "objective": "Mobiliser l'ensemble des adaptations locomotrices, cardiorespiratoires et digestives du cheval dans une synthèse vétérinaire complète.",
       "prerequisite": "Tous les modules Avancé.",
-      "explanation": "Le cheval illustre un compromis évolutif spectaculaire : squelette monodactyle et tendons élastiques pour fuir vite, cœur puissant, et fermentation postérieure rapide permettant de rester léger, au prix d'une vulnérabilité aux coliques.",
+      "explanation": "Au terme de ce parcours, le cheval apparaît comme un chef-d'œuvre d'intégration anatomique : un squelette axial à dix-huit côtes et un seul rayon III porteur optimisent la vitesse ; l'appareil de soutien antérieur et l'appareil réciproque postérieur autorisent un repos debout économe ; le tandem cœur–poumons–rate soutient une demande en oxygène exceptionnelle ; et l'appareil digestif à petit estomac sans vomissement, foie sans vésicule biliaire et vaste fermentation postérieure impose une physiologie alimentaire rigoureuse. Abordez maintenant le quiz Avancé pour valider votre maîtrise des liens entre morphologie monodactyle, biomécanique passive et médecine équine.",
       "terminology": [
         {
           "term": "Compromis évolutif",
           "definition": "Équilibre entre performance locomotrice extrême et contraintes digestives."
         }
       ],
-      "example": "Explorez successivement le métacarpe III, les brides de soutien, le cœur et le grand côlon.",
+      "example": "Synthétisez mentalement les trois grands piliers équins (rayon III et appareil réciproque, couple cœur–rate–poumons, fermentation postérieure et risque de coliques) avant de lancer l'évaluation.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -621,16 +625,16 @@
     },
     "horse-beg-hoof-stride": {
       "title": "Le sabot unique et la foulée équine",
-      "objective": "Comprendre comment quatre sabots uniques supportent le poids et l'énergie de la course.",
+      "objective": "Reconnaître le sabot unique du cheval (monodactylie) et comprendre son rôle d'amortisseur et de propulseur.",
       "prerequisite": "Découvrir le cheval domestique.",
-      "explanation": "Chaque sabot équin recouvre un seul doigt (doigt III), allégeant l'extrémité du membre comme un balancier rapide tout en absorbant les impacts.",
+      "explanation": "L'extrémité de chaque membre équin incarne l'une des adaptations locomotrices les plus poussées chez les mammifères : la monodactylie. Le cheval repose exclusivement sur l'extrémité cornée du troisième doigt, entourée d'une boîte dure appelée sabot. Loin d'être un bloc inerte, le sabot protège les structures osseuses et vasculaires internes tout en s'élargissant légèrement lors de l'impact au sol afin d'amortir les chocs et de favoriser le retour veineux vers le cœur. Cette surface portante unique, associée aux os longs et fins du membre, offre une foulée économe et rapide sur sol ferme, mais rend l'intégrité du sabot vitale pour l'ensemble de l'animal.",
       "terminology": [
         {
           "term": "Unguligrade",
           "definition": "Appui exclusif sur l'ongle corné transformé en sabot."
         }
       ],
-      "example": "Zoomez sur un sabot antérieur puis remontez le long du canon III.",
+      "example": "Zoomez sur l'extrémité d'un membre antérieur ou postérieur pour observer la continuité verticale entre le canon, le paturon et le sabot unique.",
       "references": [
         "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
         "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
@@ -643,7 +647,7 @@
       "prompt": "Cliquez sur le cœur du cheval à travers la fenêtre cardiaque pulmonaire.",
       "correctFeedback": "Bravo ! Le cœur équin se distingue par sa puissance musculaire adaptée à la course d’endurance.",
       "genericWrongFeedback": "Regardez dans le thorax entre les deux poumons translucides.",
-      "limitationNote": "Scan externe unique sans séparation interne des valves."
+      "limitationNote": "Représentation externe du cœur sans découpage interne des valves."
     },
     "horse-b-q2": {
       "prompt": "Cliquez sur le grand côlon, la plus grande poche digestive du cheval.",
@@ -663,7 +667,8 @@
         "ruminant": "La digestion à quatre estomacs caractérise la vache, pas le cheval.",
         "carnivore": "Les chevaux sont des herbivores stricts.",
         "filter": "Sans rapport avec un mammifère terrestre."
-      }
+      },
+      "genericWrongFeedback": "Contrairement à la vache (ruminant à quatre compartiments), le cheval possède un estomac simple et fermente les fibres en aval, dans le cæcum et le grand côlon."
     },
     "horse-b-q4": {
       "prompt": "Vrai ou faux : chaque membre du cheval repose sur un seul sabot corné (doigt III).",
@@ -695,7 +700,8 @@
           "right": "Supporter le poids sur un seul doigt"
         }
       },
-      "correctFeedback": "Parfait ! Toutes les associations sont exactes."
+      "correctFeedback": "Parfait ! Toutes les associations sont exactes.",
+      "genericWrongFeedback": "Associez chaque organe équin à son rôle propre : cœur pour propulser le sang, poumons pour oxygéner, estomac simple pour la digestion initiale et cæcum/côlon pour la fermentation des fibres."
     },
     "horse-b-q7": {
       "prompt": "Classez ces organes digestifs du cheval dans l'ordre du transit alimentaire.",
@@ -704,11 +710,12 @@
         "cecum": "Cæcum",
         "largeColon": "Grand côlon"
       },
-      "correctFeedback": "Bravo ! Estomac simple → Cæcum → Grand côlon."
+      "correctFeedback": "Bravo ! Estomac simple → Cæcum → Grand côlon.",
+      "genericWrongFeedback": "Respectez le sens du transit équin : estomac simple → intestin grêle → cæcum → grand côlon → petit côlon."
     },
     "horse-b-q8": {
       "prompt": "Cliquez sur le crâne du cheval dans le squelette.",
-      "correctFeedback": "Parfait ! Le crâne et la mandibule proviennent de scans CT de l'Université d'Édimbourg.",
+      "correctFeedback": "Parfait ! Le crâne allongé et la mandibule équine protègent l'encéphale et portent les dents broyeuses adaptées au pâturage.",
       "genericWrongFeedback": "Sélectionnez la tête osseuse à l'extrémité avant du squelette."
     },
     "horse-i-q1": {
@@ -734,7 +741,8 @@
         "acidGlands": "La sécrétion acide se fait dans la région glandulaire de l'estomac.",
         "bileStorage": "Le cheval ne possède pas de vésicule biliaire.",
         "oxygenExchange": "Cette fonction appartient aux poumons."
-      }
+      },
+      "genericWrongFeedback": "La fermentation microbienne majeure se déroule dans le cæcum et le grand côlon ; le petit côlon récupère principalement l'eau et moule les crottins."
     },
     "horse-i-q4": {
       "prompt": "Quelle cloison musculaire sépare le cœur et les poumons du grand côlon et de l'estomac ?",
@@ -749,7 +757,8 @@
         "spleen": "La rate est un organe abdominal latéral gauche.",
         "pancreas": "Le pancréas est une glande digestive profonde.",
         "ovaries": "Les ovaires sont situés très en arrière en région sous-lombaire."
-      }
+      },
+      "genericWrongFeedback": "Le diaphragme est la cloison musculaire oblique qui sépare directement le cœur et les poumons des organes digestifs abdominaux."
     },
     "horse-i-q5": {
       "prompt": "Quelle grande poche fermentaire en virgule succède immédiatement à l'intestin grêle ?",
@@ -759,7 +768,8 @@
         "omasum": "Omasum",
         "gallbladder": "Vésicule biliaire"
       },
-      "correctFeedback": "Parfait ! C'est le cæcum (caecum) qui lance la fermentation microbienne postérieure."
+      "correctFeedback": "Parfait ! C'est le cæcum (caecum) qui lance la fermentation microbienne postérieure.",
+      "genericWrongFeedback": "Juste après l'intestin grêle, les fibres pénètrent dans le cæcum, grande poche fermentaire en virgule logée du côté droit."
     },
     "horse-i-q6": {
       "prompt": "Associez chaque segment digestif équin à sa fonction principale.",
@@ -781,7 +791,8 @@
           "right": "Fermentation majeure des fibres en double U"
         }
       },
-      "correctFeedback": "Excellent ! Vous maîtrisez la logique digestive du fermenteur postérieur."
+      "correctFeedback": "Excellent ! Vous maîtrisez la logique digestive du fermenteur postérieur.",
+      "genericWrongFeedback": "Distinguez les rôles : digestion acide initiale dans l'estomac, absorption enzymatique dans l'intestin grêle, fermentation fibreuse dans le cæcum/grand côlon et déshydratation fécale dans le petit côlon."
     },
     "horse-i-q7": {
       "prompt": "Cliquez sur le petit côlon (côlon descendant) dans l'abdomen.",
@@ -801,7 +812,8 @@
         "ruminantLock": "Les chevaux ne ruminent pas.",
         "wingFolding": "Propre aux oiseaux.",
         "swimBladder": "Propre aux poissons osseux comme le saumon."
-      }
+      },
+      "genericWrongFeedback": "La station debout passive du cheval est rendue possible par l'appareil de soutien (stay apparatus), réseau de tendons et ligaments verrouillant les articulations."
     },
     "horse-a-q1": {
       "prompt": "Cliquez sur le métacarpe III (os canon antérieur) du cheval.",
@@ -826,7 +838,8 @@
         "fused34": "La fusion III+IV caractérise la vache et les ruminants.",
         "fiveDigits": "Ne correspond pas à la spécialisation cursoriale du cheval.",
         "paired23": "Inexact anatomiquement."
-      }
+      },
+      "genericWrongFeedback": "Comme périssodactyle monodactyle, le cheval appuie tout son poids sur un seul métacarpien III (os canon), flanqué des métacarpiens rudimentaires II et IV."
     },
     "horse-a-q4": {
       "prompt": "Ordonnez la séquence complète du transit digestif chez le cheval.",
@@ -838,7 +851,8 @@
         "largeColon": "Grand côlon",
         "smallColon": "Petit côlon"
       },
-      "correctFeedback": "Parfait ! Vous maîtrisez tout le parcours enzymatique puis fermentaire du cheval."
+      "correctFeedback": "Parfait ! Vous maîtrisez tout le parcours enzymatique puis fermentaire du cheval.",
+      "genericWrongFeedback": "Suivez l'ordre anatomique exact du transit : œsophage → estomac → intestin grêle → cæcum → grand côlon → petit côlon."
     },
     "horse-a-q5": {
       "prompt": "Quelles articulations le muscle péronier tertiaire (peroneus tertius) synchronise-t-il mécaniquement ?",
@@ -853,7 +867,8 @@
         "jawNeck": "Le péronier tertiaire appartient au membre postérieur.",
         "heartLung": "Aucun rapport avec les viscères thoraciques.",
         "rumenReticulum": "Réservoirs digestifs propres aux ruminants."
-      }
+      },
+      "genericWrongFeedback": "Le muscle péronier tertiaire (peroneus tertius) relie mécaniquement le grasset et le jarret afin qu'ils fléchissent et s'étendent toujours ensemble."
     },
     "horse-a-q6": {
       "prompt": "Comment appelle-t-on les ligaments accessoires (radial et carpien) qui ancrent les tendons fléchisseurs sur l'os ?",
@@ -863,7 +878,8 @@
         "diaphragm": "Diaphragme",
         "masseter": "Masséter"
       },
-      "correctFeedback": "Exact ! Les check ligaments (ligaments accessoires proximal et distal) font partie intégrante de l'appareil de soutien."
+      "correctFeedback": "Exact ! Les check ligaments (ligaments accessoires proximal et distal) font partie intégrante de l'appareil de soutien.",
+      "genericWrongFeedback": "Les brides fibreuses qui ancrent les tendons fléchisseurs sur le radius et le carpe sont les ligaments accessoires (bride radiale et bride carpienne)."
     },
     "horse-a-q7": {
       "prompt": "Cliquez sur les check ligaments (brides de renforcement tendineuses) du membre antérieur.",
@@ -884,7 +900,8 @@
         "lda": "Le déplacement de la caillette touche les bovins.",
         "trp": "Lié au réticulum des ruminants.",
         "bloat": "Typique du rumen bovin."
-      }
+      },
+      "genericWrongFeedback": "Une douleur abdominale aiguë liée à un arrêt du transit et à une distension du grand côlon évoque une colique équine (obstruction, déplacement ou torsion)."
     },
     "horse-b-q9": {
       "prompt": "Comparaison : où se trouve la grande cuve de fermentation chez le cheval (vs vache) ?",
@@ -894,7 +911,8 @@
         "carnivoreCat": "Aucune fermentation",
         "fishSalmon": "Dans la vessie natatoire"
       },
-      "correctFeedback": "Exact ! Le cheval est un fermenteur postérieur."
+      "correctFeedback": "Exact ! Le cheval est un fermenteur postérieur : la grande cuve de fermentation se trouve en aval de l'intestin grêle, dans le cæcum et le grand côlon.",
+      "genericWrongFeedback": "Ne confondez pas avec la vache (rumen antérieur) : chez le cheval, la fermentation principale s'effectue en aval, dans le cæcum et le grand côlon."
     },
     "horse-b-q10": {
       "prompt": "Comparaison : combien de sabots porte chaque membre du cheval ?",
@@ -904,7 +922,8 @@
         "clawDog": "Quatre griffes fixes",
         "finSalmon": "Une nageoire"
       },
-      "correctFeedback": "Exact !"
+      "correctFeedback": "Exact ! Chaque membre équin porte un seul sabot unique correspondant au troisième doigt (monodactylie).",
+      "genericWrongFeedback": "La vache porte deux onglons fendus par pied, mais le cheval est monodactyle et repose sur un seul sabot par membre."
     },
     "horse-i-q9": {
       "prompt": "Comparaison : quelle glande accessoire du foie est absente chez le cheval (présente chez le chien et le saumon) ?",
@@ -914,7 +933,8 @@
         "fourStomachCow": "Le rumen",
         "swimBladderSalmon": "La vessie natatoire"
       },
-      "correctFeedback": "Exact ! La bile s'écoule en continu chez le cheval."
+      "correctFeedback": "Exact ! Le cheval ne possède pas de vésicule biliaire : la bile hépatique s'écoule continuellement vers le duodénum.",
+      "genericWrongFeedback": "Le foie du cheval produit bien de la bile, mais il est dépourvu de vésicule biliaire pour la stocker."
     },
     "horse-i-q10": {
       "prompt": "Quelle grande poche fermentaire en virgule reçoit les aliments après l'intestin grêle du cheval ?",
@@ -924,7 +944,8 @@
         "cæcum"
       ],
       "sampleAnswer": "Cæcum",
-      "correctFeedback": "Bravo !"
+      "correctFeedback": "Parfait ! Le cæcum est la vaste poche fermentaire en virgule qui reçoit le contenu à la sortie de l'intestin grêle.",
+      "genericWrongFeedback": "Cherchez le nom du premier réservoir du gros intestin situé à droite juste après l'intestin grêle : le cæcum."
     },
     "horse-a-q9": {
       "prompt": "Comparaison : composition exacte de l'os canon du cheval vs de la vache ?",
@@ -934,7 +955,8 @@
         "dogDigits25": "Quatre doigts II–V",
         "catClavicle": "Clavicule libre"
       },
-      "correctFeedback": "Exact !"
+      "correctFeedback": "Exact ! L'os canon équin est formé uniquement par le métacarpien III, contrairement au canon fusionné III–IV de la vache.",
+      "genericWrongFeedback": "La fusion des métacarpiens III et IV caractérise la vache ; le cheval ne conserve qu'un seul métacarpien III porteur."
     },
     "horse-a-q10": {
       "prompt": "Quel cordon purement tendineux synchronise le grasset et le jarret dans l'appareil réciproque équin ?",
@@ -944,7 +966,8 @@
         "peronier"
       ],
       "sampleAnswer": "Peroneus tertius (péronier tertiaire)",
-      "correctFeedback": "Excellent !"
+      "correctFeedback": "Bravo ! Le cordon tendineux du péronier tertiaire (peroneus tertius) synchronise mécaniquement le grasset et le jarret.",
+      "genericWrongFeedback": "Pensez au cordon purement tendineux antérieur de la jambe qui verrouille le grasset et le jarret ensemble : le péronier tertiaire (peroneus tertius)."
     }
   }
 }

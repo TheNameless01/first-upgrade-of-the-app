@@ -21,8 +21,9 @@
   - Clipped-half raycast filtering (`clipPlane.distanceToPoint(hit.point) < -0.0005`), subtle `LineLoop` cutting-plane outline, SVG leader lines connecting 3D anchors (`anchorX`, `anchorY`) to safe-margin clamped label cards, persistent RTL-safe top-start Selected Structure badge (gated by `showSelectedBadge` in `QuizzesView`), top-end hover/tour banner, and quick Inspector focus/re-center button.
   - Complete FR/AR `human_anatomy.json` cleanup (0 regex corruptions, 0 unbalanced parens, 0 noise tokens, 28 AR bronchus fixes).
 - **Educational Content & Terminology Quality (Session 11 — see `PROJECT_MEMORY/EDUCATIONAL_CONTENT/`)**:
-  - `node scripts/audit-educational-content.mjs --strict`: reduced learner-facing technical-leak candidates from **833 → 0** across all 22 FR/AR locale files (raw enums, `(modèle Z-Anatomy)` tags, source/tool names, triangle/mesh/cache jargon).
-  - Verified academic textbook/nomenclature references attached to **210 / 210 lessons (100%)** in both FR and AR (replacing raw `'z-anatomy'`/`'bodyparts3d'` labels in Human).
-  - **24 flagship lesson entries** (12 lessons × FR/AR across Human, Salmon, and Dog) deeply rewritten for storytelling, species specificity, and 3-level continuity; **186 remaining lessons/lang** cleaned & cited (pending deep prose rewrites); **90 quiz items** still lack `genericWrongFeedback`.
+  - `node scripts/audit-educational-content.mjs --strict`: **0** technical-leak candidates (down from **833**), plus **23 additional subtle source/scan strings** removed (`0` remaining across all 22 FR/AR locale files).
+  - Verified academic textbook/nomenclature references attached to **210 / 210 lessons (100%)** in both FR and AR.
+  - **210 / 210 lessons in both FR & AR (420 entries)** rewritten/enriched with cohesive scientific storytelling, species-specific anatomy, and 3-level continuity (Cow `844/551`, Horse `761/417`, Cat `644/357`, Human `682/336`, Dog `614/288`, Salmon `589/286`, Frog `572/217` avg chars).
+  - **216 / 216 quizzes (100%)** now include instructive FR & AR `correctFeedback` and `genericWrongFeedback` (**90/90 missing entries added** across Cow, Horse, Dog, Salmon, Cat).
   - Localized hardcoded English validation badges in `SettingsView.tsx`.
 - **Verification Limitations**: No headless browser (`chromium`, `google-chrome`, `playwright`) is installed in this container. All checks above are code/CLI/Node/build/lint verified; live FPS, FCP/LCP, draw calls, and WebGL VRAM remain `unavailable` pending desktop browser QA.

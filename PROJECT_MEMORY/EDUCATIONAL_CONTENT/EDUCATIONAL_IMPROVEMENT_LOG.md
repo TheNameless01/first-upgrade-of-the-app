@@ -24,7 +24,8 @@
 - **11 educational skills** added under `PROJECT_SKILLS/EDUCATIONAL_CONTENT/` (`09_academic_anatomy_writing.md` – `19_scientific_microcopy_and_ui_writing.md`), avoiding collision with existing `PROJECT_SKILLS/09_`–`19_`.
 - **10 memory docs** added under `PROJECT_MEMORY/EDUCATIONAL_CONTENT/` (`ACADEMIC_WRITING_STANDARD.md`, `EDUCATIONAL_STORYTELLING_FRAMEWORK.md`, `LEARNER_FACING_TEXT_POLICY.md`, `CURRICULUM_MAP.md`, `CROSS_SYSTEM_RELATIONSHIPS.md`, `ANATOMICAL_TERMINOLOGY_STANDARD.md`, `SCIENTIFIC_REFERENCES_POLICY.md`, `CONTENT_QUALITY_AUDIT.md`, `LOCALIZATION_QUALITY_AUDIT.md`, `EDUCATIONAL_IMPROVEMENT_LOG.md`).
 
-### 5. Deferred Next Priorities
-- Deep prose rewrites for the remaining **186** lessons (priority: **Cow**, **Horse**, **Cat**, remaining **Dog**/**Salmon**/**Human**).
-- Add missing `genericWrongFeedback` to **90** quiz items (`cow` 20, `horse` 19, `dog` 18, `salmon` 18, `cat` 15) and audit all **216** distractors.
-- Preserved all existing IDs, 3D models, `manifest.ts` provenance, Session 9/10 performance optimizations, and offline behavior untouched.
+### 5. Session 11 Completion Pass — Full Curriculum Rewriting & Quiz Feedback (2026-12-20)
+- **All 210 / 210 lessons in both FR & AR (420 entries)** rewritten/enriched with cohesive scientific storytelling, species specificity, and 3-level continuity: Cow (`844/551` avg chars), Horse (`761/417`), Cat (`644/357`), Human (`682/336`, 4 flagship preserved), Dog (`614/288`, 4 flagship preserved), Salmon (`589/286`, 4 flagship preserved), Frog (`572/217`).
+- **90 / 90 missing quiz `genericWrongFeedback` entries completed** in both FR and AR (Cow `+20`, Horse `+19`, Dog `+18`, Salmon `+18`, Cat `+15`) → **`216/216` (100%) complete**, with terse `correctFeedback` enriched and 100% FR/AR ID parity.
+- **23 additional subtle source/scan strings removed** across `fr/ar/anatomy.json`, `fr/ar/horse_learning.json`, `fr/ar/cat_learning.json`, `fr/ar/dog_learning.json`, and `ar/education.json`; 5 FR/AR proofread edits fixed (`ressort articulé`, `capillaires mammaires`, `épuration sanguine`, `يربط هذا الدرس`, `triade fonctionnelle`).
+- **Remaining**: Optional AR prose expansion on Frog (`0.38`) and Dog/Salmon/Human (`0.47–0.49`), distractor-level audit across 216 quizzes, individual non-leaked structure descriptions, and restoration of 4 pre-existing Human asset/source paths missing from the Dec 20 container snapshot.

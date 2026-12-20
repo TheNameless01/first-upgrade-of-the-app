@@ -49,7 +49,7 @@ const ALLOWED_KEY_PATHS = new Set([
 ]);
 
 // Context-sensitive scientific allowlist
-const ALLOW_TEXT = /polygone(?:\s+art[ée]riel)?\s+de\s+willis|corps\s+de\s+nissl|triangles?\s+(?:cervicaux|cervical|de\s+scarpa|f[ée]moral|suboccipital|carotidien|lombaire|de\s+petit)/i;
+const ALLOW_TEXT = /polygone(?:\s+art[ée]riel)?\s+de\s+willis|corps\s+de\s+nissl|triangles?\s+(?:cervicaux|cervical|de\s+scarpa|f[ée]moral|suboccipital|carotidien|lombaire|de\s+petit|du\s+flanc)/i;
 
 const leaks = [];
 const byFile = {};
