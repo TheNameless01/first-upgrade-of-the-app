@@ -1,4 +1,4 @@
-export type LanguageCode = 'fr' | 'ar';
+export type LanguageCode = 'en' | 'fr' | 'ar';
 
 export type LearningLevel = 'beginner' | 'intermediate' | 'advanced';
 

@@ -1,0 +1,839 @@
+{
+  "lessons": {
+    "salmon-beg-discover": {
+      "title": "Discovering the Atlantic Salmon",
+      "objective": "Identify the hydrodynamic form of the Atlantic salmon (Salmo salar) and connect it to aquatic life.",
+      "prerequisite": "No prior knowledge required.",
+      "explanation": "The Atlantic salmon (Salmo salar) is a bony fish (teleost) sculpted by water. Its fusiform body minimizes drag, while overlapping mucus-coated scales reduce friction and form a protective barrier against microbes. Along each flank runs the lateral line for sensing water vibrations, and a movable operculum shields the gills behind the head. As an anadromous migrator moving from river to ocean and back to fresh water to spawn, every internal organ reflects the demands of aquatic life.",
+      "terminology": [
+        {
+          "term": "Salmo salar",
+          "definition": "Scientific name of the Atlantic salmon."
+        },
+        {
+          "term": "Anadromous",
+          "definition": "Fish that feeds and grows at sea before migrating into fresh water to reproduce."
+        }
+      ],
+      "example": "Observe the salmon's streamlined profile, the operculum covering the gill region, and the lateral line along the flank.",
+      "speciesFact": "Bright silver coloration at sea shifts to coppery-bronze hues during the freshwater spawning migration.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-fins": {
+      "title": "Discovering the Fins",
+      "objective": "Distinguish paired and unpaired fins and assign each to propulsion, stability, or steering.",
+      "prerequisite": "Discovering the Atlantic Salmon.",
+      "explanation": "Every salmon fin executes a distinct mechanical role. The broad caudal fin (tail) delivers primary thrust via lateral body undulations. The unpaired dorsal and anal fins prevent rolling and hold a straight course. Paired fins—pectoral anteriorly and pelvic ventrally—operate as rudders, elevators, and fine brakes. Just cranial to the tail rises the small, fleshy, rayless adipose fin, a signature anatomical hallmark of salmonids.",
+      "terminology": [
+        {
+          "term": "Adipose fin",
+          "definition": "Small fleshy dorsal fin lacking bony rays, characteristic of salmonids."
+        }
+      ],
+      "example": "Locate the paired pectoral and pelvic fins first, then trace the unpaired dorsal, adipose, anal, and caudal fins.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-skeleton": {
+      "title": "The Bony Skeleton of the Salmon",
+      "objective": "Identify the major divisions of the salmon's bony skeleton and relate its lightness to aquatic buoyancy.",
+      "prerequisite": "Discovering the Fins.",
+      "explanation": "Supported by buoyant water, a fish skeleton needs none of the massive weight-bearing limbs of cattle or horses. The salmon skeleton pairs a lightweight skull protecting the eyes and jaws with a flexible vertebral column, slender ribs cradling the viscera, gill arches anchoring the respiratory filaments, and bony fin rays. This supple axial frame transmits muscular waves smoothly to the tail when swimming against swift river currents.",
+      "terminology": [
+        {
+          "term": "Teleost",
+          "definition": "Bony fish possessing a fully ossified internal skeleton."
+        }
+      ],
+      "example": "Hide the skin and musculature to appreciate the continuous spine linking the skull to the caudal fin rays.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-swimming-muscles": {
+      "title": "Swimming Muscles (Myomeres)",
+      "objective": "Explain how W-shaped muscular segments (myomeres) generate undulatory swimming.",
+      "prerequisite": "The Bony Skeleton of the Salmon.",
+      "explanation": "Removing the skin reveals that most of the salmon's trunk consists of striated muscle divided into repeated W-shaped segments called myomeres. Nested tightly along the spine and parted by thin connective septa, they contract in alternating waves from left to right. This rhythmic bending flexes the vertebral column and sweeps the caudal fin through the water, converting metabolic fuel efficiently into forward thrust.",
+      "terminology": [
+        {
+          "term": "Myomeres",
+          "definition": "Repeated W-shaped axial muscle blocks typical of fishes."
+        }
+      ],
+      "example": "Examine the thick muscular flanks spanning most of the body volume from behind the operculum to the caudal peduncle.",
+      "limitationNote": "Schematic educational representation highlighting the segmental arrangement of myomeres.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-gills": {
+      "title": "Breathing Underwater with Gills",
+      "objective": "Locate the gills beneath the operculum and explain aquatic gas exchange.",
+      "prerequisite": "Discovering the Atlantic Salmon.",
+      "explanation": "Unlike mammals extracting oxygen from air via lungs, salmon inhabit water where dissolved oxygen is far scarcer and denser to move. Water enters the mouth, crosses the buccal cavity, and washes over delicate, richly vascularized gill filaments before exiting beneath the operculum. This expansive exchange surface absorbs dissolved oxygen and expels carbon dioxide directly into the passing current. Crucially, oxygenated blood leaves the gills directly for the body tissues rather than returning to the heart—setting up the two-chambered heart covered next.",
+      "terminology": [
+        {
+          "term": "Gills",
+          "definition": "Aquatic respiratory organs performing gas exchange analogous to lungs."
+        }
+      ],
+      "example": "Isolate the gill assembly tucked immediately beneath the caudal cranial region.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ],
+      "summary": "Gills present an expansive vascular surface that extracts dissolved oxygen from water and supplies the salmon's systemic circulation directly."
+    },
+    "salmon-beg-heart": {
+      "title": "The Two-Chambered Heart",
+      "objective": "Locate the small ventral salmon heart just caudal to the gills.",
+      "prerequisite": "Breathing Underwater with Gills.",
+      "explanation": "The respiratory pathway through the gills clarifies the salmon's distinctive heart design. Unlike the four-chambered mammalian heart separating pulmonary and systemic loops, the teleost heart works in single series with two principal chambers: an atrium and a ventricle. Deoxygenated blood returns from muscles and organs to the sinus venosus, enters the atrium, and is propelled by the ventricle toward the gills. There it acquires oxygen before flowing directly to the brain, swimming muscles, and viscera without re-entering the heart.",
+      "terminology": [
+        {
+          "term": "Single circulation",
+          "definition": "Circulatory loop in which blood traverses the heart once per complete circuit."
+        }
+      ],
+      "example": "Compare the ventral position of the salmon heart beneath the throat with the thoracic heart of mammals.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ],
+      "summary": "The salmon's two principal heart chambers operate in single series: heart → gills → body organs → heart."
+    },
+    "salmon-beg-swim-bladder": {
+      "title": "The Swim Bladder and Buoyancy",
+      "objective": "Locate the dorsal swim bladder and explain how it maintains neutral buoyancy.",
+      "prerequisite": "Swimming Muscles (Myomeres).",
+      "explanation": "Without a buoyancy organ, a bony fish denser than water would continuously sink and burn excess energy swimming upward. The swim bladder solves this challenge: it is a glossy, gas-filled sac lying dorsally beneath the vertebral column and above the digestive viscera. By modulating its gas volume, the salmon matches its overall density to the surrounding water and hovers effortlessly at its target depth.",
+      "terminology": [
+        {
+          "term": "Swim bladder",
+          "definition": "Gas-filled hydrostatic organ regulating buoyancy in bony fishes."
+        }
+      ],
+      "example": "Temporarily hide the trunk muscles to locate the dorsal gas sac seated directly under the spine and above the gut.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-digestion": {
+      "title": "The Salmon Digestive Tract",
+      "objective": "Follow the carnivorous salmon digestive pathway from mouth to intestine and liver.",
+      "prerequisite": "The Swim Bladder and Buoyancy.",
+      "explanation": "As an aquatic predator eating insects, crustaceans, and smaller fish, the salmon passes swallowed prey through a short esophagus into a muscular J-shaped stomach for acidic and enzymatic breakdown. Beyond the pylorus branch slender finger-like projections—the pyloric ceca—that greatly expand digestive and absorptive surface area ahead of the remaining intestine. Cranially, the liver processes absorbed nutrients and produces bile to emulsify dietary lipids.",
+      "terminology": [
+        {
+          "term": "Pyloric ceca",
+          "definition": "Blind finger-like gut pouches that expand digestive and absorptive area."
+        }
+      ],
+      "example": "Identify the stomach, adjacent pyloric ceca, cranial liver, and short intestinal path inside the ventral cavity.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-brain": {
+      "title": "The Salmon Brain",
+      "objective": "Locate the brain within the neurocranium and connect its regions to aquatic senses.",
+      "prerequisite": "The Bony Skeleton of the Salmon.",
+      "explanation": "Protected between the eyes inside the cranial capsule, the salmon brain aligns linearly from rostral to caudal along sensory priorities: olfactory lobes analyze dissolved chemical cues essential for homing back to the natal river; prominent optic lobes process underwater vision; the cerebellum maintains balance in three dimensions while swimming; and the brainstem automatically coordinates heart rate and gill ventilation.",
+      "terminology": [
+        {
+          "term": "Olfactory homing",
+          "definition": "Capacity of salmon to relocate their natal river using imprinted scent cues."
+        }
+      ],
+      "example": "Locate the brain inside the upper skull immediately behind the orbits, continuing directly into the spinal cord.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-beg-review": {
+      "title": "Synthesis Challenge — Beginner Level",
+      "objective": "Synthesize core aquatic adaptations of the salmon before advancing to the Intermediate level.",
+      "prerequisite": "All Beginner salmon modules.",
+      "explanation": "You have now linked every major organ to the demands of water: a streamlined body and specialized fins, W-shaped myomeres driving the tail, gills shielded beneath the operculum, a two-chambered heart, a dorsal swim bladder for neutral buoyancy, and migratory senses. The Intermediate level explores the neurocranium, gill arches, epaxial versus hypaxial muscle bands, the physostome swim bladder, and renal osmoregulation.",
+      "terminology": [
+        {
+          "term": "Aquatic adaptation",
+          "definition": "Integrated suite of gills, fins, myomeres, and hydrostatic swim bladder."
+        }
+      ],
+      "example": "Confirm you can locate the adipose fin, operculum, ventral heart, gills, and swim bladder, then begin the Beginner quiz.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-neurocranium-jaws": {
+      "title": "Neurocranium and Predatory Jaws",
+      "objective": "Relate the protective neurocranium and kinetic jaws to aquatic suction feeding.",
+      "prerequisite": "Beginner level completed.",
+      "explanation": "In teleosts like the salmon, the skull divides into two functional complexes: the rigid neurocranium housing the brain, inner ear, and olfactory capsules; and the mobile splanchnocranium carrying the jaws and opercular bones. To capture prey in dense water, the salmon rapidly expands its jaws and opercular arches, generating negative pressure that draws prey inward while recurved teeth prevent escape.",
+      "terminology": [
+        {
+          "term": "Neurocranium",
+          "definition": "Bony cranial capsule enclosing the brain, inner ear, and olfactory organs."
+        }
+      ],
+      "example": "Inspect the head laterally to separate the rigid braincase from the hinged lower jaw and opercular plates.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-gill-arches": {
+      "title": "Gill Arches and Skeletal Support",
+      "objective": "Describe the four paired gill arches and contrast gill rakers with respiratory filaments.",
+      "prerequisite": "Neurocranium and Predatory Jaws.",
+      "explanation": "Four paired bony gill arches stack neatly beneath the operculum, forming a dual respiratory and feeding scaffold. Along each arch's internal pharyngeal edge project gill rakers that strain prey and shield fragile tissues from abrasion. Along the outer margin sit two rows of bright red gill filaments studded with capillary-rich lamellae. Water flows unidirectionally into the mouth, across the arches, and out beneath the operculum.",
+      "terminology": [
+        {
+          "term": "Gill arches",
+          "definition": "Paired skeletal struts supporting gill rakers internally and respiratory filaments externally."
+        }
+      ],
+      "example": "Hide the operculum to reveal the stacked gill arches situated just behind the ventral heart.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-spine-ribs": {
+      "title": "Spine, Ribs, and Pectoral Girdle",
+      "objective": "Analyze the flexible vertebral column, slender ventral ribs, and cranial attachment of the pectoral girdle.",
+      "prerequisite": "Gill Arches and Skeletal Support.",
+      "explanation": "The salmon spine consists of amphicoelous vertebrae (concave on both ends) joined by elastic ligaments permitting smooth lateral bending without pinching the spinal cord. Curved ventral ribs loosely protect the digestive viscera and swim bladder without meeting a sternum. Unlike mammals, the bony pectoral girdle (cleithrum) anchors directly to the rear of the skull, providing a rigid base for the pectoral fins against water resistance.",
+      "terminology": [
+        {
+          "term": "Pectoral girdle",
+          "definition": "Skeletal anchor supporting the paired pectoral fins and linking to the rear of the skull."
+        }
+      ],
+      "example": "Follow the thin curving ribs around the abdomen and observe the direct junction of the pectoral girdle with the back of the skull.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-epaxial-hypaxial": {
+      "title": "Epaxial, Hypaxial, and Caudal Muscles",
+      "objective": "Distinguish dorsal epaxial and ventral hypaxial muscle bands divided by the horizontal septum.",
+      "prerequisite": "Spine, Ribs, and Pectoral Girdle.",
+      "explanation": "A longitudinal fibrous partition—the horizontal septum—runs along each flank, dividing the myomeres into two complementary bands. Dorsal to it lie the epaxial muscles; ventral to it lie the hypaxial muscles extending around the abdominal wall. Working symmetrically from left to right, these bands bend the body smoothly without vertical wobble, keeping the salmon steady even inside turbulent rapids.",
+      "terminology": [
+        {
+          "term": "Horizontal septum",
+          "definition": "Fibrous lateral sheet separating dorsal epaxial from ventral hypaxial musculature."
+        }
+      ],
+      "example": "Trace the midline along the flank representing the horizontal septum between upper epaxial and lower hypaxial masses.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-head-muscles": {
+      "title": "Cranial Muscles and Buccal Pump",
+      "objective": "Explain how cranial and opercular muscles operate the continuous buccal-opercular respiratory pump.",
+      "prerequisite": "Epaxial, Hypaxial, and Caudal Muscles.",
+      "explanation": "Even while holding station in a current, salmon breathe actively via a dual buccal–opercular pump. Abductor and adductor muscles open and close the mouth and gill covers out of phase: during expansion, the buccal cavity widens while the operculum stays shut, drawing oxygenated water inside; during compression, the mouth closes and the operculum opens, pushing water steadily across the gill lamellae with minimal interruption.",
+      "terminology": [
+        {
+          "term": "Opercular pump",
+          "definition": "Active dual-chamber pumping system keeping oxygenated water moving over the gills."
+        }
+      ],
+      "example": "Examine the cheek and opercular region caudal to the orbit where the jaw and gill-cover muscles anchor.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-single-circulation": {
+      "title": "Single-Loop Blood Circulation",
+      "objective": "Explain the heart → gills → body → heart circulatory loop.",
+      "prerequisite": "Cranial Muscles and Buccal Pump.",
+      "explanation": "Following the axial swimming muscles, examine the transport loop feeding them. Salmon possess a closed single circulation: blood passes through the heart only once per complete circuit. Ejected from the ventricle into the ventral aorta, it first crosses the fine gill capillary beds to absorb oxygen. Because gill resistance drops blood pressure substantially, blood proceeds into the dorsal aorta and systemic organs under lower pressure than in mammals. Trunk swimming undulations help return venous blood to the sinus venosus and atrium.",
+      "terminology": [
+        {
+          "term": "Ventral aorta",
+          "definition": "Vessel carrying deoxygenated blood from the heart directly toward the gills."
+        }
+      ],
+      "example": "Contrast this single circulatory loop with the double loop of terrestrial mammals.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ],
+      "summary": "In single circulation, passage across the gill capillaries lowers pressure before systemic delivery, making energy efficiency vital."
+    },
+    "salmon-int-buoyancy-physostome": {
+      "title": "Physostome Swim Bladder",
+      "objective": "Explain how a physostome swim bladder connected to the esophagus adjusts buoyancy.",
+      "prerequisite": "Single-Loop Blood Circulation.",
+      "explanation": "Bony fishes use distinct buoyancy strategies. Salmon are physostomes: an open pneumatic duct connects the swim bladder directly to the esophagus. This patent link allows the fish to gulp air at the surface to inflate the bladder quickly or vent gas bubbles during rapid ascents, preventing damaging pressure shifts as a migrator traverses varying depths and currents.",
+      "terminology": [
+        {
+          "term": "Physostome",
+          "definition": "Fish whose swim bladder retains an open pneumatic duct linking to the esophagus."
+        }
+      ],
+      "example": "Locate the cranial end of the dorsal swim bladder directly adjacent to the esophagus and stomach.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-digestive-organs": {
+      "title": "Liver, Stomach, and Intestine",
+      "objective": "Integrate the liver, J-shaped stomach, pyloric ceca, and intestine in migratory energy storage.",
+      "prerequisite": "Physostome Swim Bladder.",
+      "explanation": "At sea, salmon store large lipid and protein reserves for migration. The broad, bilobed, richly vascularized liver coordinates processing of nutrients arriving via the portal vein and serves as an energy hub. Pyloric ceca branching off the pylorus expand enzymatic and absorptive surface area to compensate for the short carnivorous intestine. During the upstream spawning run, feeding ceases and these stored reserves fuel the entire journey.",
+      "terminology": [
+        {
+          "term": "Vesica biliaris",
+          "definition": "Gallbladder storing bile for lipid digestion (present in salmon)."
+        }
+      ],
+      "example": "View the cranial liver, J-shaped stomach, pyloric ceca, and simple intestinal loop together beneath the swim bladder.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-kidney-osmoreg": {
+      "title": "Dorsal Kidney and Osmoregulation",
+      "objective": "Locate the ribbon-like dorsal kidney and explain opposite osmoregulatory demands in fresh water and seawater.",
+      "prerequisite": "Liver, Stomach, and Intestine.",
+      "explanation": "In salmon, the kidney forms a dark-red longitudinal ribbon tucked tightly under the spine above the swim bladder. Beyond excreting nitrogenous waste, it reverses strategy across habitats during anadromous migration: in hypotonic fresh water (where water constantly enters the body), it produces abundant dilute urine to expel excess water; in hypertonic seawater (where water tends to leave), it sharply curtails urine flow and cooperates with gill chloride cells to excrete excess salt.",
+      "terminology": [
+        {
+          "term": "Osmoregulation",
+          "definition": "Physiological control of internal water and mineral ion balance."
+        }
+      ],
+      "example": "Hide the swim bladder to inspect the dorsal renal ribbon extending along the vertebral roof.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-int-integration": {
+      "title": "Synthesis Challenge — Intermediate Level",
+      "objective": "Connect gill respiration, single circulation, physostome buoyancy, and osmoregulation across the migratory life cycle.",
+      "prerequisite": "All Intermediate modules.",
+      "explanation": "This Intermediate milestone unifies the salmon around its greatest biological challenge: migrating between chemically opposite worlds. Abnormally warm, oxygen-poor water threatens the gills first as the sole gateway of dissolved O₂ into the single circulatory loop. Meanwhile, the physostome bladder regulates depth, epaxial and hypaxial bands drive forward speed, and the dorsal kidney reverses fluid balance between ocean and river. Next, Advanced modules explore caudal biomechanics, red versus white muscle, the lateral line, and otoliths.",
+      "terminology": [
+        {
+          "term": "Functional morphology",
+          "definition": "Direct relationship between anatomical structure and physiological performance."
+        }
+      ],
+      "example": "Review the functional sequence gills → single heart → physostome swim bladder → osmoregulatory kidney before taking the Intermediate quiz.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-axial-caudal": {
+      "title": "Abdominal and Caudal Vertebrae, Pterygiophores",
+      "objective": "Contrast abdominal and caudal vertebrae and explain how pterygiophores anchor the median fins.",
+      "prerequisite": "Intermediate level completed.",
+      "explanation": "The salmon's axial skeleton divides cleanly into two zones. Cranially, abdominal vertebrae carry open hemal arches and paired ventral ribs cradling the viscera. Behind the vent, caudal vertebrae close ventrally into hemal spines shielding the caudal blood vessels and enlarging attachment area for swimming muscles. Dorsal and anal fins anchor deep between vertebral spines via bony pterygiophores, maintaining hydrodynamic stiffness without rigid fusion to individual vertebrae.",
+      "terminology": [
+        {
+          "term": "Urostyle",
+          "definition": "Modified terminal vertebral structure supporting the homocercal caudal fin."
+        }
+      ],
+      "example": "Compare rib-bearing abdominal vertebrae cranially with double-spined caudal vertebrae near the tail.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-girdles-fins": {
+      "title": "Girdles and Paired / Unpaired Fins",
+      "objective": "Analyze pectoral and pelvic girdles alongside flexible segmented lepidotrichia.",
+      "prerequisite": "Abdominal and Caudal Vertebrae, Pterygiophores.",
+      "explanation": "Unlike tetrapods whose pelvic girdle bolts rigidly to the sacrum against gravity, the salmon's pelvic girdle floats freely within ventral muscle with no skeletal link to the spine. The more complex pectoral girdle (cleithrum, scapula, coracoid) attaches cranially to the neurocranium via the post-temporal. All rayed fins rest on segmented, supple lepidotrichia that adjust camber and lift in turbulence—only the fleshy adipose fin lacks bony rays.",
+      "terminology": [
+        {
+          "term": "Basipterygium",
+          "definition": "Internal skeletal plate anchoring the paired pelvic fins."
+        }
+      ],
+      "example": "Contrast the skull-linked pectoral girdle with the ventrally suspended pelvic fins.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-red-white-muscle": {
+      "title": "Aerobic Red Muscle vs White Muscle",
+      "objective": "Contrast endurance-oriented aerobic red muscle with sprint-oriented anaerobic white muscle.",
+      "prerequisite": "Girdles and Paired / Unpaired Fins.",
+      "explanation": "Salmon locomotion relies on two biochemically distinct engines. Beneath the skin along the lateral line sits a thin ribbon of red muscle rich in myoglobin, mitochondria, and capillaries: fueled aerobically, it powers economical cruising across thousands of migratory kilometers. Deeper lies the dominant bulk of pale white muscle low in myoglobin: operating anaerobically, it unleashes explosive thrust during sprints to strike prey or leap cascades, though it fatigues rapidly.",
+      "terminology": [
+        {
+          "term": "M. lateralis superficialis",
+          "definition": "Superficial aerobic red muscle band powering sustained endurance swimming."
+        }
+      ],
+      "example": "Locate the thin superficial lateral band (red endurance muscle) against the massive deep myomere blocks (white sprint muscle).",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-countercurrent-gills": {
+      "title": "Countercurrent Gill Exchange",
+      "objective": "Explain why countercurrent flow extracts up to 80% of dissolved oxygen.",
+      "prerequisite": "Aerobic Red Muscle vs White Muscle.",
+      "explanation": "At fine scale, teleost respiratory efficiency hinges on countercurrent exchange inside secondary gill lamellae. Within each lamella, deoxygenated blood flows in the exact opposite direction to water sweeping between filaments. Because advancing blood continuously meets fresher water richer in dissolved oxygen, a favorable diffusion gradient persists along the full lamellar length—extracting far more oxygen than concurrent (parallel) flow. That steady oxygen supply directly fuels aerobic red muscle during long migrations.",
+      "terminology": [
+        {
+          "term": "Countercurrent exchange",
+          "definition": "Opposite flow of blood and water across gill lamellae maximizing oxygen diffusion."
+        }
+      ],
+      "example": "Zoom in to relate the gills, gill arches, and ventral heart as a unified respiratory-circulatory complex.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ],
+      "summary": "Opposite blood and water flow inside gill lamellae preserves a continuous oxygen gradient and maximizes aquatic gas extraction."
+    },
+    "salmon-adv-lateral-line": {
+      "title": "The Lateral Line (Neuromasts)",
+      "objective": "Explain the mechanosensory mechanism of the lateral line in sensing currents, obstacles, and prey.",
+      "prerequisite": "Countercurrent Gill Exchange.",
+      "explanation": "In dim or turbid water, sight alone cannot reveal obstacles, currents, or approaching predators. Salmon rely on the lateral line—a specialized aquatic mechanosensory system visible as a subtle line from head to tail. Beneath its pores lie canals housing ciliated sensory clusters called neuromasts. Minute shifts in pressure or water displacement deflect those cilia, signaling the brain and providing 'touch at a distance' essential for schooling and navigating turbulence.",
+      "terminology": [
+        {
+          "term": "Neuromasts",
+          "definition": "Ciliated mechanosensory hair-cell clusters detecting water movement and pressure gradients."
+        }
+      ],
+      "example": "Trace the lateral line from just behind the operculum all the way to the base of the caudal fin.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-otoliths-neuro": {
+      "title": "Otoliths, Brain, and Spinal Cord",
+      "objective": "Relate inner-ear calcium carbonate otoliths to balance, hearing, and migratory aging.",
+      "prerequisite": "The Lateral Line (Neuromasts).",
+      "explanation": "Inside the neurocranium, the inner ear holds dense calcium carbonate concretions called otoliths (sagitta, lapillus, and asteriscus). Their inertia during acceleration informs the brain about gravity, orientation, and underwater sound waves. For fisheries biologists, otoliths also serve as biological archives: concentric seasonal and daily growth rings, paired with chemical trace signatures, record both the salmon's age and its transitions between fresh water and ocean.",
+      "terminology": [
+        {
+          "term": "Otoliths (sagitta)",
+          "definition": "Inner-ear calcareous stones supporting equilibrium, hearing, and age determination."
+        }
+      ],
+      "example": "Locate the posterolateral cranial region behind the brain housing the inner-ear labyrinths and otoliths.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-spleen-immunity": {
+      "title": "Spleen and Teleost Immunity",
+      "objective": "Position the spleen and anterior kidney (head kidney) in teleost immunity and hematopoiesis.",
+      "prerequisite": "Otoliths, Brain, and Spinal Cord.",
+      "explanation": "Lacking bone marrow and mammalian-style lymph nodes, teleost fishes entrust blood-cell production and much of immune defense to two core organs: the spleen and the anterior (head) kidney. The dark, compact spleen near the stomach filters aged red blood cells and concentrates immune defenses against blood-borne pathogens. The head kidney functions much like bone marrow in generating blood lineages, complemented by the thymus near the opercular cavity.",
+      "terminology": [
+        {
+          "term": "Hematopoiesis",
+          "definition": "Continuous formation and maturation of cellular blood components."
+        }
+      ],
+      "example": "Locate the spleen beside the digestive loop and the cranial extremity of the dorsal kidney near the skull base.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-reproduction-anadromous": {
+      "title": "Gonads and the Anadromous Cycle",
+      "objective": "Connect gonad maturation and physiological remodeling to the anadromous spawning cycle.",
+      "prerequisite": "Spleen and Teleost Immunity.",
+      "explanation": "Over its lifetime, the salmon executes one of nature's most demanding migrations. Hatched in fresh water, juveniles undergo smoltification—remodeling gills and kidneys for ocean salinity—before entering the sea to grow. At maturity, guided by natal river scent memory and magnetic cues, adults ascend swift currents to spawning gravels. Gonads (ovaries or testes) enlarge dramatically across the abdominal cavity, drawing upon stored muscle and liver reserves in a striking unity of ecology and anatomy.",
+      "terminology": [
+        {
+          "term": "Gonads",
+          "definition": "Reproductive organs producing eggs (ovaries) or sperm (testes)."
+        }
+      ],
+      "example": "Identify the ventral posterior space of the abdominal cavity where mature gonads expand alongside the swim bladder and kidney.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-countershading": {
+      "title": "Countershading Camouflage",
+      "objective": "Explain the optical camouflage role of dorsoventral countershading in salmon.",
+      "prerequisite": "Gonads and the Anadromous Cycle.",
+      "explanation": "Salmon camouflage arises directly from pigment distribution within the skin: a dark blue-gray dorsum blends into deeper water when viewed from above by seabirds or surface predators, while silver flanks and a pale belly reflect downwelling light to conceal the silhouette from below. Reinforced by reflective guanine crystals inside the scales, dorsoventral countershading offers passive optical concealment in open pelagic waters.",
+      "terminology": [
+        {
+          "term": "Countershading",
+          "definition": "Cryptic coloration pairing a darker dorsal surface with a lighter reflective ventral surface."
+        }
+      ],
+      "example": "Rotate the salmon from dorsal to ventral view to observe the sharp tonal contrast between back and belly.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    },
+    "salmon-adv-fish-vs-mammal": {
+      "title": "Synthesis: Bony Fish vs Mammals",
+      "objective": "Synthesize major anatomical contrasts between bony fishes (Salmo salar) and terrestrial mammals.",
+      "prerequisite": "All Advanced modules.",
+      "explanation": "Comparing salmon with dogs, cats, cattle, and horses illuminates how physical habitat governs vertebrate design. In water, buoyancy enables a light skeleton and rayed fins; respiration relies on countercurrent gills rather than alveolar lungs; circulation stays a single loop with a two-chambered heart rather than a four-chambered double pump; and the dorsal kidney actively flips osmoregulatory strategy between river and ocean. This synthesis completes your comparative framework between aquatic and terrestrial vertebrates.",
+      "terminology": [
+        {
+          "term": "Comparative anatomy",
+          "definition": "Comparison of anatomical solutions evolved for distinct physical habitats."
+        }
+      ],
+      "example": "Contrast gills vs lungs, 2-chambered vs 4-chambered hearts, single vs double loops, and fins vs weight-bearing limbs, then take the Advanced quiz.",
+      "references": [
+        "Kardong, K. V. — Vertebrates: Comparative Anatomy, Function, Evolution (McGraw-Hill)",
+        "Bone, Q. & Moore, R. H. — Biology of Fishes (Taylor & Francis)",
+        "Helfman, G. S. et al. — The Diversity of Fishes (Wiley-Blackwell)"
+      ]
+    }
+  },
+  "quizzes": {
+    "salmon-b-q1": {
+      "prompt": "Click the swim bladder that lets the salmon hover effortlessly.",
+      "correctFeedback": "Correct! It regulates hydrostatic buoyancy.",
+      "genericWrongFeedback": "Look for the long pale sac tucked directly beneath the spine."
+    },
+    "salmon-b-q2": {
+      "prompt": "Click the swimming muscles (myomeres) along the flank.",
+      "correctFeedback": "Well done! These W-shaped segments propel the salmon.",
+      "genericWrongFeedback": "Select the thick muscular walls running along the trunk."
+    },
+    "salmon-b-q3": {
+      "prompt": "Click the gills situated beneath the operculum.",
+      "correctFeedback": "Perfect! They extract dissolved oxygen directly from water.",
+      "genericWrongFeedback": "Look just behind the head beneath the gill cover."
+    },
+    "salmon-b-q4": {
+      "prompt": "True or false: salmon gills extract oxygen directly from water.",
+      "correctFeedback": "True! Unlike the air-breathing lungs of mammals.",
+      "genericWrongFeedback": "Salmon absorb dissolved oxygen from water across their gills."
+    },
+    "salmon-b-q5": {
+      "prompt": "What is the primary function of the swim bladder?",
+      "options": {
+        "buoyancy": "Regulating neutral buoyancy in the water column",
+        "digestion": "Digesting proteins",
+        "hearing": "Producing loud calls",
+        "bloodPump": "Pumping blood"
+      },
+      "correctFeedback": "Correct! It acts as a gas-filled hydrostatic organ.",
+      "genericWrongFeedback": "The swim bladder is the dorsal gas sac adjusting density to maintain neutral buoyancy with minimal muscular effort."
+    },
+    "salmon-b-q6": {
+      "prompt": "Match each salmon organ to its function.",
+      "pairs": {
+        "gills": {
+          "left": "Gills",
+          "right": "Breathe underwater"
+        },
+        "swimBladder": {
+          "left": "Swim bladder",
+          "right": "Adjust buoyancy"
+        },
+        "myomeres": {
+          "left": "Myomeres",
+          "right": "Propel the tail"
+        },
+        "fins": {
+          "left": "Fins",
+          "right": "Stabilize and steer"
+        }
+      },
+      "correctFeedback": "Perfect!",
+      "genericWrongFeedback": "Link each organ to its role: gills extract dissolved O₂, swim bladder adjusts buoyancy, myomeres propel the tail, and fins stabilize and steer."
+    },
+    "salmon-b-q7": {
+      "prompt": "Order the path of respiratory water through the salmon.",
+      "sequence": {
+        "mouth": "Mouth",
+        "gills": "Gills",
+        "operculum": "Opercular opening"
+      },
+      "correctFeedback": "Well done! Mouth → Gills → Operculum.",
+      "genericWrongFeedback": "Respiratory water flows in one direction: mouth → buccal cavity/pharynx → gill arches and lamellae → out beneath the operculum."
+    },
+    "salmon-b-q8": {
+      "prompt": "Comparison: how does the salmon breathe compared with dogs and horses?",
+      "options": {
+        "gillsWater": "With gills extracting oxygen from water",
+        "lungsAir": "With air-breathing lungs",
+        "rumenGas": "With a fermenting rumen",
+        "hoofPump": "Through the hoof sole"
+      },
+      "correctFeedback": "Correct! Unlike air-breathing dogs and horses, salmon extract dissolved oxygen from water via gills.",
+      "genericWrongFeedback": "Dogs and horses are lung-breathing mammals; salmon are bony fishes breathing underwater through gills."
+    },
+    "salmon-b-q9": {
+      "prompt": "How many principal chambers does the salmon heart have?",
+      "options": {
+        "twoChambers": "Two principal chambers",
+        "fourChambers": "Four chambers",
+        "sixChambers": "Six chambers",
+        "noHeart": "No heart"
+      },
+      "correctFeedback": "Correct! The salmon heart has two principal chambers (atrium and ventricle) driving single circulation.",
+      "genericWrongFeedback": "Unlike four-chambered mammalian hearts, the salmon heart has only two principal chambers: an atrium and a ventricle."
+    },
+    "salmon-b-q10": {
+      "prompt": "Click the salmon's brain inside the skull.",
+      "correctFeedback": "Correct!",
+      "genericWrongFeedback": "Look anteriorly near the top of the head behind the eyes."
+    },
+    "salmon-i-q1": {
+      "prompt": "Click the bony gill arches.",
+      "correctFeedback": "Correct! They support the gill filaments and rakers.",
+      "genericWrongFeedback": "Look beneath the skull directly behind the jaws."
+    },
+    "salmon-i-q2": {
+      "prompt": "Click the dorsal epaxial musculature.",
+      "correctFeedback": "Perfect! It sits above the horizontal septum.",
+      "genericWrongFeedback": "Select the upper half of the muscular trunk wall."
+    },
+    "salmon-i-q3": {
+      "prompt": "Click the salmon's dorsal kidney.",
+      "correctFeedback": "Well done! It sits pressed directly against the spine.",
+      "genericWrongFeedback": "Look along the very roof of the visceral cavity."
+    },
+    "salmon-i-q4": {
+      "prompt": "Which circulatory pattern characterizes the salmon?",
+      "options": {
+        "singleLoop": "Single circulation (1 cardiac pass per loop)",
+        "doubleLoop": "Complete double circulation",
+        "noCapillaries": "No capillaries",
+        "threeLoops": "Triple loop"
+      },
+      "correctFeedback": "Correct! Blood passes through the heart once per complete circuit.",
+      "genericWrongFeedback": "Salmon operate a single circulation: blood passes through the heart once per loop (heart → gills → body → heart)."
+    },
+    "salmon-i-q5": {
+      "prompt": "With which major muscle band does the hypaxial muscle work as a pair?",
+      "options": {
+        "epaxial": "The dorsal epaxial musculature",
+        "gills": "The gills",
+        "otoliths": "The otoliths",
+        "jaws": "The jaws"
+      },
+      "correctFeedback": "Correct! Epaxial and hypaxial bands form the undulatory swimming engine.",
+      "genericWrongFeedback": "The ventral hypaxial band pairs with the dorsal epaxial band across the horizontal septum."
+    },
+    "salmon-i-q6": {
+      "prompt": "Match each internal salmon organ to its function.",
+      "pairs": {
+        "stomach": {
+          "left": "Stomach",
+          "right": "Acid digestion"
+        },
+        "liver": {
+          "left": "Liver",
+          "right": "Bile production"
+        },
+        "intestine": {
+          "left": "Intestine",
+          "right": "Nutrient absorption"
+        },
+        "kidney": {
+          "left": "Kidney",
+          "right": "Excretion and osmoregulation"
+        }
+      },
+      "correctFeedback": "Excellent!",
+      "genericWrongFeedback": "Separate each role clearly: stomach for acid breakdown, liver for bile and reserves, intestine for absorption, and dorsal kidney for excretion and osmoregulation."
+    },
+    "salmon-i-q7": {
+      "prompt": "What term describes a swim bladder linked to the esophagus as in salmon?",
+      "options": {
+        "physostome": "Physostome",
+        "ruminant": "Ruminant",
+        "digitigrade": "Digitigrade",
+        "endothermic": "Endothermic"
+      },
+      "correctFeedback": "Correct! An open pneumatic duct joins the bladder to the esophagus.",
+      "genericWrongFeedback": "A swim bladder retaining an open duct connection to the esophagus is termed physostome."
+    },
+    "salmon-i-q8": {
+      "prompt": "Comparison: what extra critical task does the salmon kidney perform between river and sea?",
+      "options": {
+        "osmoregulation": "Osmoregulation (fresh water vs seawater)",
+        "milkProduction": "Milk production",
+        "hoofSupport": "Supporting a hoof",
+        "rumination": "Rumination of grass"
+      },
+      "correctFeedback": "Correct! Between river and ocean, the kidney performs osmoregulation: dilute urine in fresh water and water conservation at sea.",
+      "genericWrongFeedback": "Beyond clearing nitrogenous waste, the dorsal salmon kidney regulates salt and water balance between fresh water and seawater."
+    },
+    "salmon-i-q9": {
+      "prompt": "Abnormally warm, oxygen-poor water harms which vital salmon organ first?",
+      "options": {
+        "warmLowO2": "The gills (respiratory hypoxia)",
+        "excessHoof": "Hooves",
+        "rumenBloat": "Rumen",
+        "clawInjury": "Claws"
+      },
+      "correctFeedback": "Correct! Warm, low-O₂ water impairs the gills first as the salmon's sole gas-exchange organ.",
+      "genericWrongFeedback": "Because salmon obtain dissolved oxygen strictly through their gills, aquatic hypoxia impacts the gills first."
+    },
+    "salmon-i-q10": {
+      "prompt": "Order the salmon's single-loop blood circulation.",
+      "sequence": {
+        "heart": "Heart (ventricle)",
+        "gills": "Gills",
+        "body": "Body organs",
+        "veins": "Venous return"
+      },
+      "correctFeedback": "Perfect! Single circulation runs: sinus venosus/atrium → ventricle → bulbus arteriosus → gills → systemic body.",
+      "genericWrongFeedback": "In single circulation, blood leaves the atrium and ventricle straight to the gills before supplying the body organs."
+    },
+    "salmon-a-q1": {
+      "prompt": "Click the otoliths (inner ear).",
+      "correctFeedback": "Correct! They govern equilibrium and record growth rings.",
+      "genericWrongFeedback": "Look near the posterolateral base of the cranial vault."
+    },
+    "salmon-a-q2": {
+      "prompt": "Click the superficial lateral band of aerobic red muscle.",
+      "correctFeedback": "Well done! Rich in myoglobin for endurance swimming.",
+      "genericWrongFeedback": "Find the slender superficial strip running along the mid-flank."
+    },
+    "salmon-a-q3": {
+      "prompt": "Click the pterygiophores (internal fin radials).",
+      "correctFeedback": "Correct! They anchor the dorsal and anal fins.",
+      "genericWrongFeedback": "Select the small aligned bones directly beneath the dorsal fin."
+    },
+    "salmon-a-q4": {
+      "prompt": "Click the lateral line canal.",
+      "correctFeedback": "Perfect! Mechanosensory detector for currents and vibrations.",
+      "genericWrongFeedback": "Select the longitudinal sensory line along the skin layer on the flank."
+    },
+    "salmon-a-q5": {
+      "prompt": "Which physical mechanism makes gills so efficient at capturing O₂?",
+      "options": {
+        "countercurrent": "Countercurrent blood / water exchange",
+        "concurrent": "Simple concurrent flow",
+        "tidalLungs": "Alveolar tidal ventilation",
+        "cutaneousOnly": "Cutaneous respiration alone"
+      },
+      "correctFeedback": "Correct! Countercurrent flow sustains a steep diffusion gradient for O₂.",
+      "genericWrongFeedback": "Countercurrent exchange sends lamellar blood opposite to water flow, maintaining an oxygen diffusion gradient across the full length."
+    },
+    "salmon-a-q6": {
+      "prompt": "Comparison: salmon heart vs mammalian heart (dog, cat, cow, horse)?",
+      "options": {
+        "salmon2mammal4": "2 chambers in salmon / 4 in mammals",
+        "both4": "4 chambers in all",
+        "salmon4mammal2": "4 in salmon / 2 in mammals",
+        "bothSingleLoop": "Single circulation in all"
+      },
+      "correctFeedback": "Correct! Salmon have 2 principal chambers in single circulation, versus 4 chambers driving double circulation in mammals.",
+      "genericWrongFeedback": "Contrast the two designs: 2 principal chambers (single loop) in salmon versus 4 chambers (double loop) in mammals."
+    },
+    "salmon-a-q7": {
+      "prompt": "Which small fleshy rayless dorsal fin is characteristic of salmonids?",
+      "options": {
+        "adiposeSalmonid": "The adipose fin",
+        "hoofKeratin": "The keratinized hoof",
+        "udderGland": "The mammary gland",
+        "baculumBone": "The os penis"
+      },
+      "correctFeedback": "Correct! It sits between the dorsal and caudal fins.",
+      "genericWrongFeedback": "The small fleshy dorsal fin without bony rays ahead of the salmon tail is the adipose fin."
+    },
+    "salmon-a-q8": {
+      "prompt": "A biologist wants to determine a captured salmon's age and migrations. Which structure is examined?",
+      "options": {
+        "ageRings": "Growth rings inside the otoliths",
+        "lungVolume": "Lung volume",
+        "toothWear": "Molar wear",
+        "hoofAngle": "Hoof angle"
+      },
+      "correctFeedback": "Correct! Otoliths record seasonal concentric growth increments.",
+      "genericWrongFeedback": "Calcareous inner-ear otoliths accumulate growth rings and chemical traces revealing age and freshwater–marine migrations."
+    },
+    "salmon-a-q9": {
+      "prompt": "Name the sensory organ running along the salmon's flank that detects water vibrations.",
+      "acceptedKeywords": [
+        "lateral line",
+        "neuromast",
+        "ligne laterale",
+        "ligne latérale"
+      ],
+      "sampleAnswer": "Lateral line (Canalis lineae lateralis)",
+      "correctFeedback": "Correct! The lateral line and its neuromasts detect pressure shifts and water vibrations along the flank.",
+      "genericWrongFeedback": "Name the longitudinal sensory organ running visibly along the salmon's flanks: the lateral line."
+    },
+    "salmon-a-q10": {
+      "prompt": "Which superficial myoglobin-rich muscle type enables salmon to swim long distances?",
+      "acceptedKeywords": [
+        "red muscle",
+        "red",
+        "aerobic",
+        "muscle rouge"
+      ],
+      "sampleAnswer": "Superficial aerobic red muscle",
+      "correctFeedback": "Well done! Superficial red muscle rich in myoglobin and mitochondria fuels aerobic endurance during migration.",
+      "genericWrongFeedback": "Distinguish the two types: deep white muscle handles brief sprints, while superficial red muscle supports aerobic endurance."
+    }
+  }
+}

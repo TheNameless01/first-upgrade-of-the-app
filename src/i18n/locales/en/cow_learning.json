@@ -1,0 +1,960 @@
+{
+  "lessons": {
+    "cow-beg-discover": {
+      "title": "Discovering the Domestic Cow",
+      "objective": "Identify the external organization of the domestic cow (Bos taurus) and link its heavy build to ruminant herbivory.",
+      "prerequisite": "No prior knowledge required.",
+      "explanation": "The domestic cow (Bos taurus) is a large artiodactyl mammal shaped around ruminant life. Its broad, deep trunk houses the vast four-chambered stomach required to ferment forage. Cranially sits a wide grazing muzzle and, in horned breeds, bony horn cores sheathed in keratin. Ventrally, the expansive udder supports lactation. Four pillar-like vertical limbs terminate in paired cloven hooves that bear heavy mass steadily. Exploring this outer surface first clarifies the skeleton, muscles, and dramatic left–right visceral asymmetry inside.",
+      "terminology": [
+        {
+          "term": "Bos taurus",
+          "definition": "Scientific name of the domestic cow."
+        },
+        {
+          "term": "Ruminant",
+          "definition": "Herbivore that chews the cud and ferments plant fiber across a four-chambered stomach."
+        }
+      ],
+      "example": "View the cow laterally and head-on: observe chest and abdominal depth, ventral udder, and paired weight-bearing claws on each foot.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-skeleton": {
+      "title": "Introduction to the Bovine Skeleton",
+      "objective": "Locate five major bovine skeletal complexes and explain how they bear trunk and rumen weight.",
+      "prerequisite": "Discovering the Domestic Cow.",
+      "explanation": "Beneath the hide, the bovine skeleton forms a sturdy supporting scaffold. A central axis—skull, spine, and ribcage—pairs with the limb girdles and upright legs. Deep, flat-sided ribs shield heart and lungs while anchoring the muscular sling holding the forelimbs, since cattle lack a bony clavicle. Below, each vertical limb features a fused cannon bone uniting two metapodials. This layout emphasizes tireless standing stability rather than feline agility, setting up the muscles moving the frame.",
+      "terminology": [
+        {
+          "term": "Columna vertebralis",
+          "definition": "Strong, moderately flexible bony axis enclosing and protecting the spinal cord."
+        },
+        {
+          "term": "Ribcage",
+          "definition": "Enclosure formed by 13 pairs of ribs shielding heart and lungs."
+        }
+      ],
+      "example": "Partially fade the skin and select spine, ribs, and cannon bones to trace vertical load transfer to the ground.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-muscles": {
+      "title": "Major Muscle Groups",
+      "objective": "Recognize large neck, abdominal wall, and limb muscle groups responsible for support and forward drive.",
+      "prerequisite": "Introduction to the Bovine Skeleton.",
+      "explanation": "Bone alone cannot stand or propel hundreds of kilograms. Bovine muscles anchor across these skeletal landmarks in three dominant regions: strong neck muscles continually counter head weight while grazing; broad abdominal sheets act as an elastic hammock cradling the full rumen; and bulky croup and thigh masses generate forward propulsion. Internally, the muscular diaphragm separates chest and belly while driving breathing.",
+      "terminology": [
+        {
+          "term": "Trunk musculature",
+          "definition": "Broad muscular sheets sheathing the thoracic and abdominal walls."
+        },
+        {
+          "term": "Diaphragm",
+          "definition": "Muscular dome partitioning thorax from abdomen and powering inspiration."
+        }
+      ],
+      "example": "Compare croup and thigh volume with pectoral and neck muscles, observing how abdominal sheets cradle the belly laterally.",
+      "limitationNote": "Muscle masses are depicted synthetically over bovine skeletal landmarks for regional clarity.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-organs": {
+      "title": "Discovering Internal Organs",
+      "objective": "Locate thoracic and abdominal cavities alongside heart, lungs, liver, stomach compartments, and intestines.",
+      "prerequisite": "Major Muscle Groups.",
+      "explanation": "Removing skin, muscles, and ribs exposes two major cavities divided by the diaphragm. Cranially, the thorax shelters the central heart and paired lungs. Caudally, the expansive abdomen is ruled by ruminant digestion and striking left–right asymmetry: the giant rumen occupies almost the entire left side, pushing liver, omasum, abomasum, and intestinal coils predominantly to the right flank. That asymmetry governs breathing mechanics and veterinary examinations alike.",
+      "terminology": [
+        {
+          "term": "Thorax",
+          "definition": "Cranial cavity protected by the ribcage housing heart and lungs."
+        },
+        {
+          "term": "Abdomen",
+          "definition": "Expansive caudal cavity enclosing the digestive and urinary organs."
+        }
+      ],
+      "example": "Hide the ribs and toggle between left and right lateral views to grasp the asymmetric visceral layout clearly.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-heart": {
+      "title": "The Heart and Circulation",
+      "objective": "Locate the bovine heart between the lungs and explain continuous circulation including mammary perfusion.",
+      "prerequisite": "Discovering Internal Organs.",
+      "explanation": "Every bovine cell depends on constant oxygen and nutrient supply paired with CO₂ removal. The hollow muscular heart operates as a rhythmic double pump: its right side drives venous blood to the nearby lungs while its left side ejects oxygenated blood body-wide—meeting heavy flow demands in both rumen and lactating udder. Nestled ventrally inside the mediastinum and tilted toward the sternum, it sits shielded by cranial ribs and flanking lungs.",
+      "terminology": [
+        {
+          "term": "Cor",
+          "definition": "Central muscular double pump sustaining pulmonary and systemic circulation."
+        },
+        {
+          "term": "Cardiac window",
+          "definition": "Semi-transparent lung rendering mode revealing the heart in situ."
+        }
+      ],
+      "example": "Enable the cardiac window to turn lungs translucent and inspect heart size and sternal tilt inside the cranial ribs.",
+      "limitationNote": "The external representation displays cardiac surface anatomy; internal chambers and valves are detailed in text.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-lungs": {
+      "title": "Breathing with the Lungs",
+      "objective": "Orient left and right lungs framing the heart and explain their gas-exchange role.",
+      "prerequisite": "The Heart and Circulation.",
+      "explanation": "Blood leaving the right heart must reload oxygen before serving tissues. Flanking the heart inside the ribcage sit spongy paired lungs threaded with airways and capillaries. Inspired air descends the trachea into fine alveoli, diffusing O₂ inward and CO₂ outward. Caudally, the lungs abut the diaphragmatic dome directly ahead of the heavy digestive mass, coupling respiration and digestion mechanically at all times.",
+      "terminology": [
+        {
+          "term": "Pulmones",
+          "definition": "Paired spongy thoracic organs conducting respiratory gas exchange."
+        }
+      ],
+      "example": "Toggle lung transparency off to assess total thoracic volume, then back on to note tight heart and diaphragm contact.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-four-stomachs": {
+      "title": "Discovering the Four Stomach Compartments",
+      "objective": "Distinguish rumen, reticulum, omasum, and abomasum and explain each compartment's role.",
+      "prerequisite": "Discovering Internal Organs.",
+      "explanation": "Unlike simple-stomached carnivores, cattle eat cellulose-rich forage mammalian enzymes cannot break alone. Evolution split the bovine stomach into four specialized chambers. On the left, the giant rumen hosts billions of microbes fermenting fiber, while the cranial reticulum sorts particles against the diaphragm and launches cuds back up for rumination. On the right, the layered omasum presses water and electrolytes out of digesta, and the glandular abomasum acts as the true acidic enzymatic stomach.",
+      "terminology": [
+        {
+          "term": "Rumen (paunch)",
+          "definition": "Largest chamber serving as the primary microbial fermentation vat."
+        },
+        {
+          "term": "Reticulum (honeycomb)",
+          "definition": "Cranial chamber sorting particles and driving rumination."
+        },
+        {
+          "term": "Omasum (manyplies)",
+          "definition": "Laminated right-sided chamber absorbing water and electrolytes."
+        },
+        {
+          "term": "Abomasum (true stomach)",
+          "definition": "Glandular compartment performing acidic and enzymatic digestion."
+        }
+      ],
+      "example": "Inspect the left flank for the expansive rumen and cranial reticulum, then swing right to find rounded omasum and ventral abomasum.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "limitationNote": "The four chambers are differentiated externally; internal papillae, honeycomb ridges, and laminae are described in text."
+    },
+    "cow-beg-digestion": {
+      "title": "Introduction to Digestion",
+      "objective": "Trace forage from ingestion and rumination through intestinal absorption.",
+      "prerequisite": "Discovering the Four Stomach Compartments.",
+      "explanation": "Knowing the four chambers clarifies how a bite of grass travels. Rapidly swallowed grass descends the esophagus into the rumen–reticulum pool for soaking and microbial fermentation. Coarse stems regurgitate to the mouth for re-chewing mixed with buffering saliva (rumination). Fine particles advance through the water-absorbing omasum into the acidic abomasum, which digests both residual plant matter and microbial protein before chyme enters the right-sided small intestine to meet bile and pancreatic enzymes.",
+      "terminology": [
+        {
+          "term": "Rumination",
+          "definition": "Regurgitation and thorough re-chewing of fibrous ingesta soaked with buffering saliva."
+        }
+      ],
+      "example": "Trace the path from left flank (rumen and reticulum) toward the right (omasum, abomasum, intestines) alongside the liver.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-review": {
+      "title": "Review Challenge — Beginner",
+      "objective": "Synthesize external, skeletal, thoracic, and digestive anatomy before progressing to Intermediate.",
+      "prerequisite": "Completion of Beginner lessons.",
+      "explanation": "You now view the cow as one integrated organism: vertical cloven-hoofed limbs carry a deep barrel; strong muscles support head and heavy gut; ribs protect heart and lungs; and the asymmetric abdomen houses a four-chambered fermentation plant. Continuous blood flow links oxygen, digested nutrients, muscles, and udder. Validate these foundations before tackling vertebral formulas, regional muscles, great vessels, and reticulum–heart proximity.",
+      "terminology": [
+        {
+          "term": "Comparative anatomy",
+          "definition": "Study of structural similarities and adaptations across vertebrate species."
+        }
+      ],
+      "example": "Step outside-in mentally (skin and udder → skeleton and hooves → heart and lungs → four stomach chambers), then take the Beginner quiz.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-skeletal": {
+      "title": "Bovine Skeletal Anatomy",
+      "objective": "Master the bovine vertebral formula and link spinal and limb conformation to weight-bearing biomechanics.",
+      "prerequisite": "Introduction to the Bovine Skeleton.",
+      "explanation": "At Intermediate level, broad regions sharpen into exact formulas. Cattle follow C7–T13–L6–S5–Cd18–20. Wide cervical joints let the muzzle graze the ground effortlessly. Tall thoracic spinous processes form the withers anchoring the elastic nuchal ligament. Six broad lumbar vertebrae drive hindlimb thrust forward while roofing the abdomen. Distally, carpus, fused metacarpal cannon bone, and paired digits III–IV channel vertical loads squarely into the two claws.",
+      "terminology": [
+        {
+          "term": "Vertebral formula",
+          "definition": "C7 – T13 – L6 – S5 – Cd18–20 in domestic cattle."
+        },
+        {
+          "term": "Manus",
+          "definition": "Carpus, fused metacarpus (cannon), and phalanges of the thoracic limb."
+        }
+      ],
+      "example": "Count six lumbar vertebrae (contrasting with seven in dogs/cats) and trace force from sacrum down to the claws.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-muscular": {
+      "title": "Regional Muscular Anatomy",
+      "objective": "Link major superficial bovine muscles to their skeletal attachments and mechanical jobs.",
+      "prerequisite": "Major Muscle Groups.",
+      "explanation": "Each prominent muscle answers heavy bovine mechanics. On the cheek, the thick masseter drives sustained lateral grinding of coarse forage. Across shoulder and back, trapezius and latissimus dorsi stabilize forelimbs while suspending the trunk between scapulae. Over the pelvis, gluteus medius and quadriceps femoris propel heavy body mass. Oblique and rectus abdominal sheets constantly offset full rumen weight while assisting expiration and calving.",
+      "terminology": [
+        {
+          "term": "M. masseter",
+          "definition": "Powerful cheek muscle generating lateral chewing and grinding force."
+        },
+        {
+          "term": "M. gluteus medius",
+          "definition": "Major hip extensor driving heavy hindlimb propulsion."
+        }
+      ],
+      "example": "Select masseter, trapezius, latissimus dorsi, and gluteus medius in turn to read their fiber alignments.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-cardiovascular": {
+      "title": "Cardiovascular Anatomy",
+      "objective": "Connect the bovine heart to thoracic and abdominal great vessels supporting high-flow demand.",
+      "prerequisite": "The Heart and Circulation.",
+      "explanation": "The heart anchors a wide-bore vascular tree. From its base rise the great vessels (vasa magna): pulmonary trunk toward the lungs, and arching aorta descending along the spine to serve the entire body. Cranial and caudal venae cavae return venous blood to the right atrium. In dairy cattle, flow demand is extraordinary—digestive arteries perfuse fermentation walls intensely, while external pudendal arteries supply the immense mammary blood volume needed for milk synthesis.",
+      "terminology": [
+        {
+          "term": "Vasa magna",
+          "definition": "Aorta and venae cavae carrying primary central blood flow."
+        }
+      ],
+      "example": "Inspect dorsal aortic and caval emergence above the heart base and trace downward flow toward rumen, liver, kidneys, and udder.",
+      "limitationNote": "Great vessels are grouped synthetically to highlight aortic outflow and caval return.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-respiratory": {
+      "title": "Respiratory Anatomy and the Diaphragm",
+      "objective": "Describe the trachea–lung axis and diaphragmatic breathing against high abdominal pressure.",
+      "prerequisite": "Breathing with the Lungs.",
+      "explanation": "Rigid airways pair with a potent muscular pump to ventilate against heavy viscera. The cartilage-ringed trachea runs ventrally along the neck before branching into lobar bronchi; uniquely in ruminants, an accessory tracheal bronchus supplies the right cranial lobe directly. The dome-shaped diaphragm drives inspiration by flattening caudally to lower intrathoracic pressure. Because the rumen and reticulum press directly behind it, excessive ruminal gas bloat swiftly restricts breathing.",
+      "terminology": [
+        {
+          "term": "Trachea",
+          "definition": "Cartilage-ringed airway kept open against inspiratory suction."
+        },
+        {
+          "term": "Diaphragma",
+          "definition": "Dome-shaped inspiratory muscle separating thorax and abdomen."
+        }
+      ],
+      "example": "Follow the tracheal–pulmonary axis, then locate the diaphragmatic dome directly cranial to liver and reticulum.",
+      "limitationNote": "Upper airways and secondary bronchial branching are described in text alongside the primary view.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-digestive-overview": {
+      "title": "Ruminant Digestive Overview",
+      "objective": "Unite esophagus, four gastric chambers, liver, and pancreas into one anatomical sequence.",
+      "prerequisite": "Discovering the Four Stomach Compartments.",
+      "explanation": "Before isolating each chamber, orient the whole cranial tract. The stretchy striated esophagus runs through neck and mediastinum, crossing the diaphragm to enter at the cardia between rumen and reticulum—enabling both swallowing and active regurgitation. After fermentation, sorting, and abomasal acid digestion, chyme meets two right-sided accessory glands in the small intestine: the bile-producing liver hugging the diaphragm and the enzyme- and bicarbonate-secreting pancreas.",
+      "terminology": [
+        {
+          "term": "Oesophagus",
+          "definition": "Muscular conduit uniting pharynx and forestomachs for swallowing and regurgitation."
+        }
+      ],
+      "example": "Display stomach complex, right-sided liver, and pancreas together to note the abomasal–duodenal junction.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-stomach-compartments": {
+      "title": "The Four Compartments in Detail",
+      "objective": "Differentiate the three nonglandular forestomachs (rumen, reticulum, omasum) from the glandular abomasum.",
+      "prerequisite": "Ruminant Digestive Overview.",
+      "explanation": "Histologically and functionally, the four chambers split into two groups. Rumen, reticulum, and omasum are nonglandular forestomachs lined by stratified epithelium for microbial and mechanical processing: muscular pillars split the rumen into dorsal and ventral sacs lined with absorptive papillae; the cranial honeycomb reticulum traps dense objects and launches cuds; the spherical right-sided omasum presses water out across stacked leaves. Only the abomasum secretes acid and pepsin, matching the simple stomach of monogastrics.",
+      "terminology": [
+        {
+          "term": "Forestomachs",
+          "definition": "Collective term for rumen, reticulum, and omasum lacking acid-secreting glands."
+        },
+        {
+          "term": "Abomasum",
+          "definition": "Glandular fourth chamber homologous to the simple stomach of monogastrics."
+        }
+      ],
+      "example": "Isolate each chamber sequentially comparing left placement (rumen, reticulum) versus right (omasum, abomasum).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-intestines": {
+      "title": "Intestinal Anatomy",
+      "objective": "Distinguish small and large intestines and explain their rightward shift caused by the rumen.",
+      "prerequisite": "The Four Compartments in Detail.",
+      "explanation": "Beyond the abomasum begins intensive enzymatic absorption. The coiled small intestine (duodenum, jejunum, ileum) uses bile and pancreatic secretions to break down microbial protein, lipids, and carbohydrates before blood and lymphatic uptake. Next, the large intestine (cecum, spiral colon, rectum) reclaims water and electrolytes with minor secondary fermentation. Crucially, the dominant left-sided rumen pushes virtually all intestinal coils into the right abdominal flank.",
+      "terminology": [
+        {
+          "term": "Intestinum tenue",
+          "definition": "Small intestine serving as primary site of enzymatic nutrient absorption."
+        },
+        {
+          "term": "Intestinum crassum",
+          "definition": "Large intestine comprising cecum, spiral colon, and rectum."
+        }
+      ],
+      "example": "Display rumen alongside intestines and pancreas to see how firmly coils pack into the right flank.",
+      "limitationNote": "Cecum, spiral colon, and rectum are covered in text within the large intestine overview.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-urinary": {
+      "title": "Urinary System",
+      "objective": "Locate lobulated dorsolumbar kidneys and pelvic bladder and connect renal clearance to ruminant metabolism.",
+      "prerequisite": "Ruminant Digestive Overview.",
+      "explanation": "Protein fermentation yields nitrogenous waste (urea) plus excess ions requiring constant balance. Nestled under the lumbar roof, bovine kidneys display a distinctive externally lobulated surface unlike smooth dog or cat kidneys. Pushing across midline from the expanding rumen, the left kidney sits shifted slightly rightward and more mobile than the right. Ureters drain urine to the pelvic bladder for storage before urethral voiding.",
+      "terminology": [
+        {
+          "term": "Renes",
+          "definition": "Paired lobulated kidneys filtering blood plasma into urine."
+        },
+        {
+          "term": "Vesica urinaria",
+          "definition": "Muscular pelvic reservoir storing urine prior to voiding."
+        }
+      ],
+      "example": "Hide the intestinal loops temporarily to inspect dorsal lumbar kidneys and the bladder within the pelvis.",
+      "limitationNote": "Detailed ureteral and urethral courses supplement the primary kidney and bladder view.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-relationships": {
+      "title": "Thorax–Abdomen Anatomical Relationships",
+      "objective": "Explain critical spatial proximity across the diaphragm and its bovine clinical consequences.",
+      "prerequisite": "Respiratory Anatomy and the Diaphragm.",
+      "explanation": "Anatomy comes alive when reading neighboring structures together. Directly caudal to the diaphragm rests the reticulum; directly cranial sits the pericardial sac enclosing the heart—separated by merely centimeters of tissue. Because cattle graze rapidly without fine sorting, swallowed nails or wires sink into the reticulum. Strong reticular contractions can push metal straight through the wall and diaphragm into the pericardium, causing traumatic reticuloperitonitis (hardware disease). Leftward, the spleen hugs the cranial rumen.",
+      "terminology": [
+        {
+          "term": "Thoracoabdominal topography",
+          "definition": "Immediate spatial relationships confronting each other across the diaphragmatic dome."
+        }
+      ],
+      "example": "With translucent lungs, trace the straight line from reticulum across diaphragm directly to the heart.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-int-review": {
+      "title": "Review Challenge — Intermediate",
+      "objective": "Consolidate regional, visceral, and clinical Intermediate insights before Advanced study.",
+      "prerequisite": "Completion of Intermediate lessons.",
+      "explanation": "You now read bovine anatomy spatially: C7–T13–L6 braces vertical limbs and abdominal walls; great vessels link heart to gut and udder; the diaphragm mediates lungs against asymmetric forestomachs; and reticulum–heart proximity clarifies hardware disease. Next, Advanced lessons examine cannon bone osteology, gluteobiceps fusion, volatile fatty acid metabolism, internal chamber grooves, and dairy clinical scenarios.",
+      "terminology": [
+        {
+          "term": "Uterus",
+          "definition": "Female reproductive organ positioned dorsal to the urinary bladder."
+        }
+      ],
+      "example": "Locate uterus above bladder, right-sided liver–pancreas pair, and reticulum–diaphragm–heart line before starting the Intermediate quiz.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-skeletal": {
+      "title": "Advanced Bovine Osteology",
+      "objective": "Analyze artiodactyl specializations: fused cannon bone III–IV, carpal formula, and spinal rigidity.",
+      "prerequisite": "Bovine Skeletal Anatomy.",
+      "explanation": "Hoofed mammals reduce digit count to stand and walk efficiently. Cattle are paraxonic artiodactyls whose axis runs between digits III and IV. During development, metacarpals (and metatarsals) III and IV fuse into a single stout cannon bone showing a dorsal longitudinal groove and dual distal articular pulleys—one per claw. Metacarpal V remains vestigial while rays I and II vanish. Above, six compact carpal bones sit in two rows (fewer than equids or carnivores) resisting vertical loads from T13–L6.",
+      "terminology": [
+        {
+          "term": "Os metacarpale III et IV",
+          "definition": "Fused forelimb cannon bone combining digital rays III and IV."
+        },
+        {
+          "term": "Ossa carpi",
+          "definition": "Six compact carpal bones arranged in two rows (ruminant formula)."
+        }
+      ],
+      "example": "Compare the stout double-trochlea bovine cannon (III–IV) with the horse's single ray III to lock in artiodactyl vs perissodactyl design.",
+      "limitationNote": "Selected costal, caudal, and sternal elements complete the reference frame using the six-bone ruminant carpus.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-muscular": {
+      "title": "Advanced Bovine Myology",
+      "objective": "Examine ruminant muscle fusions (gluteobiceps) and the elastic abdominal tunic supporting the rumen.",
+      "prerequisite": "Regional Muscular Anatomy.",
+      "explanation": "In comparative myology, ruminants fuse superficial gluteal and biceps femoris broadly into a unified powerhouse: the gluteobiceps. Spanning lateral croup and thigh, it synchronizes hip extension, stifle flexion, and hock drive across the stride. Along the trunk, external abdominal oblique thickens into a resilient elastic sheet—the tunica flava abdominis—counterbalancing constant fluid- and forage-filled rumen mass with minimal fatigue.",
+      "terminology": [
+        {
+          "term": "M. gluteobiceps",
+          "definition": "Functional fusion of superficial gluteal and biceps femoris muscles in cattle."
+        }
+      ],
+      "example": "Select superficial gluteal and biceps femoris consecutively to visualize the combined gluteobiceps expanse.",
+      "limitationNote": "In living cattle, biceps femoris and superficial gluteal merge anatomically as the gluteobiceps.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-thoracic": {
+      "title": "Thoracic Anatomy and Ribcage",
+      "objective": "Analyze costosternal mechanics (sternal vs asternal ribs) and bovine cardiac shielding.",
+      "prerequisite": "Respiratory Anatomy and the Diaphragm.",
+      "explanation": "The bovine ribcage balances cardiorespiratory protection with breathing expansion. Thirteen rib pairs split into eight sternal (true) ribs anchoring directly to the sternum and asternal (false) ribs joining via costal arch cartilage. Broad, flat bovine ribs leave narrow intercostal spaces that tighten clinical auscultation and puncture windows. The wide sternum rests directly under the cardiac apex while intercostal muscles cooperate with the diaphragm.",
+      "terminology": [
+        {
+          "term": "Costae verae",
+          "definition": "Sternal (true) ribs articulating directly with the sternum."
+        }
+      ],
+      "example": "Isolate ribs, sternum, and heart to observe narrow intercostal gaps and forelimb shielding over cranial ribs.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-cardiovascular": {
+      "title": "Hemodynamics and the Bovine Heart",
+      "objective": "Clarify oblique bovine heart orientation (base beneath T4, sternal apex) and auscultation landmarks.",
+      "prerequisite": "Cardiovascular Anatomy.",
+      "explanation": "Cardiac topography directs bedside examination. Tilted craniodorsal-to-caudoventral, the bovine heart sets its base beneath T3–T5 (near T4) and points its apex toward sternum and left wall between ribs 3–6 at elbow height. Clinicians therefore auscultate left intercostal spaces 3–5 while pulling the forelimb slightly forward past the triceps. Hemodynamically, the thick-walled left ventricle overcomes high systemic resistance and fuels intense mammary perfusion during lactation.",
+      "terminology": [
+        {
+          "term": "Basis et apex cordis",
+          "definition": "Oblique orientation running craniodorsally from base to caudoventral sternal apex."
+        }
+      ],
+      "example": "View the heart left-laterally and ventrally with translucent lungs to mark dorsal base under T4 and oblique apex behind the elbow.",
+      "limitationNote": "Heart surface anatomy is shown externally without separating internal chambers or valves.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-ruminant-system": {
+      "title": "Physiology of the Ruminant System",
+      "objective": "Link microbial fiber fermentation, volatile fatty acids (VFAs), salivary buffering, and ruminal absorption.",
+      "prerequisite": "The Four Compartments in Detail.",
+      "explanation": "Beyond chamber shapes, ruminant life depends on a balanced microbial ecosystem. Warm, anaerobic rumen fluid enables bacteria, protozoa, and fungi to convert cellulose into volatile fatty acids (VFAs): acetate (major precursor of milk fat), propionate (hepatic glucose precursor), and butyrate (ruminal epithelium fuel). Rather than absorbing mainly glucose, cattle derive over two-thirds of their energy directly from VFAs across ruminal papillae. Copious bicarbonate-rich saliva buffers acidity to prevent acidosis, while regular eructation vents methane and CO₂.",
+      "terminology": [
+        {
+          "term": "Volatile fatty acids (VFAs)",
+          "definition": "Acetate, propionate, and butyrate generated by microbial fiber fermentation."
+        }
+      ],
+      "example": "Relate expansive internal rumen surface area to direct metabolic absorption before flow proceeds to omasum and abomasum.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-stomach-detailed": {
+      "title": "Detailed Anatomy of the Four Chambers",
+      "objective": "Analyze external grooves, internal pillars, and mucosal textures directing mixing across all four chambers.",
+      "prerequisite": "Physiology of the Ruminant System.",
+      "explanation": "Deep external grooves mirror stout internal muscular pillars. The ruminoreticular groove demarcates rumen from reticulum, while longitudinal grooves split the rumen into a dorsal sac (gas cap and fiber mat) and ventral sac (fluid rich in fine particles). Mucosal textures match each role: tongue-like papillae absorb VFAs in the rumen; honeycomb ridges trap dense objects in the reticulum; stacked parallel leaves dehydrate digesta in the omasum; and smooth reddish folds secrete acid and enzymes in the abomasum.",
+      "terminology": [
+        {
+          "term": "Ruminoreticular groove",
+          "definition": "Functional and anatomical boundary demarcating rumen from reticulum."
+        }
+      ],
+      "example": "Isolate each compartment to follow the ruminoreticular groove, dorsal/ventral rumen sacs, and right omaso-abomasal junction.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-intestines": {
+      "title": "Intestinal and Hepato-Pancreatic Dynamics",
+      "objective": "Integrate acidic abomasal chyme, biliary-pancreatic input, and microbial protein uptake in the small intestine.",
+      "prerequisite": "Intestinal Anatomy.",
+      "explanation": "Ruminant nutrition solves a striking paradox: even on low-quality forage, flourishing rumen microbes supply rich essential amino acids. Washed into the abomasum, they are killed by acid and cleaved by pepsin. Acidic chyme enters the right-sided duodenum, where bile emulsifies lipids and pancreatic bicarbonate and enzymes restore neutral pH for complete absorption. Sugars and amino acids enter the liver via the portal vein, coupling digestion directly to cardiac output and milk synthesis.",
+      "terminology": [
+        {
+          "term": "Abomasal chyme",
+          "definition": "Acidic partially digested mixture advancing from abomasum into duodenum."
+        }
+      ],
+      "example": "Display abomasum, liver, pancreas, and small intestine from the right side to inspect the duodenal convergence.",
+      "limitationNote": "Gallbladder, cecum, and rectum are discussed in text alongside primary illustrated viscera.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-urinary-repro": {
+      "title": "Urinary, Reproductive, and Mammary Systems",
+      "objective": "Locate kidneys, bladder, bicornuate uterus, ovaries, and udder and link vascular demand to gestation and lactation.",
+      "prerequisite": "Urinary System.",
+      "explanation": "Adult cow pelvic and abdominal regions integrate three vital systems: urinary (lobulated retroperitoneal kidneys, ureters, bladder), female reproductive (lateral ovaries, uterine tubes, and curved bicornuate uterus over the bladder), and the inguinal four-quarter udder. During pregnancy, the gravid horn expands markedly and crowds viscera cranially. After calving, circulatory output surges into the udder—hundreds of liters of blood must perfuse mammary capillaries to produce a single liter of milk.",
+      "terminology": [
+        {
+          "term": "Ovaria",
+          "definition": "Female gonads producing oocytes and reproductive hormones."
+        },
+        {
+          "term": "Uber",
+          "definition": "Bovine mammary gland organized into four distinct quarters."
+        }
+      ],
+      "example": "Turn skin translucent to align dorsal kidneys, pelvic bladder, uterus with ovaries, and ventral udder vertically.",
+      "limitationNote": "Ureters, urethra, adrenal glands, and male reproductive organs are absent from this female specimen.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-relationships": {
+      "title": "Functional Topographical Synthesis",
+      "objective": "Master asymmetric bovine abdominal topography across left and right clinical exploration flanks.",
+      "prerequisite": "Thorax–Abdomen Anatomical Relationships.",
+      "explanation": "Comparing flanks fixes bovine topography immediately. Left side: the rumen blankets the wall from rib 8 to pelvis, palpable and auscultable in the left paralumbar fossa, while the strap-like spleen borders it cranially and the reticulum confronts the pericardium across the diaphragm. Right side: the liver sits beneath caudal ribs against the diaphragm, omasum and abomasum fill the cranioventral zone, and intestinal loops occupy the remainder—vital landmarks for detecting displacement or fermentation disorders.",
+      "terminology": [
+        {
+          "term": "Bovine abdominal asymmetry",
+          "definition": "Dominant left-sided rumen displacing liver, omasum, abomasum, and intestines rightward."
+        }
+      ],
+      "example": "Alternate swiftly between left and right views linking left paralumbar fossa → rumen and right costal region → liver, omasum, abomasum, intestines.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-adv-challenge": {
+      "title": "Advanced Challenge — Veterinary",
+      "objective": "Apply topographical, ruminant, and osteological mastery to classic bovine clinical reasoning.",
+      "prerequisite": "Completion of Advanced lessons.",
+      "explanation": "Bovine anatomy culminates directly in clinical diagnosis. Three landmark disorders stem straight from these spatial rules: left displaced abomasum (LDA), where reduced post-calving tone lets a gas-filled abomasum slide beneath the rumen onto the left flank; traumatic reticuloperitonitis (hardware disease), driven by narrow reticulum–diaphragm–pericardium spacing; and claw lameness tied to concentrated vertical loading over fused cannon bone III–IV. Take the Advanced quiz to test integrated reasoning.",
+      "terminology": [
+        {
+          "term": "LDA",
+          "definition": "Left displaced abomasum, a classic post-partum dairy cattle surgical condition."
+        }
+      ],
+      "example": "Visualize ventral abomasal sliding toward the left, the reticulum–diaphragm–heart line, and the double distal trochlea of the cannon before starting the quiz.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cow-beg-udder-hooves": {
+      "title": "Udder, Horns, and Cloven Hooves",
+      "objective": "Connect udder, horns, and cloven hooves to lactation, defense, and weight-bearing stability.",
+      "prerequisite": "Discovering the Domestic Cow.",
+      "explanation": "Three external adaptations complete the cow's portrait. First, the ventral udder forms a four-quarter mammary gland drained by four teats requiring extraordinary blood flow. Second, when present, horns sheath bony skull cores communicating with frontal sinuses to aid defense and heat exchange. Third, each limb rests on paired symmetric keratinized claws (digits III and IV), classic artiodactyl design spreading heavy weight steadily across uneven ground.",
+      "terminology": [
+        {
+          "term": "Udder",
+          "definition": "Ventral inguinal mammary gland divided into four distinct milk-producing quarters."
+        },
+        {
+          "term": "Cloven hooves",
+          "definition": "Paired symmetric weight-bearing claws (digits III and IV) typical of artiodactyls."
+        }
+      ],
+      "example": "Inspect the head (horns), posterior ventral trunk (udder and teats), and distal ends of all four limbs (paired claws).",
+      "limitationNote": "Living cattle bear two distinct symmetric claws per foot corresponding to digits III and IV.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "König, H. E. & Liebich, H.-G. — Veterinary Anatomy of Domestic Mammals (Thieme)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    }
+  },
+  "quizzes": {
+    "cow-b-q1": {
+      "prompt": "Which organ pumps blood throughout the cow's body?",
+      "options": {
+        "heart": "The heart",
+        "lungs": "The lungs",
+        "rumen": "The rumen",
+        "liver": "The liver"
+      },
+      "correctFeedback": "Correct! The bovine heart drives oxygenated blood to every organ, including the udder.",
+      "wrongFeedback": {
+        "lungs": "Lungs oxygenate blood but are not the circulatory pump.",
+        "rumen": "The rumen ferments grass rather than pumping blood.",
+        "liver": "The liver filters and metabolizes nutrients without pumping blood."
+      },
+      "genericWrongFeedback": "Only the muscular heart pumps blood body-wide; lungs exchange gases, the rumen ferments forage, and the liver processes nutrients."
+    },
+    "cow-b-q2": {
+      "prompt": "Click the cow's heart.",
+      "correctFeedback": "Well done! You located the heart in the ventral mediastinum via the cardiac window.",
+      "genericWrongFeedback": "Look low in the center of the chest between both translucent lungs.",
+      "limitationNote": "Lungs turn translucent via the cardiac window so the heart stays visible in the mediastinum."
+    },
+    "cow-b-q3": {
+      "prompt": "Click the rumen (paunch), the largest of the four gastric chambers.",
+      "correctFeedback": "Perfect! The rumen fills most of the left abdominal flank.",
+      "genericWrongFeedback": "Select the massive ochre-brown vat occupying the left side of the abdomen."
+    },
+    "cow-b-q4": {
+      "prompt": "True or false: cattle possess a ruminant stomach divided into four distinct chambers.",
+      "options": {
+        "true": "True",
+        "false": "False"
+      },
+      "correctFeedback": "True! Rumen, reticulum, omasum, and abomasum make up the four ruminant chambers.",
+      "wrongFeedback": {
+        "false": "Unlike dogs or cats, cattle are ruminants equipped with four specialized chambers."
+      },
+      "genericWrongFeedback": "Ruminants such as cattle feature four distinct stomach chambers: rumen, reticulum, omasum, and abomasum."
+    },
+    "cow-b-q5": {
+      "prompt": "Click the cow's lungs.",
+      "correctFeedback": "Correct! The lungs fill the ribcage flanking the heart.",
+      "genericWrongFeedback": "The lungs are the two large pinkish organs framing the heart inside the thorax."
+    },
+    "cow-b-q6": {
+      "prompt": "Match each bovine structure to its primary function.",
+      "pairs": {
+        "heart": {
+          "left": "Heart",
+          "right": "Pumps blood"
+        },
+        "rumen": {
+          "left": "Rumen",
+          "right": "Ferments plant fibers"
+        },
+        "lungs": {
+          "left": "Lungs",
+          "right": "Exchanges oxygen and CO₂"
+        },
+        "udder": {
+          "left": "Udder",
+          "right": "Produces milk"
+        }
+      },
+      "correctFeedback": "Every pairing is accurate!",
+      "genericWrongFeedback": "Pair each organ with its primary role: heart pumps blood, rumen ferments forage, lungs exchange gases, and udder produces milk."
+    },
+    "cow-b-q7": {
+      "prompt": "Order the four bovine stomach chambers in classic anatomical transit sequence.",
+      "sequence": {
+        "rumen": "Rumen (paunch)",
+        "reticulum": "Reticulum (honeycomb)",
+        "omasum": "Omasum (manyplies)",
+        "abomasum": "Abomasum (true stomach)"
+      },
+      "correctFeedback": "Well done! Rumen → Reticulum → Omasum → Abomasum.",
+      "genericWrongFeedback": "Follow ruminant transit: fermentation in rumen, sorting/rumination in reticulum, water absorption in omasum, then acid digestion in abomasum."
+    },
+    "cow-b-q8": {
+      "prompt": "Click the cow's skull on the skeleton.",
+      "correctFeedback": "Perfect! Skull and mandible protect the brain and carry broad grinding teeth.",
+      "genericWrongFeedback": "Select the bony head at the cranial end of the skeleton."
+    },
+    "cow-i-q1": {
+      "prompt": "Click the reticulum (honeycomb), seated just cranial to the rumen against the diaphragm.",
+      "correctFeedback": "Correct! The reticulum lies directly caudal to the diaphragm opposite the heart.",
+      "genericWrongFeedback": "Look for the cranial chamber bridging rumen and thoracic wall."
+    },
+    "cow-i-q2": {
+      "prompt": "Click the omasum (manyplies), recognized by its rounded shape on the right flank.",
+      "correctFeedback": "Well done! The omasum rests on the right between reticulum and abomasum.",
+      "genericWrongFeedback": "Rotate to the right abdominal side to spot the spherical chamber directly under the liver."
+    },
+    "cow-i-q3": {
+      "prompt": "Which of the four chambers is the true acidic glandular stomach?",
+      "options": {
+        "rumen": "The rumen",
+        "reticulum": "The reticulum",
+        "omasum": "The omasum",
+        "abomasum": "The abomasum (true stomach)"
+      },
+      "correctFeedback": "Correct! The abomasum secretes hydrochloric acid and digestive enzymes.",
+      "wrongFeedback": {
+        "rumen": "The rumen is a microbial fermentation vat without acid glands.",
+        "reticulum": "The reticulum sorts particles and assists rumination.",
+        "omasum": "The omasum reclaims water and electrolytes across its leaves."
+      },
+      "genericWrongFeedback": "The first three chambers are nonglandular forestomachs; only the abomasum secretes acid and enzymes."
+    },
+    "cow-i-q4": {
+      "prompt": "Which muscular partition directly separates the reticulum (abdomen) from the heart (thorax)?",
+      "options": {
+        "diaphragm": "The diaphragm",
+        "spleen": "The spleen",
+        "pancreas": "The pancreas",
+        "uterus": "The uterus"
+      },
+      "correctFeedback": "Correct! The diaphragm stands directly between thorax and reticulum.",
+      "wrongFeedback": {
+        "spleen": "The spleen borders the left rumen rather than separating cavities.",
+        "pancreas": "The pancreas sits further caudally within the abdomen.",
+        "uterus": "The uterus sits far caudally in the pelvis."
+      },
+      "genericWrongFeedback": "The dome-shaped musculotendinous partition between thorax and abdomen—separating heart from reticulum—is the diaphragm."
+    },
+    "cow-i-q5": {
+      "prompt": "What is the honeycomb-lined chamber directly cranial to the rumen called?",
+      "correctFeedback": "Well done! That is the reticulum (honeycomb).",
+      "options": {
+        "reticulum": "Reticulum (honeycomb)",
+        "rumen": "Rumen (paunch)",
+        "omasum": "Omasum (manyplies)",
+        "abomasum": "Abomasum (true stomach)"
+      },
+      "genericWrongFeedback": "The reticulum is recognized by its honeycomb mucosa directly cranial to the rumen against the diaphragm."
+    },
+    "cow-i-q6": {
+      "prompt": "Match each bovine gastric chamber to its dominant function.",
+      "pairs": {
+        "rumen": {
+          "left": "Rumen",
+          "right": "Massive microbial fermentation"
+        },
+        "reticulum": {
+          "left": "Reticulum",
+          "right": "Particle sorting and rumination"
+        },
+        "omasum": {
+          "left": "Omasum",
+          "right": "Water absorption between leaves"
+        },
+        "abomasum": {
+          "left": "Abomasum",
+          "right": "Acidic and enzymatic digestion"
+        }
+      },
+      "correctFeedback": "Excellent! You know every compartment's specialized role.",
+      "genericWrongFeedback": "Keep roles clear: fermentation in rumen, sorting in reticulum, water uptake in omasum, and acid secretion in abomasum."
+    },
+    "cow-i-q7": {
+      "prompt": "Click the uterus inside the cow's pelvic cavity.",
+      "correctFeedback": "Correct! The uterus rests dorsal to the urinary bladder in the pelvis.",
+      "genericWrongFeedback": "Look near the caudal trunk directly above the bladder."
+    },
+    "cow-i-q8": {
+      "prompt": "A cow swallows wire that lodges in the reticulum and pierces toward the heart. Which classic condition results?",
+      "options": {
+        "trp": "Traumatic reticuloperitonitis (hardware disease)",
+        "bloat": "Frothy ruminal bloat",
+        "laminitis": "Bovine laminitis",
+        "mastitis": "Mastitis"
+      },
+      "correctFeedback": "Correct! Tight reticulum–diaphragm–pericardium proximity exposes the heart to swallowed metal.",
+      "wrongFeedback": {
+        "bloat": "Bloat reflects gas trapped in the rumen.",
+        "laminitis": "Laminitis affects hoof claw vascular tissue.",
+        "mastitis": "Mastitis is inflammation of the udder."
+      },
+      "genericWrongFeedback": "Metallic perforation from reticulum toward diaphragm and pericardium defines traumatic reticuloperitonitis (hardware disease)."
+    },
+    "cow-a-q1": {
+      "prompt": "Click the fused metacarpus (forelimb cannon bone) of the cow.",
+      "correctFeedback": "Perfect! The forelimb cannon bone fuses metacarpals III and IV.",
+      "genericWrongFeedback": "Select the straight vertical bone below the carpus on the forelimb."
+    },
+    "cow-a-q2": {
+      "prompt": "Click the abomasum (true stomach) in the organ view.",
+      "correctFeedback": "Correct! The abomasum sits ventrally on the right leading into the small intestine.",
+      "genericWrongFeedback": "Look beneath the omasum on the right abdominal side."
+    },
+    "cow-a-q3": {
+      "prompt": "What osteological hallmark characterizes the bovine cannon bone (metacarpus)?",
+      "options": {
+        "fused34": "Fusion of metacarpals III and IV",
+        "fiveDigits": "Five complete functional digits",
+        "single3": "A single functional ray III (like horses)",
+        "fused12": "Fusion of metacarpals I and II"
+      },
+      "correctFeedback": "Correct! As an artiodactyl ruminant, cattle fuse rays III and IV into a sturdy twin-claw cannon bone.",
+      "wrongFeedback": {
+        "fiveDigits": "Full pentadactyly does not fit cattle.",
+        "single3": "A single ray III characterizes horses (perissodactyls), not cattle.",
+        "fused12": "Rays I and II are absent in cattle."
+      },
+      "genericWrongFeedback": "Artiodactyl cattle load digits III and IV whose fused metacarpals form a single cannon bone with twin distal pulleys."
+    },
+    "cow-a-q4": {
+      "prompt": "Order the complete digestive path from esophagus to small intestine.",
+      "sequence": {
+        "esophagus": "Esophagus",
+        "rumen": "Rumen",
+        "reticulum": "Reticulum",
+        "omasum": "Omasum",
+        "abomasum": "Abomasum",
+        "smallIntestine": "Small intestine"
+      },
+      "correctFeedback": "Perfect! You mastered the entire ruminant transit sequence.",
+      "genericWrongFeedback": "Follow the complete sequence: esophagus → rumen → reticulum → omasum → abomasum → small intestine."
+    },
+    "cow-a-q5": {
+      "prompt": "Where does the spleen sit anatomically inside the cow?",
+      "options": {
+        "leftRumen": "Against the left cranial border of the rumen",
+        "rightLiver": "Beneath the right lobe of the liver",
+        "pelvicCavity": "Inside the pelvis behind the bladder",
+        "cranialThorax": "Inside the thorax ahead of the heart"
+      },
+      "correctFeedback": "Correct! Unlike carnivores, the bovine spleen binds tightly to the left dorsal rumen sac.",
+      "wrongFeedback": {
+        "rightLiver": "The liver sits rightward while the spleen remains on the left against the rumen.",
+        "pelvicCavity": "The spleen is cranial in the abdomen, far from the pelvis.",
+        "cranialThorax": "The spleen is an abdominal organ caudal to the diaphragm."
+      },
+      "genericWrongFeedback": "Ruminant asymmetry holds the spleen against the left cranial rumen, well away from the right-sided liver."
+    },
+    "cow-a-q6": {
+      "prompt": "What is the Latin name of the water-absorbing third gastric chamber (manyplies)?",
+      "correctFeedback": "Correct! The omasum (psalterium / manyplies).",
+      "options": {
+        "omasum": "Omasum (manyplies)",
+        "rumen": "Rumen (paunch)",
+        "reticulum": "Reticulum (honeycomb)",
+        "abomasum": "Abomasum (true stomach)"
+      },
+      "genericWrongFeedback": "The omasum is the laminated third chamber extracting water prior to the abomasum."
+    },
+    "cow-a-q7": {
+      "prompt": "Click the superficial gluteal muscle (part of the gluteobiceps in living cattle).",
+      "correctFeedback": "Well done! Note that in living cattle this muscle fuses with biceps femoris as the gluteobiceps.",
+      "genericWrongFeedback": "Look along the lateral hip and croup region.",
+      "limitationNote": "In living cattle, these two muscles unite functionally as the gluteobiceps."
+    },
+    "cow-a-q8": {
+      "prompt": "After calving, gas distension lets the abomasum slide ventrally leftward beneath the rumen. What is the diagnosis?",
+      "options": {
+        "lda": "Left displaced abomasum (LDA)",
+        "colic": "Large colon colic",
+        "fracture": "Cannon bone fracture",
+        "arrhythmia": "Ventricular arrhythmia"
+      },
+      "correctFeedback": "Correct! Left displaced abomasum is a classic bovine digestive condition.",
+      "wrongFeedback": {
+        "colic": "Large colon torsion is classic in horses, not bovine abomasums.",
+        "fracture": "This is a visceral displacement rather than a fracture.",
+        "arrhythmia": "Gas sliding involves the glandular stomach, not the heart."
+      },
+      "genericWrongFeedback": "Post-partum ventral leftward sliding of a gas-distended abomasum beneath the rumen defines left displaced abomasum (LDA)."
+    },
+    "cow-b-q9": {
+      "prompt": "Comparison: how many stomach compartments does a cow have compared with horses and dogs?",
+      "options": {
+        "cowFour": "Four compartments (rumen, reticulum, omasum, abomasum)",
+        "horseSimple": "One small simple stomach + large colon",
+        "dogSimple": "One simple carnivore stomach",
+        "salmonPyloric": "Pyloric ceca"
+      },
+      "correctFeedback": "Correct! Cattle are ruminants with a four-chambered stomach.",
+      "genericWrongFeedback": "Unlike simple-stomached dogs and hindgut-fermenting horses, cattle have four specialized gastric chambers."
+    },
+    "cow-b-q10": {
+      "prompt": "Comparison: what foot type characterizes cattle?",
+      "options": {
+        "clovenTwo": "Cloven hooves with two weight-bearing digits (artiodactyl)",
+        "singleHoof": "One rounded hoof",
+        "retractileClaw": "Retractile claws",
+        "pairedFin": "Paired fins"
+      },
+      "correctFeedback": "Correct! Artiodactyl cattle stand on paired symmetric claws formed by digits III and IV.",
+      "genericWrongFeedback": "Horses carry one rounded hoof and cats have retractile claws; cattle stand on twin cloven hooves."
+    },
+    "cow-i-q9": {
+      "prompt": "Comparison: where does primary fiber fermentation occur in cattle (vs horses)?",
+      "options": {
+        "foregutRuminant": "Foregut, inside rumen and reticulum",
+        "hindgutHorse": "Hindgut, inside cecum and large colon",
+        "carnivoreCat": "No fiber fermentation",
+        "fishSalmon": "Inside the swim bladder"
+      },
+      "correctFeedback": "Correct! Cattle are foregut fermenters breaking down fiber in the rumen and reticulum.",
+      "genericWrongFeedback": "Contrast foregut vs hindgut: horses ferment in cecum/colon (hindgut), whereas cattle ferment in rumen/reticulum (foregut)."
+    },
+    "cow-i-q10": {
+      "prompt": "Name the largest fermentation chamber in the bovine stomach.",
+      "acceptedKeywords": [
+        "rumen",
+        "paunch",
+        "panse"
+      ],
+      "sampleAnswer": "Rumen (paunch)",
+      "correctFeedback": "Well done! The rumen is the largest fermentation vat filling most of the left abdominal flank.",
+      "genericWrongFeedback": "Recall the giant left-sided fermentation chamber of the bovine stomach: the rumen."
+    },
+    "cow-a-q9": {
+      "prompt": "Comparison: how does the bovine cannon bone differ from the equine cannon bone?",
+      "options": {
+        "cowFused34": "Fused metacarpals III and IV",
+        "horseSingle3": "Single metacarpal III",
+        "dogFourDigits": "Four separate rays II–V",
+        "salmonPterygiophore": "Pterygiophores"
+      },
+      "correctFeedback": "Correct! The bovine cannon bone fuses metacarpals III and IV to bear twin distal pulleys.",
+      "genericWrongFeedback": "Horses retain only metacarpal III, whereas cattle fuse metacarpals III and IV into one paired cannon bone."
+    },
+    "cow-a-q10": {
+      "prompt": "What is the true acidic glandular stomach of the cow called?",
+      "acceptedKeywords": [
+        "abomasum",
+        "caillette"
+      ],
+      "sampleAnswer": "Abomasum (true stomach)",
+      "correctFeedback": "Perfect! The abomasum is the sole bovine chamber with glandular mucosa secreting acid and digestive enzymes.",
+      "genericWrongFeedback": "Do not confuse nonglandular forestomachs (rumen, reticulum, omasum) with the acidic glandular fourth chamber: the abomasum."
+    }
+  }
+}

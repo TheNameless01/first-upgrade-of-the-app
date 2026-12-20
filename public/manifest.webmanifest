@@ -1,7 +1,7 @@
 {
   "name": "Anatomia Atlas",
   "short_name": "Anatomia",
-  "description": "Interactive 3D progressive anatomy learning platform in French and Arabic.",
+  "description": "Interactive 3D progressive anatomy learning platform in English, French, and Arabic.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F7F8FA",

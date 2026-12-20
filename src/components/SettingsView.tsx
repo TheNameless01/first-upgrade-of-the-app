@@ -73,7 +73,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               {t('languages.label')}
             </label>
             <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
-              {(['fr', 'ar'] as const).map((lang) => (
+              {(['en', 'fr', 'ar'] as const).map((lang) => (
                 <button
                   key={lang}
                   type="button"
@@ -206,28 +206,24 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 <CheckCircle2 className="w-4 h-4" />
                 <span>
                   {report.passed
-                    ? language === 'ar'
-                      ? 'محتوى متسق'
-                      : 'Conforme'
-                    : language === 'ar'
-                      ? 'يتطلب مراجعة'
-                      : 'À vérifier'}
+                    ? t('settings.validation.passed')
+                    : t('settings.validation.needsReview')}
                 </span>
               </span>
               <span>
-                {language === 'ar' ? 'الأنواع:' : 'Espèces :'} {report.summary.creatures}
+                {t('settings.validation.species')} {report.summary.creatures}
               </span>
               <span>
-                {language === 'ar' ? 'البنى:' : 'Structures :'} {report.summary.structures}
+                {t('settings.validation.structures')} {report.summary.structures}
               </span>
               <span>
-                {language === 'ar' ? 'المراجع:' : 'Sources :'} {report.summary.assets}
+                {t('settings.validation.sources')} {report.summary.assets}
               </span>
               <span>
-                {language === 'ar' ? 'أخطاء:' : 'Erreurs :'} {report.summary.errors}
+                {t('settings.validation.errors')} {report.summary.errors}
               </span>
               <span>
-                {language === 'ar' ? 'تنبيهات:' : 'Avertissements :'} {report.summary.warnings}
+                {t('settings.validation.warnings')} {report.summary.warnings}
               </span>
             </div>
 

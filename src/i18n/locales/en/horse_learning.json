@@ -1,0 +1,974 @@
+{
+  "lessons": {
+    "horse-beg-discover": {
+      "title": "Discovering the Domestic Horse",
+      "objective": "Identify the external morphology of the domestic horse (Equus caballus) and relate its build to speed and endurance.",
+      "prerequisite": "No prior knowledge required.",
+      "explanation": "The domestic horse (Equus caballus) is a large perissodactyl herbivore engineered for speed and stamina. Its light, elongated head balances atop a supple neck acting as a dynamic lever at the gallop. A deep chest houses generous heart and lung capacity powering athletic exertion. Behind it, a rounded barrel accommodates a vast hindgut built for plant fiber fermentation. Slender legs cluster heavy muscle proximally near the trunk and terminate in a single keratinized hoof. Studying these external proportions clarifies the skeletal, muscular, and visceral architecture within.",
+      "terminology": [
+        {
+          "term": "Equus caballus",
+          "definition": "Scientific name of the domestic horse."
+        },
+        {
+          "term": "Soliped",
+          "definition": "Animal bearing weight on a single hoof per limb (digit III)."
+        }
+      ],
+      "example": "Inspect the horse laterally: note neck length, ribcage depth behind the elbow, and slender distal legs resting on single hooves.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-skeleton": {
+      "title": "Introduction to the Equine Skeleton",
+      "objective": "Locate major equine skeletal divisions and link long distal segments to rapid stride length.",
+      "prerequisite": "Discovering the Domestic Horse.",
+      "explanation": "Beneath the horse's graceful outline sits a highly specialized framework. The central axis combines a long skull bearing grinding cheek teeth, a relatively rigid thoracic-lumbar spine transmitting hindlimb thrust cleanly, and a spacious 18-pair ribcage. Equine limbs illustrate classic cursorial mechanics: elongating the distal cannon and phalanges while reducing digits to a single load-bearing ray lengthens stride and lightens the swinging tip. These bones serve as the precise levers driving propulsion.",
+      "terminology": [
+        {
+          "term": "Columna vertebralis",
+          "definition": "Weight-bearing axial spine enclosing and shielding the spinal cord."
+        },
+        {
+          "term": "Ribcage",
+          "definition": "Enclosure formed by 18 pairs of ribs shielding heart and lungs."
+        }
+      ],
+      "example": "Select skull, thoracolumbar spine, ribcage, and cannon bones in sequence to trace force transmission down the frame.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-muscles": {
+      "title": "Major Muscle Groups",
+      "objective": "Identify proximal neck, shoulder, and croup muscle masses powering equine locomotion.",
+      "prerequisite": "Introduction to the Equine Skeleton.",
+      "explanation": "To run fast economically, the horse concentrates nearly all bulky muscle close to the trunk. Neck muscles balance and lower the head; shoulder and pectoral muscles suspend and sweep the forelimb without a bony clavicle; and massive croup and thigh groups drive primary forward thrust. Below carpus and hock, almost no muscle bellies remain—long resilient tendons transmit force to the hoof like elastic cables. This layout previews the passive stay apparatus studied at Intermediate level.",
+      "terminology": [
+        {
+          "term": "Stay apparatus",
+          "definition": "Ligament and tendon network letting horses stand and doze with minimal muscular fatigue."
+        },
+        {
+          "term": "Diaphragm",
+          "definition": "Muscular dome partitioning thorax and abdomen."
+        }
+      ],
+      "example": "Compare bulky croup and shoulder musculature against slender lower limbs driven purely by bone and tendon.",
+      "limitationNote": "Muscles and tendons are depicted schematically over reference equine skeletal landmarks.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-organs": {
+      "title": "Discovering Internal Organs",
+      "objective": "Locate both major equine visceral cavities alongside heart, lungs, stomach, intestines, and liver.",
+      "prerequisite": "Major Muscle Groups.",
+      "explanation": "Hiding skin, muscles, and ribs exposes organs organized cleanly across the diaphragm. Inside the cranial thorax lie high-capacity lungs cradling an athletic heart. Caudally, the abdomen reverses the bovine plan: instead of a left-sided rumen, horses carry a surprisingly small simple stomach tucked high under the diaphragm, a long small intestine, and an enormous hindgut (cecum and large colon) dominating the abdominal floor. This arrangement explains both equine athleticism and sensitivity to dietary shifts.",
+      "terminology": [
+        {
+          "term": "Hindgut fermenter",
+          "definition": "Herbivore fermenting plant fiber downstream of the stomach inside the cecum and colon."
+        },
+        {
+          "term": "Abdomen",
+          "definition": "Expansive digestive cavity occupied largely by the folded large colon."
+        }
+      ],
+      "example": "Examine heart and lung volume inside the chest first, then note the vast space filled by large colon and cecum in the abdomen.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-heart": {
+      "title": "The Athletic Equine Heart",
+      "objective": "Locate the horse's athletic heart within the mediastinum and understand its high-capacity pumping.",
+      "prerequisite": "Discovering Internal Organs.",
+      "explanation": "Accelerating from rest to gallop suddenly multiplies muscle oxygen demand. The equine heart meets that surge with exceptional pumping volume. Nestled ventrally in the mediastinum with a gentle leftward tilt, its four chambers drive a double loop: right side routes venous blood to nearby lungs, left side ejects oxygenated blood to muscles and viscera. Relative to similar-sized mammals, horses boast a large heart and wide heart-rate range paired tightly with expansive lungs.",
+      "terminology": [
+        {
+          "term": "Cor",
+          "definition": "Central muscular organ driving pulmonary and systemic cardiac output."
+        },
+        {
+          "term": "Cardiac window",
+          "definition": "Semi-transparent lung rendering mode keeping the heart visible in place."
+        }
+      ],
+      "example": "Activate the cardiac window to turn lungs translucent and inspect heart inclination inside the cranial ribs.",
+      "limitationNote": "External cardiac surface anatomy is displayed without segmenting internal chambers or valves.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-lungs": {
+      "title": "Breathing with the Lungs",
+      "objective": "Locate equine lungs around the heart and link breathing directly to galloping stride.",
+      "prerequisite": "The Athletic Equine Heart.",
+      "explanation": "A powerhouse heart needs matching alveolar surface area. Equine lungs fill most of the 18-rib chest cavity flanking the heart back to the caudal ribs. Millions of elastic alveoli diffuse inhaled oxygen into capillaries while clearing CO₂. Uniquely, at the gallop horses synchronize respiration 1:1 with each stride, aided by abdominal viscera sliding rhythmically against the diaphragm—linking athletic breath directly to digestive comfort.",
+      "terminology": [
+        {
+          "term": "Pulmones",
+          "definition": "Paired elastic respiratory organs exchanging O₂ and CO₂."
+        }
+      ],
+      "example": "View lungs opaque to appreciate volume inside the 18-rib cage, then translucent to observe tight heart contact.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-hindgut": {
+      "title": "Simple Stomach, Cecum, and Large Colon",
+      "objective": "Contrast the hindgut-fermenting horse with the four-chambered ruminant cow.",
+      "prerequisite": "Breathing with the Lungs.",
+      "explanation": "How does an herbivore without a rumen digest fibrous grass and hay? Horses evolved the opposite plan to cattle: hindgut fermentation. Up front sits only a small simple acidic stomach incapable of storing huge forage volumes. Primary microbial fiber breakdown happens downstream of the small intestine inside two massive vats: the comma-shaped cecum on the right and the doubled horseshoe large colon lining the abdominal floor. This design speeds transit yet makes sudden feed changes risky.",
+      "terminology": [
+        {
+          "term": "Caecum",
+          "definition": "Large comma-shaped fermentation pouch located on the right side of the abdomen."
+        },
+        {
+          "term": "Colon ascendens",
+          "definition": "Folded large colon spanning much of the ventral abdominal floor."
+        }
+      ],
+      "example": "Compare the modest volume of the high simple stomach with the vast right cecum and doubled large colon below.",
+      "limitationNote": "The cecum is shown in anatomical continuity with the simple stomach and large colon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-digestion": {
+      "title": "The Complete Digestive Pathway",
+      "objective": "Trace a mouthful of forage from the simple stomach to fecal pellet formation in the small colon.",
+      "prerequisite": "Simple Stomach, Cecum, and Large Colon.",
+      "explanation": "Linking each organ reveals a clear sequence. Saliva-moistened forage descends the esophagus into the small simple stomach for initial acid breakdown. Next it traverses the small intestine, absorbing soluble sugars, fats, and protein aided by pancreatic juice and continuous bile from a liver that lacks a gallbladder. Undigested plant fiber enters the cecum and large colon, where symbiotic microbes ferment it into energy-rich volatile fatty acids. Finally, the small colon reclaims water and shapes dry fecal balls.",
+      "terminology": [
+        {
+          "term": "Hepar",
+          "definition": "Major metabolic and bile-producing liver (horses lack a gallbladder)."
+        }
+      ],
+      "example": "Trace sequentially: simple stomach → small intestine coils → comma-shaped cecum → folded large colon → small colon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-review": {
+      "title": "Synthesis Challenge — Beginner Level",
+      "objective": "Consolidate major equine traits before starting Intermediate regional biomechanics.",
+      "prerequisite": "All Beginner modules.",
+      "explanation": "You now grasp the biological logic uniting the horse: single-hoofed speed skeleton, proximal muscle power, oversized heart–lung pair, and a small simple stomach coupled to giant hindgut fermentation (cecum and large colon). Next, Intermediate modules cover the equine vertebral formula, the passive stay apparatus enabling standing sleep, thoracic vessels, and detailed intestinal topography.",
+      "terminology": [
+        {
+          "term": "Perissodactyl",
+          "definition": "Odd-toed ungulate bearing weight on a single central hoof in modern horses."
+        }
+      ],
+      "example": "Recap from memory: single hoof → proximal muscles → heart & lungs → small stomach → cecum & large colon, then start the Beginner quiz.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-skeletal": {
+      "title": "Skull, Spine, and Equine Manus",
+      "objective": "Link the elongated skull, vertebral formula C7–T18–L6–S5–Cd15–21, and monodactyl forelimb to equine mechanics.",
+      "prerequisite": "Beginner level completed.",
+      "explanation": "Equine proportions diverge sharply from cattle or carnivores. The spine reads C7–T18–L6–S5–Cd15–21: note 18 thoracic vertebrae (versus 13 in cattle and dogs), forming a long rib-braced back. The elongated skull creates a toothless diastema (bars) between incisors and continuously erupting hypsodont cheek teeth countering abrasive silica grass. In the forelimb, weight centers on one stout metacarpal III (cannon bone) flanked by slender splint bones (II and IV) leading to digit III phalanges.",
+      "terminology": [
+        {
+          "term": "Diastema",
+          "definition": "Toothless interdental space (bars) between incisors and cheek teeth."
+        },
+        {
+          "term": "Manus",
+          "definition": "Carpus, single metacarpal cannon, and digit III phalanges of the forelimb."
+        }
+      ],
+      "example": "Compare 18 rib pairs against 13 in cattle, spot the skull diastema laterally, and follow single ray III down the forelimb.",
+      "limitationNote": "Skull and mandible illustrate detailed osteology; the remaining skeleton mirrors reference equine proportions.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-muscular": {
+      "title": "Neck and Croup Musculature",
+      "objective": "Connect cervical, scapular, and gluteal muscles to head balance and explosive propulsion.",
+      "prerequisite": "Skull, Spine, and Equine Manus.",
+      "explanation": "Equine motion pairs front-end balance with rear-end thrust. Splenius and brachiocephalicus work alongside the elastic nuchal ligament to suspend the heavy head tirelessly and advance the forelimb. Trapezius and latissimus dorsi stabilize the muscular shoulder sling. Over the pelvis, the huge gluteus medius drives hip extension for galloping and jumping alongside hamstrings and quadriceps, working in concert with passive distal limb tendons.",
+      "terminology": [
+        {
+          "term": "M. gluteus medius",
+          "definition": "Primary propulsive muscle covering the equine croup."
+        },
+        {
+          "term": "M. brachiocephalicus",
+          "definition": "Long strap muscle uniting head/neck to the forelimb."
+        }
+      ],
+      "example": "Select neck muscles, latissimus dorsi, and the massive gluteus medius in turn to read the caudo-cranial drive axis.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-stay-apparatus": {
+      "title": "Introduction to the Stay Apparatus",
+      "objective": "Explain how the passive stay apparatus allows horses to stand and doze without muscular exhaustion.",
+      "prerequisite": "Neck and Croup Musculature.",
+      "explanation": "Among nature's finest biomechanical feats is the equine stay apparatus. Prey herbivores need instant escape readiness, so prolonged lying increases vulnerability. An inextensible network of fibrous ligaments and tendons locks limb joints upright with almost zero active muscle effort: in front, fibrous bands brace shoulder, elbow, and fetlock against collapse; behind, patellar locking plus a tendinous stifle–hock link immobilize the whole hindlimb, letting the horse rest one hind leg alternately while dozing upright.",
+      "terminology": [
+        {
+          "term": "M. interosseus medius",
+          "definition": "Suspensory ligament bracing the fetlock against hyperextension."
+        },
+        {
+          "term": "Flexor tendons",
+          "definition": "Superficial (SDFT) and deep (DDFT) digital flexors running palmarly behind the cannon."
+        }
+      ],
+      "example": "Trace vertical bone alignment along both forelimb and hindlimb to identify joint angles braced passively by tendons.",
+      "limitationNote": "Tendinous components of the stay apparatus are depicted illustratively.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-heart": {
+      "title": "Heart and Great Thoracic Vessels",
+      "objective": "Link the equine heart to aorta, pulmonary trunk, and venae cavae supporting huge cardiac output.",
+      "prerequisite": "Introduction to the Stay Apparatus.",
+      "explanation": "In adult horses, the heart constitutes 0.7–1% of body mass—even more in top racehorses—to feed immense musculature. At its dorsal base, the pulmonary trunk exits the right ventricle to the lungs, the elastic aorta curves dorsally from the left ventricle to supply the body, and cranial and caudal venae cavae return venous blood to the right atrium. Aortic wall elasticity buffers systolic pressure spikes and sustains steady diastolic perfusion to gut and limbs.",
+      "terminology": [
+        {
+          "term": "Aorta",
+          "definition": "Primary elastic systemic artery exiting the left ventricle."
+        },
+        {
+          "term": "Venae cavae",
+          "definition": "Great veins returning deoxygenated blood to the right atrium."
+        }
+      ],
+      "example": "With the cardiac window enabled, identify dorsal aortic emergence and caval return just above the heart base.",
+      "limitationNote": "Great thoracic vessels are illustrated synthetically to clarify connections at the heart base.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-respiratory": {
+      "title": "Trachea, Lungs, and Diaphragm",
+      "objective": "Describe the trachea–lung pathway and coupling among diaphragm, breathing, and visceral motion.",
+      "prerequisite": "Heart and Great Thoracic Vessels.",
+      "explanation": "Athletic oxygen supply demands wide, clear airways. Horses are obligate nasal breathers unable to mouth-breathe during exertion: air passes nostrils, nasal cavities, larynx, and cartilage-ringed trachea into pulmonary bronchi. The oblique muscular diaphragm separates chest and belly; contracting expands thoracic volume to draw air inward. At the gallop, surging digestive viscera act like a piston against its caudal face in step with each stride.",
+      "terminology": [
+        {
+          "term": "Trachea",
+          "definition": "Cartilage-ringed conduit maintaining airway patency."
+        },
+        {
+          "term": "Diaphragma",
+          "definition": "Principal convex-cranial muscular partition driving inspiration."
+        }
+      ],
+      "example": "Trace the long oblique diaphragmatic curve separating the 18-rib thorax from liver, stomach, and large colon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-stomach-si": {
+      "title": "Esophagus, Stomach, and Small Intestine",
+      "objective": "Describe esophagus, small simple stomach, and long small intestine alongside clinical feeding consequences.",
+      "prerequisite": "Trachea, Lungs, and Diaphragm.",
+      "explanation": "The equine esophagus enters a remarkably small simple stomach (8–15 L) obliquely through a powerful muscular cardia sphincter that virtually prevents vomiting—making small, frequent meals essential to avoid overload or rupture. Internally, a clear ridge (margo plicatus) parts nonglandular dorsal from glandular acidic ventral mucosa. Downstream, roughly 20 m of small intestine (duodenum, jejunum, ileum) complete rapid enzymatic digestion and uptake ahead of the hindgut.",
+      "terminology": [
+        {
+          "term": "Ventriculus",
+          "definition": "Simple J-shaped stomach divided internally by the margo plicatus."
+        },
+        {
+          "term": "Intestinum tenue",
+          "definition": "Small intestine measuring roughly 20 m in adult horses."
+        }
+      ],
+      "example": "Locate the small simple stomach tucked beneath the diaphragm and contrast its volume with trailing intestinal loops.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "limitationNote": "Contrasting modest gastric volume with massive hindgut capacity clarifies equine digestive fragility."
+    },
+    "horse-int-cecum-colon": {
+      "title": "Cecum, Large Colon, and Small Colon",
+      "objective": "Differentiate cecum, large colon, and small colon in hindgut fermentation topography.",
+      "prerequisite": "Esophagus, Stomach, and Small Intestine.",
+      "explanation": "Beyond the small intestine lies the horse's energy engine: the large intestine. First sits the right-sided comma-shaped cecum holding up to 30 L of fermenting digesta. Next comes the 3–4 m large colon (ascending colon) folded in stacked horseshoe loops (right/left ventral, pelvic flexure, left/right dorsal). Sharp diameter drops—especially at the pelvic flexure—predispose to dry feed impactions. Finally, the small colon (descending colon) reclaims water and molds fecal balls.",
+      "terminology": [
+        {
+          "term": "Haustra",
+          "definition": "Characteristic sacculations lining the equine cecum and colon."
+        },
+        {
+          "term": "Colon descendens",
+          "definition": "Small colon reabsorbing water and molding spherical fecal pellets."
+        }
+      ],
+      "example": "Rotate right to spot the comma-shaped cecum, then view ventrally to follow the doubled loops of the large colon.",
+      "limitationNote": "Cecal silhouette is shown schematically continuous with the folded large colon.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-accessory": {
+      "title": "Liver, Pancreas, and Spleen",
+      "objective": "Locate the gallbladder-free liver, pancreas, and blood-storing spleen.",
+      "prerequisite": "Cecum, Large Colon, and Small Colon.",
+      "explanation": "Three accessory organs anchor metabolism and circulation. Tilted obliquely against the diaphragm mostly rightward, the liver filters portal blood, stores glycogen, and secretes bile continuously—horses have no gallbladder, matching near-continuous grazing. The pancreas delivers enzymes and bicarbonate to the duodenum. Leftward rests the large, sickle-shaped spleen, storing reserve red blood cells released briskly during intense galloping.",
+      "terminology": [
+        {
+          "term": "Lien (spleen)",
+          "definition": "Lymphoid organ and dynamic erythrocyte reservoir in the athletic horse."
+        },
+        {
+          "term": "Absent gallbladder",
+          "definition": "Hallmark equine hepatic trait suited to continuous trickle grazing."
+        }
+      ],
+      "example": "Locate oblique right-sided liver, duodenal pancreas, and flat sickle-shaped spleen along the left flank.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-urogenital": {
+      "title": "Kidneys, Bladder, and Uterus",
+      "objective": "Orient dorsal kidneys, pelvic bladder, and mare bicornuate uterus relative to gut loops.",
+      "prerequisite": "Liver, Pancreas, and Spleen.",
+      "explanation": "Beneath the lumbar spine behind massive digestive loops, asymmetric kidneys balance water after heavy sweating: the right classically resembles a playing-card heart, the left a longer bean. Ureters drain into the pelvic bladder. In the mare, the bicornuate uterus (short body, diverging horns) lies dorsal to the bladder and ventral to the rectum, framed tightly by intestine.",
+      "terminology": [
+        {
+          "term": "Renes",
+          "definition": "Paired asymmetric dorsal organs filtering blood into urine."
+        },
+        {
+          "term": "Vesica urinaria",
+          "definition": "Muscular pelvic bladder storing urine."
+        }
+      ],
+      "example": "Hide the large colon to reveal both lumbar kidneys, then locate bladder and uterus near the pelvic inlet.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-int-integration": {
+      "title": "Clinical Challenge — Intermediate Level",
+      "objective": "Unite stay apparatus, athletic heart, gallbladder-free liver, and hindgut fermentation clinically.",
+      "prerequisite": "All Intermediate modules.",
+      "explanation": "One broken link echoes across the entire horse: sudden diet shifts upset cecal and colonic flora, generating gas and colic pain; distended colon presses the diaphragm and hampers breathing; prolonged standing depends constantly on the passive stay apparatus. Next, Advanced modules explore single-ray osteology, the reciprocal apparatus, fermentation kinetics, and colic topography.",
+      "terminology": [
+        {
+          "term": "Diaphragmatic compression",
+          "definition": "Respiratory impairment driven by excessive caudal abdominal pressure."
+        }
+      ],
+      "example": "Recap three signature equine traits (no gallbladder, tiny non-vomiting stomach, fermenting cecum/large colon) before the Intermediate quiz.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-axial": {
+      "title": "Specialized Axial Skeleton",
+      "objective": "Analyze 18-rib thorax, semi-rigid back, elastic nuchal ligament, and hypsodont skull.",
+      "prerequisite": "Intermediate level completed.",
+      "explanation": "The equine axial frame balances propulsive rigidity with neck agility. Eighteen thoracic vertebrae with tall withers spines plus just six wide lumbar vertebrae form a firm beam transferring hindlimb thrust efficiently. Cranially, seven cervical vertebrae form an S-curve suspended passively by the stout elastic nuchal ligament from occiput to withers. Long jaws packed with hypsodont grinding teeth sustain lifelong wear on abrasive forage.",
+      "terminology": [
+        {
+          "term": "Withers",
+          "definition": "Prominent dorsal ridge created by tall T2–T7 spinous processes."
+        },
+        {
+          "term": "Costal arch",
+          "definition": "Ventral border formed by fused cartilages of asternal ribs 9–18."
+        }
+      ],
+      "example": "Examine the withers profile, 18-rib axial span, and long cheek-tooth battery along the mandible.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "limitationNote": "Skull and mandible depict detailed hypsodont form while the remaining frame follows reference proportions."
+    },
+    "horse-adv-single-digit": {
+      "title": "Monodactyl Osteology (Ray III)",
+      "objective": "Master single-digit equine limb anatomy: ray III, splint bones II/IV, and sesamoids.",
+      "prerequisite": "Specialized Axial Skeleton.",
+      "explanation": "Mesaxonic evolution focused equine support onto digit III alone. The forelimb cannon bone is exclusively dense cylindrical metacarpal III bearing a sharp sagittal ridge stabilizing fetlock hinge motion at speed. Flanked palmarly lie slim splint bones (metacarpals II and IV). Distally stack proximal (long pastern, P1), middle (short pastern, P2), and distal phalanges (coffin bone, P3) inside the hoof capsule, assisted by proximal sesamoids and the distal sesamoid (navicular) pulley.",
+      "terminology": [
+        {
+          "term": "Cannon bone (Mc/Mt III)",
+          "definition": "Single stout third metacarpal or metatarsal forming the distal pillar."
+        },
+        {
+          "term": "Phalanges I–III",
+          "definition": "Proximal pastern (P1), middle pastern (P2), and distal coffin bone (P3)."
+        }
+      ],
+      "example": "Contrast the single smooth equine Mc III with the fused bovine III–IV cannon bone.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-forelimb-stay": {
+      "title": "Forelimb Stay Apparatus",
+      "objective": "Analyze fibrous forelimb stay levers including lacertus fibrosus and accessory check ligaments.",
+      "prerequisite": "Monodactyl Osteology (Ray III).",
+      "explanation": "A continuous fibrous chain braces the forelimb from shoulder to hoof against gravity. An internal tendinous strap inside biceps brachii continues as the lacertus fibrosus, coupling shoulder, elbow, and carpus. Distally, accessory check ligaments (radial check to SDFT; carpal/inferior check to DDFT) anchor flexor tendons straight to bone. When body weight pushes down on the fetlock, passive tension locks the column tirelessly.",
+      "terminology": [
+        {
+          "term": "Check ligaments",
+          "definition": "Proximal (radial) and distal (carpal) accessory ligaments locking flexor tendons passively."
+        },
+        {
+          "term": "Elastic recoil",
+          "definition": "Passive mechanical energy return from stretched tendons during galloping."
+        }
+      ],
+      "example": "Trace vertical load from shoulder through elbow, carpus, cannon III, and fetlock under passive check-ligament tension.",
+      "limitationNote": "Supporting tendons and ligaments are depicted schematically along skeletal axes.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-reciprocal": {
+      "title": "Hindlimb Reciprocal Apparatus",
+      "objective": "Explain stifle–hock coupling via peroneus tertius and passive patellar locking.",
+      "prerequisite": "Forelimb Stay Apparatus.",
+      "explanation": "Two linked fibrous mechanisms lock the equine hindlimb. First, patellar locking hooks the patella slightly over the medial femoral trochlear ridge via medial and middle patellar ligaments to freeze the stifle effortlessly. Second, the reciprocal apparatus couples stifle and hock strictly via cranial tendinous peroneus tertius and caudal superficial digital flexor tendon: both joints must flex and extend together, locking the entire leg whenever the stifle locks.",
+      "terminology": [
+        {
+          "term": "Peroneus tertius",
+          "definition": "Purely tendinous cranial cord uniting femur and metatarsus; rupture uncouples stifle and hock."
+        },
+        {
+          "term": "Reciprocal apparatus",
+          "definition": "Mechanical tendinous linkage synchronizing stifle and hock flexion/extension automatically."
+        }
+      ],
+      "example": "Locate stifle and hock angles and trace cranial peroneus tertius and caudal flexor links synchronizing both joints.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-cardiopulmonary": {
+      "title": "Advanced Cardiopulmonary Physiology",
+      "objective": "Connect stroke volume, splenic reserve, and 1:1 stride-breath coupling during maximal gallop.",
+      "prerequisite": "Hindlimb Reciprocal Apparatus.",
+      "explanation": "Horses rank among mammals' greatest natural athletes. From rest to gallop, oxygen uptake surges more than thirtyfold via three linked adaptations: a large heart scaling both rate and stroke volume; a contractile spleen ejecting stored red blood cells to lift hematocrit; and huge alveolar lungs locked 1:1 to galloping strides. Extreme output also carries stiff mechanical pressures inside pulmonary capillaries.",
+      "terminology": [
+        {
+          "term": "1:1 coupling",
+          "definition": "Strict synchronization of one full respiratory cycle per galloping stride."
+        }
+      ],
+      "example": "View oversized heart, 18-rib lung capacity, and left-sided spleen together linking oxygen reserves and ventilation.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "limitationNote": "Cardiac surface anatomy is depicted externally without isolating valves or internal chambers."
+    },
+    "horse-adv-fermentation-kinetics": {
+      "title": "Hindgut Fermentation Kinetics",
+      "objective": "Contrast equine hindgut fermentation with bovine foregut rumination in efficiency and transit.",
+      "prerequisite": "Advanced Cardiopulmonary Physiology.",
+      "explanation": "Within cecum and large colon, microbes convert plant fiber into volatile fatty acids (acetate, propionate, butyrate) absorbed across the mucosa. Placing fermentation after the small intestine creates a key trade-off vs cattle: soluble sugars and proteins absorb directly via host enzymes first, sparing fermentative loss—yet microbial protein formed in the hindgut misses abomasal digestion. Horses offset slightly lower fiber yield with faster transit and steady grazing.",
+      "terminology": [
+        {
+          "term": "VFAs (volatile fatty acids)",
+          "definition": "Primary energy substrates generated by hindgut microbial fiber breakdown."
+        }
+      ],
+      "example": "Draw the mental line between enzymatic digestion (stomach and small intestine) and microbial fermentation (cecum and large colon).",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-colon-colic": {
+      "title": "Large Colon Topography and Colic",
+      "objective": "Link mobile left colon loops, pelvic flexure narrowing, and caliber shifts to equine colic.",
+      "prerequisite": "Hindgut Fermentation Kinetics.",
+      "explanation": "Equine colic (acute abdominal pain) roots straight in large colon anatomy. Unlike tethered right dorsal segments, left ventral and dorsal colons float freely without broad mesenteric anchoring, risking displacement or volvulus. Worse, at the left-sided pelvic flexure the lumen narrows sharply while making a 180° U-turn—creating a classic choke point for dry impactions. Hydration and steady forage feeding directly mitigate these hazards.",
+      "terminology": [
+        {
+          "term": "Equine colic",
+          "definition": "Acute abdominal pain syndrome commonly driven by impaction, gas, displacement, or torsion."
+        },
+        {
+          "term": "Pelvic flexure",
+          "definition": "Narrow 180° hairpin bend linking left ventral and left dorsal colons, prone to impactions."
+        }
+      ],
+      "example": "Inspect massive large colon volume against the abdominal floor and mark the narrow left-sided pelvic flexure zone.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "limitationNote": "Fine mesenteric attachments and taeniae bands are discussed in text alongside macroscopic topography."
+    },
+    "horse-adv-neuro": {
+      "title": "Brain and Thyroid Gland",
+      "objective": "Orient the cranial brain and cervical thyroid lobes in locomotor and metabolic control.",
+      "prerequisite": "Large Colon Topography and Colic.",
+      "explanation": "Driving slender rapid limbs demands crisp neural timing. Tucked caudally inside the long skull, the brain blends wide lateral vision, mobile ears, and hoof proprioception, tuning walk, trot, and gallop via cerebellum and spinal cord. Directly caudal to the larynx beside proximal tracheal rings sit paired thyroid lobes governing basal metabolism, heat output, and bone growth.",
+      "terminology": [
+        {
+          "term": "Cerebellum",
+          "definition": "Motor coordination and postural equilibrium hub."
+        },
+        {
+          "term": "Glandula thyroidea",
+          "definition": "Bilobed endocrine gland regulating basal metabolic rate."
+        }
+      ],
+      "example": "Locate the surprisingly compact cranial vault behind the long cheek-tooth face, then trace paired thyroid lobes against the proximal trachea.",
+      "limitationNote": "Equine brain and thyroid shapes are illustrative geometries placed at anatomical landmarks.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-repro": {
+      "title": "Mare Urogenital Anatomy",
+      "objective": "Clarify pelvo-abdominal relationships of kidneys, bladder, bicornuate uterus, and ovaries.",
+      "prerequisite": "Brain and Thyroid Gland.",
+      "explanation": "Mare urogenital organs fit tightly alongside large intestinal loops. Under lumbar vertebrae lie asymmetric kidneys (right heart-shaped, left bean-shaped) draining to the pelvic bladder. Dorsal to the bladder sits the cervix, short uterine body, and diverging bicornuate horns suspended toward the ovaries. Uniquely among domestic mammals, the equine ovary is inverted—ovigenic cortex inside, releasing oocytes strictly at the ovulation fossa.",
+      "terminology": [
+        {
+          "term": "Uterus bicornis",
+          "definition": "Two-horned uterus characteristic of domestic mammals."
+        },
+        {
+          "term": "Ovaria",
+          "definition": "Inverted bean-shaped mare ovaries releasing oocytes at the ovulation fossa."
+        }
+      ],
+      "example": "Hide the intestines to align lumbar kidneys, pelvic bladder, bicornuate uterus, and lateral ovarian positions.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-adv-synthesis": {
+      "title": "Veterinary Synthesis — Advanced Level",
+      "objective": "Integrate locomotor, cardiopulmonary, and digestive adaptations into equine clinical reasoning.",
+      "prerequisite": "All Advanced modules.",
+      "explanation": "The horse embodies integrated specialization: 18-rib axial beam and single ray III fuel speed; forelimb stay and hindlimb reciprocal mechanisms grant tireless standing rest; heart, spleen, and lungs deliver extraordinary oxygen flux; and small non-vomiting stomach, gallbladder-free liver, and giant mobile hindgut impose strict feeding discipline. Launch the Advanced quiz to test integrated mastery.",
+      "terminology": [
+        {
+          "term": "Evolutionary trade-off",
+          "definition": "Balance between extreme cursorial athletic performance and delicate digestive constraints."
+        }
+      ],
+      "example": "Review three pillars (ray III + reciprocal apparatus, heart–spleen–lungs triad, hindgut fermentation + colic risk) before the final quiz.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "horse-beg-hoof-stride": {
+      "title": "The Single Hoof and Equine Stride",
+      "objective": "Recognize equine monodactyly and explain the hoof's shock-absorbing and propulsive roles.",
+      "prerequisite": "Discovering the Domestic Horse.",
+      "explanation": "Every equine limb terminates in extreme locomotor specialization: monodactyly. Weight rests exclusively on digit III encased inside a tough keratin capsule—the hoof. Far from a dead block, the hoof shields inner bone and vessels while expanding subtly at impact to damp shock and pump venous blood upward. Paired with slender distal bones, it yields economical speed over firm ground while making hoof health essential.",
+      "terminology": [
+        {
+          "term": "Unguligrade",
+          "definition": "Stance borne strictly on the keratinized hoof capsule tipping the distal phalanx."
+        }
+      ],
+      "example": "Zoom in distally on a forelimb or hindlimb to note vertical continuity across cannon, pastern, and single hoof.",
+      "references": [
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    }
+  },
+  "quizzes": {
+    "horse-b-q1": {
+      "prompt": "Click the horse's heart through the translucent lung cardiac window.",
+      "correctFeedback": "Well done! The equine heart stands out for muscular power suited to sustained endurance.",
+      "genericWrongFeedback": "Look inside the thorax between both translucent lungs.",
+      "limitationNote": "External cardiac view without internal valve dissection."
+    },
+    "horse-b-q2": {
+      "prompt": "Click the large colon, the biggest digestive segment in the horse.",
+      "correctFeedback": "Correct! The large colon fills much of the ventral abdomen.",
+      "genericWrongFeedback": "Find the massive folded tube spanning the lower abdominal floor."
+    },
+    "horse-b-q3": {
+      "prompt": "Which digestive strategy characterizes the domestic horse?",
+      "options": {
+        "hindgut": "Hindgut-fermenting herbivore (cecum and colon)",
+        "ruminant": "Four-chambered ruminant",
+        "carnivore": "Short-gut obligate carnivore",
+        "filter": "Aquatic filter feeder"
+      },
+      "correctFeedback": "Perfect! Horses ferment fiber downstream of the stomach inside cecum and large colon.",
+      "wrongFeedback": {
+        "ruminant": "Four-chambered digestion describes cattle, not horses.",
+        "carnivore": "Horses are obligate herbivores.",
+        "filter": "Unrelated to terrestrial mammals."
+      },
+      "genericWrongFeedback": "Unlike four-chambered ruminants (cattle), horses combine a simple stomach with hindgut fermentation in cecum and large colon."
+    },
+    "horse-b-q4": {
+      "prompt": "True or false: each equine limb rests on a single keratinized hoof (digit III).",
+      "correctFeedback": "True! The horse is a perissodactyl soliped.",
+      "genericWrongFeedback": "Examine each foot: unlike cattle's twin claws, equine limbs bear one rounded hoof."
+    },
+    "horse-b-q5": {
+      "prompt": "Click the horse's simple stomach.",
+      "correctFeedback": "Correct! Notice how small the equine stomach is relative to the large colon.",
+      "genericWrongFeedback": "Find the small J-shaped pouch just caudal to the liver in the cranial abdomen."
+    },
+    "horse-b-q6": {
+      "prompt": "Match each equine structure to its primary function.",
+      "pairs": {
+        "heart": {
+          "left": "Heart",
+          "right": "Propels oxygenated blood"
+        },
+        "lungs": {
+          "left": "Lungs",
+          "right": "Performs gas exchange"
+        },
+        "cecum": {
+          "left": "Cecum",
+          "right": "Initiates fiber fermentation"
+        },
+        "hooves": {
+          "left": "Hooves",
+          "right": "Supports weight on a single digit"
+        }
+      },
+      "correctFeedback": "Perfect! Every pairing is exact.",
+      "genericWrongFeedback": "Pair each equine structure cleanly: heart pumps blood, lungs exchange gases, cecum initiates fermentation, hooves carry weight on ray III."
+    },
+    "horse-b-q7": {
+      "prompt": "Order these equine digestive organs along transit direction.",
+      "sequence": {
+        "stomach": "Simple stomach",
+        "cecum": "Cecum",
+        "largeColon": "Large colon"
+      },
+      "correctFeedback": "Well done! Simple stomach → Cecum → Large colon.",
+      "genericWrongFeedback": "Follow equine transit order: simple stomach → small intestine → cecum → large colon → small colon."
+    },
+    "horse-b-q8": {
+      "prompt": "Click the horse's skull on the skeleton.",
+      "correctFeedback": "Perfect! The long skull and mandible shield the brain and hold grinding grazing teeth.",
+      "genericWrongFeedback": "Select the bony head at the cranial end of the skeleton."
+    },
+    "horse-i-q1": {
+      "prompt": "Click the equine cecum inside the abdominal cavity.",
+      "correctFeedback": "Correct! The cecum is a giant fermentation vat positioned primarily rightward.",
+      "genericWrongFeedback": "Rotate to the right abdominal flank caudal to the liver."
+    },
+    "horse-i-q2": {
+      "prompt": "Click the suspensory ligament (interosseus medius) of the fetlock.",
+      "correctFeedback": "Well done! It is a cornerstone tendinous strut of the stay apparatus.",
+      "genericWrongFeedback": "Look directly palmar to the forelimb cannon bone."
+    },
+    "horse-i-q3": {
+      "prompt": "What is the dominant function of the small colon in the horse?",
+      "options": {
+        "waterFeces": "Reabsorbing water and molding fecal pellets",
+        "acidGlands": "Secreting gastric hydrochloric acid",
+        "bileStorage": "Storing liver-produced bile",
+        "oxygenExchange": "Exchanging oxygen with blood"
+      },
+      "correctFeedback": "Correct! The small colon reclaims water to form dry rounded fecal balls.",
+      "wrongFeedback": {
+        "acidGlands": "Acid secretion takes place in the glandular stomach.",
+        "bileStorage": "Horses lack a gallbladder.",
+        "oxygenExchange": "Gas exchange happens inside the lungs."
+      },
+      "genericWrongFeedback": "Primary fermentation occurs in cecum and large colon; the small colon reabsorbs water and forms fecal balls."
+    },
+    "horse-i-q4": {
+      "prompt": "Which muscular partition separates heart and lungs from large colon and stomach?",
+      "options": {
+        "diaphragm": "The diaphragm",
+        "spleen": "The spleen",
+        "pancreas": "The pancreas",
+        "ovaries": "The ovaries"
+      },
+      "correctFeedback": "Correct! The diaphragm spans obliquely back to the caudal ribs dividing chest from belly.",
+      "wrongFeedback": {
+        "spleen": "The spleen is a left lateral abdominal organ.",
+        "pancreas": "The pancreas sits deeper inside the abdomen.",
+        "ovaries": "Ovaries rest far caudally beneath the lumbar spine."
+      },
+      "genericWrongFeedback": "The oblique muscular partition separating heart and lungs from abdominal viscera is the diaphragm."
+    },
+    "horse-i-q5": {
+      "prompt": "Which large comma-shaped fermentation pouch directly follows the small intestine?",
+      "options": {
+        "cecum": "Cecum",
+        "rumen": "Rumen",
+        "omasum": "Omasum",
+        "gallbladder": "Gallbladder"
+      },
+      "correctFeedback": "Perfect! The cecum launches microbial hindgut fermentation.",
+      "genericWrongFeedback": "Immediately beyond the small intestine sits the right-sided comma-shaped cecum."
+    },
+    "horse-i-q6": {
+      "prompt": "Match each equine digestive segment to its main role.",
+      "pairs": {
+        "stomach": {
+          "left": "Simple stomach",
+          "right": "Initial acid and protein breakdown"
+        },
+        "smallIntestine": {
+          "left": "Small intestine",
+          "right": "Enzymatic digestion and absorption"
+        },
+        "cecum": {
+          "left": "Cecum",
+          "right": "Right-sided microbial fermentation vat"
+        },
+        "largeColon": {
+          "left": "Large colon",
+          "right": "Major doubled-U fiber fermentation"
+        }
+      },
+      "correctFeedback": "Excellent! You mastered hindgut-fermenter logic.",
+      "genericWrongFeedback": "Separate acid breakdown (stomach), enzymatic uptake (small intestine), fermentation (cecum/large colon), and fecal dehydration (small colon)."
+    },
+    "horse-i-q7": {
+      "prompt": "Click the small colon (descending colon) inside the abdomen.",
+      "correctFeedback": "Correct! It bridges large colon to rectum while shaping fecal balls.",
+      "genericWrongFeedback": "Select the sacculated tubular segment resting dorsocaudally behind the large colon."
+    },
+    "horse-i-q8": {
+      "prompt": "A horse sleeps standing upright with relaxed muscles without collapsing. What makes this possible?",
+      "options": {
+        "stayApparatus": "The passive tendinous stay apparatus",
+        "ruminantLock": "Gastric rumination",
+        "wingFolding": "Wing locking",
+        "swimBladder": "Swim bladder"
+      },
+      "correctFeedback": "Correct! Suspensory, check ligaments, and flexor tendons passively brace the limbs.",
+      "wrongFeedback": {
+        "ruminantLock": "Horses do not ruminate.",
+        "wingFolding": "Specific to birds.",
+        "swimBladder": "Specific to bony fishes like salmon."
+      },
+      "genericWrongFeedback": "Passive standing rest relies on the stay apparatus—a fibrous network of tendons and ligaments locking joints upright."
+    },
+    "horse-a-q1": {
+      "prompt": "Click metacarpal III (forelimb cannon bone) on the horse.",
+      "correctFeedback": "Perfect! Unlike cattle's fused III+IV cannon, the horse retains solely ray III.",
+      "genericWrongFeedback": "Find the single straight long bone beneath the forelimb carpus."
+    },
+    "horse-a-q2": {
+      "prompt": "Click the peroneus tertius on the hindlimb.",
+      "correctFeedback": "Well done! This purely tendinous cord drives the reciprocal apparatus.",
+      "genericWrongFeedback": "Inspect the cranial surface of the tibia between stifle and hock."
+    },
+    "horse-a-q3": {
+      "prompt": "What is the exact osteological makeup of the equine cannon bone (metacarpus)?",
+      "options": {
+        "singleMc3": "Single functional metacarpal III (monodactyl)",
+        "fused34": "Fused metacarpals III and IV (artiodactyl)",
+        "fiveDigits": "Five weight-bearing metacarpals",
+        "paired23": "Fused rays II and III"
+      },
+      "correctFeedback": "Correct! As a perissodactyl, only ray III bears weight.",
+      "wrongFeedback": {
+        "fused34": "Fusion of III+IV characterizes cattle and ruminants.",
+        "fiveDigits": "Does not match equine cursorial specialization.",
+        "paired23": "Anatomically inaccurate."
+      },
+      "genericWrongFeedback": "Monodactyl horses bear weight solely on metacarpal III flanked by slim splint bones II and IV."
+    },
+    "horse-a-q4": {
+      "prompt": "Order the complete equine digestive transit sequence.",
+      "sequence": {
+        "esophagus": "Esophagus",
+        "stomach": "Simple stomach",
+        "smallIntestine": "Small intestine",
+        "cecum": "Cecum",
+        "largeColon": "Large colon",
+        "smallColon": "Small colon"
+      },
+      "correctFeedback": "Perfect! You mastered the entire enzymatic and fermentative pathway.",
+      "genericWrongFeedback": "Follow exact order: esophagus → stomach → small intestine → cecum → large colon → small colon."
+    },
+    "horse-a-q5": {
+      "prompt": "Which two joints does the peroneus tertius link mechanically?",
+      "options": {
+        "stifleHock": "Stifle and hock",
+        "jawNeck": "Jaw and atlas",
+        "heartLung": "Heart and lungs",
+        "rumenReticulum": "Rumen and reticulum"
+      },
+      "correctFeedback": "Correct! It synchronizes flexion and extension of stifle and hock within the reciprocal apparatus.",
+      "wrongFeedback": {
+        "jawNeck": "Peroneus tertius sits in the hindlimb.",
+        "heartLung": "Unrelated to thoracic viscera.",
+        "rumenReticulum": "Ruminant forestomachs."
+      },
+      "genericWrongFeedback": "Peroneus tertius mechanically locks stifle and hock so they always flex and extend together."
+    },
+    "horse-a-q6": {
+      "prompt": "What are the accessory ligaments (radial and carpal) anchoring flexor tendons to bone called?",
+      "options": {
+        "checkLigaments": "Check ligaments (accessory ligaments)",
+        "peroneusTertius": "Peroneus tertius",
+        "diaphragm": "Diaphragm",
+        "masseter": "Masseter"
+      },
+      "correctFeedback": "Correct! Proximal (radial) and distal (carpal) check ligaments anchor the forelimb stay apparatus.",
+      "genericWrongFeedback": "The fibrous bands tying flexor tendons straight to radius and carpus are the check ligaments."
+    },
+    "horse-a-q7": {
+      "prompt": "Click the check ligaments on the forelimb.",
+      "correctFeedback": "Well done! These short fibrous bands prevent fatigue during prolonged standing.",
+      "genericWrongFeedback": "Inspect the forelimb directly behind the carpus and cannon bone.",
+      "limitationNote": "Illustrative representation aligned with the forelimb cannon axis."
+    },
+    "horse-a-q8": {
+      "prompt": "A horse suffers acute abdominal pain and arrested transit with feed impacted at the pelvic flexure. What is the diagnosis?",
+      "options": {
+        "colonImpaction": "Large colon impaction colic",
+        "lda": "Left displaced abomasum",
+        "trp": "Traumatic reticuloperitonitis",
+        "bloat": "Ruminal bloat"
+      },
+      "correctFeedback": "Correct! The narrow 180° pelvic flexure is a classic site of large colon impaction.",
+      "wrongFeedback": {
+        "lda": "Left displaced abomasum affects cattle.",
+        "trp": "Hardware disease involves the ruminant reticulum.",
+        "bloat": "Bloat typifies the bovine rumen."
+      },
+      "genericWrongFeedback": "Acute pain tied to stalled transit and large colon distension defines equine colic."
+    },
+    "horse-b-q9": {
+      "prompt": "Comparison: where sits the horse's primary fermentation vat (vs cattle)?",
+      "options": {
+        "hindgutHorse": "Hindgut, inside cecum and large colon",
+        "foregutCow": "Foregut, inside the rumen",
+        "carnivoreCat": "No fermentation",
+        "fishSalmon": "Inside the swim bladder"
+      },
+      "correctFeedback": "Correct! Horses are hindgut fermenters processing fiber downstream inside cecum and large colon.",
+      "genericWrongFeedback": "Do not confuse with cattle (foregut rumen); horses ferment fiber downstream in cecum and large colon."
+    },
+    "horse-b-q10": {
+      "prompt": "Comparison: how many hooves support each equine limb?",
+      "options": {
+        "singleHoofHorse": "One massive hoof (ray III)",
+        "clovenCow": "Two cloven claws",
+        "clawDog": "Four fixed claws",
+        "finSalmon": "One fin"
+      },
+      "correctFeedback": "Correct! Each equine limb terminates in a single hoof formed by digit III (monodactyly).",
+      "genericWrongFeedback": "Cattle bear two cloven claws per foot; monodactyl horses stand on one hoof per limb."
+    },
+    "horse-i-q9": {
+      "prompt": "Comparison: which hepatic accessory structure is absent in horses (yet present in dogs and salmon)?",
+      "options": {
+        "noGallbladderHorse": "The gallbladder",
+        "largeGallbladderDog": "A large gallbladder",
+        "fourStomachCow": "The rumen",
+        "swimBladderSalmon": "The swim bladder"
+      },
+      "correctFeedback": "Correct! Horses lack a gallbladder—bile flows continuously straight into the duodenum.",
+      "genericWrongFeedback": "The equine liver produces bile steadily but possesses no gallbladder to store it."
+    },
+    "horse-i-q10": {
+      "prompt": "Which large comma-shaped fermentation pouch receives digesta directly after the equine small intestine?",
+      "acceptedKeywords": [
+        "cecum",
+        "caecum",
+        "cæcum"
+      ],
+      "sampleAnswer": "Cecum",
+      "correctFeedback": "Perfect! The cecum is the vast comma-shaped vat immediately distal to the small intestine.",
+      "genericWrongFeedback": "Name the first large-intestine fermentation pouch seated on the right side beyond the small intestine: the cecum."
+    },
+    "horse-a-q9": {
+      "prompt": "Comparison: exact makeup of the equine vs bovine cannon bone?",
+      "options": {
+        "horseMc3": "Single metacarpal III (perissodactyl)",
+        "cowFused34": "Fused III+IV (artiodactyl)",
+        "dogDigits25": "Four digits II–V",
+        "catClavicle": "Free clavicle"
+      },
+      "correctFeedback": "Correct! The equine cannon bone is solely metacarpal III, unlike the fused III–IV bovine cannon.",
+      "genericWrongFeedback": "Fusion of metacarpals III and IV describes cattle; horses retain only metacarpal III."
+    },
+    "horse-a-q10": {
+      "prompt": "Which purely tendinous cord synchronizes stifle and hock in the equine reciprocal apparatus?",
+      "acceptedKeywords": [
+        "peroneus",
+        "peroneus tertius",
+        "péronier",
+        "peronier"
+      ],
+      "sampleAnswer": "Peroneus tertius",
+      "correctFeedback": "Well done! The tendinous peroneus tertius mechanically locks stifle and hock together.",
+      "genericWrongFeedback": "Recall the purely tendinous cranial cord bridging femur to hock/metatarsus: peroneus tertius."
+    }
+  }
+}

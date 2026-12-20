@@ -45,7 +45,7 @@ export async function validateAnatomyContent(): Promise<ValidationReport> {
       });
     }
 
-    for (const lang of ['fr', 'ar'] as const) {
+    for (const lang of ['en', 'fr', 'ar'] as const) {
       const cTrans = locales[lang].creatures[creature.id];
       if (!cTrans || !cTrans.name) {
         issues.push({
@@ -100,7 +100,7 @@ export async function validateAnatomyContent(): Promise<ValidationReport> {
       }
     }
 
-    for (const lang of ['fr', 'ar'] as const) {
+    for (const lang of ['en', 'fr', 'ar'] as const) {
       const sTrans = locales[lang].structures[s.id];
       if (
         !sTrans ||

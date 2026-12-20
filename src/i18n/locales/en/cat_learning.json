@@ -1,0 +1,1005 @@
+{
+  "lessons": {
+    "cat-beg-body": {
+      "title": "Discovering the Cat's Body",
+      "objective": "Identify the external profile of the domestic cat (Felis catus) and connect its agile proportions to its ambush-predator lifestyle.",
+      "prerequisite": "No prior knowledge required.",
+      "explanation": "The domestic cat (Felis catus) is a small obligate carnivore built for stalking, climbing, and silent leaping. Its supple, elongated trunk rides on four elastic limbs that absorb landing forces smoothly. Its rounded head bears large forward-facing eyes for binocular depth perception, mobile external ears, and sensitive vibrissae. Caudally, the long tail acts as a dynamic counterbalance along narrow ledges and during falls. Starting with these external proportions clarifies why the feline skeleton, muscles, and internal organs prioritize agility and speed.",
+      "terminology": [
+        {
+          "term": "Integument",
+          "definition": "Outer protective covering of the body comprising skin, fur, and claws."
+        },
+        {
+          "term": "Trunk",
+          "definition": "Central body region enclosing the thorax and abdomen."
+        }
+      ],
+      "example": "Inspect the cat in full lateral profile: note the supple back, forward-facing orbits, long tail, and cushioned paw pads.",
+      "limitationNote": "Whiskers (vibrissae) and paw pads are not segmented as independent structures in the view.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-skeleton": {
+      "title": "Introduction to the Skeleton",
+      "objective": "Locate the primary feline skeletal divisions and explain how the flexible spine and free shoulder enable rapid twisting.",
+      "prerequisite": "Lesson 1: Discovering the Cat's Body.",
+      "explanation": "Beneath the coat, the feline skeleton behaves like an articulated spring engineered for sudden release. The rounded skull encloses a capable brain alongside short, powerful jaws. An unusually flexible spine between thorax and pelvis arches and twists rapidly to extend leaps or right the body mid-air. Crucially, unlike humans, cats do not lock the shoulder to the sternum with a rigid clavicle: the feline clavicle is tiny and floats freely within muscle, allowing smooth shoulder glides and squeezing through narrow openings. The ribs enclose the heart and lungs within a compact chest.",
+      "terminology": [
+        {
+          "term": "Vertebral column",
+          "definition": "Articulated series of vertebrae running along the back from head to tail."
+        },
+        {
+          "term": "Ribcage",
+          "definition": "Ribs and sternum forming a protective shield around the heart and lungs."
+        }
+      ],
+      "example": "Select the short skull, flexible lumbar spine, and free-floating scapula on the side of the thorax in turn.",
+      "limitationNote": "The skeleton presents reference proportions and osteological landmarks of the domestic cat.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-muscles": {
+      "title": "Introduction to Muscles",
+      "objective": "Identify major feline muscle groups and link them to explosive leaping and controlled landing.",
+      "prerequisite": "Lesson 2: Introduction to the Skeleton.",
+      "explanation": "Feline musculature reflects an ambush strategy: fast-twitch fibers produce brief, explosive acceleration rather than prolonged equine endurance. Spinal and abdominal muscles flex and snap the back open like a bow during leaps. Heavy gluteal and thigh muscles drive vertical propulsion, while shoulder and forearm muscles absorb landing shock and seize prey accurately. Together, these muscular layers wrap directly over the thoracic and abdominal cavities explored next.",
+      "terminology": [
+        {
+          "term": "Contraction",
+          "definition": "Active shortening of muscle tissue that pulls on its bony attachments."
+        },
+        {
+          "term": "Hindlimbs",
+          "definition": "The two pelvic legs delivering the cat's primary leaping thrust."
+        }
+      ],
+      "example": "Compare the dense propulsive muscles of the hindlimbs with those of the shoulders and supple abdominal wall.",
+      "limitationNote": "At the Beginner level, smaller muscles are grouped into broad readable regions.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-organs": {
+      "title": "Discovering Internal Organs",
+      "objective": "Locate the thoracic and abdominal cavities and identify the heart, lungs, liver, simple stomach, and intestines.",
+      "prerequisite": "Lesson 2: Introduction to the Skeleton.",
+      "explanation": "With skin, muscles, and ribs hidden, feline internal organs organize cleanly around the diaphragm. The slender yet elongated thorax shelters the heart and lungs for rapid oxygen delivery during short bursts of exertion. Immediately caudal to the diaphragm sits a remarkably compact carnivore digestive tract: a broad liver nestled against the diaphragm, a simple J-shaped stomach adapted to protein-rich prey, relatively short intestinal coils, and two prominent dorsal kidneys. This visceral compactness preserves trunk lightness and agility.",
+      "terminology": [
+        {
+          "term": "Vital organ",
+          "definition": "Organ indispensable for immediate physiological survival."
+        },
+        {
+          "term": "Thorax / Abdomen",
+          "definition": "The two internal cavities: chest (heart, lungs) and belly (stomach, liver, intestines)."
+        }
+      ],
+      "example": "Alternate between lateral and ventral views to locate the oblique diaphragmatic boundary between lungs and liver.",
+      "limitationNote": "The cardiac window displays the lungs semi-transparently by default so the heart remains clearly visible within the mediastinum.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-heart": {
+      "title": "The Heart and Blood Circulation",
+      "objective": "Locate the feline heart within the thoracic mediastinum and explain how it supplies fast muscles and sensory organs.",
+      "prerequisite": "Lesson 4: Discovering Internal Organs.",
+      "explanation": "As in all mammals, the feline heart is a four-chambered muscular pump driving two complementary loops. The right side sends oxygen-poor blood to the nearby lungs to load oxygen and unload carbon dioxide. The left side propels oxygenated blood throughout the body—readying leaping muscles, alert brain, liver, and kidneys. Seated in the ventral mediastinum between the lungs and shielded by the ribcage, the feline heart lies slightly more obliquely and centrally than in an upright human. Understanding its role prepares the next lesson on the lungs.",
+      "terminology": [
+        {
+          "term": "Heart (Cor)",
+          "definition": "Central muscular pump circulating blood continuously throughout the body."
+        },
+        {
+          "term": "Blood circulation",
+          "definition": "Continuous vascular circuit delivering oxygen and nutrients to tissues."
+        }
+      ],
+      "example": "Activate lung transparency to observe the heart's oblique axis between the ribs and its close proximity to the sternum.",
+      "limitationNote": "The external view shows the outer heart contour spanning ribs 3–6; internal chambers are detailed at the Intermediate level.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-lungs": {
+      "title": "Respiration and the Lungs",
+      "objective": "Identify the left and right feline lungs and explain vital gas exchange between air and blood.",
+      "prerequisite": "Lesson 4: Discovering Internal Organs.",
+      "explanation": "The feline lungs snugly frame the heart on either side of the mediastinum. On every breath, inspired air passes through the nostrils, trachea, and bronchi into delicate alveoli, where oxygen diffuses swiftly into the bloodstream and carbon dioxide exits. Because the cat has a relatively narrow, elongated thorax, the lungs contour tightly around the heart and meet the diaphragmatic dome caudally—meaning any injury to that partition immediately disrupts breathing.",
+      "terminology": [
+        {
+          "term": "Oxygen",
+          "definition": "Essential atmospheric gas required by organs for cellular energy production."
+        },
+        {
+          "term": "Inspiration / Expiration",
+          "definition": "Drawing fresh air into the lungs and expelling carbon-dioxide-rich air."
+        }
+      ],
+      "example": "Inspect the lungs opaque to see how they occupy the chest, then switch to translucent view to relocate the central heart.",
+      "limitationNote": "Lungs are shown semi-transparently during thoracic exploration to keep the heart unobstructed.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-digestion": {
+      "title": "Digestion",
+      "objective": "Follow the brief, simple digestive pathway of an obligate carnivore from esophagus to intestines.",
+      "prerequisite": "Lesson 4: Discovering Internal Organs.",
+      "explanation": "Unlike herbivores that ferment cellulose slowly, the cat is an obligate carnivore whose protein- and fat-rich prey breaks down chemically with ease. Its digestive tract is accordingly simple and relatively short. After shearing by carnassial teeth, food descends the esophagus into a single J-shaped stomach where acid and enzymes begin protein digestion. It enters the small intestine, where bile (stored in the feline gallbladder) and pancreatic juice complete hydrolysis for absorption. The short large intestine lacks a large fermentation vat and focuses mainly on reclaiming water.",
+      "terminology": [
+        {
+          "term": "Stomach",
+          "definition": "Muscular sac that mixes ingesta and initiates acidic protein breakdown."
+        },
+        {
+          "term": "Nutrients",
+          "definition": "Absorbed chemical building blocks supplying cellular energy and tissue repair."
+        }
+      ],
+      "example": "Trace the digestive line visually: simple stomach on the left → liver and pancreas → small intestine → short large intestine.",
+      "limitationNote": "The oral cavity, tongue, and gallbladder are discussed in text alongside the primary abdominal organs.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-review": {
+      "title": "Review Challenge — Beginner",
+      "objective": "Consolidate essential feline anatomical landmarks before advancing to the Intermediate level.",
+      "prerequisite": "Beginner lessons 1 through 7.",
+      "explanation": "You now recognize what sets the cat apart among mammals: a supple skeleton with a free-floating clavicle, explosive leaping muscles, shielded retractile claws, a compact heart–lung unit for rapid bursts, and a short obligate-carnivore digestive tract. The Intermediate level dives deeper into skeletal divisions, the four heart chambers, diaphragmatic mechanics, the sensitive feline urinary tract, and the balancing role of the tail.",
+      "terminology": [
+        {
+          "term": "Mastery",
+          "definition": "Understanding demonstrated through accurate answers rather than merely opening a lesson."
+        }
+      ],
+      "example": "Review skull and senses → floating clavicle → heart/lungs → short digestive tract, then launch the Beginner quiz.",
+      "limitationNote": "Use Quiz & Challenges at the Beginner level to track your results by topic.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-skeleton": {
+      "title": "Divisions of the Feline Skeleton",
+      "objective": "Differentiate feline skeletal regions including skull, flexible spine, vestigial clavicle, and digitigrade limbs.",
+      "prerequisite": "Beginner path completed or foundational knowledge.",
+      "explanation": "Regional study reveals defining feline features often missing from generic diagrams. The skull features broad orbits and flaring zygomatic arches that make room for massive jaw-closing muscles. The vertebral formula reads C7–T13–L7–S3 plus roughly 20–23 caudal vertebrae; long, loosely coupled lumbar vertebrae allow sweeping dorsal flexion and mid-air twisting during the righting reflex. Broad scapulae suspend the forelimbs muscularly while the tiny floating clavicle removes any bony stop during wide reaches.",
+      "terminology": [
+        {
+          "term": "Axial skeleton",
+          "definition": "Central framework: skull, vertebral column, ribs, and sternum."
+        },
+        {
+          "term": "Mandible",
+          "definition": "Mobile lower jaw articulating against the temporal bone."
+        }
+      ],
+      "example": "Contrast the broad zygomatic arch and flexible seven-vertebra lumbar spine with the stiffer backs of large herbivores.",
+      "limitationNote": "The skeletal view includes vertebrae C1–C7, T1–T13, L1–L7, sacrum, and Cd1–Cd17.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-muscles": {
+      "title": "Major Muscle Groups",
+      "objective": "Connect principal feline muscle groups to locomotion, jumping, and trunk stabilization.",
+      "prerequisite": "Lesson 1: Divisions of the Feline Skeleton.",
+      "explanation": "Feline muscle groups act like coordinated short, powerful levers. On the head, temporalis and masseter generate decisive shearing bites. Along the back, epaxial muscles snap the lumbar spine into extension to lengthen stride. Forelimb pectorals and latissimus dorsi draw the body forward during climbing or stalking. Hindlimb gluteal, hamstring, and quadriceps groups unleash vertical leaps, aided by the gastrocnemius extending the hock.",
+      "terminology": [
+        {
+          "term": "Antagonistic muscles",
+          "definition": "Paired muscle groups generating opposite joint motions (flexion versus extension)."
+        },
+        {
+          "term": "Antebrachium",
+          "definition": "Forearm region housing the radius and ulna."
+        }
+      ],
+      "example": "Select the dorsal, gluteal, and thigh muscles in sequence to trace the kinetic chain of a jump.",
+      "limitationNote": "Deep individual muscles unlock at the Advanced level.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-organs": {
+      "title": "Organization of Internal Organs",
+      "objective": "Understand the spatial layout of thoracic and abdominal viscera in a slender trunk.",
+      "prerequisite": "Basic familiarity with major body regions.",
+      "explanation": "Inspecting the viscera in place reveals how snugly organs conform within a streamlined body. The thorax houses the ventral heart and lobed lungs, separated from the abdomen by the diaphragmatic dome. Immediately caudal sits the multilobed liver recessing the gallbladder. To the left rests the simple J-shaped stomach bordered by the flat strap-like spleen. Mid and caudal abdomen hold coiled small intestine and short large intestine, while both kidneys sit high against the lumbar roof.",
+      "terminology": [
+        {
+          "term": "Diaphragm",
+          "definition": "Muscular partition separating thorax and abdomen and principal driver of inspiration."
+        },
+        {
+          "term": "Spleen (Lien)",
+          "definition": "Elongated lymphoid organ resting on the left side beside the stomach."
+        }
+      ],
+      "example": "Progressively hide outer layers to see how the liver molds the caudal face of the diaphragm and partially shields the stomach.",
+      "limitationNote": "The right pancreatic lobe and rectum are represented illustratively alongside primary visceral landmarks.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-heart": {
+      "title": "Heart Chambers and Circulation",
+      "objective": "Trace blood through the cat's four heart chambers across pulmonary and systemic circuits.",
+      "prerequisite": "Familiarity with heart and lung positions.",
+      "explanation": "The feline heart strictly isolates oxygen-poor from oxygen-rich blood. Venous blood enters the right atrium, passes the tricuspid valve into the right ventricle, and travels via the pulmonary trunk to the lungs. Oxygenated blood returns through pulmonary veins to the left atrium, crosses the mitral valve into the thick-walled left ventricle—built to overcome systemic resistance—and ejects into the aorta. This series double loop guarantees fully oxygenated delivery even during intense sprints.",
+      "terminology": [
+        {
+          "term": "Atrium",
+          "definition": "Upper receiving chamber collecting incoming venous or pulmonary blood."
+        },
+        {
+          "term": "Ventricle",
+          "definition": "Lower muscular pumping chamber ejecting blood out of the heart."
+        },
+        {
+          "term": "Pulmonary circulation",
+          "definition": "Short loop from right heart through the lungs to the left heart for gas exchange."
+        }
+      ],
+      "example": "Observe external heart volume through the cardiac window while tracing right atrium → lungs → left atrium → aorta.",
+      "limitationNote": "The visual displays outer cardiac morphology; internal chambers and valves are explained in text.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-respiratory": {
+      "title": "Respiratory Anatomy and the Diaphragm",
+      "objective": "Explain the trachea–bronchi–lungs sequence and diaphragmatic inspiratory mechanics.",
+      "prerequisite": "Lesson 3: Organization of Internal Organs.",
+      "explanation": "Airflow obeys straightforward pressure mechanics driven by thoracic musculature. On inspiration, the diaphragm contracts and flattens caudally while intercostal muscles lift the ribs, expanding thoracic volume and creating negative pressure that pulls air through the nostrils, ringed trachea, and bronchi into alveoli. Expiration relies on elastic recoil of lungs and diaphragm to expel carbon dioxide. Because this muscular dome is thin, blunt abdominal trauma can tear it and drive viscera into the chest, severely compressing the lungs.",
+      "terminology": [
+        {
+          "term": "Trachea",
+          "definition": "Cartilage-reinforced airway conveying inspired air toward the bronchi."
+        },
+        {
+          "term": "Negative pressure",
+          "definition": "Sub-atmospheric intrathoracic pressure created when the diaphragm contracts caudally."
+        }
+      ],
+      "example": "Locate the firm trachea descending ventral to the esophagus toward the lung hilum, then trace the diaphragmatic dome to the last ribs.",
+      "limitationNote": "Upper airways and fine bronchial subdivisions are addressed conceptually alongside the main thoracic view.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-digestive": {
+      "title": "Detailed Digestive Anatomy",
+      "objective": "Examine the stomach, liver, gallbladder, pancreas, and intestines of an obligate carnivore.",
+      "prerequisite": "Lesson 3: Organization of Internal Organs.",
+      "explanation": "The cat's meat-exclusive diet drives tight enzymatic and structural specialization. Powerful gastric hydrochloric acid denatures protein and neutralizes prey-borne microbes. At the duodenum, hepatic bile (concentrated in the gallbladder) joins pancreatic proteases, lipases, and bicarbonate. The small intestine measures only three to four times body length—far shorter than in herbivores—yet rapidly absorbs amino acids and fats. The short large intestine ends with a small cecum and colon reclaiming water.",
+      "terminology": [
+        {
+          "term": "Pancreas",
+          "definition": "Digestive and endocrine gland positioned adjacent to the stomach and duodenum."
+        },
+        {
+          "term": "Small intestine",
+          "definition": "Coiled intestinal segment responsible for primary enzymatic absorption."
+        }
+      ],
+      "example": "Show liver, stomach, and pancreas together to observe the duodenal junction where bile and pancreatic secretions converge.",
+      "limitationNote": "The right pancreatic lobe and distal rectum are rendered synthetically.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-urinary": {
+      "title": "Urinary Anatomy",
+      "objective": "Locate dorsal kidneys, ureters, and pelvic bladder and emphasize feline urine concentration.",
+      "prerequisite": "Lesson 3: Organization of Internal Organs.",
+      "explanation": "Descended from arid-adapted ancestors, cats possess exceptionally water-conserving kidneys. Two bean-shaped kidneys seated high beneath the lumbar spine (right slightly cranial to left) filter blood continuously into highly concentrated urine. Ureters conduct urine into the muscular bladder near the pelvic inlet. While efficient ecologically, this intense concentration predisposes under-hydrated indoor cats to urinary crystals and urethral obstruction.",
+      "terminology": [
+        {
+          "term": "Kidneys (Renes)",
+          "definition": "Paired bean-shaped organs filtering blood and balancing body water."
+        },
+        {
+          "term": "Bladder (Vesica urinaria)",
+          "definition": "Distensible muscular reservoir storing urine temporarily before voiding."
+        }
+      ],
+      "example": "Hide the intestinal loops to inspect the slight asymmetry of the dorsal kidneys and their path toward the pelvic bladder.",
+      "limitationNote": "Detailed ureteral and urethral courses are described in text alongside the kidneys and bladder.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-systems": {
+      "title": "Relationships Between Systems",
+      "objective": "Analyze vital interdependence among respiratory, cardiovascular, digestive, and urinary systems.",
+      "prerequisite": "Intermediate lessons 1 through 7.",
+      "explanation": "No feline organ works in isolation. Oxygen captured by the lungs travels via the heart to leaping muscles and filtering kidneys. Nutrients absorbed across the small intestine first cross the liver via the portal vein so glucose and plasma proteins remain tightly balanced. Nitrogenous wastes generated by a high-protein carnivore diet return to the kidneys for clearance. Recognizing these loops prepares advanced topographical and clinical reasoning.",
+      "terminology": [
+        {
+          "term": "Homeostasis",
+          "definition": "Maintenance of stable internal conditions through coordinated multi-organ cooperation."
+        }
+      ],
+      "example": "Trace both functional triads: lungs–heart–muscles and small intestine–liver–kidneys–bladder.",
+      "limitationNote": "Peripheral nerves and distal arteries are outside this macroscopic view.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-review": {
+      "title": "Synthesis Challenge — Intermediate",
+      "objective": "Validate Intermediate anatomical and physiological integration before starting Advanced feline anatomy.",
+      "prerequisite": "Intermediate lessons 1 through 8.",
+      "explanation": "You can now connect feline cavities to vital mechanisms: floating clavicle and seven lumbar vertebrae deliver agility; the four-chambered heart and diaphragm fuel exertion; gallbladder-assisted digestion suits strict carnivory; and concentrating kidneys mirror desert ancestry. Advanced modules examine thoracic topography, great vessels, the caudofemoralis muscle, thyroid gland, cerebellum, and critical feline emergencies.",
+      "terminology": [
+        {
+          "term": "Great vessels",
+          "definition": "Collective term for the aorta and venae cavae entering or exiting the heart."
+        }
+      ],
+      "example": "Before the Intermediate quiz, locate the free scapula, diaphragmatic dome, dorsal kidneys, and pelvic bladder.",
+      "limitationNote": "Intermediate quiz performance is tracked separately from free exploration.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-skeleton": {
+      "title": "Detailed Feline Osteology",
+      "objective": "Analyze hallmark feline osteological traits: floating clavicle, ossified hyoid, secodont dentition, and supple spine.",
+      "prerequisite": "Intermediate level or introductory veterinary anatomy.",
+      "explanation": "Advanced feline osteology highlights crisp diagnostic landmarks. A short cranial vault shortens the mandibular lever arm, maximizing shearing bite force across upper P4 and lower M1 carnassial teeth (secodont dentition). The diminutive clavicle floats freely inside the brachiocephalicus muscle with no rigid sternal or acromial joint, broadening forelimb stride and narrowing functional shoulder width. The delicately ossified hyoid apparatus cradles tongue and larynx and contributes to purring. Together these traits cleanly separate Felis catus from canids and ungulates.",
+      "terminology": [
+        {
+          "term": "Vestigial clavicle",
+          "definition": "Small floating bone embedded inside the brachiocephalicus muscle of the cat."
+        },
+        {
+          "term": "Atlas (C1) / Axis (C2)",
+          "definition": "First two cervical vertebrae forming the cranio-cervical pivot complex."
+        }
+      ],
+      "example": "Inspect the short facial profile, flared zygomatic arches, and free shoulder suspension zone.",
+      "limitationNote": "Skull and mandible depict detailed osteology; vestigial clavicle and hyoid are rendered schematically.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-muscles": {
+      "title": "Specialized Feline Myology",
+      "objective": "Study specialized feline musculature, highlighting the caudofemoralis muscle and hindlimb design.",
+      "prerequisite": "Lesson 1: Detailed Feline Osteology.",
+      "explanation": "The feline pelvic limb features a signature muscle absent in dogs and humans: the caudofemoralis. Running from the proximal caudal vertebrae to the femur alongside biceps femoris and superficial gluteal muscles, it serves as a brisk hip extensor and thigh abductor during leaps and agile turns. Deep digital flexors and elastic tendons voluntarily unsheathe retractile claws against passive dorsal elastic ligaments.",
+      "terminology": [
+        {
+          "term": "M. caudofemoralis",
+          "definition": "Hip extensor and thigh abductor spanning from the tail base to the femur."
+        },
+        {
+          "term": "Supination",
+          "definition": "Forearm rotation turning the palmar surface medially or dorsally."
+        }
+      ],
+      "example": "Trace the zone bridging tail base, hip, and lateral femur to locate the caudofemoralis muscle.",
+      "limitationNote": "Muscle origins and insertions appear only when documented; a few minor deep muscles are omitted.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-thorax": {
+      "title": "Topographical Anatomy of the Thorax",
+      "objective": "Master feline mediastinal topography and the clinical mechanics of traumatic diaphragmatic hernia.",
+      "prerequisite": "Intermediate path completed.",
+      "explanation": "Between the pleural cavities lies the mediastinum, housing the pericardial heart, trachea, esophagus, great vessels, and thoracic duct. The diaphragm seals this negative-pressure cavity from the abdomen. Clinically, falls or vehicular impacts can tear the diaphragm (traumatic diaphragmatic hernia), letting stomach, liver, or intestinal loops push into the thorax, compressing lungs, displacing the heart, and triggering acute surgical respiratory distress.",
+      "terminology": [
+        {
+          "term": "Mediastinum",
+          "definition": "Central thoracic compartment partitioning the left and right pleural cavities."
+        },
+        {
+          "term": "Cardiac notch",
+          "definition": "Pulmonary recess exposing the heart closely against the ventral thoracic wall."
+        }
+      ],
+      "example": "With lungs translucent, appreciate the slim diaphragmatic barrier dividing abdominal liver from lung bases.",
+      "limitationNote": "Lung translucency facilitates direct observation of cardiac position within the mediastinum.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-cardio": {
+      "title": "Cardiovascular Anatomy and Great Vessels",
+      "objective": "Trace the great thoracic vessels (aorta, pulmonary trunk, venae cavae) and hemodynamic continuity.",
+      "prerequisite": "Lesson 3: Topographical Anatomy of the Thorax.",
+      "explanation": "At the feline heart base, vascular branching governs total systemic perfusion. The right ventricle feeds the pulmonary trunk dividing to each lung. The left ventricle feeds the ascending aorta and aortic arch, yielding the brachiocephalic trunk and left subclavian artery before descending dorsally along the spine. Cranial and caudal venae cavae close the loop into the right atrium. Notably, the terminal aortic trifurcation is a well-known clinical site in feline cardiomyopathy.",
+      "terminology": [
+        {
+          "term": "Pulmonary arteries",
+          "definition": "Vessels carrying oxygen-poor blood from the right ventricle to the lungs."
+        },
+        {
+          "term": "Aorta",
+          "definition": "Largest systemic artery exiting the left ventricle."
+        }
+      ],
+      "example": "Isolate the heart and great vessels to follow the dorsal aortic arch and caval return to the heart base.",
+      "limitationNote": "Great thoracic and abdominal vessels are grouped to depict the primary circulatory axis without separating valves.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-respiratory": {
+      "title": "Respiratory and Cervical Relationships",
+      "objective": "Clarify cervical and thoracic relationships among trachea, esophagus, larynx, and thyroid gland.",
+      "prerequisite": "Lesson 3: Topographical Anatomy of the Thorax.",
+      "explanation": "Vital tubes crowd tightly within the ventral neck: cartilaginous trachea along the midline, muscular esophagus slightly left, and common carotid arteries alongside vagosympathetic trunks laterally. Immediately caudal to the larynx sit two elongated thyroid lobes whose enlargement (hyperthyroidism) is common in senior cats. Deeper inside the cranial thorax, the trachea divides into left and right principal bronchi at the carina.",
+      "terminology": [
+        {
+          "term": "Thyroid gland",
+          "definition": "Bilobed metabolic endocrine gland positioned beside the proximal trachea."
+        },
+        {
+          "term": "Esophageal hiatus",
+          "definition": "Diaphragmatic opening conducting the esophagus from thorax to stomach."
+        }
+      ],
+      "example": "Follow the ventral cervical axis from larynx down to the bronchial bifurcation above the heart base.",
+      "limitationNote": "Thyroid lobes and proximal airway branches are displayed illustratively relative to skeletal landmarks.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-digestive": {
+      "title": "Abdominal Digestive Topography",
+      "objective": "Analyze fine feline abdominal layout across gastric curvatures, duodenum, multilobed liver, pancreas, and spleen.",
+      "prerequisite": "Intermediate digestive lessons.",
+      "explanation": "Feline abdominal layout mirrors strict carnivory. The J-shaped stomach aims its greater curvature ventro-left (bordered by the tongue-like spleen) and lesser curvature toward the liver. The pylorus opens into the descending duodenum on the right flanked by the right pancreatic lobe, while the left lobe parallels the stomach. Crucially, in most cats the major pancreatic duct fuses with the common bile duct before entering the duodenum—explaining the clinical coupling termed feline triaditis (cholangitis, pancreatitis, and enteritis).",
+      "terminology": [
+        {
+          "term": "Pylorus",
+          "definition": "Muscular gastric outlet regulating flow into the duodenum."
+        },
+        {
+          "term": "Spleen (Lien)",
+          "definition": "Slender tongue-shaped organ lying against the stomach's greater curvature."
+        }
+      ],
+      "example": "View stomach, liver, pancreas, and spleen together to examine the duodenal biliary-pancreatic junction.",
+      "limitationNote": "The right pancreatic lobe and rectum are represented illustratively; the gallbladder sits embedded in the liver.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-urogenital": {
+      "title": "Urogenital Anatomy",
+      "objective": "Master comparative feline urogenital layout (capsular-veined kidneys, bladder, pelvic relations).",
+      "prerequisite": "Lesson 6: Abdominal Digestive Topography.",
+      "explanation": "The feline retroperitoneal and pelvic space reads with clarity. Unusually mobile and readily palpable kidneys feature radiating superficial capsular veins reflecting lipid-rich cortical tissue. Ureters track dorsally to the trigone of the pelvic bladder. In males, the slender pelvic and penile urethra is vulnerable to mechanical blockage; in females, the thin bicornuate uterus curves dorsally over the bladder toward ovaries tucked near the caudal renal poles.",
+      "terminology": [
+        {
+          "term": "Retroperitoneal",
+          "definition": "Positioned dorsal to the peritoneal cavity against the lumbar wall."
+        },
+        {
+          "term": "Prostate",
+          "definition": "Accessory male sex gland surrounding the bladder neck region."
+        }
+      ],
+      "example": "Hide the small intestine to trace the lumbar alignment of both kidneys and pelvic continuity to the bladder.",
+      "limitationNote": "Adrenal glands, fine ureteral routing, and certain female reproductive details are covered in text.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-orientation": {
+      "title": "Brain and Comparative Orientation",
+      "objective": "Compare defining adaptations of Felis catus rigorously against dog, cow, and horse.",
+      "prerequisite": "Advanced lessons 1 through 7.",
+      "explanation": "Comparative context cements every feline landmark. Versus dogs (Canis lupus familiaris), cats feature a shorter muzzle, freer floating clavicle, retractile claws, dedicated caudofemoralis muscle, and stricter carnivory. Versus herbivores (cattle and horses), they lack both ruminant forestomachs and vast ceco-colic fermentation vats, retain a gallbladder (absent in horses), and exhibit far greater spinal flexibility. Rostro-caudal and dorso-ventral axes anchor every comparison.",
+      "terminology": [
+        {
+          "term": "Cerebellum",
+          "definition": "Dorsocaudal brain division governing balance and motor precision."
+        },
+        {
+          "term": "Truncus encephali",
+          "definition": "Brainstem regulating automatic vital rhythms including breathing and heart rate."
+        }
+      ],
+      "example": "Name three immediate anatomical contrasts separating cat from dog before moving to the final challenge.",
+      "limitationNote": "The peripheral nervous system is outside this macroscopic scope.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-challenge": {
+      "title": "Integrated Feline Anatomy Challenge — Advanced",
+      "objective": "Synthesize osteology, visceral topography, and feline clinical pathology in integrated veterinary reasoning.",
+      "prerequisite": "Advanced lessons 1 through 8.",
+      "explanation": "You now integrate the complete feline picture: secodont dentition and floating clavicle define an agile predator; caudofemoralis and tail coordinate leaps; biliary-pancreatic confluence explains feline triaditis; thin diaphragmatic barriers underscore traumatic hernia severity; and urine-concentrating kidneys guide preventive care. Launch the Advanced quiz to test comparative and clinical synthesis.",
+      "terminology": [
+        {
+          "term": "Demonstrated mastery",
+          "definition": "Measured by accurate clinical reasoning and structural identifications across learning modes."
+        }
+      ],
+      "example": "Review diaphragmatic boundaries, caudofemoralis action, floating clavicle, and biliary-pancreatic confluence before starting the Advanced quiz.",
+      "limitationNote": "Consult the provenance panel to inspect exact anatomical origins prior to clinical interpretation.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-paw-agility": {
+      "title": "The Agile Feline Paw",
+      "objective": "Explain how silent pads, retractile claws, and an unlocked shoulder serve feline agility.",
+      "prerequisite": "Introduction to the Feline Skeleton.",
+      "explanation": "The feline paw exemplifies quiet precision. Like dogs, cats walk on their toes (digitigrade), cushioned by thick pads that mute footsteps during stalking. Elastic ligaments hold sharp claws retracted inside protective skin sheaths at rest—preserving sharpness and silence until deployed voluntarily for gripping prey, braking, or climbing. Exceptional forelimb rotation further supports grooming and precise manipulation.",
+      "terminology": [
+        {
+          "term": "Digitigrade",
+          "definition": "Weight-bearing stance strictly on the toes for speed, elasticity, and silence."
+        }
+      ],
+      "example": "Inspect the distal ends of forelimbs and hindlimbs to notice fine digital orientation over cushioned pads.",
+      "speciesFact": "Cats normally have five toes on each forepaw and four toes on each hindpaw.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-beg-brain-senses": {
+      "title": "Feline Brain and Senses",
+      "objective": "Link the brain, large frontal eyes, and inner ear to balance and night vision.",
+      "prerequisite": "The Agile Feline Paw.",
+      "explanation": "Graceful leaps and four-paw landings require finely tuned sensorimotor integration. Inside the cranium, the brain—especially the balancing cerebellum—continuously blends three dominant inputs: forward-facing eyes with wide pupils for dim-light acuity and depth judgment; sharp hearing tuned to high-frequency rodent calls; and the vestibular inner ear tracking head orientation instantaneously.",
+      "terminology": [
+        {
+          "term": "Righting reflex",
+          "definition": "Innate ability to orient the body upright during a free fall."
+        }
+      ],
+      "example": "Observe the large forward-facing orbits and rounded cranial vault enclosing cerebrum and cerebellum.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-int-tail-claws": {
+      "title": "Tail, Retractile Claws, and Vision",
+      "objective": "Connect tail mobility, retractile claws, and stereoscopic vision to the righting reflex.",
+      "prerequisite": "Beginner level completed.",
+      "explanation": "Few mammals match feline spatial control mid-motion. A long tail of more than twenty mobile vertebrae driven by slender caudal muscles acts as a counterweight shifting angular momentum during tight turns or falls. Combined with thoracolumbar flexibility and vestibular inner-ear input, it powers the classic righting reflex. Forward binocular vision estimates exact landing distance, while unsheathed retractile claws secure grip on slick surfaces.",
+      "terminology": [
+        {
+          "term": "Retractile claws",
+          "definition": "Claws held passively inside protective sheaths by elastic dorsal ligaments."
+        }
+      ],
+      "example": "Follow the spine from cervical vertebrae to caudal series to visualize the tail's balancing lever arm.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "cat-adv-thyroid-neuro": {
+      "title": "Thyroid, Cerebellum, and Feline Specializations",
+      "objective": "Connect cerebellum, cerebrum, and cervical thyroid gland to fine motor control and metabolic balance.",
+      "prerequisite": "Intermediate level completed.",
+      "explanation": "Extraordinary feline balance depends on a prominently folded cerebellum synchronizing proprioception, inner ear, and axial muscles in real time. Concurrently, the cerebrum integrates binocular vision and ultrasonic hearing for dusk hunting. Endocrinologically, paired thyroid lobes hugging the cranial trachea secrete hormones regulating basal metabolism and heart rate—an axis central to autonomic control and aging feline medicine.",
+      "terminology": [
+        {
+          "term": "M. caudofemoralis",
+          "definition": "Tail-to-femur extensor well developed in cats and absent in dogs."
+        }
+      ],
+      "example": "Locate the caudal cranial fossa housing the cerebellum, then move ventrally along the proximal trachea toward the thyroid lobes.",
+      "references": [
+        "Dyce, K. M., Sack, W. O. & Wensing, C. J. G. — Textbook of Veterinary Anatomy (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    }
+  },
+  "quizzes": {
+    "cat-b-q1": {
+      "prompt": "Which organ pumps blood continuously through the cat's body?",
+      "options": {
+        "heart": "The heart",
+        "lungs": "The lungs",
+        "stomach": "The stomach",
+        "liver": "The liver"
+      },
+      "correctFeedback": "Correct! The heart is the muscular pump driving oxygen- and nutrient-rich blood everywhere in the body.",
+      "wrongFeedback": {
+        "lungs": "Lungs load oxygen into blood, whereas the heart pumps it.",
+        "stomach": "The stomach digests food rather than circulating blood.",
+        "liver": "The liver processes nutrients and filters blood without pumping it."
+      },
+      "genericWrongFeedback": "Only the heart acts as the muscular pump driving circulation; lungs oxygenate blood and the liver handles metabolism."
+    },
+    "cat-b-q2": {
+      "prompt": "Click the cat's heart (lungs are rendered translucent for clarity).",
+      "correctFeedback": "Well done! You located the heart inside the ribcage between both lungs.",
+      "genericWrongFeedback": "Look in the center of the chest between the two translucent lungs, cranial to the liver."
+    },
+    "cat-b-q3": {
+      "prompt": "True or false: lungs help the cat breathe by extracting oxygen from inhaled air.",
+      "correctFeedback": "True! Every inspiration brings oxygen into the lungs for transfer into the bloodstream.",
+      "genericWrongFeedback": "Actually true: both lungs sustain vital oxygen–carbon dioxide exchange."
+    },
+    "cat-b-q4": {
+      "prompt": "Select the cat's skull.",
+      "correctFeedback": "Good catch! The skull shields the brain and anchors jaws and sensory organs.",
+      "genericWrongFeedback": "The skull is the bony capsule at the cranial tip of the vertebral column."
+    },
+    "cat-b-q5": {
+      "prompt": "Select the cat's stomach.",
+      "correctFeedback": "Correct! The stomach sits directly behind the liver preparing food for the intestine.",
+      "genericWrongFeedback": "Look for the rounded digestive pouch on the left side just caudal to the reddish-brown liver."
+    },
+    "cat-b-q6": {
+      "prompt": "Where does the cat's heart sit, and which bony structure shields it?",
+      "options": {
+        "ribcage": "Inside the chest, shielded by the ribcage",
+        "skull": "Inside the head, shielded by the skull",
+        "pelvis": "Inside the pelvis, shielded by hip bones",
+        "tail": "Inside the tail, shielded by caudal vertebrae"
+      },
+      "correctFeedback": "Correct! Ribs and sternum form a protective shield around heart and lungs.",
+      "wrongFeedback": {
+        "skull": "The skull shields the brain, not the heart.",
+        "pelvis": "The pelvis chiefly shields the bladder and distal gut.",
+        "tail": "The tail aids balance and contains no vital viscera."
+      },
+      "genericWrongFeedback": "The heart rests in the ventral thoracic mediastinum shielded by ribs and sternum."
+    },
+    "cat-b-q7": {
+      "prompt": "Match each feline organ to its primary role.",
+      "pairs": {
+        "heart": {
+          "left": "Heart",
+          "right": "Pumps blood throughout the body"
+        },
+        "lungs": {
+          "left": "Lungs",
+          "right": "Captures oxygen from air"
+        },
+        "stomach": {
+          "left": "Stomach",
+          "right": "Mixes and initiates food breakdown"
+        },
+        "brain": {
+          "left": "Brain",
+          "right": "Controls movement and senses"
+        }
+      },
+      "correctFeedback": "Perfect! Every vital organ performs a distinct, complementary role.",
+      "genericWrongFeedback": "Review each core function carefully (pumping, gas exchange, digestion, neural control)."
+    },
+    "cat-b-q8": {
+      "prompt": "Click the cat's lungs.",
+      "correctFeedback": "Well done! Both lungs surround the heart and fill the chest.",
+      "genericWrongFeedback": "The lungs are the two large pale translucent organs framing the heart."
+    },
+    "cat-i-q1": {
+      "prompt": "How many chambers does a cat's mammalian heart possess?",
+      "options": {
+        "four": "4 chambers (2 atria and 2 ventricles)",
+        "two": "2 chambers (1 atrium and 1 ventricle)",
+        "three": "3 chambers (2 atria and 1 ventricle)",
+        "five": "5 distinct chambers"
+      },
+      "correctFeedback": "Correct! Like all mammals, cats have a 4-chambered heart completely separating oxygenated and deoxygenated blood.",
+      "wrongFeedback": {
+        "two": "A 2-chambered heart typifies fishes such as salmon, not mammals.",
+        "three": "A 3-chambered heart typifies many amphibians and reptiles.",
+        "five": "Mammalian hearts always feature exactly 4 chambers."
+      },
+      "limitationNote": "The four heart chambers are detailed in text to complement external heart observation.",
+      "genericWrongFeedback": "Like all mammals, cats possess a four-chambered heart: two atria and two ventricles keeping venous and arterial blood separate."
+    },
+    "cat-i-q2": {
+      "prompt": "Click the great vessels (aorta and venae cavae) connected to the heart.",
+      "correctFeedback": "Excellent! These trunks distribute arterial blood and return venous blood from the abdomen.",
+      "genericWrongFeedback": "Locate the longitudinal vessel trunk emerging dorsally from the heart along the spine."
+    },
+    "cat-i-q3": {
+      "prompt": "Order blood flow through heart and lungs starting from systemic venous return.",
+      "sequence": {
+        "right-atrium": "Right atrium",
+        "right-ventricle": "Right ventricle",
+        "lungs": "Lungs (oxygenation)",
+        "left-atrium": "Left atrium",
+        "left-ventricle": "Left ventricle (to body)"
+      },
+      "correctFeedback": "Perfect! That maps the pulmonary and systemic double loop exactly.",
+      "genericWrongFeedback": "Hint: blood enters each atrium before its ventricle and crosses the lungs between right and left sides.",
+      "limitationNote": "The intracardiac pathway complements observation of the external heart silhouette."
+    },
+    "cat-i-q4": {
+      "prompt": "How does the diaphragm draw air into the lungs during inspiration?",
+      "options": {
+        "pressure-drop": "It contracts and flattens, expanding thoracic volume and creating negative pressure",
+        "blood-pump": "It pumps blood straight into the trachea",
+        "bile-secretion": "It secretes bile to widen the bronchi",
+        "bone-mineral": "It permanently rigidifies the ribcage"
+      },
+      "correctFeedback": "Correct! Lower intrathoracic pressure pulls fresh air into the lungs.",
+      "wrongFeedback": {
+        "blood-pump": "The diaphragm is a respiratory muscle, not a blood pump.",
+        "bile-secretion": "Bile comes from the liver for lipid digestion.",
+        "bone-mineral": "Ventilation relies on a flexible ribcage."
+      },
+      "genericWrongFeedback": "During inspiration, diaphragmatic contraction flattens caudally, expanding thoracic volume, dropping pressure, and drawing air inside."
+    },
+    "cat-i-q5": {
+      "prompt": "Fill in the blank: the flat upper shoulder bone linking the forelimb muscularly to the trunk is the ________.",
+      "options": {
+        "scapula": "scapula (shoulder blade)",
+        "femur": "femur",
+        "tibia": "tibia",
+        "sacrum": "sacrum"
+      },
+      "correctFeedback": "Correct! The scapula articulates distally with the humerus to form the shoulder joint.",
+      "wrongFeedback": {
+        "femur": "The femur is the thigh bone of the hindlimb.",
+        "tibia": "The tibia sits in the lower hindlimb.",
+        "sacrum": "The sacrum joins the spine to the pelvis."
+      },
+      "genericWrongFeedback": "The flat triangular bone high on the shoulder joining the forelimb muscularly to the trunk is the scapula."
+    },
+    "cat-i-q6": {
+      "prompt": "Click the cat's kidneys.",
+      "correctFeedback": "Well done! Both kidneys lie dorsally within the lumbar abdomen.",
+      "genericWrongFeedback": "Look for the paired bean-shaped organs pressed high along the back beside the spine."
+    },
+    "cat-i-q7": {
+      "prompt": "Match each abdominal or pelvic organ to its function.",
+      "pairs": {
+        "esophagus": {
+          "left": "Esophagus",
+          "right": "Conducts food to the stomach"
+        },
+        "pancreas": {
+          "left": "Pancreas",
+          "right": "Secretes digestive enzymes and regulates blood sugar"
+        },
+        "spleen": {
+          "left": "Spleen",
+          "right": "Filters blood and supports immunity"
+        },
+        "bladder": {
+          "left": "Bladder",
+          "right": "Stores urine formed by the kidneys"
+        }
+      },
+      "correctFeedback": "Excellent! You pair anatomy with physiology accurately.",
+      "genericWrongFeedback": "Keep the spleen's immune role, pancreas's enzymatic/endocrine roles, and bladder's storage role distinct."
+    },
+    "cat-i-q8": {
+      "prompt": "Click the scapula (shoulder blade) on the skeleton.",
+      "correctFeedback": "Good eye! It forms the mobile foundation of the forelimb.",
+      "genericWrongFeedback": "The scapula is the large flat triangular bone along the upper side of the ribcage above the humerus."
+    },
+    "cat-a-q1": {
+      "prompt": "Identify the cat's vestigial clavicle (a hallmark feline skeletal trait).",
+      "correctFeedback": "Excellent! This small floating bone helps cats cushion jumps and slip through narrow gaps.",
+      "genericWrongFeedback": "Zoom in near the cranial chest immediately cranial to the shoulder joint."
+    },
+    "cat-a-q2": {
+      "prompt": "Identify the caudofemoralis muscle on the feline musculature.",
+      "correctFeedback": "Perfect! Well developed in cats, it assists hip extension and thigh abduction.",
+      "genericWrongFeedback": "The caudofemoralis runs between the tail base/sacrum and the lateral pelvic limb."
+    },
+    "cat-a-q3": {
+      "prompt": "Order the complete hemodynamic sequence from systemic venous return to aortic ejection.",
+      "sequence": {
+        "venae-cavae": "Venae cavae (cranial and caudal)",
+        "right-chambers": "Right heart (atrium → right ventricle)",
+        "pulmonary-circuit": "Pulmonary arteries → lungs → pulmonary veins",
+        "left-chambers": "Left heart (atrium → left ventricle)",
+        "aorta": "Aorta and systemic circulation"
+      },
+      "correctFeedback": "Complete mastery! You clearly distinguish caval return, pulmonary loop, and systemic ejection.",
+      "genericWrongFeedback": "Recall: venae cavae feed the right heart, which pumps through the lungs before reaching the left heart and aorta.",
+      "limitationNote": "Valves and internal chambers are described in text alongside external morphology."
+    },
+    "cat-a-q4": {
+      "prompt": "Clinical scenario: in a post-traumatic feline diaphragmatic hernia, what mechanical consequence occurs first?",
+      "options": {
+        "hernia-compression": "Abdominal viscera enter the thorax, compressing the lungs and preventing inspiratory negative pressure",
+        "hyper-flexion": "Permanent jaw flexion blocks chewing",
+        "renal-block": "Kidneys migrate into the cranial vault",
+        "jaw-dislocation": "The atlantoaxial joint fuses immediately"
+      },
+      "correctFeedback": "Correct! Loss of diaphragmatic seal abolishes pleural negative pressure and causes acute respiratory distress.",
+      "wrongFeedback": {
+        "hyper-flexion": "The mandible has no mechanical link to the diaphragm.",
+        "renal-block": "Kidneys are retroperitoneal and cannot reach the cranium.",
+        "jaw-dislocation": "Atlas and axis are unrelated to diaphragmatic rupture."
+      },
+      "genericWrongFeedback": "In a diaphragmatic hernia, liver, stomach, or intestines enter the chest, compressing lungs and triggering acute respiratory distress."
+    },
+    "cat-a-q5": {
+      "prompt": "Which anatomical combination accurately separates Felis catus from Canis lupus familiaris?",
+      "options": {
+        "feline-set": "Vestigial clavicle present, retractile claws, and no large os penis",
+        "canine-os-penis": "Large os penis present and non-retractile claws",
+        "solid-clavicle": "Heavy clavicle fused to sternum as in humans",
+        "fixed-claws": "Complete absence of forearm flexor muscles"
+      },
+      "correctFeedback": "Correct! These osteological and integumentary contrasts reliably separate cats from dogs.",
+      "wrongFeedback": {
+        "canine-os-penis": "That precisely describes the male dog, not the cat.",
+        "solid-clavicle": "The feline clavicle is tiny and floating, never fused to the sternum.",
+        "fixed-claws": "Cats have highly specialized forearm flexors operating the claws."
+      },
+      "genericWrongFeedback": "Cats differ from dogs by their floating vestigial clavicle, retractile claws, shorter muzzle, caudofemoralis muscle, and obligate carnivory."
+    },
+    "cat-a-q6": {
+      "prompt": "Fill in the blank: the vessel exiting the right ventricle with oxygen-poor blood bound for the lungs is the ________.",
+      "options": {
+        "pulmonary-artery": "pulmonary artery (trunk)",
+        "carotid-artery": "carotid artery",
+        "hepatic-vein": "hepatic vein",
+        "tracheal-ring": "tracheal ring"
+      },
+      "correctFeedback": "Correct! Any vessel carrying blood away from a ventricle is an artery, even when low in O₂.",
+      "wrongFeedback": {
+        "carotid-artery": "The carotid supplies oxygen-rich blood from the aorta to the head.",
+        "hepatic-vein": "The hepatic vein drains the liver into the caudal vena cava.",
+        "tracheal-ring": "Tracheal rings conduct air, not blood."
+      },
+      "genericWrongFeedback": "The vessel exiting the right ventricle to convey oxygen-poor blood to the lungs is the pulmonary trunk (artery)."
+    },
+    "cat-a-q7": {
+      "prompt": "Identify the diaphragm within the feline muscular layout.",
+      "correctFeedback": "Correct! This musculotendinous dome seals thorax from abdomen.",
+      "genericWrongFeedback": "Look for the dome-shaped muscular sheet dividing lungs and heart cranially from the liver caudally."
+    },
+    "cat-a-q8": {
+      "prompt": "Topographical check: which statement is anatomically ACCURATE in the feline CT layout?",
+      "options": {
+        "spleen-left": "The spleen lies on the left along the stomach's greater curvature",
+        "liver-pelvic": "The liver resides entirely in the pelvis behind the bladder",
+        "heart-abdominal": "The heart sits caudal to the kidneys in the abdomen",
+        "kidneys-thoracic": "The kidneys lie cranial to the heart beneath the clavicle"
+      },
+      "correctFeedback": "Correct! The spleen hugs the greater curvature of the stomach in the left cranial abdomen.",
+      "wrongFeedback": {
+        "liver-pelvic": "The liver occupies the cranial abdomen immediately behind the diaphragm.",
+        "heart-abdominal": "The heart is strictly thoracic (ribs 3–6).",
+        "kidneys-thoracic": "Kidneys are retroperitoneal lumbar organs well caudal to the heart."
+      },
+      "genericWrongFeedback": "Heart and lungs occupy the thorax cranial to the diaphragm, while liver, stomach, spleen, and kidneys sit inside the abdomen."
+    },
+    "cat-b-q9": {
+      "prompt": "Comparison: which trait distinguishes feline claws from canine claws?",
+      "options": {
+        "retractileClaws": "Retractile claws tucked away at rest",
+        "nonRetractileClaws": "Claws always exposed",
+        "singleHoof": "A single hoof",
+        "finsOnly": "Rayed fins without digits"
+      },
+      "correctFeedback": "Correct! Feline claws retract via elastic ligaments into protective sheaths at rest for silent stalking.",
+      "genericWrongFeedback": "Unlike dogs whose claws remain constantly exposed, cats retract theirs into protective sheaths."
+    },
+    "cat-b-q10": {
+      "prompt": "Comparison: what type of stomach characterizes the obligate-carnivore cat?",
+      "options": {
+        "simpleCarnivore": "One simple acidic stomach",
+        "fourRuminant": "Four gastric compartments",
+        "hindgutColon": "Massive fermenting colon",
+        "noStomach": "No stomach"
+      },
+      "correctFeedback": "Correct! As an obligate carnivore, the cat has a simple J-shaped stomach suited to rapid protein digestion.",
+      "genericWrongFeedback": "Cats do not ferment plant fiber: they possess a single simple stomach, not four ruminant chambers."
+    },
+    "cat-i-q9": {
+      "prompt": "Comparison: which claw mechanism equips the cat (vs dog, cow, horse)?",
+      "options": {
+        "protractileCat": "Elastic retraction into protective sheaths",
+        "fixedDog": "Fixed traction claws",
+        "hoofCow": "Cloven hooves",
+        "hoofHorse": "Single keratinized hoof"
+      },
+      "correctFeedback": "Well done! Elastic claw retraction sets felines apart from dogs and ungulates.",
+      "genericWrongFeedback": "Retractile claws inside protective sheaths distinguish cats from dogs (fixed claws) and ungulates (hooves)."
+    },
+    "cat-i-q10": {
+      "prompt": "Which part of the feline skeleton acts as a dynamic counterbalance during jumps or falls?",
+      "acceptedKeywords": [
+        "tail",
+        "caudal",
+        "queue",
+        "caudale"
+      ],
+      "sampleAnswer": "The tail (caudal vertebrae)",
+      "correctFeedback": "Correct! The mobile tail of roughly twenty caudal vertebrae serves as a dynamic counterbalance mid-leap and mid-fall.",
+      "genericWrongFeedback": "Name the mobile posterior extension of the spine that stabilizes the cat in mid-air: the tail."
+    },
+    "cat-a-q9": {
+      "prompt": "Comparison: which free-floating bone helps the cat squeeze through narrow gaps?",
+      "options": {
+        "freeClavicleCat": "The free vestigial clavicle",
+        "fusedCannonCow": "Fused cannon bone III+IV",
+        "singleMc3Horse": "Single metacarpal III",
+        "gillArchSalmon": "Gill arch"
+      },
+      "correctFeedback": "Correct! The tiny free clavicle never locks the shoulder to the sternum, granting remarkable flexibility.",
+      "genericWrongFeedback": "The vestigial bone floating inside feline shoulder muscles is the clavicle (unlike the rigid human collarbone)."
+    },
+    "cat-a-q10": {
+      "prompt": "Which specialized hindlimb muscle links the tail base to the femur in the cat?",
+      "acceptedKeywords": [
+        "caudofemoralis",
+        "caudofemoral",
+        "caudofémoral",
+        "caudo"
+      ],
+      "sampleAnswer": "Caudofemoralis muscle (M. caudofemoralis)",
+      "correctFeedback": "Perfect! M. caudofemoralis bridges the proximal caudal vertebrae to the femur to power feline leaping.",
+      "genericWrongFeedback": "Recall the signature feline muscle connecting tail base to lateral femur: caudofemoralis."
+    }
+  }
+}

@@ -1,0 +1,996 @@
+# ANATOMIA ATLAS — SESSION 14
+# MASTER TASK: COMPLETE ENGLISH INTEGRATION + PERMANENT PROJECT MEMORY SYSTEM
+
+You are continuing development of **Anatomia Atlas**, an advanced multilingual interactive 3D anatomy education platform.
+
+Your task has TWO equally important objectives:
+
+**OBJECTIVE A:** Integrate English as a complete third language throughout the entire application, matching the existing French and Arabic implementations in scientific accuracy, educational depth, functionality, and quality.
+
+**OBJECTIVE B:** Build and maintain a compact, structured Markdown documentation and project-memory system so future development sessions can continue efficiently, with minimal context consumption, minimal repeated investigation, and no loss of important decisions or implementation history.
+
+This is an implementation task. Work directly in the existing project. Do not stop after producing a plan or creating empty translation files.
+
+---
+
+# PART I — UNDERSTAND AND PRESERVE THE PROJECT
+
+## 1. Inspect the existing project before changing anything
+
+Read the existing project documentation, especially:
+
+- `PROJECT_MEMORY/00_PROJECT_OVERVIEW.md`
+- `PROJECT_MEMORY/01_CURRENT_STATE.md`
+- `PROJECT_MEMORY/10_NEXT_STEPS.md`
+- `PROJECT_MEMORY/11_SESSION_HANDOVER.md`
+- `QUICK_START_FOR_NEW_SESSIONS.md`
+- `FILE_INDEX.md`
+- All relevant files under `PROJECT_MEMORY/EDUCATIONAL_CONTENT/`
+- All relevant files under `PROJECT_MEMORY/PERFORMANCE/`
+- All relevant files under `PROJECT_SKILLS/`
+
+Inspect the actual implementation:
+
+- `src/i18n/`
+- `src/i18n/locales/fr/`
+- `src/i18n/locales/ar/`
+- Language provider and loading architecture.
+- Translation resolution and fallback behavior.
+- Language selector and persistence.
+- Directionality and RTL/LTR handling.
+- Anatomy catalogs and structure descriptions.
+- Learning content and assessments.
+- Search and glossary.
+- Offline and service-worker behavior.
+
+Verify the actual current project state rather than trusting documentation blindly.
+
+Identify every place where the application assumes that only French and Arabic exist.
+
+## 2. Preserve existing functionality
+
+The current platform has seven creatures:
+
+1. Human — *Homo sapiens*
+2. Dog — *Canis lupus familiaris*
+3. Cat — *Felis catus*
+4. Cow — *Bos taurus*
+5. Horse — *Equus caballus*
+6. Atlantic Salmon — *Salmo salar*
+7. Common Frog — *Rana temporaria*
+
+Existing content and systems include:
+
+- 2,322 validated anatomical structures.
+- 210 educational lessons.
+- 216 quizzes.
+- 13 Human anatomical subsystems.
+- Beginner, Intermediate, and Advanced learning levels.
+- Seven restored Human Z-Anatomy GLB modules.
+- Male and female Human variants.
+- Three anatomical clipping planes.
+- Interactive exploration and dissection.
+- Academic references and centralized terminology.
+- French and Arabic educational content.
+- Offline capabilities.
+- Eco, Balanced, and High performance profiles.
+- GLB LRU caching and lazy loading.
+
+Preserve:
+- Existing IDs.
+- Anatomical hierarchy.
+- Structure-to-mesh mappings.
+- Correct anatomical geometry.
+- Quiz answer keys and scoring.
+- User progress.
+- References and provenance.
+- Performance optimizations.
+- Offline behavior.
+- Existing French and Arabic content.
+
+Do not redesign unrelated systems.
+
+---
+
+# PART II — ENGLISH LANGUAGE INTEGRATION
+
+## 3. English must be a complete first-class locale
+
+Add the language code:
+
+`en`
+
+The language selector must display native language names:
+
+- English
+- Français
+- العربية
+
+English should be the default language for new installations or users without a saved preference.
+
+Existing users must retain their saved language preference.
+
+Use the existing localization architecture. Do not create a separate English translation system.
+
+English must support:
+- Language selection.
+- Persistence.
+- Dynamic language switching.
+- Lazy loading.
+- Caching.
+- Offline access.
+- Translation fallback and error handling.
+- Search.
+- Glossary.
+- Anatomy.
+- Lessons.
+- Quizzes.
+- Settings.
+- All learner-facing UI.
+
+Switching languages must update the application without requiring a restart.
+
+## 4. Audit and translate the complete user interface
+
+Inspect every learner-facing text location.
+
+### Main application
+- Home.
+- Navigation.
+- Creature library.
+- Creature cards.
+- Creature profiles.
+- Search.
+- Settings.
+- Language selector.
+- Help.
+- Dialogs.
+- Notifications.
+- Tooltips.
+- Loading states.
+- Empty states.
+- Error messages.
+- Confirmation messages.
+
+### Anatomy exploration
+- Anatomical system names.
+- System introductions.
+- Structure names.
+- Structure descriptions.
+- Selection labels.
+- Anatomical annotations.
+- Search results.
+- Layer controls.
+- Dissection instructions.
+- Clipping-plane controls.
+- Camera controls.
+- Guided tours.
+- Glossary.
+- Learning recommendations.
+
+### Learning Center
+- Curriculum.
+- Learning objectives.
+- Lesson titles.
+- Subtitles.
+- Full lesson explanations.
+- Educational facts.
+- Misconceptions.
+- Examples.
+- Summaries.
+- Activities.
+- Challenges.
+- Progress messages.
+- Completion messages.
+
+### Assessments
+- Quiz instructions.
+- Questions.
+- Answer options.
+- Correct-answer explanations.
+- Incorrect-answer explanations.
+- Generic wrong-answer feedback.
+- Hints.
+- Matching activities.
+- 3D identification.
+- Results.
+- Scoring.
+- Progress messages.
+
+Inspect additional screens and components that may not be directly accessible from the main navigation.
+
+No French or Arabic text should accidentally remain visible when English is selected.
+
+Never display raw translation keys as user-facing fallback text.
+
+---
+
+# PART III — COMPLETE SCIENTIFIC ENGLISH CONTENT
+
+## 5. Anatomical structures and terminology
+
+Create English versions of all existing learner-facing anatomical content.
+
+Target the actual canonical catalog, currently reported as 2,322 validated structures.
+
+For all seven species, translate or author:
+- Structure names.
+- Structure descriptions.
+- Anatomical relationships.
+- Functional explanations.
+- System descriptions.
+- Relevant metadata.
+- Species profiles.
+- Glossary entries.
+- Educational facts.
+
+Maintain exact correspondence with existing structure IDs and hierarchy.
+
+Use recognized anatomical and veterinary terminology.
+
+Establish consistent terminology between:
+- English.
+- French.
+- Arabic.
+- Latin or scientific terminology where relevant.
+
+Use appropriate terminology for Human anatomy, veterinary anatomy, and comparative anatomy.
+
+Do not confuse homologous structures with structures that merely perform similar functions.
+
+Do not invent structures or modify internal identifiers to simplify localization.
+
+## 6. All 210 lessons in English
+
+Create complete English versions of all 210 lessons.
+
+Required:
+- 210 English lesson entries.
+- Exact ID correspondence.
+- All learning objectives.
+- Complete explanations.
+- Examples.
+- Summaries.
+- Structure references.
+- Appropriate educational relationships.
+
+English content must match the academic quality of the existing French and Arabic content.
+
+### Academic English standard
+
+Use professional, natural academic English.
+
+Avoid:
+- Literal awkward translation.
+- Generic AI introductions.
+- Repetitive filler.
+- Dictionary-like isolated facts.
+- Excessive bullet lists.
+- Unsupported claims.
+- Unnecessary complexity.
+
+### Scientific storytelling
+
+Teach anatomy as an interconnected biological subject.
+
+Lessons should explain:
+- Why a biological structure exists.
+- Where it is located.
+- How it is organized.
+- How it functions.
+- How it relates to neighboring structures.
+- How it participates in larger physiological processes.
+- Why it matters to the organism.
+
+Connect lessons into coherent learning journeys.
+
+Preserve species-specific anatomy and the previously completed educational improvements.
+
+## 7. Three learning levels
+
+Maintain the existing three levels.
+
+**Beginner — Discover**
+
+Accessible explanations, fundamental anatomy, essential functions.
+
+**Intermediate — Understand and Explore**
+
+Anatomical relationships, subdivisions, physiological processes, and interactions between systems.
+
+**Advanced — Analyze and Master**
+
+Detailed topography, histology, physiology, comparative anatomy, clinical context, and specialized structures where scientifically supported.
+
+Do not create a separate English curriculum or simplify English content.
+
+## 8. All 216 quizzes in English
+
+Complete all 216 quizzes.
+
+Localize:
+- Questions.
+- Answer options.
+- Correct feedback.
+- Incorrect feedback.
+- Generic wrong-answer feedback.
+- Hints.
+- Instructions.
+- Explanations.
+- Educational context.
+
+Preserve:
+- Quiz IDs.
+- Correct answers.
+- Scoring.
+- Difficulty.
+- Question types.
+- Structure references.
+- Progress compatibility.
+
+Check scientific accuracy, grammar, ambiguity, and distractor plausibility.
+
+For 3D identification questions, ensure answers correspond to the actual mapped anatomical structures.
+
+Do not leak answers prematurely.
+
+---
+
+# PART IV — ENGLISH LOCALIZATION QUALITY
+
+## 9. English UI direction and presentation
+
+English must use correct LTR presentation.
+
+Verify:
+- Navigation alignment.
+- Text alignment.
+- Cards and panels.
+- Buttons.
+- Dialogs.
+- Tables.
+- Search fields.
+- Tooltips.
+- 3D labels.
+- Leader lines.
+- Long anatomical terms.
+- Responsive behavior.
+
+Switching between English, French, and Arabic must correctly update layout direction.
+
+Do not flip the 3D anatomy model when changing language.
+
+Do not globally reduce font sizes to compensate for translation length.
+
+## 10. Translation consistency and fallbacks
+
+Verify:
+- Every required translation key exists.
+- No empty translations.
+- No raw translation keys.
+- No unintended mixed-language screens.
+- No untranslated French or Arabic content.
+- Correct language persistence.
+- Correct lazy loading.
+- Correct locale caching.
+- Correct offline behavior.
+
+Missing translations must be detectable through development diagnostics.
+
+Do not hide incomplete English translations behind silent French or Arabic fallback behavior.
+
+Avoid loading all locale datasets into memory unnecessarily.
+
+## 11. Scientific references
+
+Reuse existing verified references and consult appropriate authoritative sources.
+
+Examples:
+- Gray's Anatomy.
+- Terminologia Anatomica.
+- Nomina Anatomica Veterinaria.
+- Miller's Anatomy of the Dog.
+- König & Liebich.
+- Dyce, Sack & Wensing.
+- Barone.
+- Comparative anatomy and physiology textbooks.
+- Peer-reviewed publications.
+- Reputable university resources.
+
+Do not fabricate citations, editions, authors, page numbers, or DOIs.
+
+Ensure references support the actual content they accompany.
+
+---
+
+# PART V — PERMANENT PROJECT MEMORY AND DOCUMENTATION
+
+This part is mandatory.
+
+The purpose is to make future sessions significantly more efficient.
+
+Future sessions should not need to reread every project document, repeat architecture audits, rediscover completed work, or ask the user to explain previous decisions.
+
+Create a compact, structured Markdown memory system.
+
+## 12. Create the central project memory structure
+
+Use the existing `PROJECT_MEMORY/` directory.
+
+First inspect the existing files and reuse or update them where possible.
+
+Create or maintain this structure:
+
+`PROJECT_MEMORY/`
+
+- `00_PROJECT_OVERVIEW.md`
+- `01_CURRENT_STATE.md`
+- `02_ARCHITECTURE_MAP.md`
+- `03_TECHNICAL_DECISIONS.md`
+- `04_CONTENT_AND_LOCALIZATION_STATUS.md`
+- `05_ASSET_AND_LICENSE_REGISTRY.md`
+- `06_VALIDATION_AND_TESTS.md`
+- `07_KNOWN_ISSUES.md`
+- `08_COMPLETED_WORK_INDEX.md`
+- `09_DEVELOPMENT_RULES.md`
+- `10_NEXT_STEPS.md`
+- `11_SESSION_HANDOVER.md`
+- `SESSION_LOG.md`
+
+Existing specialized documentation must remain in its existing directories, including:
+
+- `PROJECT_MEMORY/EDUCATIONAL_CONTENT/`
+- `PROJECT_MEMORY/PERFORMANCE/`
+
+Do not create redundant copies of these documents.
+
+### 00_PROJECT_OVERVIEW.md
+
+Keep this as a concise introduction containing:
+- Project purpose.
+- Main technologies.
+- Supported platforms.
+- Supported species.
+- Supported languages.
+- Main capabilities.
+- High-level architecture.
+- Links to the important memory files.
+
+This should be the first document future sessions read.
+
+### 01_CURRENT_STATE.md
+
+Record the verified current implementation state:
+- What works.
+- What is complete.
+- What is partially complete.
+- What is not implemented.
+- Current validation status.
+- Current preview status if known.
+
+Clearly distinguish verified implementation from assumptions.
+
+### 02_ARCHITECTURE_MAP.md
+
+Document:
+- Main directories.
+- Important source files.
+- Localization architecture.
+- Anatomy data architecture.
+- Viewer architecture.
+- Learning architecture.
+- Assessment architecture.
+- Asset loading.
+- Offline and caching architecture.
+- Important dependencies and relationships.
+
+For each important file, explain its responsibility and when a developer should inspect it.
+
+Avoid copying source code into documentation.
+
+### 03_TECHNICAL_DECISIONS.md
+
+Record important architectural decisions.
+
+For each decision include:
+- Decision.
+- Reason.
+- Alternatives considered, if known.
+- Consequences.
+- Relevant source files.
+
+Record decisions such as:
+- Multilingual locale architecture.
+- Language persistence.
+- LTR/RTL strategy.
+- Learning-level architecture.
+- Anatomy mapping.
+- Asset loading.
+- Performance profiles.
+- Offline behavior.
+
+Do not invent historical decisions. Mark unknown historical context as unknown.
+
+### 04_CONTENT_AND_LOCALIZATION_STATUS.md
+
+Create a compact progress matrix.
+
+Track:
+- Seven species.
+- Anatomical structures.
+- French coverage.
+- Arabic coverage.
+- English coverage.
+- Lessons.
+- Quizzes.
+- Glossary.
+- References.
+- Learning levels.
+
+Use exact verified counts.
+
+Clearly distinguish:
+- Fully complete.
+- Partially complete.
+- Not started.
+- Not verified.
+
+Do not mark English as complete until actual content has been implemented and validated.
+
+### 05_ASSET_AND_LICENSE_REGISTRY.md
+
+Record important model assets:
+- Species.
+- Model filename.
+- Source.
+- License.
+- Attribution requirements.
+- Commercial-use restrictions.
+- Compression format.
+- File size.
+- Mappings.
+- Current integration status.
+
+Pay special attention to the Human GLB models and their mixed licenses.
+
+Do not claim that the entire project can be commercially distributed if any included assets prohibit that.
+
+### 06_VALIDATION_AND_TESTS.md
+
+Record:
+- Validation commands.
+- What each command checks.
+- Last verified result.
+- Important test scenarios.
+- Known unavailable browser tests.
+- Regression requirements.
+
+Include:
+- `node scripts/validate-content.mjs`
+- `node scripts/audit-educational-content.mjs --strict`
+- English localization audit.
+- `lint_applet`
+- `compile_applet`
+
+Never present historical results as current results without rerunning the relevant checks.
+
+### 07_KNOWN_ISSUES.md
+
+Maintain a concise list of actual outstanding defects and limitations.
+
+For each issue:
+- ID.
+- Description.
+- Severity.
+- Affected files or features.
+- Reproduction information.
+- Current status.
+- Suggested next action.
+
+Remove entries only after confirming resolution.
+
+Do not keep resolved issues mixed with active issues.
+
+### 08_COMPLETED_WORK_INDEX.md
+
+Maintain an indexed history of completed major development sessions.
+
+For each session record:
+- Session number.
+- Main objective.
+- Major implementation.
+- Files affected.
+- Validation results.
+- Relevant detailed documentation.
+
+Do not duplicate full implementation details.
+
+### 09_DEVELOPMENT_RULES.md
+
+Record essential rules for future AI coding sessions:
+
+- Inspect before modifying.
+- Reuse existing architecture.
+- Preserve IDs and data relationships.
+- Never fabricate anatomy.
+- Preserve scientific accuracy.
+- Do not delete valid content to pass validation.
+- Do not expose development terminology to learners.
+- Do not unnecessarily rewrite functioning systems.
+- Test actual implementation.
+- Update project memory after every substantial change.
+- Distinguish implemented, tested, and proposed work.
+- Respect licensing and attribution.
+- Do not repeat completed work.
+
+Include project-specific coding and localization conventions discovered during this session.
+
+### 10_NEXT_STEPS.md
+
+Maintain a prioritized task list.
+
+Each task must include:
+- Priority.
+- Objective.
+- Current status.
+- Dependencies.
+- Relevant files.
+- Completion criteria.
+
+Remove completed tasks or move them into the completed-work index.
+
+Do not leave outdated priorities.
+
+### 11_SESSION_HANDOVER.md
+
+This is the most important file for future sessions.
+
+Keep it concise and optimized for minimal context consumption.
+
+It must include:
+
+1. What the project is.
+2. Current verified state.
+3. Latest completed session.
+4. What changed in that session.
+5. Exact files modified.
+6. Important architecture constraints.
+7. Current validation results.
+8. Known outstanding problems.
+9. The next recommended task.
+10. The exact files to inspect before continuing.
+
+A new session should be able to understand the project and begin work without reading every historical document.
+
+Target a concise handover, ideally under 1,500 words.
+
+Use links to detailed documents instead of duplicating their content.
+
+### SESSION_LOG.md
+
+Maintain a compact chronological log.
+
+Each entry should contain:
+- Date.
+- Session number.
+- Main task.
+- Implementation summary.
+- Validation result.
+- Documentation updated.
+
+Keep entries brief.
+
+---
+
+# PART VI — TOKEN-EFFICIENT SESSION SYSTEM
+
+## 13. Create a mandatory quick-start document
+
+Maintain:
+
+`QUICK_START_FOR_NEW_SESSIONS.md`
+
+This must be the primary entry point for every future AI development session.
+
+Keep it concise, ideally under 1,000 words.
+
+Its instructions must tell the next AI session to:
+
+1. Read `QUICK_START_FOR_NEW_SESSIONS.md`.
+2. Read `PROJECT_MEMORY/11_SESSION_HANDOVER.md`.
+3. Read `PROJECT_MEMORY/01_CURRENT_STATE.md`.
+4. Read `PROJECT_MEMORY/09_DEVELOPMENT_RULES.md`.
+5. Read only the specialized documentation relevant to the requested task.
+6. Inspect actual source files before changing them.
+7. Avoid rereading unrelated historical documentation.
+8. Never repeat already completed work without a specific reason.
+9. Update project memory after substantial changes.
+10. Update the session handover before finishing.
+
+Include a clear instruction:
+
+**Do not read every file in PROJECT_MEMORY or PROJECT_SKILLS by default. Read only the central quick-start, handover, current state, development rules, and task-specific documents.**
+
+This is essential for reducing future token usage.
+
+## 14. Create a documentation index
+
+Maintain:
+
+`FILE_INDEX.md`
+
+It should provide:
+- File or directory.
+- Purpose.
+- When to read it.
+- Whether it is essential or task-specific.
+
+Organize by:
+- Core memory.
+- Architecture.
+- Anatomy.
+- Localization.
+- Educational content.
+- Performance.
+- Assets and licenses.
+- Skills.
+- Validation.
+
+Avoid listing every source file. Focus on important entry points.
+
+## 15. Reusable development skills
+
+Inspect existing `PROJECT_SKILLS/` before adding anything.
+
+Do not duplicate existing guides.
+
+Update or create reusable skills for:
+
+- English academic writing.
+- English anatomical terminology.
+- English veterinary terminology.
+- English lesson localization.
+- English assessment localization.
+- Multilingual equivalence.
+- LTR/RTL testing.
+- Translation auditing.
+- Documentation maintenance.
+- Session handover and token-efficient continuity.
+
+Keep skills actionable and concise.
+
+Each skill should explain:
+- When to use it.
+- Required inputs.
+- Required workflow.
+- Quality requirements.
+- Validation.
+- Common mistakes.
+
+Store the skills in the existing appropriate directories.
+
+---
+
+# PART VII — DOCUMENTATION MAINTENANCE RULES
+
+## 16. Update memory as part of implementation
+
+Do not postpone all documentation until the very end.
+
+After completing each substantial implementation phase:
+- Update the relevant status.
+- Record files changed.
+- Record decisions.
+- Record validation results.
+- Record remaining tasks.
+
+At the end of the session:
+- Update all central memory files.
+- Update specialized documentation.
+- Update the quick-start.
+- Update the file index.
+- Update the session log.
+- Update the handover.
+
+## 17. Prevent documentation bloat
+
+The memory system must reduce context consumption, not increase it.
+
+Follow these rules:
+
+- One authoritative document per subject.
+- Use links instead of duplicated explanations.
+- Keep status documents factual and concise.
+- Store detailed technical explanations in specialized documents.
+- Remove obsolete instructions.
+- Mark superseded decisions clearly.
+- Never paste large source files into Markdown.
+- Do not maintain several conflicting versions of the same status.
+- Keep completed-work history indexed, not repeated in every document.
+- Preserve important historical decisions without loading them by default.
+
+If a document becomes excessively large, split it by topic and update its index.
+
+---
+
+# PART VIII — IMPLEMENTATION AND VALIDATION
+
+## 18. Execution order
+
+Work in these phases:
+
+1. Audit architecture and current project memory.
+2. Establish English locale structure.
+3. Integrate English language selection and persistence.
+4. Translate all global interface text.
+5. Translate anatomical terminology and structures.
+6. Complete all 210 lessons.
+7. Complete all 216 quizzes and feedback entries.
+8. Complete glossary and references.
+9. Verify English LTR and Arabic RTL switching.
+10. Verify caching and offline behavior.
+11. Perform English editorial and scientific review.
+12. Run all validation and regression checks.
+13. Complete and synchronize the Markdown memory system.
+
+Work in manageable batches.
+
+Do not stop after creating templates.
+
+Do not mark translations complete merely because keys exist.
+
+If execution limits prevent completing everything, save the exact progress and update the handover with precise remaining work.
+
+## 19. Automated audits
+
+Extend the existing validation infrastructure.
+
+Create an English localization audit that checks:
+
+- Missing locale files.
+- Missing keys.
+- Empty values.
+- Untranslated French or Arabic strings.
+- Raw translation keys.
+- Duplicate IDs.
+- Lesson ID mismatches.
+- Quiz ID mismatches.
+- Broken anatomical references.
+- Missing feedback.
+- Missing answer explanations.
+- Developer-facing technical leakage.
+- Incorrect language metadata.
+
+Use language detection as a warning mechanism, not as the sole authority on translation quality.
+
+Manually review representative content from:
+- Every species.
+- Every learning level.
+- Every major anatomical system.
+- Different quiz formats.
+- Main application screens.
+
+## 20. Required final verification
+
+Run:
+
+`node scripts/validate-content.mjs`
+
+`node scripts/audit-educational-content.mjs --strict`
+
+The new English localization audit.
+
+`lint_applet`
+
+`compile_applet`
+
+Verify actual language switching and browser behavior if a browser is available.
+
+Distinguish automated validation from actual visual testing.
+
+---
+
+# PART IX — FINAL REPORT
+
+## 21. English integration report
+
+Report:
+
+### Architecture
+- Locale architecture.
+- Files created and modified.
+- Language selector.
+- Default language behavior.
+- Persistence.
+- Caching and offline integration.
+
+### Content
+- Anatomical structures translated.
+- Lessons completed out of 210.
+- Quizzes completed out of 216.
+- UI coverage.
+- Glossary coverage.
+- Feedback coverage.
+- References.
+
+### Scientific quality
+- Academic English review.
+- Anatomical terminology.
+- Veterinary terminology.
+- Species-specific accuracy.
+- English/French/Arabic equivalence.
+
+### Functional verification
+- Language switching.
+- LTR and RTL.
+- 3D labels.
+- Learning Center.
+- Quizzes.
+- Offline behavior.
+- Browser tests.
+
+### Technical verification
+- Content validation.
+- Strict educational audit.
+- English localization audit.
+- TypeScript.
+- Production build.
+
+## 22. Project memory report
+
+Report:
+
+- All Markdown files created.
+- All existing Markdown files updated.
+- New reusable skills.
+- Central quick-start location.
+- Session handover location.
+- File index location.
+- Actual word counts of the quick-start and handover.
+- How future sessions should begin.
+- Any documentation still incomplete.
+
+## 23. Final completion criteria
+
+English integration is complete only when:
+- All seven species have complete English content.
+- All required anatomical structures have English labels and descriptions.
+- All 210 lessons are available in English.
+- All 216 quizzes are available in English.
+- All learner-facing UI is translated.
+- Glossary and terminology are integrated.
+- Language switching works.
+- English LTR and Arabic RTL work.
+- No unintended language mixing remains.
+- Offline and caching behavior are verified.
+- Scientific quality has been reviewed.
+- Validation and production build pass.
+
+The project-memory task is complete only when:
+- The central Markdown files exist and are accurate.
+- The quick-start explains how to continue.
+- The handover reflects the real project state.
+- The file index points to authoritative documentation.
+- Completed work is indexed.
+- Remaining tasks are explicit.
+- Documentation is concise and non-duplicative.
+
+**Never claim completion based only on generated files or translation key counts.**
+
+---
+
+# FINAL DIRECTIVE
+
+You are not building a temporary translation layer.
+
+You are integrating English into a mature multilingual anatomy education platform while establishing a permanent, efficient project-memory system.
+
+The final result must provide:
+
+**English | Français | العربية**
+
+with equal scientific and educational quality.
+
+And future AI development sessions must be able to continue from a small, accurate Markdown handover instead of rediscovering the entire project.
+
+Implement, validate, document, and report the actual result.

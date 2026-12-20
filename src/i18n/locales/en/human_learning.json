@@ -1,0 +1,1152 @@
+{
+  "lessons": {
+    "human-beg-body-skin": {
+      "title": "The Human Body Envelope and Skin",
+      "summary": "The skin protects deep tissues, regulates body temperature, and connects the human body to its environment.",
+      "objective": "Locate the integumentary system and explain three vital functions of the skin.",
+      "prerequisite": "No prerequisite.",
+      "explanation": "Before exploring the interior of the human body (Homo sapiens), we must examine its living outer boundary: the skin. Far more than a passive covering, the integument is an extensive organ that shields underlying tissues against microbes, mechanical impact, and dehydration. Through sweat glands and regulated cutaneous blood flow, it directly maintains a stable core temperature near 37 °C. It also houses millions of tactile, thermal, and nociceptive receptors that continuously inform the brain. Finally, observing the standing human silhouette establishes the fundamental anatomical planes—anterior, posterior, superior, and inferior—used throughout every subsequent lesson.",
+      "terminology": [
+        {
+          "term": "Integument",
+          "definition": "The skin together with its appendages (nails, scalp hair, and body hair)."
+        },
+        {
+          "term": "Thermoregulation",
+          "definition": "The maintenance of core body temperature near 37 °C."
+        }
+      ],
+      "example": "During vigorous exercise, sweating dissipates excess heat through the surface of the skin.",
+      "speciesFact": "In an adult human, total skin surface area reaches roughly 1.8 m² and accounts for nearly 15% of body mass.",
+      "misconception": "The skin is not an inert wrapper: it renews itself continuously and synthesizes vitamin D.",
+      "activityPrompt": "Switch the Skin layer to Ghost mode to visualize the skeleton and internal organs beneath the outer envelope.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-skeleton-axial": {
+      "title": "The Axial Skeleton: Skull, Spine, and Thorax",
+      "summary": "The axial skeleton protects the central nervous system and the vital organs of the thoracic cavity.",
+      "objective": "Identify the skull, vertebral column, and rib cage in 3D.",
+      "prerequisite": "Lesson on the human body envelope.",
+      "explanation": "Along the midline of the head and trunk lies the central structural framework of the body: the axial skeleton. It comprises the skull, forming a protective bony vault around the brain and facial sense organs; the vertebral column, an articulated stack of curved vertebrae that supports upright posture while housing the spinal cord; and the rib cage, twelve pairs of ribs curving anteriorly to join the sternum. Unlike quadrupeds whose spine bridges the organs horizontally, the human axial skeleton channels body weight vertically from the head down to the pelvis. This rigid yet flexible axis prepares the study of the limbs that drive locomotion and manipulation.",
+      "terminology": [
+        {
+          "term": "Axial skeleton",
+          "definition": "The central axis of the skeleton: head, neck, vertebral column, and thorax."
+        },
+        {
+          "term": "Rib cage",
+          "definition": "The bony enclosure formed by the ribs, costal cartilages, and sternum."
+        }
+      ],
+      "example": "The gentle S-shaped curvatures of the spine absorb mechanical shock during upright walking.",
+      "speciesFact": "The adult human skeleton contains 206 bones, including 12 pairs of ribs.",
+      "misconception": "The vertebral column is not straight: its natural curvatures maintain bipedal balance.",
+      "activityPrompt": "Select the skull and rib cage, then enable Lateral view to observe the spinal curvatures.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-limbs-joints": {
+      "title": "Upper Limbs, Lower Limbs, and Joints",
+      "summary": "The lower limbs provide bipedal support while the arms specialize in reach and fine dexterity.",
+      "objective": "Distinguish the pelvic girdle, upper limbs, and lower limbs.",
+      "prerequisite": "The axial skeleton.",
+      "explanation": "Attached to the axial skeleton are the upper and lower limbs, forming the appendicular skeleton. In humans, habitual bipedalism freed the arms from weight-bearing: the pectoral girdle (clavicle and scapula) grants extraordinary shoulder mobility, and the hand with an opposable thumb enables precise tool manipulation. Conversely, the lower limbs are engineered for stability and propulsion: the sturdy pelvis links the spine to the femurs, and long bones channel body weight down through the knees, ankles, and plantigrade feet. Between skeletal segments, joints—freely mobile such as the shoulder or knee, or semi-mobile such as the intervertebral discs—turn bones into functional levers.",
+      "terminology": [
+        {
+          "term": "Bipedalism",
+          "definition": "Habitual locomotion upright on the two lower limbs."
+        },
+        {
+          "term": "Joint",
+          "definition": "A junction between two bones that enables controlled movement."
+        }
+      ],
+      "example": "The knee and hip adapt continuously during walking, running, and climbing stairs.",
+      "speciesFact": "The femur is the longest and strongest bone in the human body.",
+      "misconception": "Articular bones do not rub directly against bare bone: cartilage and ligaments cushion and stabilize every joint.",
+      "activityPrompt": "Isolate the skeleton and compare the proportions of the arm and the leg.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-muscles": {
+      "title": "Major Muscle Groups and Posture",
+      "summary": "Muscles act in antagonistic pairs to move the skeleton and stabilize upright posture.",
+      "objective": "Locate the muscles of the trunk, diaphragm, arms, and thighs.",
+      "prerequisite": "Limbs and joints.",
+      "explanation": "An articulated skeleton cannot stand or move without an active motor: that is the role of the skeletal muscular system. Anchored to bones by fibrous tendons, muscles generate force exclusively by shortening. They operate in coordinated opposing pairs—when one muscle flexes a joint, its antagonist relaxes and then modulates the return. In the standing human, cervical and spinal muscles hold the vertical axis, abdominal muscles support the viscera, quadriceps and gluteal muscles stabilize upright stance and drive walking, and muscles of the arms and forearms execute refined gestures. This muscular envelope directly surrounds the thoracic and abdominal cavities.",
+      "terminology": [
+        {
+          "term": "Diaphragm",
+          "definition": "The primary dome-shaped respiratory muscle separating thorax and abdomen."
+        },
+        {
+          "term": "Skeletal muscle",
+          "definition": "Voluntary striated muscle attached to bones across joints."
+        }
+      ],
+      "example": "To bend the elbow, the anterior arm muscle contracts and shortens, pulling the forearm upward.",
+      "speciesFact": "The gluteus maximus is the largest muscle in the human body and plays a key role in upright walking.",
+      "misconception": "A muscle never pushes: it can only pull by contracting.",
+      "activityPrompt": "Display the muscular system together with the skeleton set to Ghost mode.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-cardiorespiratory": {
+      "title": "The Heart, Vessels, and Lungs",
+      "summary": "The heart, blood vessels, and lungs form an inseparable partnership: respiration replenishes blood oxygen while circulation delivers it to every cell.",
+      "objective": "Locate the heart, great vessels, trachea, and lungs.",
+      "prerequisite": "The axial skeleton.",
+      "explanation": "To sustain billions of living cells, the human organism cannot rely on simple diffusion: it requires a rapid, continuous transport network. This relies on the tight coupling between the heart, blood vessels, and lungs. Nestled within the mediastinum between both lungs, the heart acts as a dual muscular pump. Its right side propels oxygen-poor blood toward the lungs, where alveoli capture dioxygen and release carbon dioxide. Returning oxygen-rich blood enters the left side of the heart, which distributes it through the aorta and arterial tree to the brain, muscles, and viscera. After releasing oxygen and nutrients across capillary beds, veins return blood to the heart, completing an uninterrupted cycle. Once this circulation is clear, the next lesson examines how the digestive and urinary systems continuously renew the chemical composition of that blood.",
+      "terminology": [
+        {
+          "term": "Artery",
+          "definition": "A blood vessel carrying blood away from the heart."
+        },
+        {
+          "term": "Vein",
+          "definition": "A blood vessel returning blood toward the heart."
+        }
+      ],
+      "example": "During a sprint, heart rate and breathing accelerate together to supply working muscles with more oxygen.",
+      "speciesFact": "At rest, the human heart beats roughly 100,000 times each day.",
+      "misconception": "The heart does not sit entirely on the left side: it lies centrally in the thorax with its apex tilted leftward.",
+      "activityPrompt": "Use the coronal clipping plane to reveal the heart positioned between the two lungs.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-digestive-urinary": {
+      "title": "Digestive and Urinary Systems",
+      "summary": "The digestive tract supplies nutrients to the blood with help from the liver and pancreas, while the kidneys purify that blood to preserve internal balance.",
+      "objective": "Locate the stomach, liver, intestines, and kidneys.",
+      "prerequisite": "The heart and lungs.",
+      "explanation": "Once blood circulation can transport respiratory gases, we must examine how it receives fuel and clears metabolic waste. That is the dual mission of the digestive and urinary systems. Along the digestive tract, food advances from the mouth into the esophagus and stomach, where mechanical churning and acid prepare chemical breakdown. In the small intestine, pancreatic enzymes and liver-derived bile finish splitting nutrients, which cross the intestinal wall into the bloodstream. Simultaneously, cells release nitrogenous wastes dissolved in plasma. Both kidneys continuously filter this blood to maintain water and mineral balance: excess fluid and unwanted solutes form urine, carried through the ureters to the bladder before elimination. Together, these systems preserve the stability of the internal environment and prepare the study of the nervous system that coordinates them.",
+      "terminology": [
+        {
+          "term": "Liver",
+          "definition": "A major digestive gland that produces bile and detoxifies blood."
+        },
+        {
+          "term": "Kidney",
+          "definition": "A filtering organ that forms urine and regulates body water."
+        }
+      ],
+      "example": "Nutrients absorbed by the small intestine pass into the bloodstream to nourish every organ.",
+      "speciesFact": "Both human kidneys filter nearly 180 liters of blood plasma each day.",
+      "misconception": "The stomach absorbs very few nutrients: the vast majority of absorption occurs in the small intestine.",
+      "activityPrompt": "Select the digestive glands, then view the kidneys from a posterior angle.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-nervous-sensory": {
+      "title": "Brain, Spinal Cord, and Senses",
+      "summary": "The nervous system coordinates thought, movement, and perception of the external world.",
+      "objective": "Identify the brain, spinal cord, eyes, and ears.",
+      "prerequisite": "The axial skeleton.",
+      "explanation": "To coordinate muscles, internal organs, and perceptions of the surrounding world, the human body relies on the nervous system. Its command center—the brain enclosed within the cranium and the spinal cord housed inside the vertebral canal—constitutes the central nervous system. From it radiate peripheral nerves that deliver motor commands to muscles within fractions of a second and return sensory signals (touch, vision, hearing, smell, taste, and balance). This rapid electrical network also sustains vital automatic processes such as breathing and heart rhythm without conscious attention.",
+      "terminology": [
+        {
+          "term": "Central nervous system",
+          "definition": "The brain and spinal cord considered together."
+        },
+        {
+          "term": "Sensory organ",
+          "definition": "A specialized structure that detects a stimulus such as light or sound."
+        }
+      ],
+      "example": "At a sudden loud noise, the ear sends a rapid signal to the brain that triggers a protective reflex.",
+      "speciesFact": "Although representing only 2% of body weight, the brain consumes about 20% of resting energy.",
+      "misconception": "The inner ear is not only for hearing: it also governs our sense of balance.",
+      "activityPrompt": "Filter the Nervous subsystem, then switch to Sensory organs.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-regulatory-repro": {
+      "title": "Immunity, Hormones, and Reproduction",
+      "summary": "Immunity, hormones, and reproduction complete the overview of all 13 human anatomical subsystems.",
+      "objective": "Differentiate the roles of the spleen, thyroid gland, and reproductive systems.",
+      "prerequisite": "Digestive and nervous systems.",
+      "explanation": "Alongside rapid neural signaling, the body maintains durable chemical regulation through the endocrine system. Glands such as the pituitary, thyroid, and adrenal glands release hormones into the blood to balance growth, metabolism, and stress responses. In parallel, the lymphatic and immune system (spleen, thymus, lymph nodes) drains excess tissue fluid and defends against infection. Finally, the reproductive system—anatomically distinct between male and female variants—ensures continuity of the species. Together these systems underscore that no human organ operates in isolation.",
+      "terminology": [
+        {
+          "term": "Hormone",
+          "definition": "A chemical messenger transported through the bloodstream."
+        },
+        {
+          "term": "Lymphatic system",
+          "definition": "An immune and drainage network housing lymph, the spleen, and lymph nodes."
+        }
+      ],
+      "example": "Lymph nodes in the neck may swell during a throat infection as immune cells proliferate.",
+      "speciesFact": "Use the Male/Female variant selector to compare human pelvic reproductive anatomy in 3D.",
+      "misconception": "Male and female reproductive tracts are not anatomically identical: switch variants to inspect both models.",
+      "activityPrompt": "Toggle between Male and Female with the Reproductive subsystem selected.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-skin-layers": {
+      "title": "Skin Histology and Appendages",
+      "summary": "The three-layer architecture of skin integrates chemical defense, mechanical elasticity, and thermal insulation.",
+      "objective": "Distinguish the cutaneous layers and explain the keratinized protection provided by nails and hair.",
+      "prerequisite": "Human body envelope (Beginner).",
+      "explanation": "At the Intermediate level, human skin reveals a stratified design of three complementary planes. At the surface, the continuously renewing epidermis forms a waterproof keratinized barrier containing melanocytes that protect against ultraviolet radiation. Beneath it, the connective dermis—rich in collagen and elastin fibers—provides strength and flexibility while housing blood vessels, nerve endings, sweat glands, and hair follicles. Deeper still, the adipose hypodermis provides thermal insulation, mechanical cushioning, and energy storage.",
+      "terminology": [
+        {
+          "term": "Epidermis",
+          "definition": "The superficial waterproof layer continuously renewed from its base."
+        },
+        {
+          "term": "Dermis",
+          "definition": "Elastic connective tissue containing sweat glands, vessels, and sensory receptors."
+        }
+      ],
+      "example": "A shallow scrape affects only the epidermis and does not bleed; bleeding indicates the dermis has been breached.",
+      "speciesFact": "Fingernails grow approximately three times faster than toenails.",
+      "misconception": "Tanning is a protective stress response to ultraviolet radiation rather than a sign of healthy skin.",
+      "activityPrompt": "Select the skin histology block to inspect each stratified layer.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-axial-joints": {
+      "title": "Spine, Intervertebral Discs, and Knee",
+      "summary": "Cartilage and ligaments balance mobility with mechanical stability along the body axis.",
+      "objective": "Compare cervical and lumbar vertebrae and explain the stabilizing role of knee structures.",
+      "prerequisite": "Axial skeleton (Beginner).",
+      "explanation": "The human vertebral column combines four physiological curves (cervical and lumbar lordoses; thoracic and sacral kyphoses) acting like a vertical spring that cushions walking. Between adjacent vertebral bodies sit intervertebral discs composed of a tough annulus fibrosus enclosing a hydrated nucleus pulposus that distributes compressive loads. Lower down, the knee forms a complex hinge joint stabilized by shock-absorbing menisci and cruciate and collateral ligaments: it must allow broad flexion while carrying full body weight in stance.",
+      "terminology": [
+        {
+          "term": "Intervertebral disc",
+          "definition": "A fibrocartilaginous cushion interposed between two vertebral bodies."
+        },
+        {
+          "term": "Synovial joint",
+          "definition": "A freely mobile joint lubricated by synovial fluid."
+        }
+      ],
+      "example": "Bending forward with a rounded back dramatically increases compressive pressure on lumbar discs.",
+      "speciesFact": "Humans are slightly taller in the morning than at night because spinal discs compress slightly under gravity.",
+      "misconception": "Intervertebral discs are not bone: they are resilient fibrocartilaginous cushions.",
+      "activityPrompt": "Filter Joints and ligaments and zoom closely into the knee and lumbar spine.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-muscular-chains": {
+      "title": "Antagonistic Muscle Chains and the Diaphragm",
+      "summary": "Controlled movement depends on continuous balance among agonist, antagonist, and stabilizer muscles.",
+      "objective": "Explain agonist/antagonist coupling during flexion of the elbow and knee.",
+      "prerequisite": "Major muscle groups (Beginner).",
+      "explanation": "Skeletal muscles rarely contract in isolation; they form antagonistic and synergistic chains. In the upper limb, the biceps brachii flexes the elbow while the triceps brachii extends it; across the trunk, abdominal muscles counterbalance the erector spinae to keep posture upright. Spanning the junction between the two major trunk cavities, the diaphragm forms a central muscular dome: contracting downward enlarges the thorax to draw air into the lungs while gently raising abdominal pressure. Breathing and posture therefore share the same muscular levers.",
+      "terminology": [
+        {
+          "term": "Agonist / Antagonist",
+          "definition": "A pair of muscles generating opposing actions around a joint."
+        },
+        {
+          "term": "Inspiration",
+          "definition": "Inflow of air driven by downward flattening of the diaphragm."
+        }
+      ],
+      "example": "During a soccer kick, the quadriceps contracts powerfully to extend the knee.",
+      "speciesFact": "The diaphragm physically separates the thoracic and abdominal cavities.",
+      "misconception": "Abdominal muscles do not replace the diaphragm during quiet resting breathing.",
+      "activityPrompt": "Isolate the Muscular subsystem and inspect the diaphragm through a sagittal clipping plane.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-heart-chambers": {
+      "title": "The Four Cardiac Chambers and the Aorta",
+      "summary": "Four chambers and four valves enforce one-way flow: low-pressure pulmonary circulation reoxygenates blood before the thick-walled left ventricle ejects it into the aorta.",
+      "objective": "Trace blood flow through the atria, ventricles, and aorta.",
+      "prerequisite": "Heart and lungs (Beginner).",
+      "explanation": "In the previous lesson we explored the global synergy between respiratory muscles and posture. Now we enter the middle mediastinum to examine how the heart's internal architecture enforces strictly unidirectional flow. The organ houses four chambers arranged as two side-by-side pumps: the right and left atria receive blood under low pressure, whereas the right and left ventricles power ejection. Systemic venous blood enters the right atrium through the venae cavae, crosses the tricuspid valve, and is propelled by the right ventricle through the pulmonary valve into the pulmonary circuit. Returning from the lungs, oxygenated blood enters the left atrium, traverses the mitral valve, and fills the left ventricle, whose muscular wall is markedly thicker to overcome systemic vascular resistance via the aorta. This mechanical separation prevents mixing of oxygenated and deoxygenated blood and prepares the study of the bronchial tree and lymphoid organs supporting cardiorespiratory health.",
+      "terminology": [
+        {
+          "term": "Left ventricle",
+          "definition": "The thickest cardiac chamber, ejecting blood into the aorta."
+        },
+        {
+          "term": "Aorta",
+          "definition": "The largest artery in the body, distributing oxygenated blood systemically."
+        }
+      ],
+      "example": "Contraction of the left ventricle produces the systolic arterial pressure measured in the arm.",
+      "speciesFact": "The myocardium of the left ventricle is nearly three times thicker than that of the right ventricle.",
+      "misconception": "Both halves of the heart beat simultaneously yet never mix oxygenated and deoxygenated blood in the healthy adult.",
+      "activityPrompt": "Filter the Cardiovascular subsystem and distinguish red arterial trunks from blue venous trunks.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-respiratory-lymph": {
+      "title": "Bronchial Tree, Lungs, Spleen, and Thymus",
+      "summary": "Asymmetric lung ventilation and lymphoid organs cooperate to oxygenate and defend the body.",
+      "objective": "Distinguish the right and left lungs and define the immune roles of the spleen and thymus.",
+      "prerequisite": "Heart and lungs (Beginner).",
+      "explanation": "Inspired air follows a precise branching geometry: nose and pharynx → larynx → cartilage-ringed trachea → main, lobar, and segmental bronchi → bronchioles → alveolar sacs where oxygen and carbon dioxide diffuse across membranes. Alongside this airway, the thorax hosts a key immune organ, the thymus, where T lymphocytes mature within the superior mediastinum. Lower down on the left side of the abdomen beneath the lower ribs, the spleen filters blood, recycles aged erythrocytes, and coordinates circulating immune responses.",
+      "terminology": [
+        {
+          "term": "Spleen",
+          "definition": "A major lymphoid organ filtering blood in the left hypochondrium."
+        },
+        {
+          "term": "Thymus",
+          "definition": "A mediastinal organ where T lymphocytes mature."
+        }
+      ],
+      "example": "Natural anatomical asymmetry makes the left lung narrower due to the cardiac notch.",
+      "speciesFact": "The spleen also stores a reserve of platelets and blood useful during physiological stress.",
+      "misconception": "The right and left lungs do not share the exact same size or number of lobes.",
+      "activityPrompt": "Compare the Respiratory subsystem with the Lymphatic and immune subsystem.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-digestive-urinary": {
+      "title": "Stomach, Liver, Pancreas, and Renal Filtration",
+      "summary": "Hepatopancreatic synergy and renal filtration preserve chemical homeostasis of the internal environment.",
+      "objective": "Explain liver/pancreas complementarity and trace the path kidney → ureter → bladder.",
+      "prerequisite": "Digestive and urinary systems (Beginner).",
+      "explanation": "Inside the human abdomen, digestion and blood purification form an integrated sequence. The J-shaped stomach churns food and initiates acidic protein breakdown. The liver—the largest internal viscus—receives portal blood from the intestine, regulates blood glucose, and secretes bile stored in the gallbladder; the pancreas supplies digestive enzymes and glycemic hormones (insulin and glucagon) toward the duodenum. Following intestinal absorption, both retroperitoneal kidneys filter blood plasma to excrete urea and fine-tune water and electrolytes through the ureters and urinary bladder.",
+      "terminology": [
+        {
+          "term": "Pancreas",
+          "definition": "A mixed gland (exocrine for digestion, endocrine for blood glucose control)."
+        },
+        {
+          "term": "Ureter",
+          "definition": "A muscular duct conveying urine from the kidney to the bladder."
+        }
+      ],
+      "example": "Insufficient pancreatic insulin leads to elevated blood glucose (diabetes).",
+      "speciesFact": "The human liver is the only visceral organ capable of substantial regeneration after tissue loss.",
+      "misconception": "The kidneys sit high against the posterior wall (retroperitoneal), partially shielded by the lower ribs.",
+      "activityPrompt": "Enable an axial clipping plane across the abdomen to locate the liver, stomach, pancreas, and kidneys.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-neuro-sensory": {
+      "title": "Cerebral Lobes, Cerebellum, and Fine Sensory Organs",
+      "summary": "The cortex, cerebellum, and specialized receptors form a hierarchical information-processing network.",
+      "objective": "Link the cerebral lobes, cerebellum, eye, and inner ear to their core functions.",
+      "prerequisite": "Brain and senses (Beginner).",
+      "explanation": "The human brain divides labor among specialized regions. The folded cerebral hemispheres partition into four major lobes: frontal (voluntary movement, speech, and executive control), parietal (somatosensory perception and space), temporal (hearing and memory), and occipital (vision). Beneath the occipital lobes, the cerebellum refines movement precision and balance. Meanwhile, fine sensory organs—the ocular retina, the cochlea and semicircular canals of the inner ear, and the olfactory mucosa—transduce light, sound, and chemical molecules into neural impulses interpreted by the cortex.",
+      "terminology": [
+        {
+          "term": "Brainstem",
+          "definition": "The vital relay linking the cerebrum to the spinal cord."
+        },
+        {
+          "term": "Cochlea",
+          "definition": "The spiral inner-ear organ converting sound waves into neural impulses."
+        }
+      ],
+      "example": "Following cerebellar injury, muscular strength remains intact yet movement coordination degrades.",
+      "speciesFact": "The semicircular canals of the inner ear are oriented along three mutually perpendicular planes.",
+      "misconception": "Conscious vision occurs in the brain (occipital lobe), not solely inside the eye.",
+      "activityPrompt": "Select the cerebellum, then inspect the inner ear within the Nervous and Sensory filters.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-endocrine-repro": {
+      "title": "Endocrine Axes and Comparative Reproductive Anatomy",
+      "summary": "Hormonal control and reproductive differentiation rely on densely vascularized organs.",
+      "objective": "Identify the major endocrine glands and compare male and female reproductive structures.",
+      "prerequisite": "Immunity, hormones, and reproduction (Beginner).",
+      "explanation": "Hormonal control operates through hierarchical axes linking the brain to peripheral tissues. The hypothalamus directs the pituitary gland seated beneath the brain, which in turn regulates the cervical thyroid (metabolism), adrenal glands perched atop each kidney (stress and sodium balance), and gonads. In human comparative anatomy, the male variant (testes, prostate encircling the urethra, ductus deferens) and female variant (ovaries, uterine tubes, midline uterus dorsal to the bladder, vagina) share a parallel pelvic layout tightly aligned with the bladder and rectum.",
+      "terminology": [
+        {
+          "term": "Pituitary gland",
+          "definition": "The master endocrine gland seated at the base of the brain."
+        },
+        {
+          "term": "Gonads",
+          "definition": "Organs producing gametes and sex hormones (testes and ovaries)."
+        }
+      ],
+      "example": "In acute danger, the adrenal glands release adrenaline, rapidly elevating heart rate.",
+      "speciesFact": "Human ovaries and the uterus appear when switching to the Female variant via the pelvic supplement.",
+      "misconception": "The thyroid gland lies not in the thorax but on the anterior aspect of the neck beneath the larynx.",
+      "activityPrompt": "Activate the Endocrine filter, then compare Male and Female variants under Reproductive.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-osteology": {
+      "title": "Fine Osteology and Knee Stability",
+      "summary": "Advanced analysis links bony landmarks directly to ligamentous stabilizers.",
+      "objective": "Identify the frontal bone, atlas (C1), sternal manubrium, femur, and ACL.",
+      "prerequisite": "Spine and knee (Intermediate).",
+      "explanation": "At the fine osteological level, knee stability illustrates the synergy of bone, cartilage, and ligament. The femoral trochlea guides the gliding of the patella, a sesamoid bone that lengthens the quadriceps lever arm. Between the rounded femoral condyles and nearly flat tibial plateau lie the medial and lateral menisci, crescent-shaped fibrocartilages that distribute compressive stress. Within the intercondylar notch cross the anterior and posterior cruciate ligaments, preventing anteroposterior translation during abrupt pivots.",
+      "terminology": [
+        {
+          "term": "ACL",
+          "definition": "Anterior cruciate ligament restricting forward tibial translation beneath the femur."
+        },
+        {
+          "term": "Sternal manubrium",
+          "definition": "The broad superior portion of the sternum."
+        }
+      ],
+      "example": "A sharp pivot with a planted foot can rupture the ACL and destabilize the knee.",
+      "speciesFact": "Advanced mode unlocks detailed osseous, articular, and visceral subdivisions aligned with international anatomical nomenclature.",
+      "misconception": "The anterior cruciate ligament belongs to the Joints subsystem, distinct from the skeletal bones.",
+      "activityPrompt": "Search for \"anterior cruciate ligament\" and isolate it alongside the femur.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-myology": {
+      "title": "Detailed Myology and Biarticular Action",
+      "summary": "Understanding biarticular muscles illuminates athletic mechanics and rehabilitation.",
+      "objective": "Explain the dual joint actions of the rectus femoris and gastrocnemius.",
+      "prerequisite": "Muscle chains (Intermediate).",
+      "explanation": "Advanced human myology emphasizes biarticular muscles—muscles spanning two consecutive joints to transfer mechanical energy from segment to segment. The rectus femoris (part of the quadriceps) flexes the hip while extending the knee; the hamstrings extend the hip and flex the knee; and the gastrocnemius crosses both the knee and ankle. This arrangement boosts walking and running efficiency while rendering these muscles vulnerable when opposing motions are demanded simultaneously.",
+      "terminology": [
+        {
+          "term": "Biarticular muscle",
+          "definition": "A muscle whose attachments span two separate joints."
+        },
+        {
+          "term": "Plantar flexion",
+          "definition": "Pointing the foot downward, as when rising onto the toes."
+        }
+      ],
+      "example": "Effectively stretching the rectus femoris requires combining knee flexion with hip extension.",
+      "speciesFact": "The lateral head of the gastrocnemius merges with the soleus to form the calcaneal (Achilles) tendon.",
+      "misconception": "The quadriceps does not contain solely monoarticular muscles: the rectus femoris also crosses the hip.",
+      "activityPrompt": "Inspect the rectus femoris and lateral head of the gastrocnemius in Advanced mode.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-cardiac-valves": {
+      "title": "Myocardial Architecture, Coronary Supply, and Aortic Arch",
+      "summary": "The cardiac fibrous skeleton, spiral myocardium, and diastolic coronary perfusion sustain continuous pumping before nourishing the brain.",
+      "objective": "Describe the clinical vulnerability of the circumflex artery and the role of the aortic arch.",
+      "prerequisite": "Four cardiac chambers (Intermediate).",
+      "explanation": "After detailing protective osteology and myological levers surrounding the thorax, advanced cardiovascular study turns to myocardial architecture, valves, and the heart's own blood supply. Ventricular muscle bundles coil spirally around the cardiac fibrous skeleton, which anchors both atrioventricular (tricuspid and mitral) and semilunar (pulmonary and aortic) valves while electrically insulating atria from ventricles. At the root of the ascending aorta just above the aortic cusps arise the left and right coronary arteries: they perfuse the myocardium mainly during diastole, when ventricular relaxation eases intramural compression. Superiorly, the aortic arch gives off the brachiocephalic trunk, left common carotid, and left subclavian arteries toward the brain and upper limbs. This close link between cardiac output, coronary flow, and carotid axis leads directly into deep neuroanatomy and autonomic control.",
+      "terminology": [
+        {
+          "term": "Circumflex artery",
+          "definition": "A branch of the left coronary artery coursing through the atrioventricular groove."
+        },
+        {
+          "term": "Aortic arch",
+          "definition": "The curved thoracic aortic segment giving rise to the supra-aortic trunks."
+        }
+      ],
+      "example": "Coronary arteries fill predominantly during ventricular diastole.",
+      "speciesFact": "The cardiovascular tree encompasses the major cardiac chambers, arteries, veins, and regional branches.",
+      "misconception": "Blood passing inside the heart chambers does not directly nourish the bulk of the thick myocardial wall.",
+      "activityPrompt": "Apply coronal clipping to the heart in Advanced mode to trace the aortic arch and circumflex artery.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-neuroanatomy": {
+      "title": "Deep Neuroanatomy: Hippocampus, Thalamus, and Vagus Nerve",
+      "summary": "Deep nuclei and major peripheral nerves unite perception, memory, and autonomic visceral regulation.",
+      "objective": "Define the functions of the hippocampus, thalamus, vagus nerve (CN X), and sciatic nerve.",
+      "prerequisite": "Cerebral lobes and cerebellum (Intermediate).",
+      "explanation": "Deep beneath the neocortex sit essential gray-matter hubs and vital human circuits. The thalamus operates as a sensory relay station filtering nearly all ascending sensory inputs before cortical projection. Along the medial temporal lobe, the hippocampus drives consolidation of spatial and episodic memories. Lower down, the brainstem gives origin to the cranial nerves, including the vagus nerve (CN X)—the primary parasympathetic highway descending through neck, thorax, and abdomen to slow the heart and stimulate digestive motility.",
+      "terminology": [
+        {
+          "term": "Vagus nerve (CN X)",
+          "definition": "The tenth cranial nerve regulating heart rate, lungs, and digestive tract."
+        },
+        {
+          "term": "Hippocampus",
+          "definition": "A medial temporal limbic structure critical for memory consolidation."
+        }
+      ],
+      "example": "Stimulation of the vagus nerve slows heart rate via parasympathetic signaling.",
+      "speciesFact": "The sciatic nerve is the thickest peripheral nerve in the human body.",
+      "misconception": "Nearly all sensory pathways pass through the thalamus, with olfaction as the notable direct exception.",
+      "activityPrompt": "Explore the Nervous module in Advanced mode using the sagittal clipping plane.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-hepatobiliary-resp": {
+      "title": "Duodenopancreatic Junction and Pulmonary Lobes",
+      "summary": "The duodenal junction coordinates enzymatic and biliary digestion directly downstream of the stomach.",
+      "objective": "Explain biliary and pancreatic convergence into the duodenum.",
+      "prerequisite": "Stomach, liver, and pancreas (Intermediate).",
+      "explanation": "The duodenopancreatic junction represents a major anatomical and clinical crossroads. Cradled within the C-shaped concavity of the duodenum, the head of the pancreas is traversed by the common bile duct descending from the liver and gallbladder; their union at the hepatopancreatic ampulla (major duodenal papilla) regulates coordinated release of bile and pancreatic enzymes. Above the diaphragm, the lungs show distinct functional asymmetry: three lobes on the right and two on the left, indented by the cardiac notch to accommodate the heart's apex.",
+      "terminology": [
+        {
+          "term": "Duodenum",
+          "definition": "The first C-shaped segment of the small intestine enclosing the pancreatic head."
+        },
+        {
+          "term": "Gallbladder",
+          "definition": "A bile storage reservoir seated beneath the inferior surface of the liver."
+        }
+      ],
+      "example": "Unlike horses, humans possess a gallbladder adapted for periodic fat-rich meals.",
+      "speciesFact": "Human lungs divide into lobes and bronchopulmonary segments supplied by lobar and segmental bronchi.",
+      "misconception": "The gallbladder does not manufacture bile: it stores and concentrates bile produced by the liver.",
+      "activityPrompt": "Observe the duodenum and gallbladder by isolating the Digestive subsystem.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-lymph-endocrine": {
+      "title": "Adenohypophysis, Adrenals, Thyroid, Pineal, and Spleen",
+      "summary": "Intracranial, cervical, and retroperitoneal glands orchestrate biological rhythms, stress responses, and metabolism.",
+      "objective": "Distinguish the adenohypophysis from the neurohypophysis and locate the pineal gland.",
+      "prerequisite": "Endocrine axes (Intermediate).",
+      "explanation": "The neuroendocrine and immune network links compact yet physiologically decisive structures. Nested inside the sella turcica beneath the brain, the adenohypophysis controls major peripheral endocrine glands; posterior to the diencephalon, the pineal gland secretes melatonin governing sleep–wake cycles; in the neck, the thyroid modulates energy expenditure; and crowning each kidney, the adrenal glands release cortisol, aldosterone, and catecholamines. In parallel, the spleen in the left hypochondrium maintains blood filtration and immune surveillance.",
+      "terminology": [
+        {
+          "term": "Adenohypophysis",
+          "definition": "The anterior glandular pituitary lobe secreting TSH, ACTH, GH, and FSH/LH."
+        },
+        {
+          "term": "Pineal gland",
+          "definition": "An epithalamic gland involved in circadian rhythm regulation via melatonin."
+        }
+      ],
+      "example": "Splenectomy (surgical removal of the spleen) increases susceptibility to certain encapsulated bacterial infections.",
+      "speciesFact": "The adrenal glands receive an exceptionally rich blood supply from three groups of adrenal arteries.",
+      "misconception": "The posterior pituitary does not synthesize oxytocin: it stores and releases hormone produced in the hypothalamus.",
+      "activityPrompt": "Filter Endocrine and locate the adenohypophysis on a midsagittal clipping plane.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-reproductive": {
+      "title": "Advanced Male and Female Reproductive Anatomy",
+      "summary": "A pelvic sagittal plane clarifies exact spatial relationships between urinary and reproductive tracts.",
+      "objective": "Identify deep and external reproductive organs across both human variants.",
+      "prerequisite": "Comparative reproductive anatomy (Intermediate).",
+      "explanation": "Advanced reproductive anatomy reveals clinically essential pelvic relationships. In males, the testes housed in the scrotum generate sperm and testosterone; the ductus deferens arcs around the bladder toward the seminal vesicles and prostate gland, which surrounds the prostatic urethra beneath the bladder neck. In females, lateral ovaries release oocytes captured by the fimbriated ends of the uterine tubes into the anteverted uterus resting between the anterior bladder and posterior rectum, supported by the pelvic floor.",
+      "terminology": [
+        {
+          "term": "Prostate",
+          "definition": "A male gland beneath the bladder traversed by the initial urethra."
+        },
+        {
+          "term": "Cervix",
+          "definition": "The narrow inferior neck of the uterus opening into the vagina."
+        }
+      ],
+      "example": "Benign prostatic enlargement can compress the urethra and obstruct urination.",
+      "speciesFact": "Male and female variants share the remaining 11 subsystems while cleanly isolating sex-specific structures.",
+      "misconception": "Fertilization typically takes place in the ampulla of the uterine tube rather than inside the uterine cavity.",
+      "activityPrompt": "Switch between Male and Female variants using a pelvic midsagittal clipping plane.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-integration-challenge": {
+      "title": "Integrated Clinical Challenge: Baroreceptor Reflex and Hearing",
+      "summary": "Integrated anatomy demonstrates the functional unity of the living human body.",
+      "objective": "Connect thoracic vasculature, autonomic control, and auditory perception.",
+      "prerequisite": "Completed Advanced track.",
+      "explanation": "This capstone challenge shows how distinct organ systems coordinate in real time. When arterial pressure dips suddenly upon standing, stretch-sensitive baroreceptors in the aortic arch and carotid sinuses instantly alert the brainstem; it dampens vagal output and activates sympathetic tone to accelerate heart rate and constrict blood vessels, preserving perfusion to the brain and inner ear balance/hearing organs. This integrated loop crowns the anatomical and physiological synthesis of Homo sapiens.",
+      "terminology": [
+        {
+          "term": "Baroreceptor",
+          "definition": "A mechanoreceptor sensitive to stretching of the arterial wall."
+        },
+        {
+          "term": "Autonomic system",
+          "definition": "Involuntary visceral regulation through sympathetic and parasympathetic branches."
+        }
+      ],
+      "example": "A sudden drop in blood pressure reduces vagal braking and triggers compensatory tachycardia.",
+      "speciesFact": "This challenge draws simultaneously on the Cardiovascular, Nervous, and Muscular subsystems.",
+      "misconception": "Organs never act alone: every movement integrates circulation, respiration, and neural control.",
+      "activityPrompt": "Enable all systems and trace the aortic arch, vagus nerve, and diaphragm together.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-bipedal-head-leg": {
+      "title": "Bipedalism: Head, Neck, and Leg Propulsion",
+      "summary": "Explore how cervical and lower-leg muscles maintain upright balance during stance and walking.",
+      "objective": "Link the pelvis, neck muscles, and calf muscles to upright postural equilibrium.",
+      "prerequisite": "Lesson on major human muscle groups.",
+      "explanation": "Human upright posture reshapes both the top and base of the body. Above, the skull balances squarely atop the cervical spine thanks to the centrally positioned foramen magnum under the cranium, minimizing constant neck-muscle strain. Below, the lower limb generates remarkable propulsion: the gluteus maximus keeps the trunk erect, the quadriceps femoris stabilizes the knee, and the triceps surae (calf) lifts the heel to propel bipedal stride. This vertical alignment conserves energy across long distances.",
+      "terminology": [
+        {
+          "term": "Bipedalism",
+          "definition": "Upright locomotion supported solely on the two lower limbs."
+        },
+        {
+          "term": "Postural balance",
+          "definition": "Continuous adjustment of trunk, neck, and leg muscles to preserve stability."
+        }
+      ],
+      "example": "When climbing stairs, calf and foot muscles drive the body upward while neck muscles stabilize gaze.",
+      "speciesFact": "The human heel forms a sturdy lever that absorbs heel-strike shock and returns elastic energy with each stride.",
+      "misconception": "Keeping the head upright does not depend solely on bones: neck muscles work continuously alongside vision and inner-ear balance.",
+      "activityPrompt": "In the 3D viewer, display the pelvis, then enable head, neck, and lower-leg muscles in lateral view.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-beg-circulation-senses": {
+      "title": "Great Vessels, Vision, and Hearing",
+      "summary": "Discover how major blood vessels nourish the primary sensory organs of the head.",
+      "objective": "Locate the great vessels, eye, and ear within the human body.",
+      "prerequisite": "Understanding the roles of the heart and brain.",
+      "explanation": "This lesson bridges internal transport to the two primary senses used to navigate the environment. Great vessels—the aorta supplying oxygenated blood and the venae cavae returning venous blood—sustain continuous cranial perfusion against gravity. This supply powers the eyes, specialized for color and stereoscopic vision within the orbits, and the ears, which detect sound waves and house balance organs. Any drop in cranial blood pressure causes immediate dizziness, underscoring sensory dependence on circulation.",
+      "terminology": [
+        {
+          "term": "Artery",
+          "definition": "A vessel conveying blood from the heart to peripheral organs."
+        },
+        {
+          "term": "Vein",
+          "definition": "A vessel returning blood from organs back toward the heart."
+        }
+      ],
+      "example": "When turning the head rapidly, inner-ear receptors and vision cooperate to keep gaze steady.",
+      "speciesFact": "The brain and eyes consume a disproportionately large share of circulating oxygen even at rest.",
+      "misconception": "Not all veins carry oxygen-poor blood: the pulmonary veins return oxygenated blood from lungs to heart.",
+      "activityPrompt": "Compare the anterior position of the eyes and lateral placement of the ears while rotating the head from front to profile.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-joints-biomechanics": {
+      "title": "Shoulder and Hip Biomechanics and Spinal Protection",
+      "summary": "Analyze the mobility-versus-stability trade-off in two major ball-and-socket joints.",
+      "objective": "Compare the shoulder and hip joints and locate the spinal cord within the vertebral canal.",
+      "prerequisite": "Axial skeleton and major joints.",
+      "explanation": "The functional contrast between shoulder and hip encapsulates human biomechanics. The glenohumeral (shoulder) joint favors expansive mobility through a shallow glenoid cavity, relying heavily on rotator-cuff musculature for stability. Conversely, the coxofemoral (hip) joint seats the femoral head deeply inside the acetabulum to prioritize load-bearing security during bipedal walking. Centrally, stacked vertebral arches construct a protective bony tunnel housing the spinal cord and exiting nerve roots.",
+      "terminology": [
+        {
+          "term": "Ball-and-socket joint",
+          "definition": "A spheroidal joint permitting movement across all three spatial planes."
+        },
+        {
+          "term": "Hip bone (coxal bone)",
+          "definition": "The broad pelvic bone hollowed by the acetabulum receiving the femoral head."
+        }
+      ],
+      "example": "The shoulder lets you throw overhead, whereas the hip stays rock-solid during single-leg stance.",
+      "speciesFact": "The femoral head is gripped by a deep socket and thick ligaments able to carry several times body weight.",
+      "misconception": "A highly mobile joint is not necessarily stronger: deeper bony congruence increases passive stability.",
+      "activityPrompt": "Enable the Joints filter in Intermediate mode and compare shoulder and hip shapes from a 3/4 view.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-int-circulation-renal": {
+      "title": "Coronary, Pulmonary, and Urinary Pathways",
+      "summary": "Connect the heart's three central vascular circuits to renal filtration and urine drainage.",
+      "objective": "Distinguish coronary arteries, pulmonary vessels, and venae cavae, then trace urinary outflow.",
+      "prerequisite": "Mastery of the four cardiac chambers.",
+      "explanation": "Even the heart requires its own dedicated vessels: coronary arteries arise directly above the aortic valve to supply oxygen-hungry myocardium. The pulmonary circuit carries venous blood from the right ventricle to the lungs via the pulmonary trunk before returning oxygen-rich blood to the left atrium. Downstream along the systemic tree, the kidneys receive a remarkable share of cardiac output to sustain constant glomerular filtration, directing urine through the ureters to the bladder and urethra.",
+      "terminology": [
+        {
+          "term": "Coronary circulation",
+          "definition": "The arterial and venous network supplying heart muscle directly."
+        },
+        {
+          "term": "Renal pelvis",
+          "definition": "The funnel-shaped collecting chamber funneling urine into the ureter."
+        }
+      ],
+      "example": "During strenuous exercise, coronary arteries dilate to boost myocardial oxygen delivery.",
+      "speciesFact": "The kidneys filter about 180 liters of blood plasma daily to produce roughly 1.5 liters of urine.",
+      "misconception": "Blood flowing inside cardiac chambers does not directly nourish the full myocardial thickness: coronary arteries perform that role.",
+      "activityPrompt": "Use a coronal clipping plane across the human thorax to view the relationship between the heart and pulmonary vessels.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-portal-thoracic": {
+      "title": "Hepatic Portal System and Thoracic Crossroads",
+      "summary": "Examine the spatial layout of the portal vein, trachea, esophagus, and pulmonary trunk.",
+      "objective": "Identify mediastinal relationships of the trachea and esophagus and explain hepatic portal function.",
+      "prerequisite": "Intermediate digestive, respiratory, and cardiovascular organs.",
+      "explanation": "Two major vascular crossroads dominate human internal physiology. In the abdomen, the hepatic portal system collects venous blood from the stomach, intestines, pancreas, and spleen and delivers it to liver sinusoids before reaching the inferior vena cava: the liver inspects and processes every absorbed nutrient or toxin prior to systemic distribution. In the thorax, the mediastinum gathers the heart, aortic arch, superior vena cava, trachea, esophagus, and phrenic and vagus nerves inside a tightly packed central compartment.",
+      "terminology": [
+        {
+          "term": "Portal system",
+          "definition": "A venous network interposed between two successive capillary beds."
+        },
+        {
+          "term": "Mediastinum",
+          "definition": "The central thoracic compartment situated between the left and right lungs."
+        }
+      ],
+      "example": "After a meal, absorbed intestinal glucose first enters the liver via the hepatic portal vein for regulation.",
+      "speciesFact": "The liver receives a dual blood supply: roughly three-quarters via the hepatic portal vein and one-quarter via the proper hepatic artery.",
+      "misconception": "The hepatic portal vein does not drain the liver toward the heart: it carries digestive blood into the liver.",
+      "activityPrompt": "In Advanced mode, isolate the hepatic portal vein, then enable sagittal clipping to relate trachea and esophagus.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    },
+    "human-adv-clinical-cross-section": {
+      "title": "Cross-Sectional Challenge: Neural, Tendinous, and Urinary Landmarks",
+      "summary": "Integrate sagittal, coronal, and axial section reading to pinpoint deep anatomical structures.",
+      "objective": "Accurately locate the corpus callosum, optic nerve (CN II), calcaneal tendon, and ureter using sagittal and axial planes.",
+      "prerequisite": "Fluency with clipping planes and all 13 human subsystems.",
+      "explanation": "Cross-sectional anatomy (sagittal, coronal, and axial) forms the everyday language of modern medical imaging. On an axial thoracic slice, one reads front to back: sternum, centrally leftward heart flanked by lungs, descending aorta, and esophagus directly anterior to the vertebra. On an abdominal slice, the liver fills the right hypochondrium, stomach and spleen sit leftward, and kidneys press against the posterior wall. Linking these views to interactive clipping planes builds lasting clinical intuition.",
+      "terminology": [
+        {
+          "term": "Interhemispheric commissure",
+          "definition": "A white-matter axonal bridge linking the left and right cerebral hemispheres."
+        },
+        {
+          "term": "Retroperitoneal",
+          "definition": "Positioned posterior to the parietal peritoneum against the body wall."
+        }
+      ],
+      "example": "On a midsagittal brain MRI, the corpus callosum arches brightly just above the lateral ventricles.",
+      "speciesFact": "The calcaneal (Achilles) tendon is the thickest and strongest tendon in the human body.",
+      "misconception": "The ureters do not float freely through the peritoneal cavity: they descend along the posterior abdominal wall.",
+      "activityPrompt": "Set a sagittal plane at 50% to reveal the corpus callosum, then inspect the calcaneal tendon at the ankle.",
+      "references": [
+        "FIPAT — Terminologia Anatomica (International Anatomical Terminology)",
+        "Standring, S. — Gray’s Anatomy: The Anatomical Basis of Clinical Practice (Elsevier)",
+        "Marieb, E. N. & Hoehn, K. — Human Anatomy & Physiology (Pearson)"
+      ]
+    }
+  },
+  "quizzes": {
+    "human-q-beg-01": {
+      "prompt": "Locate in 3D the bony group protecting the brain (cranium and facial bones).",
+      "correctFeedback": "Correct! The skull forms the protective bony vault housing the brain and cranial sense organs.",
+      "genericWrongFeedback": "Look near the top of the body axis for the bony case protecting the brain."
+    },
+    "human-q-beg-02": {
+      "prompt": "What is the primary role of the human heart?",
+      "options": {
+        "a": "Producing bile to digest dietary fats",
+        "b": "Pumping blood to the lungs and throughout the body",
+        "c": "Filtering liquid waste to produce urine",
+        "d": "Directly commanding finger muscles"
+      },
+      "correctFeedback": "Well done! The heart propels blood through both pulmonary and systemic circuits.",
+      "genericWrongFeedback": "The heart is a muscular pump seated centrally within the thorax."
+    },
+    "human-q-beg-03": {
+      "prompt": "True or false: the lungs allow oxygen to pass from inhaled air into the bloodstream.",
+      "correctFeedback": "True! Gas exchange supplies oxygen to the blood while removing carbon dioxide.",
+      "genericWrongFeedback": "The lungs are indeed the organs responsible for respiratory gas exchange."
+    },
+    "human-q-beg-04": {
+      "prompt": "Click in 3D on the bones of the lower limb that support body weight.",
+      "correctFeedback": "Perfect! The lower limbs sustain upright bipedal stance.",
+      "genericWrongFeedback": "Click on the long bones of the thigh and lower leg beneath the pelvis."
+    },
+    "human-q-beg-05": {
+      "prompt": "Match each integumentary structure to its primary role:",
+      "pairs": {
+        "p1": {
+          "left": "Skin",
+          "right": "Protective barrier and temperature regulation"
+        },
+        "p2": {
+          "left": "Nails",
+          "right": "Protection for the tips of fingers and toes"
+        },
+        "p3": {
+          "left": "Hair",
+          "right": "Cranial insulation against sun and cold"
+        }
+      },
+      "correctFeedback": "Excellent matching of the integumentary system components!",
+      "genericWrongFeedback": "Review the specific protective role of skin, nails, and hair."
+    },
+    "human-q-beg-06": {
+      "prompt": "Place the stages of the digestive pathway in exact order:",
+      "sequence": {
+        "s1": "Mouth and chewing",
+        "s2": "Esophagus",
+        "s3": "Stomach",
+        "s4": "Intestines"
+      },
+      "correctFeedback": "Perfect! Food travels from mouth to esophagus, stomach, and finally intestines.",
+      "genericWrongFeedback": "Follow the tract downward starting from the mouth."
+    },
+    "human-q-beg-07": {
+      "prompt": "Which organ governs thought, memory, and voluntary movement?",
+      "options": {
+        "a": "The liver",
+        "b": "The spleen",
+        "c": "The brain",
+        "d": "The stomach"
+      },
+      "correctFeedback": "Correct! The brain is the highest command center of the central nervous system.",
+      "genericWrongFeedback": "This organ sits protected inside the cranial vault."
+    },
+    "human-q-beg-08": {
+      "prompt": "True or false: the kidneys digest dietary proteins from meals.",
+      "correctFeedback": "Right! The kidneys do not digest food; they filter blood plasma and form urine.",
+      "genericWrongFeedback": "Digestion takes place in the digestive tract, not in the kidneys."
+    },
+    "human-q-beg-09": {
+      "prompt": "Fill in the blank: the main dome-shaped respiratory muscle between thorax and abdomen is the ______.",
+      "options": {
+        "a": "diaphragm",
+        "b": "sternum",
+        "c": "femur",
+        "d": "pancreas"
+      },
+      "correctFeedback": "Correct! The diaphragm flattens downward with every inhalation.",
+      "genericWrongFeedback": "Look for the broad muscle situated directly beneath the lungs."
+    },
+    "human-q-beg-10": {
+      "prompt": "Compared with a quadrupedal dog, why is the human pelvis broader and shorter?",
+      "options": {
+        "a": "To swim faster underwater",
+        "b": "Solely to produce more red blood cells",
+        "c": "To anchor wings",
+        "d": "To carry trunk weight and balance bipedal walking"
+      },
+      "correctFeedback": "Very good! Human pelvic geometry is a signature adaptation to upright bipedalism.",
+      "genericWrongFeedback": "Think about vertical human posture compared with a quadrupedal dog."
+    },
+    "human-q-int-01": {
+      "prompt": "Identify the femur in 3D.",
+      "correctFeedback": "Correct! The femur is the long bone of the thigh and the strongest bone in the body.",
+      "genericWrongFeedback": "The femur sits between the hip and the knee."
+    },
+    "human-q-int-02": {
+      "prompt": "Order the path of blood through pulmonary and then systemic circulation:",
+      "sequence": {
+        "s1": "Right atrium",
+        "s2": "Right ventricle and lungs",
+        "s3": "Left atrium",
+        "s4": "Left ventricle and aorta"
+      },
+      "correctFeedback": "Perfect! The right heart feeds the lungs and the left heart supplies the whole body via the aorta.",
+      "genericWrongFeedback": "Start with venous blood returning to the right side of the heart."
+    },
+    "human-q-int-03": {
+      "prompt": "What is the major function of the spleen in the lymphatic system?",
+      "options": {
+        "a": "Secreting insulin",
+        "b": "Filtering blood and removing aged red blood cells",
+        "c": "Pumping blood to the head",
+        "d": "Transporting urine to the bladder"
+      },
+      "correctFeedback": "Correct! The spleen supports blood-borne immunity and erythrocyte recycling.",
+      "genericWrongFeedback": "The spleen is an immune organ seated in the left upper quadrant of the abdomen."
+    },
+    "human-q-int-04": {
+      "prompt": "Match each endocrine gland to its anatomical location:",
+      "pairs": {
+        "p1": {
+          "left": "Pituitary gland",
+          "right": "Base of the brain"
+        },
+        "p2": {
+          "left": "Thyroid gland",
+          "right": "Anterior aspect of the neck"
+        },
+        "p3": {
+          "left": "Adrenal glands",
+          "right": "Atop the kidneys"
+        }
+      },
+      "correctFeedback": "Perfect! You know the topography of the major endocrine glands.",
+      "genericWrongFeedback": "Link each gland with its region: skull base, neck, or retroperitoneum."
+    },
+    "human-q-int-05": {
+      "prompt": "What functional relationship links the diaphragm and lungs during inhalation?",
+      "options": {
+        "a": "The diaphragm rises to inflate the lungs",
+        "b": "The diaphragm acts only during heavy exercise",
+        "c": "The diaphragm lowers, creating negative pressure that draws air in",
+        "d": "The diaphragm pumps blood directly into the lungs"
+      },
+      "correctFeedback": "Correct! Downward diaphragm contraction expands thoracic volume and pulls air inward.",
+      "genericWrongFeedback": "When a dome-shaped muscle contracts, it flattens downward."
+    },
+    "human-q-int-06": {
+      "prompt": "True or false: the human right lung has three lobes while the left has only two.",
+      "correctFeedback": "True! The heart occupies the left cardiac notch, leaving space for two lobes on the left.",
+      "genericWrongFeedback": "The left lung yields room for the tilted apex of the heart."
+    },
+    "human-q-int-07": {
+      "prompt": "A patient keeps normal muscle strength yet loses balance and movement coordination. Which structure is likely affected?",
+      "options": {
+        "a": "The cerebellum",
+        "b": "The femur",
+        "c": "The gallbladder",
+        "d": "The thymus"
+      },
+      "correctFeedback": "Correct! The cerebellum governs fine motor coordination and postural balance.",
+      "genericWrongFeedback": "Look for the structure tucked beneath the occipital lobes that coordinates movement."
+    },
+    "human-q-int-08": {
+      "prompt": "Locate the uterus in the female variant in 3D.",
+      "correctFeedback": "Correct! The uterus sits in the midline pelvis between the bladder and rectum.",
+      "genericWrongFeedback": "Look for the central pear-shaped muscular organ in the lesser pelvis."
+    },
+    "human-q-int-09": {
+      "prompt": "Fill in the blank: the ______ is a mixed gland secreting both digestive enzymes and insulin.",
+      "options": {
+        "a": "thymus",
+        "b": "larynx",
+        "c": "lung",
+        "d": "pancreas"
+      },
+      "correctFeedback": "Perfect! The pancreas combines exocrine digestive and endocrine glycemic functions.",
+      "genericWrongFeedback": "This gland lies behind the stomach within the duodenal curve."
+    },
+    "human-q-int-10": {
+      "prompt": "Name briefly the duct linking each kidney to the urinary bladder.",
+      "acceptedKeywords": [
+        "ureter",
+        "ureters",
+        "uretere",
+        "uretère"
+      ],
+      "sampleAnswer": "The ureter carries urine from the renal pelvis to the urinary bladder.",
+      "correctFeedback": "Correct! Both ureters transport urine downward to the bladder.",
+      "genericWrongFeedback": "Do not confuse it with the urethra (bladder outlet): this duct is the ureter."
+    },
+    "human-q-adv-01": {
+      "prompt": "Which displacement does the anterior cruciate ligament (ACL) of the knee primarily restrain?",
+      "options": {
+        "a": "Hip abduction",
+        "b": "Anterior translation of the tibia beneath the femur",
+        "c": "Ankle dorsiflexion",
+        "d": "Forearm pronation"
+      },
+      "correctFeedback": "Correct! The ACL controls anterior tibial glide and rotational knee stability.",
+      "genericWrongFeedback": "Focus on internal biomechanics within the knee joint."
+    },
+    "human-q-adv-02": {
+      "prompt": "Occlusion of the circumflex artery directly compromises perfusion of which region?",
+      "options": {
+        "a": "Right upper lung lobe",
+        "b": "Adrenal cortex",
+        "c": "Lateral and posterior walls of the left heart",
+        "d": "Right temporal cerebral lobe"
+      },
+      "correctFeedback": "Very good! The circumflex artery is a major branch of the left coronary artery.",
+      "genericWrongFeedback": "The circumflex artery belongs to the heart's coronary circulation."
+    },
+    "human-q-adv-03": {
+      "prompt": "What is the primary action of the vagus nerve (CN X) on the heart?",
+      "options": {
+        "a": "Slowing heart rate (parasympathetic effect)",
+        "b": "Directly strengthening quadriceps contraction",
+        "c": "Transmitting images from the retina",
+        "d": "Driving cochlear hearing exclusively"
+      },
+      "correctFeedback": "Correct! The vagus nerve maintains steady parasympathetic braking on the sinoatrial node.",
+      "genericWrongFeedback": "The vagus nerve (CN X) is the primary thoraco-abdominal parasympathetic nerve."
+    },
+    "human-q-adv-04": {
+      "prompt": "Order the mechanical and then neural transmission of sound to the brain:",
+      "sequence": {
+        "s1": "Auricle and external acoustic meatus",
+        "s2": "Tympanic membrane and middle-ear ossicles",
+        "s3": "Cochlea of the inner ear",
+        "s4": "Cochlear nerve and auditory cortex"
+      },
+      "correctFeedback": "Perfect! Acoustic waves pass from air to ossicles, then cochlear fluid, and finally nerve impulses.",
+      "genericWrongFeedback": "Trace sound inward from the outer ear to the inner ear and auditory nerve."
+    },
+    "human-q-adv-05": {
+      "prompt": "True or false: the adenohypophysis synthesizes no hormones and only stores oxytocin.",
+      "correctFeedback": "Right! The neurohypophysis (posterior lobe) releases oxytocin; the adenohypophysis manufactures its own hormones.",
+      "genericWrongFeedback": "Do not confuse adenohypophysis (glandular) with neurohypophysis (neural)."
+    },
+    "human-q-adv-06": {
+      "prompt": "Match each muscular structure to its specific action:",
+      "pairs": {
+        "p1": {
+          "left": "Rectus femoris",
+          "right": "Hip flexion and knee extension"
+        },
+        "p2": {
+          "left": "Gluteus maximus",
+          "right": "Powerful hip extension"
+        },
+        "p3": {
+          "left": "Lateral gastrocnemius",
+          "right": "Ankle plantar flexion and knee flexion"
+        }
+      },
+      "correctFeedback": "Mastery of biarticular lower-limb myology!",
+      "genericWrongFeedback": "Check which joints each muscle actually crosses."
+    },
+    "human-q-adv-07": {
+      "prompt": "Which digestive difference distinguishes humans from horses (Equus caballus) regarding bile?",
+      "options": {
+        "a": "Humans lack a liver",
+        "b": "Horses have three gallbladders",
+        "c": "Humans ferment cellulose in a giant cecum",
+        "d": "Humans have a gallbladder to store bile, whereas horses lack one"
+      },
+      "correctFeedback": "Correct! The gallbladder concentrates human bile between meals.",
+      "genericWrongFeedback": "Recall the distinctive hepatic anatomy of the horse."
+    },
+    "human-q-adv-08": {
+      "prompt": "Fill in the blank: the ______ surrounds the initial male urethra directly beneath the bladder.",
+      "options": {
+        "a": "thyroid",
+        "b": "prostate",
+        "c": "spleen",
+        "d": "pineal gland"
+      },
+      "correctFeedback": "Correct! Its anatomical position explains urinary symptoms when enlarged.",
+      "genericWrongFeedback": "Look for the male gland seated directly below the bladder neck."
+    },
+    "human-q-adv-09": {
+      "prompt": "Following surgical removal of the spleen (splenectomy), which risk increases notably?",
+      "options": {
+        "a": "Severe infections by encapsulated bacteria",
+        "b": "Total absence of bile in the duodenum",
+        "c": "Sciatic nerve paralysis",
+        "d": "Loss of lens elasticity"
+      },
+      "correctFeedback": "Correct! The spleen plays a vital immune role against encapsulated bacteria.",
+      "genericWrongFeedback": "Think about the spleen's blood-filtering immune function."
+    },
+    "human-q-adv-10": {
+      "prompt": "Which medial temporal limbic structure is essential for consolidating new memories?",
+      "acceptedKeywords": [
+        "hippocampus",
+        "hippocampe"
+      ],
+      "sampleAnswer": "The hippocampus consolidates declarative and spatial memories.",
+      "correctFeedback": "Well done! The hippocampus is central to memory consolidation and spatial navigation.",
+      "genericWrongFeedback": "This temporal-lobe structure takes its name from the seahorse."
+    },
+    "human-q-beg-11": {
+      "prompt": "Which female reproductive organ houses and protects the embryo and fetus during pregnancy?",
+      "options": {
+        "a": "The spleen",
+        "b": "The bladder",
+        "c": "The uterus",
+        "d": "The stomach"
+      },
+      "correctFeedback": "Correct! The uterus features a thick muscular wall adapted to fetal development.",
+      "genericWrongFeedback": "Inspect the internal female pelvis: the central pear-shaped organ is the uterus."
+    },
+    "human-q-beg-12": {
+      "prompt": "With which pair of organs do the upper airways and trachea work directly for gas exchange?",
+      "options": {
+        "a": "The lungs",
+        "b": "The kidneys",
+        "c": "The liver and gallbladder",
+        "d": "The adrenal glands"
+      },
+      "correctFeedback": "Well done! The conducting airways deliver inspired air straight to the pulmonary alveoli.",
+      "genericWrongFeedback": "Follow the path of air from nose and throat into the rib cage."
+    },
+    "human-q-int-11": {
+      "prompt": "Comparing humans to quadrupeds such as dogs or horses, what distinguishes the human hip?",
+      "options": {
+        "a": "It lacks a joint capsule",
+        "b": "It aligns vertically to bear full trunk weight in bipedal stance",
+        "c": "It functionally replaces the knee",
+        "d": "It contains no stabilizing ligaments"
+      },
+      "correctFeedback": "Correct! Upright stance requires a deep socket and powerful stabilizing ligaments around the human hip.",
+      "genericWrongFeedback": "Consider how humans carry body weight over two vertically aligned lower limbs."
+    },
+    "human-q-int-12": {
+      "prompt": "If a major coronary artery narrows severely during exertion, which tissue immediately risks oxygen shortage?",
+      "options": {
+        "a": "The renal cortex",
+        "b": "The ocular retina",
+        "c": "The small-intestinal mucosa",
+        "d": "The myocardium (heart muscle)"
+      },
+      "correctFeedback": "Perfect! Coronary arteries supply direct oxygenation exclusively to the heart muscle.",
+      "genericWrongFeedback": "Coronary vessels encircle the outer surface of the heart like a crown."
+    },
+    "human-q-adv-11": {
+      "prompt": "Locate in 3D the large white-matter commissure bridging the left and right cerebral hemispheres (corpus callosum).",
+      "correctFeedback": "Correct! The corpus callosum coordinates neural signaling between both cerebral hemispheres.",
+      "genericWrongFeedback": "Use the midsagittal clipping plane along the brain's midline to reveal the arching bridge."
+    },
+    "human-q-adv-12": {
+      "prompt": "Order the normal pathway of nutrient-rich venous blood from the small intestine to the right heart.",
+      "sequence": {
+        "s1": "Intestinal capillaries",
+        "s2": "Hepatic portal vein",
+        "s3": "Hepatic sinusoids (liver)",
+        "s4": "Hepatic veins and inferior vena cava"
+      },
+      "correctFeedback": "Excellent! Digestive venous blood passes through the liver's metabolic filter before reaching the inferior vena cava.",
+      "genericWrongFeedback": "Remember that a portal system crosses a second capillary bed (the liver) before entering systemic veins."
+    }
+  }
+}

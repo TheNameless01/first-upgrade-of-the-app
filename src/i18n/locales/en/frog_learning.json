@@ -1,0 +1,1041 @@
+{
+  "lessons": {
+    "frog-beg-intro": {
+      "title": "Discovering the Common Frog (Rana temporaria)",
+      "objective": "Recognize the neckless amphibian build, dorsolateral folds, and vital role of moist skin.",
+      "prerequisite": "No prior knowledge required.",
+      "explanation": "The common frog (Rana temporaria) is an anuran ('tailless' adult) amphibian straddling freshwater and terrestrial life. Its compact, flattened trunk wears thin, scaleless, perpetually moist skin serving not just as armor but as a vital accessory lung. Surveying this unique outline—short forelegs and long folded hindlegs—frames its ribless skeleton, three-chambered heart, and remarkable metamorphosis.",
+      "terminology": [
+        {
+          "term": "Anuran",
+          "definition": "Amphibian lacking a tail in adulthood (frogs and toads)."
+        },
+        {
+          "term": "Dorsolateral fold",
+          "definition": "Raised cutaneous ridge sweeping from behind the eye along the back, typical of Rana temporaria."
+        }
+      ],
+      "example": "Olive-brown mottled patterning camouflages the frog neatly among damp grasses and leaf litter.",
+      "speciesFact": "In winter, common frogs spend months dormant beneath pond mud breathing almost exclusively through their skin.",
+      "misconception": "Unlike fish or reptiles, frog skin is completely smooth and scaleless.",
+      "activityPrompt": "Rotate the model to locate both dorsolateral folds and contrast the mottled back with the pale belly.",
+      "summary": "Neckless trunk, moist scaleless skin, and dorsolateral folds characterize the common frog.",
+      "limitationNote": "Educational representation respecting hallmark ranid frog proportions.",
+      "references": [
+        "Kardong — Vertebrates: Comparative Anatomy, Function, Evolution"
+      ]
+    },
+    "frog-beg-external-senses": {
+      "title": "Golden Eyes, Tympana, and Webbed Feet",
+      "objective": "Identify prominent sensory organs and webbed hind feet suited to aquatic propulsion.",
+      "prerequisite": "Lesson 1 (Introduction).",
+      "explanation": "Head and limbs reflect dual life between ambush and swimming. Prominent golden eyes grant near-panoramic motion detection and even retract inward to help push prey down the throat. Behind each eye sits a flat circular tympanum transferring airborne sound to the inner ear without an external pinna. Caudally, webbing stretches between five long toes for strong aquatic thrust while moist skin tracks temperature and dissolved oxygen.",
+      "terminology": [
+        {
+          "term": "Tympanum",
+          "definition": "External circular eardrum conducting sound vibrations to the middle ear."
+        },
+        {
+          "term": "Webbing",
+          "definition": "Interdigital skin membrane enlarging surface area for swimming kicks."
+        }
+      ],
+      "example": "Front hands carry only 4 unwebbed digits used chiefly for landing stabilization.",
+      "speciesFact": "Frogs pull their eyeballs down into the roof of the mouth while blinking to help swallow prey!",
+      "misconception": "Frogs have no external ear flaps like dogs or cats—only the flat tympanic membrane is visible.",
+      "activityPrompt": "Zoom in on the head to locate the dark temporal mask encircling the tympanum, then inspect the 5 webbed toes.",
+      "summary": "High eyes, exposed tympana, and webbed hind feet suit the frog for land and water alike.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-beg-skeleton-overview": {
+      "title": "The Light, Ribless Skeleton",
+      "objective": "Understand the broad flat skull and shortened spine supporting jumping.",
+      "prerequisite": "Lesson 1.",
+      "explanation": "Unlike fishes or mammals, the frog skeleton underwent drastic shortening and lightening for leaping. Just a handful of trunk vertebrae lack true ribs altogether; sternum and shoulder girdle shield heart and lungs instead. Caudally, larval tail vertebrae fuse into a rigid rod—the urostyle—forming an axial beam between elongated hip bones that channels forceful hindlimb thrust.",
+      "terminology": [
+        {
+          "term": "Absent ribcage",
+          "definition": "Anurans lack true curved ribs for negative-pressure lung ventilation."
+        },
+        {
+          "term": "Urostyle",
+          "definition": "Rigid caudal rod formed by fusion of larval tail vertebrae."
+        }
+      ],
+      "example": "Without ribs to expand the chest, frogs push air inward with the floor of the throat.",
+      "misconception": "Short lateral vertebral projections are transverse processes, not curved mammalian ribs.",
+      "activityPrompt": "Hide skin and muscles to inspect the shortened spine from a dorsal perspective.",
+      "summary": "Broad flat skull plus short ribless spine lighten the trunk for jumping.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-beg-jumping-bones": {
+      "title": "Limb Bones: The Jumping Spring",
+      "objective": "Contrast short shock-absorbing forelimbs with elongated Z-folded hindlimbs.",
+      "prerequisite": "Lesson 3.",
+      "explanation": "While the trunk is stubby, hindlimbs act like folded springs. Three elongated segments collapse in a Z at rest: femur, fused tibiofibula, and strikingly elongated ankle bones (tarsals) adding an extra lever arm. At takeoff they snap straight simultaneously to multiply reach. Up front, sturdy shortened forelimbs supported by the fused radio-ulna cushion landing impact protecting skull and chest.",
+      "terminology": [
+        {
+          "term": "Z-posture",
+          "definition": "Compact folded hindlimb geometry poised for explosive extension."
+        },
+        {
+          "term": "Pectoral girdle",
+          "definition": "Shoulder bone assembly absorbing impact force upon landing."
+        }
+      ],
+      "example": "A common frog can leap more than ten times its own body length.",
+      "activityPrompt": "Select the forelimb group and then the hindlimb group to compare segment lengths directly.",
+      "summary": "Z-folded hindlimbs deliver thrust; short forelimbs absorb landing shock.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-beg-muscles-leap": {
+      "title": "Muscles Built to Leap",
+      "objective": "Locate the dense muscular masses of thighs and calves driving takeoff.",
+      "prerequisite": "Lesson 4.",
+      "explanation": "To fire that spring-loaded frame, muscle mass piles heavily into thighs and calves. At rest, elastic tendons pre-store mechanical energy; on launch, triceps femoris and gastrocnemius contract explosively to straighten hip, knee, and ankle together. Forward of the pelvis, pectoral and forelimb muscles act as active dampers sparing delicate viscera during impact.",
+      "terminology": [
+        {
+          "term": "Propulsive muscle",
+          "definition": "Bulky hindlimb muscle driving rapid extension during a jump."
+        }
+      ],
+      "example": "Back and abdominal walls remain compact and rigid while airborne.",
+      "misconception": "Front legs never initiate the jump—they steer posture and absorb landing shock.",
+      "activityPrompt": "Display muscles alongside the ghosted skeleton to observe thigh and calf alignments.",
+      "summary": "Forward thrust comes from massive hindlimb muscles driving elongated bony levers.",
+      "references": [
+        "Porro & Richards — Anuran Locomotor Anatomy"
+      ]
+    },
+    "frog-beg-heart-3ch": {
+      "title": "A Three-Chambered Heart",
+      "objective": "Locate the heart between the lungs and remember its 3 chambers (2 atria, 1 ventricle).",
+      "prerequisite": "Lesson 1.",
+      "explanation": "Between the frog's lungs beats an evolutionary milestone: a three-chambered heart. Two atria (right receiving oxygen-poor body blood; left receiving oxygenated lung and skin blood) empty into a single muscular ventricle. Spongy internal ridges and staggered timing limit blood mixing surprisingly well—an effective compromise for amphibious life.",
+      "terminology": [
+        {
+          "term": "Right atrium",
+          "definition": "Upper chamber receiving deoxygenated blood from the systemic body."
+        },
+        {
+          "term": "Left atrium",
+          "definition": "Upper chamber receiving oxygenated blood from lungs and skin."
+        },
+        {
+          "term": "Single ventricle",
+          "definition": "Sole muscular pumping chamber directing blood to lungs, skin, and body."
+        }
+      ],
+      "example": "Heart rate slows noticeably when a frog dives into cold water.",
+      "speciesFact": "Across vertebrates in this atlas: Salmon = 2 chambers, Frog = 3 chambers, Mammals = 4 chambers.",
+      "misconception": "Frogs do NOT possess a four-chambered mammalian heart.",
+      "activityPrompt": "Reveal internal organs and inspect the central heart framed by translucent pink lungs.",
+      "summary": "Three cardiac chambers cleanly distinguish amphibians from fishes (2) and mammals (4).",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-beg-dual-breathing": {
+      "title": "Breathing with Lungs AND Skin",
+      "objective": "Explain dual pulmonary and cutaneous respiration.",
+      "prerequisite": "Lesson 6.",
+      "explanation": "Why do small sac-like lungs and a 3-chambered heart suffice? Because frogs breathe across dual surfaces. Lacking ribs and diaphragm, they gulp air via throat movements (buccal pump). Meanwhile, much gas exchange—especially CO₂ elimination and all underwater winter hibernation—happens directly across thin, moist, capillary-rich skin (cutaneous respiration).",
+      "terminology": [
+        {
+          "term": "Cutaneous respiration",
+          "definition": "Direct O₂ and CO₂ diffusion across moist, richly vascularized skin."
+        },
+        {
+          "term": "Saccular lungs",
+          "definition": "Simple air-sac lungs far less subdivided than mammalian lungs."
+        }
+      ],
+      "example": "If its skin dries out, a frog quickly loses effective respiration.",
+      "misconception": "Adult frogs do not retain functional gills; larval gills regress during metamorphosis.",
+      "activityPrompt": "Select lungs and then switch to skin to inspect both respiratory surfaces.",
+      "summary": "Simple lungs plus permeable moist skin keep frogs oxygenated year-round.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-beg-digestive-path": {
+      "title": "From Sticky Tongue to Intestine",
+      "objective": "Follow food through tongue, stomach, liver, and intestines.",
+      "prerequisite": "Lesson 1.",
+      "explanation": "Adult frogs are insect predators that often swallow prey whole. The sticky tongue—anchored anteriorly at the chin—snaps out rapidly to snag insects. Prey passes a short elastic esophagus into the stomach for acid breakdown, assisted by blinking eyeballs pushing downward. Chyme traverses the small intestine receiving liver bile and pancreatic enzymes before exiting via the short large intestine into the cloaca.",
+      "terminology": [
+        {
+          "term": "Bifid tongue",
+          "definition": "Rear-forked sticky tongue anchored near the front tip of the lower jaw."
+        },
+        {
+          "term": "Trilobed liver",
+          "definition": "Largest dark-brown abdominal organ storing glycogen and secreting bile."
+        }
+      ],
+      "example": "Retracting eyeballs help shove whole beetles down the pharynx.",
+      "misconception": "Unlike ours, a frog's tongue is anchored at the front of its mouth, not the back!",
+      "activityPrompt": "Isolate liver, stomach, and tongue sequentially to verify their relative locations.",
+      "summary": "Front-anchored tongue, large trilobed liver, J-stomach, and short gut mirror insectivory.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-beg-kidneys-repro": {
+      "title": "Kidneys and Reproductive Organs",
+      "objective": "Locate flat dorsal kidneys and recognize sex-specific reproductive gonads.",
+      "prerequisite": "Lesson 8.",
+      "explanation": "Pressed against the dorsal wall sit two flattened dark-red kidneys filtering blood and managing water balance across wet and dry environments. Directly ahead sit bright yellow finger-like fat bodies fueling hibernation and spring breeding. In females, egg-filled ovaries and coiled oviducts expand sharply in season; in males, compact testes drain into the common cloaca.",
+      "terminology": [
+        {
+          "term": "Dorsal kidneys",
+          "definition": "Flat blood-filtering organs anchored against the rear body wall."
+        },
+        {
+          "term": "Homologous organs",
+          "definition": "Male and female reproductive glands performing corresponding gamete roles."
+        }
+      ],
+      "example": "Eggs laid in freshwater form protective jelly clumps known as frogspawn.",
+      "limitationNote": "For comparative clarity, male (medial) and female (lateral) gonads are displayed simultaneously on this schematic specimen.",
+      "activityPrompt": "Rotate to dorsal or lateral organ view to locate kidneys flat along the spine.",
+      "summary": "Paired dorsal kidneys filter blood while distinct male or female gonads drive external fertilization.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-beg-life-cycle": {
+      "title": "Challenge: From Tadpole to Adult Frog",
+      "objective": "Connect the sweeping anatomical shifts of amphibian metamorphosis.",
+      "prerequisite": "Lessons 1 through 9.",
+      "explanation": "Frog metamorphosis bridges fish and terrestrial vertebrate anatomy firsthand. Aquatic tadpoles breathe with gills, swim via muscular tails, and sport long algae-digesting coils. Over weeks, gills regress as lungs and vascular skin take over, hindlimbs then forelimbs emerge, the tail resorbs, and the gut shortens dramatically for insectivory—making the adult frog a living link between salmon and mammals.",
+      "terminology": [
+        {
+          "term": "Metamorphosis",
+          "definition": "Profound developmental remodeling transforming aquatic tadpole into amphibious adult."
+        },
+        {
+          "term": "Tadpole",
+          "definition": "Aquatic larval stage equipped with gills and a long propulsive tail."
+        }
+      ],
+      "example": "Switching from algae to insects shortens the tadpole intestine dramatically.",
+      "speciesFact": "'Amphibian' derives from Greek amphíbios, meaning 'double life' (water then land).",
+      "activityPrompt": "Inspect brain, 3-chambered heart, lungs, and webbed feet together on the adult.",
+      "summary": "Metamorphosis transforms a gilled, tailed larva into a lunged, 3-chambered leaper.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-int-skull-jaw": {
+      "title": "Dicondylic Skull and Toothless Mandible",
+      "objective": "Analyze the light flattened skull and upper vs lower jaw dentition.",
+      "prerequisite": "Beginner path.",
+      "explanation": "Intermediate inspection reveals crisp cranial mechanics. Two occipital condyles (dicondylic skull) lock onto the single cervical vertebra (atlas), steadying head posture on impact while limiting neck rotation. Vast orbits open through the skull roof separated by a slim frontoparietal bar. Tiny maxillary teeth grip slick prey, whereas the lower mandible is completely toothless—frogs swallow rather than chew.",
+      "terminology": [
+        {
+          "term": "Dicondylic",
+          "definition": "Skull articulating against the atlas vertebra via paired occipital condyles."
+        },
+        {
+          "term": "Edentulous mandible",
+          "definition": "Smooth lower jaw completely lacking teeth."
+        }
+      ],
+      "example": "Frogs gulp captured insects whole without mastication.",
+      "activityPrompt": "Isolate skull and mandible sequentially to note the sweeping maxillary arch width.",
+      "summary": "Light fenestrated skull + toothless lower jaw = wide gape specialized for insect capture.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-int-spine-urostyle": {
+      "title": "Ribless Vertebrae, Sacrum, and Urostyle",
+      "objective": "Explain the mechanical stiffening roles of urostyle and transverse processes.",
+      "prerequisite": "Intermediate lesson 1.",
+      "explanation": "The classic frog spine retains just nine distinct vertebrae followed by the urostyle: one atlas, seven ribless trunk vertebrae carrying wide transverse processes, and one sacral vertebra tying the long hip ilia to the axis. Fusing tail vertebrae into a rigid urostyle eliminates wasted spinal twist during takeoff so hindlimb force shoots straight forward.",
+      "terminology": [
+        {
+          "term": "Sacral vertebra (IX)",
+          "definition": "Single vertebra channeling pelvic jumping thrust into the back."
+        },
+        {
+          "term": "Transverse process",
+          "definition": "Lateral vertebral wing providing muscular leverage and protection."
+        }
+      ],
+      "example": "Without axial rigidity, jumping force would dissipate bending the spine.",
+      "activityPrompt": "Rotate overhead to align vertebrae, sacrum, and rigid urostyle.",
+      "summary": "Short spine + broad sacrum + rigid urostyle channel leg thrust directly ahead.",
+      "references": [
+        "Porro & Richards — Journal of Anatomy"
+      ]
+    },
+    "frog-int-limb-fusion": {
+      "title": "Bone Fusions: Radio-Ulna, Tibiofibula, and Elongated Tarsus",
+      "objective": "Connect fused long bones and elongated ankle bones to jumping biomechanics.",
+      "prerequisite": "Intermediate lesson 2.",
+      "explanation": "Fused limb bones define anuran mechanics. Forearm radius and ulna unite into one sturdy radio-ulna cushioning landing impacts. Lower-leg tibia and fibula merge into the cylindrical tibiofibula. Distally, astragalus (tibiale) and calcaneus (fibulare) stretch remarkably long to build a third propelling lever extending takeoff acceleration.",
+      "terminology": [
+        {
+          "term": "Radio-ulna",
+          "definition": "Single forearm bone formed by fusing radius and ulna."
+        },
+        {
+          "term": "Tibiofibula",
+          "definition": "Stout lower-leg bone formed by fusing tibia and fibula."
+        },
+        {
+          "term": "Elongated tarsus",
+          "definition": "Lengthened astragalus and calcaneus providing an extra jumping lever."
+        }
+      ],
+      "example": "Combined hindlimb bone length exceeds the entire trunk.",
+      "activityPrompt": "Contrast forelimb radio-ulna against hindlimb tibiofibula and paired elongated tarsals.",
+      "summary": "Bone fusion reinforces landing struts while elongated tarsals boost jump leverage.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-int-jumping-muscles": {
+      "title": "Triceps Femoris, Gastrocnemius, and Pectoral Damping",
+      "objective": "Assign each major muscle group to takeoff propulsion or landing absorption.",
+      "prerequisite": "Intermediate lesson 3.",
+      "explanation": "Jumping fires sequentially proximal to distal: bulky triceps femoris extends the knee alongside pelvic hip extensors, while calf gastrocnemius pulls the Achilles tendon to snap ankle and tarsals straight. On landing, well-braced pectoral and shoulder muscles absorb kinetic shock away from internal viscera.",
+      "terminology": [
+        {
+          "term": "Gastrocnemius",
+          "definition": "Powerful calf muscle extending the foot via the Achilles tendon."
+        },
+        {
+          "term": "Achilles tendon",
+          "definition": "Elastic cord storing strain energy ahead of explosive jump release."
+        }
+      ],
+      "example": "Elastic tendon pre-stretching unlocks leaps far beyond raw muscle contraction alone.",
+      "activityPrompt": "Inspect the caudal calf to spot the pale tendon reaching down toward the tarsus.",
+      "summary": "Thigh and calf propel extension; shoulder girdle and forelimb triceps damp landing.",
+      "references": [
+        "Astley & Roberts — Biology Letters (Elastic recoil in frogs)"
+      ]
+    },
+    "frog-int-buccal-pump": {
+      "title": "The Positive-Pressure Buccal Pump",
+      "objective": "Describe how frogs inflate lungs without ribs or diaphragm.",
+      "prerequisite": "Intermediate lesson 1.",
+      "explanation": "Without ribs or diaphragm, frogs cannot generate negative chest suction like mammals. Instead they run a four-beat positive-pressure buccal pump: floor drops with open nostrils to pull fresh air in; glottis opens to vent stale lung air; nostrils seal as floor rises pushing fresh air under pressure into lungs; glottis closes trapping gas for exchange.",
+      "terminology": [
+        {
+          "term": "Positive pressure",
+          "definition": "Ventilation pushing air actively down into lungs from the throat cavity."
+        },
+        {
+          "term": "Glottis",
+          "definition": "Muscular valve guarding entry into the laryngotracheal chamber."
+        }
+      ],
+      "example": "Rapid throat pulsing on a resting frog mostly refreshes mouth lining air (buccal oscillation).",
+      "misconception": "Frogs lack a diaphragm completely—unlike dogs, cats, cattle, and horses.",
+      "activityPrompt": "Locate the mylohyoid floor beneath the mandible, then trace the glottis leading to the lungs.",
+      "summary": "Nostrils → dropped buccal floor → sealed nostrils → elevated push past glottis to lungs.",
+      "references": [
+        "Brainerd — Amphibian Respiration"
+      ]
+    },
+    "frog-int-chambers-vessels": {
+      "title": "Two Atria, Single Ventricle, and Great Vessels",
+      "objective": "Trace oxygen-rich and oxygen-poor paths across three chambers.",
+      "prerequisite": "Beginner lesson 6.",
+      "explanation": "Heart mechanics run sinus venosus → right atrium → single ventricle → conus arteriosus alongside pulmonary/cutaneous return into left atrium. Staggered atrial contractions drop blood into spongy ventricular trabeculae slowing mixing, while a spiral valve inside the conus arteriosus steers oxygen-poor blood mainly to pulmocutaneous arches and oxygen-rich blood to systemic and carotid trunks.",
+      "terminology": [
+        {
+          "term": "Pulmocutaneous artery",
+          "definition": "Vessel dispatching blood to both lungs and moist respiratory skin."
+        },
+        {
+          "term": "Incomplete double circulation",
+          "definition": "Dual loops (pulmocutaneous and systemic) serviced by one shared ventricle."
+        }
+      ],
+      "example": "Internal ventricular ridges preserve far cleaner stream separation than textbooks once assumed.",
+      "activityPrompt": "With cardiac window active, click right atrium, left atrium, and single ventricle independently.",
+      "summary": "Right atrium = deoxygenated; left atrium = oxygenated; pulmocutaneous arches = lungs + skin.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-int-digestion-cloaca": {
+      "title": "Gallbladder, Intestine, and Cloaca",
+      "objective": "Link each digestive segment to the shared terminal cloaca.",
+      "prerequisite": "Beginner lesson 8.",
+      "explanation": "Unlike placental mammals, frogs merge terminal tracts. Between dark liver lobes rests a bright green gallbladder releasing bile to the duodenum alongside pancreatic enzymes. Coiled small intestine absorbs nutrients into portal blood before the short large intestine empties into the cloaca—shared exit for digestive, urinary, and reproductive ducts.",
+      "terminology": [
+        {
+          "term": "Gallbladder",
+          "definition": "Small emerald sac tucked between liver lobes storing bile."
+        },
+        {
+          "term": "Cloaca",
+          "definition": "Terminal chamber shared by digestive, urinary, and reproductive systems."
+        }
+      ],
+      "example": "Unlike horses (which lack a gallbladder), frogs display a conspicuous green one.",
+      "activityPrompt": "Zoom under the liver lobes to spot the green gallbladder, then follow down to the cloaca.",
+      "summary": "Stomach → small intestine → large intestine → shared cloaca.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-int-excretion-fat": {
+      "title": "Mesonephric Kidneys, Fat Bodies, and Bilobed Bladder",
+      "objective": "Explain yellow fat bodies and water-storing bladder roles.",
+      "prerequisite": "Beginner lesson 9.",
+      "explanation": "Adult amphibians rely on flattened dorsal mesonephric kidneys (opisthonephros) excreting urea into a bilobed bladder ventral to the cloaca—an emergency water reserve reabsorbed during dry spells. Cranial poles carry bright yellow finger-like fat bodies storing energy ahead of winter dormancy and gamete growth.",
+      "terminology": [
+        {
+          "term": "Fat bodies",
+          "definition": "Bright yellow lipid fingers attached cranially to kidneys fueling hibernation and breeding."
+        },
+        {
+          "term": "Bilobed bladder",
+          "definition": "Two-lobed sac acting as an osmoregulatory water reserve."
+        }
+      ],
+      "example": "Startled frogs often empty their bladder defensively—releasing stored reserve water.",
+      "activityPrompt": "Spot the yellow fat ribbons cranial to kidneys and the bilobed ventral sac near the cloaca.",
+      "summary": "Kidneys filter; fat bodies store hibernation energy; bladder stores water.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-int-repro-dimorphism": {
+      "title": "Sexual Dimorphism, Vocal Sac, and Gonads",
+      "objective": "Distinguish external and internal male vs female traits.",
+      "prerequisite": "Intermediate lesson 8.",
+      "explanation": "Breeding frogs exhibit vivid sexual dimorphism. Males carry internal vocal sacs amplifying mating calls plus rough nuptial thumb pads for gripping females during amplexus; internally compact testes link directly to kidneys. Females pack dark egg-filled ovaries and white coiled oviducts across the abdomen.",
+      "terminology": [
+        {
+          "term": "Vocal sac",
+          "definition": "Resonant gular pouch inflated by males to broadcast mating calls."
+        },
+        {
+          "term": "Sexual dimorphism",
+          "definition": "Distinct visible morphological contrasts between male and female adults."
+        }
+      ],
+      "example": "Fertilization occurs externally as males clasp females in amplexus during spawning.",
+      "activityPrompt": "Compare vocal sac and tympanum on the skin layer, then switch to organs to contrast testes vs ovaries.",
+      "summary": "Mating call, larger tympanum, testes, and ovaries reflect external aquatic reproduction.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-int-brain-senses": {
+      "title": "Challenge: Large Optic Lobes and Spinal Cord",
+      "objective": "Explain why vision dominates frog neuroanatomy.",
+      "prerequisite": "Intermediate lessons 1 through 9.",
+      "explanation": "Neuroanatomy reflects a visual ambush hunter. Unlike scent-dominant dogs, frog brains boast huge midbrain optic lobes (optic tectum) firing instantly on moving insect silhouettes. Rostral sit olfactory lobes and smooth cerebral hemispheres; caudally a modest cerebellum handles stereotyped hopping and swimming ahead of a short spinal cord.",
+      "terminology": [
+        {
+          "term": "Optic lobes",
+          "definition": "Paired dorsal midbrain centers dedicated to rapid visual motion detection."
+        },
+        {
+          "term": "Sciatic nerves",
+          "definition": "Major pelvic nerve trunks driving jumping muscles in thigh and calf."
+        }
+      ],
+      "example": "Stationary prey often escapes notice—motion triggers snapping strikes.",
+      "activityPrompt": "Inspect the brain dorsally comparing large optic lobes to smooth cerebral hemispheres.",
+      "summary": "Compact brain dominated by optic lobes optimizes crisp visuomotor strike reflexes.",
+      "references": [
+        "Ewert — Neuroethology of Anuran Prey Catching"
+      ]
+    },
+    "frog-adv-cranial-hyoid": {
+      "title": "Hyoid Apparatus, Atlas, and Cranial Mechanics",
+      "objective": "Link cartilaginous hyoid plate, tongue, and buccal ventilation.",
+      "prerequisite": "Intermediate path.",
+      "explanation": "With no secondary bony palate parting mouth from orbits, eyeballs depress straight into the oral roof during swallowing. Below the floor sits a broad cartilaginous hyoid plate anchoring the flip-tongue, buccal-pump muscles, and larynx. Pivoting via twin occipital condyles on the atlas, this complex coordinates breathing, calling, and feeding.",
+      "terminology": [
+        {
+          "term": "Hyoid apparatus",
+          "definition": "Cartilaginous floor plate anchoring tongue, throat pump, and larynx."
+        },
+        {
+          "term": "Atlas (C1)",
+          "definition": "Sole cervical vertebra of anurans, completely lacking ribs."
+        }
+      ],
+      "example": "Rigid cranio-cervical seating prevents neck dislocation on hard landings.",
+      "activityPrompt": "Select Advanced level to examine the blue-gray hyoid beneath the mandible alongside the atlas ring.",
+      "summary": "Mobile hyoid = breathing + swallowing; dicondylic atlas = impact protection.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-adv-autopodia-leap": {
+      "title": "Autopodia: 4 Fore Digits, 5 Hind Toes, and Tarsal Lever",
+      "objective": "Model the kinematic leaping chain right out to terminal phalanges.",
+      "prerequisite": "Advanced lesson 1.",
+      "explanation": "Anuran autopodia show strict fore–hind asymmetry. Hands hold four functional digits (II–V; male thumb bears nuptial pad) turned inward to stabilize landings. Feet carry five long webbed toes mounted on elongated tarsals (astragalus–calcaneus). Sequential extension hip → knee → ankle → metatarsus multiplies push-off speed on land and in water.",
+      "terminology": [
+        {
+          "term": "Autopodium",
+          "definition": "Distal extremity of a vertebrate limb (hand or foot)."
+        },
+        {
+          "term": "Digital formula",
+          "definition": "4 fore digits / 5 hind toes (toe IV longest)."
+        }
+      ],
+      "example": "During swimming strokes, splayed webbing nearly doubles effective paddle area.",
+      "activityPrompt": "Isolate foot skeleton (Pes) then hand skeleton (Manus) to confirm exact digit counts.",
+      "summary": "Tarsal lever + 5 long metatarsals + urostyle form a high-efficiency launch system.",
+      "references": [
+        "Porro & Richards — Journal of Anatomy"
+      ]
+    },
+    "frog-adv-myology-power": {
+      "title": "Detailed Myology: Power and Aerial Control",
+      "objective": "Contrast antagonistic roles of gastrocnemius, tibialis anticus longus, and back extensors.",
+      "prerequisite": "Advanced lesson 2.",
+      "explanation": "Frog leap power exceeds raw muscle contraction speed alone. Biomechanics shows hindlimb muscles contract first to stretch distal aponeurotic tendons like coiled springs; sudden elastic recoil multiplies instantaneous launch power while trunk muscles stabilize body posture around the urostyle in flight.",
+      "terminology": [
+        {
+          "term": "M. tibialis anticus longus",
+          "definition": "Anterior shank muscle flexing the tarsus and bracing the ankle."
+        },
+        {
+          "term": "Elastic recoil",
+          "definition": "Rapid energy release from pre-tensioned distal jumping tendons."
+        }
+      ],
+      "example": "Measured takeoff power outstrips direct muscle output without elastic energy storage.",
+      "activityPrompt": "Isolate tibialis anticus longus then gastrocnemius to contrast opposite paths along the tibiofibula.",
+      "summary": "Thigh/gastrocnemius/tibialis antagonism plus tendon recoil powers ballistic leaps.",
+      "references": [
+        "Astley & Roberts — Biology Letters"
+      ]
+    },
+    "frog-adv-conus-sinus": {
+      "title": "Sinus Venosus, Conus Arteriosus, and Spiral Valve",
+      "objective": "Explain how the spiral valve minimizes blood mixing despite a single ventricle.",
+      "prerequisite": "Intermediate lesson 6.",
+      "explanation": "Fine amphibian cardiac anatomy prevents chaotic mixing: the contractile sinus venosus receives venae cavae and paces the heartbeat before feeding the right atrium. Exiting the ventricle rises the conus arteriosus split lengthwise by a spiral valve—pressure shifts between low-resistance pulmocutaneous arches and higher-resistance systemic trunks steer each pulse cleanly.",
+      "terminology": [
+        {
+          "term": "Sinus venosus",
+          "definition": "Dorsal venous receiving sac functioning as the amphibian pacemaker."
+        },
+        {
+          "term": "Spiral valve",
+          "definition": "Twisted internal septum inside conus arteriosus partitioning outgoing blood streams."
+        }
+      ],
+      "example": "Unlike mammals whose pacemaker sits inside the right atrium, amphibians pace from the sinus venosus.",
+      "activityPrompt": "Swing dorsally (cardiac window active) to locate sinus venosus, then return ventrally for conus arteriosus.",
+      "summary": "Sinus venosus → RA → Ventricle → Conus arteriosus (spiral valve) → functional stream separation.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-adv-cutaneous-physiology": {
+      "title": "Cutaneous Respiration Physiology and Hibernation",
+      "objective": "Analyze O₂ / CO₂ partitioning between lungs and skin across temperatures.",
+      "prerequisite": "Advanced lesson 4.",
+      "explanation": "Cutaneous breathing demands thin, scaleless skin kept wet by mucous glands so oxygen dissolves before entering dense sub-epidermal capillaries. In cold winter water or mud, falling metabolic demand lets skin handle virtually all respiration while lungs rest nearly idle—a feat impossible for warm-blooded mammals.",
+      "terminology": [
+        {
+          "term": "Pulmocutaneous artery",
+          "definition": "Branch of the conus arteriosus feeding both lung and skin capillary beds."
+        },
+        {
+          "term": "Ectothermy",
+          "definition": "Body temperature tracking ambient surroundings, sharply curbing cold-weather O₂ demand."
+        }
+      ],
+      "example": "Skin desiccation swiftly halts gas exchange and becomes fatal.",
+      "activityPrompt": "Follow pulmocutaneous branches exiting conus arteriosus toward lungs and trunk wall.",
+      "summary": "Skin acts as a major respiratory organ, dominant for CO₂ and winter hibernation.",
+      "references": [
+        "Tattersall — Amphibian Cutaneous Respiration"
+      ]
+    },
+    "frog-adv-accessory-viscera": {
+      "title": "Pancreas, Spleen, Liver, and Cloacal Junction",
+      "objective": "Identify accessory digestive glands and the lymphoid spleen.",
+      "prerequisite": "Intermediate lesson 7.",
+      "explanation": "Accessory viscera complete metabolic and immune coordination. The large dark multilobed liver stores hibernation and egg-yolk glycogen, draining bile via gallbladder and common duct across the pancreas into the duodenum. Suspended in mesentery, the small dark-red spleen filters blood and houses immune cells. Finally, the cloaca unites digestive, urinary, and gamete release.",
+      "terminology": [
+        {
+          "term": "Pancreas",
+          "definition": "Mixed exocrine/endocrine gland positioned between stomach and duodenum."
+        },
+        {
+          "term": "Spleen",
+          "definition": "Compact spherical lymphoid and blood-filtering organ in intestinal mesentery."
+        }
+      ],
+      "example": "Amphibian spleens also release reserve red blood cells during strenuous effort.",
+      "activityPrompt": "Select Advanced level to find the pale pancreas and dark-red spleen tucked behind gut coils.",
+      "summary": "Liver + gallbladder + pancreas digest; spleen defends and recycles; cloaca coordinates exit.",
+      "references": [
+        "Duellman & Trueb — Biology of Amphibians"
+      ]
+    },
+    "frog-adv-urogenital-tracts": {
+      "title": "Ureters, Oviducts, and Nuptial Pads",
+      "objective": "Analyze how urinary and reproductive ducts converge into the cloaca.",
+      "prerequisite": "Intermediate lesson 9.",
+      "explanation": "Male frogs keep an ancestral dual duct: fine testicular efferent tubules cross the kidney into the Wolffian duct (ureter) carrying both sperm and urine to the cloaca. Female tracts remain separate: ureters convey urine while coiled independent oviducts (Müllerian ducts) capture coelomic eggs and coat them in protective jelly before spawning.",
+      "terminology": [
+        {
+          "term": "Mesonephric duct",
+          "definition": "Urogenital conduit transporting urine (and sperm in males)."
+        },
+        {
+          "term": "Nuptial pad",
+          "definition": "Seasonal rough thumb cushion helping males grip females during amplexus."
+        }
+      ],
+      "example": "Oviduct jelly swells in water shielding eggs against cold and predators.",
+      "limitationNote": "Male (testes, nuptial pad) and female (ovaries, oviducts) homologs appear together for comparison.",
+      "activityPrompt": "Find nuptial pads on the inner hand (Skin), then inspect coiled oviducts and fine ureters (Organs).",
+      "summary": "Integrated urogenital system terminating at the cloaca with marked male breeding traits.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-adv-neuroanatomy": {
+      "title": "Complete Neuroanatomy: Olfactory Lobes to Spinal Cord",
+      "objective": "Map all five major amphibian brain subdivisions.",
+      "prerequisite": "Intermediate lesson 10.",
+      "explanation": "Viewed dorsally, the amphibian brain lays out five conserved segments linearly: rostral olfactory lobes, elongated telencephalic hemispheres, diencephalon topped by the light-sensing pineal organ, prominent midbrain optic lobes, slender cerebellar ridge, and medulla oblongata opening into the rhomboid fossa ahead of the spinal cord. Contrasted against dogs or humans, mammalian expansion of neocortex and cerebellum stands out sharply.",
+      "terminology": [
+        {
+          "term": "Olfactory lobes",
+          "definition": "Anterior bulbs processing chemical odor cues from the nostrils."
+        },
+        {
+          "term": "Reduced cerebellum",
+          "definition": "Thin dorsal ridge sufficient for stereotyped leaping and low posture."
+        }
+      ],
+      "example": "Contrast this tiny cerebellum with the richly folded cerebellum of agile cats or horses.",
+      "activityPrompt": "In Advanced dorsal view, select olfactory lobes, cerebrum, optic lobes, and cerebellum/medulla in order.",
+      "summary": "Streamlined conserved brain layout optimized for rapid visual and olfactory detection.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    },
+    "frog-adv-metamorphosis": {
+      "title": "Comparative Anatomy: Tadpole vs Adult Frog",
+      "objective": "Synthesize hormonal and morphological remodeling during metamorphosis.",
+      "prerequisite": "Advanced lessons 1 through 8.",
+      "explanation": "Triggered by thyroid hormones, metamorphosis rebuilds nearly every organ simultaneously: gills vanish as lungs and pulmocutaneous flow expand; the tail undergoes programmed apoptosis while urostyle and leaping limbs ossify; and the long spiral herbivorous tadpole gut shrinks by over two-thirds into a short carnivorous tract.",
+      "terminology": [
+        {
+          "term": "Caudal apoptosis",
+          "definition": "Programmed cellular resorption of the larval tail recycling energy."
+        },
+        {
+          "term": "Ammonotelism / Ureotelism",
+          "definition": "Shift from aquatic ammonia excretion to terrestrial urea excretion."
+        }
+      ],
+      "example": "Dietary shift from algae to insects shrinks gut length by more than two-thirds.",
+      "activityPrompt": "Inspect urostyle, lungs, 3-chambered heart, and adult small intestine side by side.",
+      "summary": "Metamorphosis redesigns skeleton, heart, breathing, digestion, and excretion simultaneously.",
+      "references": [
+        "Brown & Cai — Amphibian Metamorphosis"
+      ]
+    },
+    "frog-adv-comparative-synthesis": {
+      "title": "Synthesis Challenge: The Frog Among Vertebrates",
+      "objective": "Compare Rana temporaria with salmon and mammals across the atlas.",
+      "prerequisite": "Advanced lessons 1 through 9.",
+      "explanation": "Positioning Rana temporaria between salmon and mammals illuminates the vertebrate tree: from fish it keeps aquatic spawning, gilled larvae, and mesonephric kidneys; toward mammals it pioneers tetrapod limbs, lungs, airborne tympana, and divided atria. Its 3-chambered heart, buccal pump, and breathing skin vividly capture the water-to-land transition.",
+      "terminology": [
+        {
+          "term": "Anamniote tetrapod",
+          "definition": "Four-limbed vertebrate laying unshelled eggs lacking an amniotic sac."
+        },
+        {
+          "term": "Water-to-land transition",
+          "definition": "Paired acquisition of weight-bearing limbs, lungs, and airborne hearing."
+        }
+      ],
+      "example": "Placental mammals (dog, cat, cow, horse) lack the cloaca retained by amphibians.",
+      "activityPrompt": "Try Species Comparison Quiz mode after inspecting heart, cloaca, and elongated tarsus.",
+      "summary": "2 chambers (fish) → 3 chambers (amphibian) → 4 chambers (mammals): a crystal-clear evolutionary thread.",
+      "references": [
+        "Kardong — Vertebrates"
+      ]
+    }
+  },
+  "quizzes": {
+    "frog-b-q1": {
+      "prompt": "Click the frog's 3-chambered heart.",
+      "correctFeedback": "Correct! The heart rests between translucent lungs with two atria and a single ventricle.",
+      "wrongFeedback": {
+        "frog-org-liver": "That is the brown trilobed liver just caudal to the heart.",
+        "frog-org-stomach": "That is the stomach on the left side of the abdomen.",
+        "frog-org-kidneys": "Those are the flat kidneys pressed against the back."
+      },
+      "genericWrongFeedback": "Look for the central red organ nestled between both pink lungs."
+    },
+    "frog-b-q2": {
+      "prompt": "Which external disc detects sounds directly behind the eye?",
+      "correctFeedback": "Well done! The tympanic membrane relays airborne vibrations to the middle ear.",
+      "wrongFeedback": {
+        "frog-skin-eyes": "Those are the golden eyes with horizontal pupils.",
+        "frog-skin-head": "That is general head skin.",
+        "frog-skin-webbed-feet": "Those are webbed hind feet built for swimming."
+      },
+      "genericWrongFeedback": "Look just behind the eye inside the dark temporal mask."
+    },
+    "frog-b-q3": {
+      "prompt": "True or false: moist frog skin actively assists respiration.",
+      "correctFeedback": "True! Thin vascularized skin performs cutaneous gas exchange, especially underwater and in winter.",
+      "genericWrongFeedback": "Frogs breathe using BOTH lungs and moist permeable skin."
+    },
+    "frog-b-q4": {
+      "prompt": "How many chambers comprise the adult frog heart?",
+      "options": {
+        "two": "2 chambers",
+        "three": "3 chambers",
+        "four": "4 chambers",
+        "five": "5 chambers"
+      },
+      "correctFeedback": "Correct: 2 atria (right and left) + 1 single ventricle.",
+      "wrongFeedback": {
+        "two": "2 chambers describes fishes such as salmon.",
+        "four": "4 chambers describes mammals (dog, cat, cow, horse).",
+        "five": "Adult vertebrate hearts do not have 5 chambers."
+      },
+      "genericWrongFeedback": "Remember: two upper atria plus one shared ventricle."
+    },
+    "frog-b-q5": {
+      "prompt": "Which bone group forms the primary Z-folded jumping spring?",
+      "correctFeedback": "Perfect! Elongated hindlimbs power the frog's leap.",
+      "wrongFeedback": {
+        "frog-skel-forelimb-group": "Short forelimbs cushion landing rather than launching the leap.",
+        "frog-skel-skull-group": "The skull shields the brain and frames the jaws.",
+        "frog-skel-spine-group": "The spine forms the rigid central axis."
+      },
+      "genericWrongFeedback": "Select the long hind legs folded along the sides."
+    },
+    "frog-b-q6": {
+      "prompt": "Match each frog structure to its primary role:",
+      "pairs": {
+        "lungs": {
+          "left": "Saccular lungs",
+          "right": "Simple air breathing"
+        },
+        "skin": {
+          "left": "Moist skin",
+          "right": "Cutaneous breathing and protection"
+        },
+        "feet": {
+          "left": "Webbed feet (5 toes)",
+          "right": "Aquatic propulsion"
+        },
+        "tongue": {
+          "left": "Front-anchored bifid tongue",
+          "right": "Rapid insect capture"
+        }
+      },
+      "correctFeedback": "Every pairing is exact!",
+      "genericWrongFeedback": "Connect each amphibian organ to its true role."
+    },
+    "frog-b-q7": {
+      "prompt": "Locate the large brown trilobed liver in the abdomen.",
+      "correctFeedback": "Correct! The trilobed liver occupies the broad region immediately caudal to the heart.",
+      "wrongFeedback": {
+        "frog-org-stomach": "The J-shaped stomach is pale peach on the left.",
+        "frog-org-intestines": "Intestines form coiled loops further caudally.",
+        "frog-org-lungs": "Lungs are paired dorsal pink sacs."
+      },
+      "genericWrongFeedback": "Look for the large dark-brown trilobed organ."
+    },
+    "frog-b-q8": {
+      "prompt": "Place the frog life-cycle stages in chronological order:",
+      "sequence": {
+        "egg": "Egg in jelly spawn underwater",
+        "tadpole": "Aquatic tadpole with gills and tail",
+        "hindlegs": "Emergence of hind legs",
+        "forelegs": "Emergence of forelegs and lungs",
+        "adult": "Tailless adult frog (urostyle)"
+      },
+      "correctFeedback": "Exact sequence! Hind legs always appear before forelegs.",
+      "genericWrongFeedback": "Start from the aquatic egg and end with the amphibious adult."
+    },
+    "frog-b-q9": {
+      "prompt": "Comparison: between salmon (2 chambers) and dogs (4 chambers), how many chambers does the frog heart have?",
+      "options": {
+        "two-ch": "2 chambers (like salmon)",
+        "three-ch": "3 chambers (intermediate)",
+        "four-ch": "4 chambers (like dogs)",
+        "none": "No heart chambers"
+      },
+      "correctFeedback": "Correct! A 3-chambered heart is the classic amphibian hallmark.",
+      "genericWrongFeedback": "Frogs stand right between fishes and mammals."
+    },
+    "frog-b-q10": {
+      "prompt": "Which organ anchored at the front of the lower jaw shoots out to snatch insects?",
+      "acceptedKeywords": [
+        "tongue",
+        "langue"
+      ],
+      "sampleAnswer": "The tongue (bifid and protrusible)",
+      "correctFeedback": "Correct! The sticky tongue folds backward at rest and flips forward on capture.",
+      "genericWrongFeedback": "Expected answer: tongue."
+    },
+    "frog-i-q1": {
+      "prompt": "Click the urostyle—the rod formed by fused caudal vertebrae.",
+      "correctFeedback": "Well done! The urostyle braces the pelvis during leaping.",
+      "wrongFeedback": {
+        "frog-skel-sacrum": "The sacrum (IX) is the broad vertebra just ahead of the urostyle.",
+        "frog-skel-pelvis": "Pelvic ilia form the long V flanking the urostyle.",
+        "frog-skel-vertebrae": "Vertebrae II–VIII lie further forward along the trunk."
+      },
+      "genericWrongFeedback": "Select the central bony rod pointing straight backward."
+    },
+    "frog-i-q2": {
+      "prompt": "Locate the elongated tarsus (astragalus and calcaneus) serving as the 3rd leaping lever.",
+      "correctFeedback": "Correct! These paired parallel bones greatly extend hindlimb reach.",
+      "wrongFeedback": {
+        "frog-skel-tibiofibula": "Tibiofibula sits higher between knee and heel.",
+        "frog-skel-femur": "Femur joins hip to knee.",
+        "frog-skel-radio-ulna": "Radio-ulna belongs to the forelimb."
+      },
+      "genericWrongFeedback": "Inspect the paired elongated bone segment between heel and the 5 long toes."
+    },
+    "frog-i-q3": {
+      "prompt": "Fill in the blank: in the frog lower leg, tibia and fibula fuse into one bone called the ___.",
+      "options": {
+        "tibiofibula": "tibiofibula",
+        "urostyle": "urostyle",
+        "radioulna": "radio-ulna",
+        "clavicle": "clavicle"
+      },
+      "correctFeedback": "Perfect! Fusion into the tibiofibula maximizes strength on impact.",
+      "genericWrongFeedback": "Look for the term combining tibia and fibula."
+    },
+    "frog-i-q4": {
+      "prompt": "What is the main role of the mylohyoid (buccal floor) muscle in frogs?",
+      "options": {
+        "pump": "Pumping air into lungs via positive pressure",
+        "chew": "Chewing insects between molars",
+        "jump": "Extending the thigh for leaping",
+        "pump-blood": "Replacing the cardiac ventricle"
+      },
+      "correctFeedback": "Correct! Lacking ribs or diaphragm, the throat floor forces air past the glottis.",
+      "genericWrongFeedback": "Think about how a ribless animal breathes."
+    },
+    "frog-i-q5": {
+      "prompt": "Click the single muscular ventricle of the frog heart.",
+      "correctFeedback": "Well done! The conical ventricle receives blood from both atria.",
+      "wrongFeedback": {
+        "frog-org-heart-atrium-left": "That is the bright-red dorsal left atrium.",
+        "frog-org-heart-atrium-right": "That is the darker right atrium.",
+        "frog-org-gallbladder": "The green gallbladder sits beneath the liver."
+      },
+      "genericWrongFeedback": "Target the red conical lower tip of the heart."
+    },
+    "frog-i-q6": {
+      "prompt": "Match each visceral organ to its function:",
+      "pairs": {
+        "gallbladder": {
+          "left": "Gallbladder",
+          "right": "Stores green bile"
+        },
+        "cloaca": {
+          "left": "Cloaca",
+          "right": "Shared digestive and urogenital chamber"
+        },
+        "fat": {
+          "left": "Yellow fat bodies",
+          "right": "Hibernation and breeding energy stores"
+        },
+        "bladder": {
+          "left": "Bilobed bladder",
+          "right": "Water and dilute urine reserve"
+        }
+      },
+      "correctFeedback": "Flawless matching!",
+      "genericWrongFeedback": "Check the unique roles of fat bodies and the shared cloaca."
+    },
+    "frog-i-q7": {
+      "prompt": "Order the steps of positive-pressure pulmonary inspiration:",
+      "sequence": {
+        "nares": "External nostrils open",
+        "buccal": "Buccal floor drops (air enters)",
+        "glottis": "Nostrils close and glottis opens",
+        "lungs": "Floor lifts pushing air to lungs",
+        "expel": "Glottis closes to hold air"
+      },
+      "correctFeedback": "Correct! Frogs literally gulp air into their lungs.",
+      "genericWrongFeedback": "Start from nostrils opening and end with glottis closing."
+    },
+    "frog-i-q8": {
+      "prompt": "Scenario: you spot a frog with a tympanum wider than its eye and an expandable throat. Male or female?",
+      "options": {
+        "male-tymp": "Adult male (large tympanum + vocal sac)",
+        "female-tymp": "Female (smaller tympanum)",
+        "same": "Impossible: no dimorphism in ranids",
+        "tadpole": "Pre-metamorphic tadpole"
+      },
+      "correctFeedback": "Correct! Male ranids typically display larger tympana and a vocal sac.",
+      "genericWrongFeedback": "Calling males feature both vocal sac and larger tympanum."
+    },
+    "frog-i-q9": {
+      "prompt": "Comparison: which shared terminal chamber exists in frogs but NOT in placental mammals (dog, cat, cow, horse)?",
+      "options": {
+        "cloaca-shared": "The cloaca",
+        "rumen": "Four-chambered rumen",
+        "cecum": "Large fermenting cecum",
+        "swimbladder": "Swim bladder"
+      },
+      "correctFeedback": "Perfect! The cloaca unites digestive, urinary, and reproductive exits.",
+      "genericWrongFeedback": "Recall the single terminal chamber shared by all three tracts."
+    },
+    "frog-i-q10": {
+      "prompt": "Which rod-like bone forms from fused caudal vertebrae after metamorphosis?",
+      "acceptedKeywords": [
+        "urostyle",
+        "urostyl"
+      ],
+      "sampleAnswer": "The urostyle (coccygeal bone)",
+      "correctFeedback": "Correct! The urostyle extends rigidly behind the sacrum.",
+      "genericWrongFeedback": "Expected answer: urostyle."
+    },
+    "frog-a-q1": {
+      "prompt": "Locate the conus arteriosus exiting the single ventricle.",
+      "correctFeedback": "Correct! It holds the spiral valve directing flow toward the arterial arches.",
+      "wrongFeedback": {
+        "frog-org-heart-sinus-venosus": "Sinus venosus sits dorsally gathering venous blood.",
+        "frog-org-heart-atrium-left": "Left atrium collects oxygenated blood.",
+        "frog-org-heart-ventricle": "The ventricle lies below the conus arteriosus."
+      },
+      "genericWrongFeedback": "Look for the coral arterial tube rising in front of the ventricle."
+    },
+    "frog-a-q2": {
+      "prompt": "Identify the sinus venosus on the dorsal face of the heart.",
+      "correctFeedback": "Well done! This dorsal venous sac also serves as the natural cardiac pacemaker.",
+      "wrongFeedback": {
+        "frog-org-conus-arteriosus": "Conus arteriosus sits anteriorly/ventrally.",
+        "frog-org-heart-atrium-right": "Right atrium lies directly ahead of sinus venosus.",
+        "frog-org-spleen": "The spleen sits caudally inside mesentery."
+      },
+      "genericWrongFeedback": "Rotate dorsally to view the purplish sac behind the right atrium."
+    },
+    "frog-a-q3": {
+      "prompt": "Which internal structure in the conus arteriosus limits mixing of oxygenated and deoxygenated blood?",
+      "options": {
+        "spiral": "The spiral valve",
+        "biscuspid": "Mitral (bicuspid) valve",
+        "chordae": "Ventricular chordae tendineae",
+        "gill-bar": "Gill arches"
+      },
+      "correctFeedback": "Correct! The spiral valve steers oxygen-poor blood preferentially into pulmocutaneous trunks.",
+      "genericWrongFeedback": "Think of the helical septum unique to amphibians."
+    },
+    "frog-a-q4": {
+      "prompt": "Trace a deoxygenated red blood cell entering the heart until oxygenated return:",
+      "sequence": {
+        "sinus": "Dorsal sinus venosus",
+        "ra": "Right atrium",
+        "vent": "Single ventricle",
+        "conus": "Conus arteriosus (spiral valve)",
+        "pulmo": "Pulmocutaneous arteries (lungs / skin)",
+        "la": "Left atrium (oxygenated blood)"
+      },
+      "correctFeedback": "Complete sequence mastered!",
+      "genericWrongFeedback": "Start at dorsal sinus venosus and finish at the left atrium."
+    },
+    "frog-a-q5": {
+      "prompt": "Click the large midbrain optic lobes of the brain.",
+      "correctFeedback": "Correct! These rounded lobes drive rapid visual motion detection.",
+      "wrongFeedback": {
+        "frog-org-olfactory-lobes": "Olfactory lobes sit at the very front.",
+        "frog-org-cerebrum": "Elongated cerebral hemispheres sit ahead of the optic lobes.",
+        "frog-org-cerebellum-medulla": "Cerebellum and medulla lie far caudally."
+      },
+      "genericWrongFeedback": "Select the prominent paired spheres at the center of the brain."
+    },
+    "frog-a-q6": {
+      "prompt": "Match each urogenital or sexual structure to its sex/role:",
+      "pairs": {
+        "testes": {
+          "left": "Testes",
+          "right": "Male: sperm production"
+        },
+        "oviducts": {
+          "left": "Coiled oviducts",
+          "right": "Female: gelatinous egg coating"
+        },
+        "ureters": {
+          "left": "Mesonephric ureters",
+          "right": "Urine transit to cloaca"
+        },
+        "nuptial": {
+          "left": "Nuptial pads",
+          "right": "Male: gripping female in amplexus"
+        }
+      },
+      "correctFeedback": "Excellent urogenital precision!",
+      "genericWrongFeedback": "Sort male, female, and shared structures carefully."
+    },
+    "frog-a-q7": {
+      "prompt": "What key role does the cartilaginous hyoid apparatus fulfill?",
+      "options": {
+        "buccal-anchor": "Anchoring tongue, buccal pump, and larynx",
+        "ribcage": "Forming a full ribcage",
+        "jump-strut": "Replacing the urostyle during leaps",
+        "tail": "Supporting an adult caudal fin"
+      },
+      "correctFeedback": "Correct! It builds the mobile scaffold needed for swallowing and positive-pressure breathing.",
+      "genericWrongFeedback": "The hyoid rests beneath the oral floor."
+    },
+    "frog-a-q8": {
+      "prompt": "Scenario: beneath winter ice, a common frog rests submerged for weeks without surfacing. How does it survive?",
+      "options": {
+        "hibernation-skin": "Slowed metabolism and cutaneous breathing in cold oxygenated water",
+        "gills-regrow": "Temporary regrowth of larval gills",
+        "lung-overdrive": "Giant air storage in the stomach",
+        "anaerobic": "Zero oxygen requirement"
+      },
+      "correctFeedback": "Perfect! Ectothermy drops O₂ demand while skin conducts dissolved gas exchange.",
+      "genericWrongFeedback": "Adult frogs never regrow gills."
+    },
+    "frog-a-q9": {
+      "prompt": "Evolutionary comparison: which circulatory pattern best describes the adult frog vs salmon and horse?",
+      "options": {
+        "double-inc": "Incomplete double circulation (3 chambers)",
+        "single-fish": "Single circulation (2 chambers, like salmon)",
+        "double-comp": "Complete double circulation (4 chambers, like horse)",
+        "open": "Open circulation without vessels"
+      },
+      "correctFeedback": "Correct! Pulmocutaneous and systemic loops share one ventricle.",
+      "genericWrongFeedback": "Compare heart chamber counts: fish (2), amphibian (3), mammal (4)."
+    },
+    "frog-a-q10": {
+      "prompt": "What is the shared terminal chamber receiving digestive, ureteral, and genital ducts called?",
+      "acceptedKeywords": [
+        "cloaca",
+        "cloaque"
+      ],
+      "sampleAnswer": "The cloaca",
+      "correctFeedback": "Correct! Amphibians retain a common cloaca shared across all three tracts.",
+      "genericWrongFeedback": "Expected answer: cloaca."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Known Issues and Environment Limitations
+
+*Compact list of verified open issues. Historical rejections remain in `08_KNOWN_ISSUES_AND_REJECTIONS.md`.*
+
+## Verified Limitations
+1. **No Live Browser / Chromium in Container**: Visual WebGL rendering, live LTR/RTL layout checks, FPS, frame time, draw calls, FCP/LCP, and GPU VRAM cannot be measured here. Run manual desktop browser QA after deployment.
+2. **No `.git` Repository in Workspace**: Git history is unavailable inside `/app/applet`. Human `humanMacroSpecs.ts` (153 specs), `humanSupplementBuilder.ts`, and `human_anatomy_plate_fullbleed_1797775725602.jpg` (`1200×896`) are verified reconstructed equivalents (legacy `human_anatomy_plate_1797676140197.jpg` is absent).
+3. **Non-Commercial Asset Clauses**: Dog (`public/models/dog/skeletal.glb`) and Human (`public/models/human/*.glb` — Dundee Inner Ear `CC BY-NC-SA 4.0`, lissiecowley Kidney `CC BY-NC 4.0`) include NC clauses. Resolve licensing before any commercial distribution.
+4. **Offline First-Load Scope**: `public/sw.js` precaches app shell, Draco decoders, and **Dog GLBs only**. Cat, Cow, Horse, Human GLBs (`37.77 MiB`) and unvisited lazy JS chunks require one prior online load before offline use.
+5. **Duplicate Draco Assets in Build Output**: Vite emits Draco decoder assets under `dist/assets/` alongside `public/draco/` (`745.5 KB`). Left untouched until live offline decoding is verified.
+6. **Arabic Explanation Depth Variance**: Arabic lesson explanations are concise relative to French/English on Frog (`AR/FR 0.38`) and Dog/Salmon/Human (`0.47–0.49`) — optional future depth expansion.
+7. **Procedural Human Supplements**: Translucent skin envelope and female pelvic reproductive organs are `educational-schematic` procedural models aligned to Z-Anatomy landmarks rather than scanned meshes.

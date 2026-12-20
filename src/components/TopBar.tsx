@@ -1,5 +1,6 @@
 import React from 'react';
 import { useI18n } from '../i18n/I18nProvider';
+import type { LanguageCode } from '../types/anatomy';
 
 export type AppSection =
   | 'home'
@@ -66,16 +67,19 @@ export const TopBar: React.FC<TopBarProps> = ({ activeSection, onNavigate }) => 
           })}
         </nav>
 
-        {/* Zone 3: Primary action + compact language toggle */}
+        {/* Zone 3: Primary action + compact native language selector */}
         <div className="flex items-center gap-3 shrink-0">
-          <button
-            type="button"
-            onClick={() => setLanguage(language === 'fr' ? 'ar' : 'fr')}
-            className="px-3 py-1.5 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          <select
+            aria-label={t('languages.label')}
             title={t('languages.label')}
+            value={language}
+            onChange={(e) => setLanguage(e.target.value as LanguageCode)}
+            className="px-2.5 py-1.5 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus:outline-none focus:ring-2 focus:ring-teal-600"
           >
-            {language === 'fr' ? 'العربية' : 'Français'}
-          </button>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="ar">العربية</option>
+          </select>
           <button
             type="button"
             onClick={() => onNavigate('explorer')}

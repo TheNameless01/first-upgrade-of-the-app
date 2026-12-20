@@ -1,61 +1,50 @@
-# File Index — Anatomia Atlas
+# Anatomia Atlas — File Index
 
-Concise map of key directories and files. For architecture and rules, see `PROJECT_MEMORY/QUICK_START_FOR_NEW_SESSIONS.md`.
+*Updated 2026-12-20 (Session 14).*
 
-## Application Source (`src/`)
-- `src/main.tsx` — React root mount & service worker registration (`/sw.js`).
-- `src/App.tsx` — Top-level shell, `React.lazy()` route splitting, `performanceProfile` / `learningLevel` / `quality` state.
-- `src/types/anatomy.ts` — Shared TypeScript types & interfaces for creatures, structures, levels, clipping, and viewer state.
-- `src/creatures/registry.ts` — Master metadata & asset URL registry for all 7 creatures.
-- `src/services/performanceProfile.ts` — `eco` | `balanced` | `high` resource profile config & `localStorage` persistence.
-- `src/services/contentValidator.ts` — Async runtime validator used by `SettingsView`.
+## Project Memory (`PROJECT_MEMORY/`)
+### Active Core Documents
+- `QUICK_START_FOR_NEW_SESSIONS.md` — concise onboarding brief (<1,000 words).
+- `11_SESSION_HANDOVER.md` — latest verified state and handover (<1,500 words).
+- `00_PROJECT_OVERVIEW.md` — mission, capabilities, entry points.
+- `01_CURRENT_STATE.md` — current verified implementation snapshot.
+- `02_ARCHITECTURE_MAP.md` — concise structural map and data flows.
+- `03_TECHNICAL_DECISIONS.md` — key active technical & localization decisions.
+- `04_CONTENT_AND_LOCALIZATION_STATUS.md` — EN/FR/AR status, counts, fixes.
+- `05_ASSET_AND_LICENSE_REGISTRY.md` — compact 23-GLB & license summary.
+- `06_VALIDATION_AND_TESTS.md` — CLI, build, lint, and environment QA status.
+- `07_KNOWN_ISSUES.md` — verified open issues & environment limits.
+- `08_COMPLETED_WORK_INDEX.md` — milestone index (Sessions 1–14).
+- `09_DEVELOPMENT_RULES.md` — non-negotiable engineering & parity rules.
+- `10_NEXT_STEPS.md` — prioritized roadmap.
+- `SESSION_LOG.md` — concise append-only session log.
+- `FILE_INDEX.md` — this file.
 
-## Anatomy Data (`src/anatomy/`)
-- `src/anatomy/structures.ts` — Unified catalog (2,386 structures) with O(1) Maps and memoized hierarchy/color caches.
-- `src/anatomy/structureCounts.ts` — Lightweight exact counts per species/level for `HomeView` (must match `structures.ts`).
-- `src/anatomy/manifest.ts` — Asset provenance, licenses, and anatomical source references.
-- `src/anatomy/humanMacroSpecs.ts` — 153 Human macro/intermediate/supplement specs (reconstructed Session 12; exact `34 / 118 / 1,653` counts).
-- `src/anatomy/*AssetMapping.ts` — Mesh-name → structure metadata resolvers (`dog`, `cat`, `cow`, `horse`, `human`).
+### Preserved Legacy Reference Documents
+- `02_REQUIREMENTS_AND_PREFERENCES.md`, `03_ARCHITECTURE_AND_STRUCTURE.md`, `04_CREATURE_CATALOG.md`, `05_ASSET_PROVENANCE.md` (full per-organ provenance), `06_VISUAL_QUALITY_STANDARDS.md`, `07_DESIGN_DECISIONS.md`, `08_KNOWN_ISSUES_AND_REJECTIONS.md`, `09_DEVELOPMENT_HISTORY.md`.
 
-## Localization (`src/i18n/`)
-- `src/i18n/I18nProvider.tsx` — Lazy FR/AR loader, `dedup()`, `boolean` cache-hit guard, O(1) lesson/quiz Maps, search normalization.
-- `src/i18n/locales/{fr,ar}/common.json` & `education.json` — Core UI & curriculum strings (FR eager, AR lazy).
-- `src/i18n/locales/{fr,ar}/anatomy.json` — Non-human anatomy descriptions (594 entries each, lazy).
-- `src/i18n/locales/{fr,ar}/human_anatomy.json` — Human descriptions (1,796 entries each, lazy).
-- `src/i18n/locales/{fr,ar}/*_learning.json` — 14 per-species adaptive lesson & quiz packs (210 lessons, 216 quizzes).
+### Specialty Subdirectories (Untouched)
+- `PERFORMANCE/` — Session 9/10 benchmarks, budgets, and stress-test notes.
+- `EDUCATIONAL_CONTENT/` — Session 11 writing standards, reference policy, and FR/AR audits.
 
-## 3D Viewer (`src/viewer/`)
-- `src/viewer/AnatomyViewerEngine.ts` — Core Three.js engine, active-specimen lifecycle, picking, hover fast-path, clipping, Human streaming.
-- `src/viewer/glbLoader.ts` — Singleton Draco/GLTF/Meshopt loader, fetch dedup, neuter-safe bounded LRU buffer cache.
-- `src/viewer/materials.ts` — `TissueMaterialCache`, `SharedAnatomyMaterialPool`, procedural bump/iris/skin textures.
-- `src/viewer/frogBuilder.ts` — Procedural Frog model builder.
-- `src/viewer/salmonBuilder.ts` & `src/viewer/salmonAdvancedBuilder.ts` — Procedural Salmon + lazy advanced LOD details.
-- `src/viewer/humanSupplementBuilder.ts` — Procedural Human skin & female reproductive supplements (reconstructed & Z-Anatomy landmark-aligned).
-- `src/viewer/proceduralCreatures.ts` — Procedural fallback helpers.
+## Project Skills (`PROJECT_SKILLS/`)
+- `01_`–`25_` — core engineering, 3D integration, RTL, curriculum, QA, and handover guides.
+- `26_english_academic_localization.md` — English academic writing, anatomical/veterinary nomenclature, lesson & quiz localization.
+- `27_translation_audit_and_qa.md` — trilingual equivalence, LTR/RTL checks, automated translation auditing.
+- `28_memory_and_handover_maintenance.md` — documentation maintenance, word budgets, handover continuity.
+- `PERFORMANCE/` & `EDUCATIONAL_CONTENT/` — deep specialty skill packs.
 
-## UI Components (`src/components/`)
-- `src/components/HomeView.tsx` — Landing & creature selection cards (`loading="lazy"` on below-the-fold plates).
-- `src/components/ExplorerView.tsx` — 3D workspace, region tree, precomputed `searchIndex`, Human variant/subsystem/clipping controls.
-- `src/components/AnatomyViewport.tsx` — React bridge to `AnatomyViewerEngine` + 3D projected labels & selected badge.
-- `src/components/LearningCenterView.tsx` — Progressive lessons view (loads active species pack lazily).
-- `src/components/QuizzesView.tsx` — Adaptive quizzes (`level` / `cumulative` / `review-wrong`) with embedded 3D viewport.
-- `src/components/SettingsView.tsx` — Preferences, `PerformanceProfile`, asset manifest table, async validator.
-- `src/components/CreatureDetailView.tsx` & `ProgressView.tsx` — Species overview and learner progress views.
-
-## Public Assets & Build (`public/`, `scripts/`)
-- `public/models/{dog,cat,cow,horse,human}/*.glb` — 23 verified `glTF` v2 GLBs (**46.87 MiB** total; Human 7 Draco GLBs + `License.txt` restored from `nqwrc/3d-anatomy`, `18.09 MiB`).
-- `public/draco/` — Offline local Draco WASM decoders (`745.5 KB`).
-- `public/sw.js` — Service worker (network-first HTML nav, cache-first static/assets, Dog + Draco precached).
-- `public/manifest.webmanifest` & `public/icons/` — PWA manifest and app icon.
-- `src/assets/images/` — 7 ES-imported JPEG creature anatomy plates (Human: `human_anatomy_plate_fullbleed_1797775725602.jpg`, 1200×896).
-- `scripts/validate-content.mjs` — CLI content/locale integrity validator.
-- `scripts/audit-educational-content.mjs` — Context-aware learner-facing technical-leak & quality audit (`--strict` gate).
-- `vite.config.ts` — Vite config including `vendor-three` manual chunk.
-
-## Documentation & Skills
-- `PROJECT_MEMORY/11_SESSION_HANDOVER.md` — Latest session state.
-- `PROJECT_MEMORY/QUICK_START_FOR_NEW_SESSIONS.md` — Fast onboarding & command reference.
-- `PROJECT_MEMORY/PERFORMANCE/` — 6 performance docs (`BASELINE`, `AUDIT`, `OPTIMIZATION_LOG`, `RESOURCE_MANAGEMENT`, `BENCHMARKS`, `QUALITY_REGRESSION_CHECKLIST`).
-- `PROJECT_MEMORY/EDUCATIONAL_CONTENT/` — 10 educational standards, audits, curriculum map, and improvement log.
-- `PROJECT_SKILLS/PERFORMANCE/` — 8 reusable optimization/verification skill guides.
-- `PROJECT_SKILLS/EDUCATIONAL_CONTENT/` — 11 reusable academic writing, storytelling, localization, and microcopy skill guides (`09_`–`19_`).
+## Source & Assets
+- `src/types/anatomy.ts` — domain types (`LanguageCode = 'en' | 'fr' | 'ar'`).
+- `src/i18n/I18nProvider.tsx` — lazy locale loader, cache maps, dev-only missing-key warnings.
+- `src/i18n/locales/{en,fr,ar}/` — 33 JSON files (`common`, `education`, `anatomy`, `human_anatomy`, 7 `*_learning` packs per locale).
+- `src/anatomy/` — 6 non-human hierarchies, `humanMacroSpecs.ts`, `humanZaCatalogData.json`, `structures.ts`, `structureCounts.ts`, `manifest.ts`.
+- `src/creatures/registry.ts` — 7-species registry + ES-imported editorial plates (`src/assets/images/`).
+- `src/education/` — curriculum definitions & Human learning path.
+- `src/viewer/` — `AnatomyViewerEngine.ts`, `glbLoader.ts`, `salmonBuilder.ts`, `salmonAdvancedBuilder.ts`, `frogBuilder.ts`, `humanSupplementBuilder.ts`.
+- `src/services/` — `performanceProfile.ts`, `contentValidator.ts`, progress storage.
+- `src/components/` — `TopBar.tsx`, `SettingsView.tsx`, explorer/lesson/quiz UI.
+- `public/models/` — 23 GLBs (`dog`, `cat`, `cow`, `horse`, `human` + `License.txt`).
+- `public/draco/` — offline Draco decoders; `public/sw.js` — service worker.
+- `scripts/` — `validate-content.mjs`, `audit-en-localization.mjs`, `audit-educational-content.mjs`.
+- `tmp/emit_human_data.mjs` — pre-existing Human catalog emitter (preserve).

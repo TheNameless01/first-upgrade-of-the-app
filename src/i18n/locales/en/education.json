@@ -1,0 +1,350 @@
+{
+  "guided": {
+    "dog": {
+      "1": {
+        "title": "Stage 1: The bony framework (Skeleton)",
+        "summary": "Observe the skull, flexible vertebral column, protective rib cage, and four articulated limbs.",
+        "hint": "Click a bone to discover how it supports body weight and protects vital organs."
+      },
+      "2": {
+        "title": "Stage 2: The engine of movement (Muscles)",
+        "summary": "Muscles attach across bone visible in translucency to pull the skeletal levers.",
+        "hint": "Compare the powerful thigh extensors with the masticatory muscles of the head."
+      },
+      "3": {
+        "title": "Stage 3: Vital systems (Internal organs)",
+        "summary": "Inside the thoracic cage and abdomen operate the heart, lungs, liver, stomach, kidneys, and brain.",
+        "hint": "Select an organ to understand its vital function and anatomical connections."
+      },
+      "4": {
+        "title": "Stage 4: The protective envelope (Skin & coat)",
+        "summary": "The coat, moist rhinarium, and digital pads cover and protect every underlying system.",
+        "hint": "Switch the skin to translucent mode or revisit earlier stages to appreciate the integrated body."
+      }
+    },
+    "salmon": {
+      "1": {
+        "title": "Stage 1: Hydrodynamic skeleton",
+        "summary": "Explore the lightweight vertebral axis, branchial arches, and bony rays supporting each fin.",
+        "hint": "Notice the absence of a closed ventral sternum beneath the pleural ribs."
+      },
+      "2": {
+        "title": "Stage 2: Chevron musculature",
+        "summary": "Epaxial and hypaxial muscles wrap the spine to generate lateral swimming undulations.",
+        "hint": "Click the caudal peduncle that concentrates propulsive energy toward the tail fin."
+      },
+      "3": {
+        "title": "Stage 3: Aquatic respiration & buoyancy",
+        "summary": "Gills extract dissolved oxygen from water while the swim bladder regulates neutral buoyancy.",
+        "hint": "Observe the heart tucked directly behind the gills and the elongated dorsal kidney."
+      },
+      "4": {
+        "title": "Stage 4: Scales & lateral line",
+        "summary": "The streamlined body coated in scales and mucus glides efficiently while sensing water vibrations.",
+        "hint": "Toggle Ghost mode on the skin to connect external fins to their internal supports."
+      }
+    },
+    "frog": {
+      "1": {
+        "title": "Stage 1: Ribless leaping skeleton",
+        "summary": "Discover the flat dicondylic skull, ribless vertebrae, rigid urostyle, elongated ilia, tibiofibula, and extended tarsus.",
+        "hint": "Inspect the paired astragalus and calcaneus acting as an extra lever during takeoff."
+      },
+      "2": {
+        "title": "Stage 2: Propulsive muscles & buccal pump",
+        "summary": "Powerful thigh and calf muscles drive each leap while the floor of the mouth pumps air into the lungs.",
+        "hint": "Look beneath the mandible to identify the mylohyoid sheet."
+      },
+      "3": {
+        "title": "Stage 3: Three-chambered heart & viscera",
+        "summary": "Explore two atria and a single ventricle (cardiac window active), saccular lungs, trilobed liver, cloaca, and urogenital organs.",
+        "hint": "Toggle the cardiac window to compare the heart directly against the surrounding lungs."
+      },
+      "4": {
+        "title": "Stage 4: Respiratory skin & webbed feet",
+        "summary": "Thin, moist skin enables cutaneous respiration; observe the dark temporal mask, tympanum, and webbed hind feet.",
+        "hint": "Make the skin translucent to link the webbing directly to the elongated metatarsals."
+      }
+    },
+    "cat": {
+      "1": {
+        "title": "Feline skeleton",
+        "summary": "Observe the short skull, highly flexible spine, vestigial clavicle, and digitigrade limbs.",
+        "hint": "Rotate toward the front view to spot the floating clavicle in Advanced mode."
+      },
+      "2": {
+        "title": "Muscular system",
+        "summary": "Add feline striated muscles, including the powerful hindlimb extensors and caudofemoralis.",
+        "hint": "Compare the muscular bulk of the thigh with the slender flexibility of the trunk."
+      },
+      "3": {
+        "title": "Internal organs",
+        "summary": "Discover the heart, lungs, liver, short carnivorous digestive tract, and MRI-derived feline brain.",
+        "hint": "Hide or ghost the skeleton to inspect the abdominal viscera clearly."
+      },
+      "4": {
+        "title": "Coat & retractile claws",
+        "summary": "Overlay the outer body, forward-facing eyes, and retractile claws of the domestic cat.",
+        "hint": "Switch the skin to ghost mode to verify how deep layers align inside the silhouette."
+      }
+    },
+    "cow": {
+      "1": {
+        "title": "Bovine skeleton",
+        "summary": "Explore the horned skull, T13–L6 spine, 13 pairs of ribs, and fused cannon bones.",
+        "hint": "Zoom in on the forelimb to observe the fusion of metacarpals III and IV."
+      },
+      "2": {
+        "title": "Muscular system",
+        "summary": "Observe the abdominal sling supporting the rumen, the diaphragm, and heavy limb musculature.",
+        "hint": "Switch to Advanced mode to distinguish all 34 muscle groups."
+      },
+      "3": {
+        "title": "Internal organs",
+        "summary": "Explore the scanned heart (cardiac window active) and all four true compartments of the ruminant stomach.",
+        "hint": "Rotate left for the rumen and reticulum; rotate right for the omasum and abomasum."
+      },
+      "4": {
+        "title": "External body",
+        "summary": "Display the hide, horns, ventral udder, and cloven hooves aligned over the skeleton.",
+        "hint": "Use ghost mode to inspect how internal organs sit beneath the body wall."
+      }
+    },
+    "horse": {
+      "1": {
+        "title": "Stage 1 — Monodactyl skeleton",
+        "summary": "Observe the CT skull, 18 pairs of ribs, elevated withers, and single cannon bones (Mc/Mt III).",
+        "hint": "Compare the horse's single metacarpal III with the fused cannon bone (III+IV) of the cow."
+      },
+      "2": {
+        "title": "Stage 2 — Muscles & stay apparatus",
+        "summary": "Explore propulsive musculature and passive support tendons (suspensory, check ligaments, peroneus tertius).",
+        "hint": "Examine the palmar aspect of the cannon bone to locate the flexor tendons and suspensory ligament."
+      },
+      "3": {
+        "title": "Stage 3 — Heart & hindgut fermentation",
+        "summary": "Inspect the scanned heart through the cardiac window alongside the simple stomach, cecum, and large colon.",
+        "hint": "Orbit to the right flank for the cecum and ventrally for the ascending colon."
+      },
+      "4": {
+        "title": "Stage 4 — Coat & hooves",
+        "summary": "Overlay the coat and four single keratinized hooves above the translucent internal layers.",
+        "hint": "Enable ghost mode to align the distal phalanges inside each hoof capsule."
+      }
+    },
+    "human": {
+      "1": {
+        "title": "Stage 1 — Bipedal skeleton & joints",
+        "summary": "Explore the 206 human bones, double-S vertebral curvature, and load-bearing synovial joints.",
+        "hint": "Use the subsystem filter to isolate joints and ligaments."
+      },
+      "2": {
+        "title": "Stage 2 — Musculature & upright posture",
+        "summary": "Layer skeletal muscle chains from the respiratory diaphragm to the quadriceps and gluteal group.",
+        "hint": "Enable anatomical clipping planes (coronal or sagittal) to reveal deep compartments."
+      },
+      "3": {
+        "title": "Stage 3 — Viscera, neural & endocrine networks",
+        "summary": "Discover the heart, vasculature, brain, lungs, and digestive, lymphatic, urinary, and reproductive systems.",
+        "hint": "Switch between Male and Female variants to compare pelvic anatomy."
+      },
+      "4": {
+        "title": "Stage 4 — Integumentary envelope",
+        "summary": "Display the skin, hair, and nails above the translucent internal anatomy.",
+        "hint": "Set the skin to ghost mode to locate each organ relative to surface landmarks."
+      }
+    }
+  },
+  "lessons": {
+    "dog-locomotion": {
+      "title": "How the dog runs: skeleton and propulsion",
+      "summary": "Understand the synergy between limb bones, spinal flexibility, and the major propulsive muscles.",
+      "content": {
+        "beginner": "To run fast, the dog moves up on its toes and drives its hind legs like springs powered by large thigh muscles. Its back flexes and extends with every stride.",
+        "intermediate": "Digitigrade locomotion lengthens the effective stride. The hindlimbs generate thrust transmitted through the pelvis and lumbar spine, while mobile scapulae absorb landing impact.",
+        "advanced": "Canine rotary gallop mechanics combine a synsarcotic scapulothoracic junction (lacking a functional clavicle), lumbar flexion-extension centered near the anticlinal vertebra T11, and high torque from hip extensors."
+      }
+    },
+    "dog-cardiorespiratory": {
+      "title": "Heart, great vessels, and thoracic lungs",
+      "summary": "Explore how the rib cage shields gas exchange, the trachea, and double blood circulation.",
+      "content": {
+        "beginner": "The rib cage forms a protective shield around the heart and lungs. Air travels down the windpipe into the lungs, and the heart pumps oxygenated blood throughout the body.",
+        "intermediate": "Thirteen pairs of ribs enclose the mediastinum. The four-chambered heart connects the aorta, venae cavae, and pulmonary vessels to the right and left lung lobes.",
+        "advanced": "The mediastinum houses the heart between the 3rd and 6th ribs, linking the pulmonary trunk, pulmonary veins, cranial/caudal venae cavae, and aorta. The diaphragm generates negative pleural pressure during inspiration."
+      }
+    },
+    "dog-neuro-biomechanics": {
+      "title": "Neural control, atlas-axis, and advanced biomechanics",
+      "summary": "Analyze the subdivided brain, craniocervical articulation, and deep muscular mechanics.",
+      "content": {
+        "beginner": "The brain directs precise movements of the head, diaphragm, and legs through nerves traveling down the neck and back.",
+        "intermediate": "The cerebellum coordinates running balance, the atlas (C1) and axis (C2) orient the head, and the triceps brachii stabilizes the elbow at landing.",
+        "advanced": "The telencephalon plans motor output, the cerebellum refines postural tone, and the brainstem governs the phrenic nerve (C5–C7) driving the diaphragm and the radial nerve controlling elbow extension."
+      }
+    },
+    "salmon-buoyancy": {
+      "title": "Breathing and floating underwater",
+      "summary": "Discover the biological engineering of counter-current gills and the swim bladder.",
+      "content": {
+        "beginner": "The salmon breathes by passing water across red gills tucked beneath the gill covers. Its swim bladder works like an adjustable balloon to keep it from sinking.",
+        "intermediate": "The heart pumps blood to four pairs of branchial arches where oxygen diffuses from water to blood. Beneath the spine, the swim bladder adjusts gas volume to hold depth.",
+        "advanced": "Counter-current exchange maximizes the oxygen gradient between flowing water and secondary lamellae. The physostomous swim bladder communicates with the esophagus via a pneumatic duct."
+      }
+    },
+    "salmon-swimming-muscles": {
+      "title": "Myomeres and hydrodynamic propulsion",
+      "summary": "Observe the division between epaxial muscles, hypaxial muscles, and the caudal peduncle.",
+      "content": {
+        "beginner": "Chevron-shaped muscles along each flank contract alternately left and right to sweep the tail fin through the water.",
+        "intermediate": "The horizontal septum separates the dorsal epaxial mass from the ventral hypaxial mass, transferring mechanical waves toward the caudal peduncle and fin rays.",
+        "advanced": "Nested conical myomeres optimize shortening angle for fast white fibers during bursts and transmit tension directly into the caudal tendons."
+      }
+    },
+    "salmon-sensory-advanced": {
+      "title": "Lateral line, otoliths, and migratory endurance",
+      "summary": "Explore delicate sensory receptors, aerobic red muscle, and deep organs of the salmon.",
+      "content": {
+        "beginner": "The salmon carries a sensitive line along its flanks to feel currents, plus dark endurance muscle that powers long migrations upriver.",
+        "intermediate": "The lateral line detects pressure waves while internal organs and the dorsal kidney prepare the fish to transition between freshwater and ocean.",
+        "advanced": "The lateral-line canal houses neuromasts linked to the lateral-line nerve, calcified otoliths register gravito-inertial cues in the inner ear, and superficial aerobic red muscle sustains continuous cruising."
+      }
+    },
+    "cat-agility": {
+      "title": "Feline agility and vertebral column",
+      "summary": "How the cat's skeleton optimizes flexibility, leaping power, and the righting reflex.",
+      "content": {
+        "beginner": "The cat combines a remarkably flexible spine with long hind legs to leap high and land silently.",
+        "intermediate": "Its 13 thoracic vertebrae, 7 flexible lumbar vertebrae, and angulated hindlimbs act as a coiled spring balanced by the tail.",
+        "advanced": "A mobile atlantoaxial joint, the anticlinal region (T10–T11), sacral fusion, and epaxial/sacrocaudal muscles coordinate mid-air axial rotation and vertical thrust."
+      }
+    },
+    "cat-clavicle-forelimb": {
+      "title": "Floating clavicle and forelimb dexterity",
+      "summary": "The distinctive anatomy of the feline shoulder, forearm, and retractile claws.",
+      "content": {
+        "beginner": "A cat's shoulders glide freely and its front paws extend with claws that tuck away for silent stalking.",
+        "intermediate": "The scapula attaches mainly via muscles, the forearm rotates to grip or climb, and elastic ligaments keep claws sheathed during walking.",
+        "advanced": "A vestigial floating clavicle embedded in the brachiocephalicus, well-developed brachioradialis and pronator teres muscles, and dorsal elastic ligaments on P3 clearly separate Felis catus from Canis lupus familiaris."
+      }
+    },
+    "cat-feline-specializations": {
+      "title": "Feline anatomical specializations",
+      "summary": "Advanced exploration of the clavicle, caudofemoralis, cerebellum, and renal metabolism.",
+      "content": {
+        "beginner": "The cat's internal organs are finely adapted for solitary hunting and agile balance.",
+        "intermediate": "The cerebellum ensures crisp motor coordination while the kidneys strongly concentrate urine to conserve water.",
+        "advanced": "This lesson integrates key Advanced structures: vestigial clavicle, caudofemoralis, brachioradialis, cerebellum from the Cornell feline MRI atlas (CC0), and retroperitoneal kidneys."
+      }
+    }
+  },
+  "quizzes": {
+    "dog-b-q1": {
+      "prompt": "Which bony structure directly shields the dog's heart and lungs?"
+    },
+    "dog-b-q2": {
+      "prompt": "Locate the large hindlimb muscles that propel the dog forward."
+    },
+    "dog-b-q3": {
+      "prompt": "Click the muscular organ that pumps blood throughout the dog's body."
+    },
+    "dog-i-q1": {
+      "prompt": "Which large organ just behind the diaphragm filters blood and produces bile?"
+    },
+    "dog-i-q2": {
+      "prompt": "Identify the flat, mobile shoulder bone connected to the trunk by muscles."
+    },
+    "dog-i-q3": {
+      "prompt": "Locate the muscle group on the front of the thigh that extends the stifle (knee)."
+    },
+    "dog-a-q1": {
+      "prompt": "Click the first cervical vertebra (C1) articulating directly with the occiput of the skull."
+    },
+    "dog-a-q2": {
+      "prompt": "Identify the musculotendinous dome separating thorax from abdomen to drive inspiration."
+    },
+    "dog-a-q3": {
+      "prompt": "Locate the posterior brain subdivision responsible for balance and motor coordination."
+    },
+    "salmon-b-q1": {
+      "prompt": "Which gas-filled internal sac lets the salmon regulate its buoyancy?"
+    },
+    "salmon-b-q2": {
+      "prompt": "Locate the trunk muscle mass that bends the salmon's body during swimming."
+    },
+    "salmon-b-q3": {
+      "prompt": "Click the red respiratory organs tucked beneath the gill covers."
+    },
+    "salmon-i-q1": {
+      "prompt": "Identify the lateral bony apparatus (operculum and arches) supporting and ventilating the gills."
+    },
+    "salmon-i-q2": {
+      "prompt": "Locate the dorsal muscle mass situated above the horizontal septum."
+    },
+    "salmon-i-q3": {
+      "prompt": "Click the dark elongated organ beneath the spine that handles osmoregulation."
+    },
+    "salmon-a-q1": {
+      "prompt": "Identify the calcified inner-ear structures detecting acceleration and balance."
+    },
+    "salmon-a-q2": {
+      "prompt": "Locate the superficial band of aerobic red muscle specialized for endurance swimming."
+    },
+    "salmon-a-q3": {
+      "prompt": "Click the internal bony supports (radials) anchoring the dorsal and anal fins into the trunk."
+    },
+    "cat-b-q1": {
+      "prompt": "Identify the vertebral column that gives the cat its remarkable flexibility."
+    },
+    "cat-b-q2": {
+      "prompt": "Select the hindlimb muscles that power leaping."
+    },
+    "cat-b-q3": {
+      "prompt": "Locate the heart inside the cat's thoracic cage."
+    },
+    "cat-i-q1": {
+      "prompt": "Find the retractile claws at the tips of the digits."
+    },
+    "cat-i-q2": {
+      "prompt": "Identify the caudal vertebrae forming the balancing tail."
+    },
+    "cat-i-q3": {
+      "prompt": "Locate the elongated spleen lying alongside the stomach."
+    },
+    "cat-a-q1": {
+      "prompt": "Locate the vestigial clavicle characteristic of felids."
+    },
+    "cat-a-q2": {
+      "prompt": "Select the caudofemoralis muscle (M. caudofemoralis)."
+    },
+    "cat-a-q3": {
+      "prompt": "Identify the cerebellum derived from the feline MRI atlas."
+    }
+  },
+  "achievements": {
+    "first-discovery": {
+      "title": "First Observer",
+      "description": "Explore 5 distinct anatomical structures."
+    },
+    "anatomist-15": {
+      "title": "Curious Anatomist",
+      "description": "Explore 15 anatomical structures."
+    },
+    "master-builder": {
+      "title": "Complete Builder",
+      "description": "Finish all 4 guided assembly stages on a species."
+    },
+    "quiz-champion": {
+      "title": "Challenge Met",
+      "description": "Pass an anatomical quiz."
+    },
+    "comparative-explorer": {
+      "title": "Comparative Biologist",
+      "description": "Explore at least one structure across 2 different species."
+    },
+    "topic-mastery": {
+      "title": "Topic Mastery",
+      "description": "Achieve at least 80% accuracy across 3 anatomical topics."
+    }
+  }
+}

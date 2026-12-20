@@ -1,0 +1,890 @@
+{
+  "lessons": {
+    "dog-beg-discover": {
+      "title": "Discovering the Domestic Dog",
+      "objective": "Identify the external organization of the domestic dog (Canis lupus familiaris) and relate its build to endurance running and an omnivore-carnivore diet.",
+      "prerequisite": "No prior knowledge required.",
+      "explanation": "The domestic dog (Canis lupus familiaris) is a cursorial carnivore adapted for sustained endurance rather than ambush alone. Its elongated muzzle houses an expansive olfactory mucosa alongside versatile dentition. A deep, narrow thorax shields a high-capacity heart and lungs built for prolonged running, while upright limbs terminate in thick pads and non-retractile claws that provide dependable traction. Establishing these external landmarks sets the stage for understanding the dog's skeleton, musculature, and internal organs.",
+      "terminology": [
+        {
+          "term": "Canis lupus familiaris",
+          "definition": "Scientific name of the domestic dog."
+        },
+        {
+          "term": "Digitigrade",
+          "definition": "Walking stance borne on the toes rather than the entire sole of the foot."
+        }
+      ],
+      "example": "Inspect the dog in full lateral profile: note the length of the muzzle, the depth of the ribcage behind the elbow, and the firm stance of the paws.",
+      "speciesFact": "Unlike cats, which retract their claws, dogs keep their claws permanently extended to maximize grip on the ground.",
+      "misconception": "Dogs do not walk on their palms: the apparent 'front knee' is actually the wrist (carpus).",
+      "activityPrompt": "Rotate the model to a lateral view and compare the depth of the thorax with the abdominal region.",
+      "summary": "The canine silhouette reflects a deep-chested, digitigrade endurance runner.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-beg-skeleton": {
+      "title": "Introduction to the Canine Skeleton",
+      "objective": "Locate the major skeletal divisions of the dog and explain how the framework supports endurance locomotion.",
+      "prerequisite": "Discovering the Domestic Dog.",
+      "explanation": "The canine skeleton balances durability with controlled flexibility for long-distance travel. Thirteen pairs of ribs curve from the thoracic vertebrae to enclose the chest cavity. Unlike humans, dogs lack a functional clavicle uniting the shoulder to the sternum; instead, the forelimb hangs from the ribcage via a muscular sling, lengthening the forward stride. Distally, the limbs bear weight on the digits (digitigrade posture), elevating the wrists and heels to act as elastic springs during trotting and galloping.",
+      "terminology": [
+        {
+          "term": "Axial skeleton",
+          "definition": "Skull, vertebral column, ribs, and sternum."
+        },
+        {
+          "term": "Appendicular skeleton",
+          "definition": "Bones of the thoracic (fore) and pelvic (hind) limbs."
+        }
+      ],
+      "example": "Select the skull, ribcage, free-floating scapula, and limb bones in turn to trace the locomotor chain.",
+      "speciesFact": "Dogs have 13 pairs of ribs like cats, compared with 18 pairs in horses.",
+      "activityPrompt": "Enable a light exploded view to distinguish each major skeletal region clearly.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-beg-skull-jaw": {
+      "title": "The Canine Skull and Jaw",
+      "objective": "Relate the shape of the canine skull and mandible to acute olfaction and food prehension.",
+      "prerequisite": "Introduction to the Canine Skeleton.",
+      "explanation": "The canine head serves two vital tasks: gathering sensory information and capturing food. Elongated nasal cavities contain extensively folded olfactory mucosa—far larger than in humans—supported by a prominent muzzle. Caudally, a sturdy cranial vault shelters the brain. Ventrally, the mandible hinges powerfully beneath the cranium, armed with canines for gripping, carnassial teeth for shearing, and rear molars for crushing, reflecting an opportunistic carnivorous diet.",
+      "terminology": [
+        {
+          "term": "Carnassial teeth",
+          "definition": "Blade-like shearing cheek teeth characteristic of carnivores."
+        }
+      ],
+      "example": "View the skull laterally to compare the length of the nasal muzzle with the cranial vault, then locate the jaw articulation.",
+      "speciesFact": "Skull proportions vary markedly across breeds (dolichocephalic, mesocephalic, brachycephalic) without altering the underlying bone plan.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-beg-muscles": {
+      "title": "Major Muscle Groups",
+      "objective": "Identify the primary canine muscle groups responsible for posture, forelimb traction, and propulsion.",
+      "prerequisite": "Introduction to the Canine Skeleton.",
+      "explanation": "Sustaining a trot for long distances relies on balanced muscular straps across the canine body. Cervical muscles support and direct the head during scent tracking; pectoral and shoulder muscles anchor the forelimbs to the trunk and absorb impact with every stride; abdominal muscles cradle the viscera and assist respiration; and the dense muscles of the croup and thigh generate primary propulsive thrust. These superficial layers enclose the internal body cavities explored next.",
+      "terminology": [
+        {
+          "term": "Propulsion",
+          "definition": "Forward driving thrust generated chiefly by the gluteal and thigh muscles."
+        }
+      ],
+      "example": "Compare the heavy thigh and gluteal musculature with the dorsal and abdominal sheets bridging the two limb girdles.",
+      "misconception": "Muscles never push bones apart: they generate force exclusively by contracting and pulling.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-beg-organs-overview": {
+      "title": "Overview of Internal Organs",
+      "objective": "Locate the thoracic and abdominal cavities and orient the heart, lungs, liver, stomach, intestines, and kidneys.",
+      "prerequisite": "Major Muscle Groups.",
+      "explanation": "Once the skin, muscles, and ribs are hidden, the dog's vital organs arrange cleanly on either side of the diaphragm. Inside the cranial thorax sit the central heart and paired lungs that maintain continuous blood oxygenation. Caudal to the diaphragm, the abdomen houses the reddish-brown liver, the simple J-shaped stomach lying chiefly to the left, the elongated spleen, the coils of the small intestine, the short large intestine, and the paired dorsal kidneys. The next four lessons examine each vital system in detail.",
+      "terminology": [
+        {
+          "term": "Thoracic cavity",
+          "definition": "Cranial body cavity protected by the ribcage and sternum."
+        },
+        {
+          "term": "Abdominal cavity",
+          "definition": "Caudal cavity containing the digestive, hepatic, and urinary viscera."
+        }
+      ],
+      "example": "Hide the ribcage and alternate between left and right lateral views to memorize the positions of the heart, lungs, liver, and stomach.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-beg-heart": {
+      "title": "The Heart and Blood Circulation",
+      "objective": "Locate the canine heart between the lungs and explain its role as a double pump.",
+      "prerequisite": "Overview of Internal Organs.",
+      "explanation": "In an active cursorial mammal such as the dog, the heart operates as the tireless engine supporting running, alertness, and thermoregulation. Nestled between the lungs within the thorax, it acts as a rhythmic double pump. The right side drives oxygen-poor blood to the lungs to acquire oxygen and release carbon dioxide, while the left side receives that oxygenated blood and ejects it to the brain, locomotor muscles, and internal organs. Every beat links breathing tightly to movement, preparing the transition to the lungs and respiratory mechanics.",
+      "terminology": [
+        {
+          "term": "Cor",
+          "definition": "Central muscular organ that pumps blood through pulmonary and systemic circuits."
+        }
+      ],
+      "example": "Rotate to the left lateral view to observe the cardiac notch exposing the heart between the lung lobes.",
+      "speciesFact": "In an average adult dog at rest, the heart beats between 60 and 120 times per minute.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "summary": "Housed between the lungs, the canine heart drives a double circulation connecting respiration, muscle work, and organ vitality."
+    },
+    "dog-beg-lungs": {
+      "title": "The Lungs and Respiration",
+      "objective": "Identify the left and right lungs and explain oxygen and carbon dioxide exchange.",
+      "prerequisite": "The Heart and Blood Circulation.",
+      "explanation": "To supply the double cardiac pump, the dog's lungs fill the thorax on either side of the mediastinum for rapid gas exchange. During inspiration, air enters through the nasal cavities, descends the trachea, and branches through the bronchial tree into the alveoli, where oxygen diffuses into the blood. Expiration expels carbon dioxide along the reverse path. Because dogs have very few sweat glands across the trunk, rapid shallow panting also dissipates excess body heat after exercise. Once oxygen delivery is secured, the next lesson turns to the digestive system for chemical energy.",
+      "terminology": [
+        {
+          "term": "Panting",
+          "definition": "Evaporative heat dissipation across the tongue and upper respiratory airways."
+        }
+      ],
+      "example": "Observe how the lung lobes wrap around and frame the heart inside the ribcage.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "summary": "Canine lungs oxygenate blood via the trachea and alveoli while panting supports thermoregulation."
+    },
+    "dog-beg-digestion": {
+      "title": "Simple Stomach and Intestines",
+      "objective": "Understand the straightforward design of the omnivore-carnivore canine digestive tract.",
+      "prerequisite": "Overview of Internal Organs.",
+      "explanation": "While the lungs deliver oxygen for cellular respiration, the digestive tract supplies chemical fuel. Suited to an opportunistic carnivore diet, the dog features a single simple stomach capable of holding substantial meals and carrying out acidic, enzymatic breakdown. Partially digested ingesta then enter the small intestine, where bile and pancreatic secretions complete hydrolysis so amino acids, lipids, and sugars can be absorbed. The relatively short intestine reflects the high digestibility of animal protein, after which the large intestine reclaims water and forms feces.",
+      "terminology": [
+        {
+          "term": "Simple stomach",
+          "definition": "Single-chambered glandular stomach performing acidic and enzymatic digestion."
+        }
+      ],
+      "example": "Visually compare the modest volume of the canine stomach with the massive rumen of cattle.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "summary": "The dog's simple stomach and relatively short intestine reflect efficient protein digestion and rapid nutrient absorption."
+    },
+    "dog-beg-brain": {
+      "title": "The Canine Brain",
+      "objective": "Locate the brain within the canine cranial vault and relate its major regions to sensation and movement.",
+      "prerequisite": "The Canine Skull and Jaw.",
+      "explanation": "Shielded inside the thick bones of the skull, the canine brain orchestrates behavior, reflexes, and locomotion. Rostral to the cerebral hemispheres sit large olfactory bulbs that interpret complex scents delivered from the muzzle. The cerebral cortex integrates vision, hearing, and social learning, while the caudal cerebellum fine-tunes four-limb coordination during running. Beneath them, the brainstem regulates automatic vital functions such as heart rate and breathing.",
+      "terminology": [
+        {
+          "term": "Encephalon",
+          "definition": "The central nervous organ enclosed and protected within the skull."
+        }
+      ],
+      "example": "Note the elevated, protected position of the brain caudal to the orbits and its continuity with the spinal cord along the back.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-beg-review": {
+      "title": "Synthesis Challenge — Beginner Level",
+      "objective": "Consolidate core canine anatomical landmarks before advancing to the Intermediate level.",
+      "prerequisite": "All Beginner dog modules.",
+      "explanation": "You now hold a coherent picture of the domestic dog: a digitigrade endurance skeleton lacking a rigid clavicle, a scent- and bite-adapted head, powerful propulsive musculature, a thoracic heart–lung pair, and a simple digestive tract supported by liver, pancreas, and kidneys. The Intermediate level expands into vertebral regions, ribcage mechanics, limb pads and claws, thoracic great vessels, the respiratory tree, and visceral coordination.",
+      "terminology": [
+        {
+          "term": "Integration",
+          "definition": "Connecting each organ to its physiological system and anatomical location in the body."
+        }
+      ],
+      "example": "Trace the dog from cranial to caudal (muzzle and brain → heart and lungs → simple stomach and liver → intestines and kidneys), then take the Beginner quiz.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-cranium-spine": {
+      "title": "Cranium, Mandible, and Vertebral Regions",
+      "objective": "Relate the canine skull and vertebral formula (C7–T13–L7–S3) to spinal flexibility and neural protection.",
+      "prerequisite": "Beginner level completed.",
+      "explanation": "At the Intermediate level, the canine axial skeleton reveals a classic carnivore vertebral formula: 7 cervical, 13 thoracic, 7 lumbar, and 3 fused sacral vertebrae, plus a variable caudal series. The cervical spine permits wide head sweeps during tracking; thoracic vertebrae bear tall spinous processes and articulate with ribs; and seven long lumbar vertebrae (one more than in cattle or horses) enable sweeping dorsal flexion and extension during a gallop. Together, the vertebral canal extends the cranial vault to shield the spinal cord.",
+      "terminology": [
+        {
+          "term": "Mandibula",
+          "definition": "Mobile lower jaw bone articulating with the temporal bone."
+        },
+        {
+          "term": "Thoracolumbar spine",
+          "definition": "Combined thoracic (T1–T13) and lumbar (L1–L7) vertebral segments."
+        }
+      ],
+      "example": "Compare the dog's seven lumbar vertebrae with the six found in large ungulates to understand differences in spinal flexibility.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-thoracic-cage": {
+      "title": "Ribs, Sternum, and Scapula",
+      "objective": "Describe the mechanical cooperation among ribs, sternum, and scapula in protecting the chest and enabling breathing.",
+      "prerequisite": "Cranium, Mandible, and Vertebral Regions.",
+      "explanation": "The canine ribcage unites 13 pairs of ribs (nine sternal pairs anchored directly to the sternum and four asternal pairs forming the costal arch), the segmented ventral sternum (sternebrae), and the dorsal thoracic vertebrae. This frame forms a semi-rigid shield around the heart and lungs while expanding freely on inspiration. Laterally, the scapula glides across the cranial ribs on a muscular sling, dissipating landing forces without transmitting harsh shocks to the trunk.",
+      "terminology": [
+        {
+          "term": "Scapula",
+          "definition": "Flat triangular shoulder blade suspended along the cranial thoracic wall."
+        }
+      ],
+      "example": "Isolate the sternum, ribs, and scapula to visualize both the protected heart space and the free gliding arc of the shoulder.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-paws-limbs": {
+      "title": "Limb and Paw Anatomy",
+      "objective": "Analyze forelimb and hindlimb arrangement alongside digitigrade stance and non-retractile claws.",
+      "prerequisite": "Ribs, Sternum, and Scapula.",
+      "explanation": "Dogs stand strictly on their toes (digitigrade), keeping the metacarpals and metatarsals raised almost vertically off the ground. Each forepaw bears weight on four digits (II–V) cushioned by tough pads, while digit I (the dewclaw) sits higher and non-weight-bearing on the medial aspect. Unlike feline claws concealed inside protective sheaths, canine claws remain constantly exposed, wearing naturally against rough ground while acting like cleats during rapid acceleration and tight turns.",
+      "terminology": [
+        {
+          "term": "Dewclaw",
+          "definition": "Reduced first digit positioned medially above the weight-bearing paw pads."
+        }
+      ],
+      "example": "Examine digits II–V on the forelimb closely and note the elevated wrist (carpus) functioning as an elastic lever arm.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-muscles-locomotion": {
+      "title": "Muscles of Canine Propulsion",
+      "objective": "Link key propulsive and stabilizing muscle groups to phases of the canine stride.",
+      "prerequisite": "Limb and Paw Anatomy.",
+      "explanation": "Throughout a trot or gallop, each limb cycles through coordinated stance and swing phases. On the forelimb, the latissimus dorsi and pectorals pull the trunk forward while the triceps brachii keeps the elbow extended under body weight. On the pelvic limb, the gluteal, hamstring, and quadriceps femoris muscles extend the hip and stifle to drive the body ahead, assisted by hock flexors and extensors. The abdominal wall prevents excessive spinal sag and synchronizes visceral motion with locomotion.",
+      "terminology": [
+        {
+          "term": "Hamstrings",
+          "definition": "Caudal thigh group comprising the biceps femoris, semitendinosus, and semimembranosus."
+        }
+      ],
+      "example": "Select the triceps, gluteal muscles, and quadriceps in sequence to trace the anti-gravity extensor levers.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-heart-vessels": {
+      "title": "Heart and Great Vessels",
+      "objective": "Visualize the connection between the canine heart and its principal vascular trunks.",
+      "prerequisite": "Muscles of Canine Propulsion.",
+      "explanation": "Building on the internal organ overview, this lesson traces arterial outflow and venous return at the base of the canine heart. The right atrium gathers deoxygenated blood from the cranial and caudal venae cavae and passes it to the right ventricle, which pumps it via the pulmonary trunk to the lungs. Oxygenated blood returns to the left atrium and enters the thick-walled left ventricle, which ejects it into the thoracic and abdominal aorta. Comparing the robust aortic wall with the thinner venae cavae highlights high-pressure arterial distribution versus low-pressure venous return.",
+      "terminology": [
+        {
+          "term": "Vasa majora",
+          "definition": "The great vessels entering or leaving the base of the heart."
+        }
+      ],
+      "example": "Observe the heart and great vessels from both dorsal and right lateral perspectives.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ],
+      "summary": "Four major vascular axes enforce unidirectional flow around the canine heart, separating pulmonary and systemic circuits."
+    },
+    "dog-int-respiratory": {
+      "title": "Trachea and Respiratory Tree",
+      "objective": "Trace airflow from the nasal cavities and ringed trachea into the asymmetric lung lobes.",
+      "prerequisite": "Heart and Great Vessels.",
+      "explanation": "Inspired air enters the nose and richly vascularized nasal cavities, where it is warmed, humidified, and filtered. It passes through the larynx into the trachea, a flexible airway reinforced by C-shaped cartilaginous rings open dorsally to prevent collapse during forceful inhalation. Inside the thorax, the trachea bifurcates into left and right principal bronchi feeding asymmetric lungs (with more lobes on the right side to accommodate the heart). Finer branching terminates in the alveoli, where gas diffusion takes place.",
+      "terminology": [
+        {
+          "term": "Trachea",
+          "definition": "Primary cartilaginous airway extending from the larynx to the bronchial bifurcation."
+        }
+      ],
+      "example": "Follow the trachea ventral to the esophagus down to its bifurcation between the paired lungs.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-digestive-upper": {
+      "title": "Esophagus, Stomach, Liver, and Pancreas",
+      "objective": "Integrate the esophagus, simple stomach, liver with gallbladder, and dual-function pancreas.",
+      "prerequisite": "Trachea and Respiratory Tree.",
+      "explanation": "The cranial canine digestive tract prepares proteins, lipids, and carbohydrates for rapid chemical breakdown. Striated muscle runs the full length of the canine esophagus, transporting food into a simple J-shaped stomach secreting hydrochloric acid and pepsin. Beyond the pylorus, chyme enters the duodenum, where two accessory glands converge: the liver produces bile stored in a functional gallbladder to emulsify fats, and the mixed pancreas supplies both exocrine digestive enzymes and endocrine hormones (insulin and glucagon) regulating blood glucose.",
+      "terminology": [
+        {
+          "term": "Pancreas",
+          "definition": "Mixed gland with both exocrine (digestive enzyme) and endocrine (hormonal) roles."
+        }
+      ],
+      "example": "Display the stomach, liver, and pancreas together to observe the duodenal junction on the right cranial abdomen.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-digestive-lower": {
+      "title": "Small Intestine, Large Intestine, and Spleen",
+      "objective": "Distinguish the small intestine, short large intestine, and spleen within the mid and caudal abdomen.",
+      "prerequisite": "Esophagus, Stomach, Liver, and Pancreas.",
+      "explanation": "Downstream from the duodenum, the small intestine (duodenum, jejunum, and ileum) carries out the bulk of nutrient absorption across villi that greatly expand surface area into portal blood and lymph. The large intestine—featuring a small coiled cecum, a relatively short ascending, transverse, and descending colon, and the rectum—reabsorbs water and electrolytes to consolidate feces. Lying along the greater curvature of the stomach on the left, the spleen serves an immune and vascular role: filtering aged erythrocytes, storing blood, and supporting host defense.",
+      "terminology": [
+        {
+          "term": "Lien (spleen)",
+          "definition": "Lymphoid organ and dynamic blood reservoir positioned on the left side of the abdomen."
+        }
+      ],
+      "example": "Locate the strap-like spleen along the left side of the stomach, then follow the small intestinal coils to the short colonic frame.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-urinary-sensory": {
+      "title": "Kidneys, Bladder, and Canine Vision",
+      "objective": "Locate the dorsal kidneys and pelvic bladder and connect canine eye anatomy to dim-light vision.",
+      "prerequisite": "Small Intestine, Large Intestine, and Spleen.",
+      "explanation": "Beneath the lumbar vertebrae, paired canine kidneys continuously filter blood to clear nitrogenous waste (urea), balance fluid volume, and maintain acid–base homeostasis; bilateral renal failure causes rapid toxin accumulation. Urine travels down the ureters into the bladder, resting inside the pelvic or caudal abdominal cavity depending on fullness. Sensorially, the canine eye prioritizes motion detection and low-light vision—supported by dense rod photoreceptors and a reflective tapetum lucidum—over the sharp daytime color acuity of humans.",
+      "terminology": [
+        {
+          "term": "Renes",
+          "definition": "Paired retroperitoneal organs that filter blood and produce urine."
+        }
+      ],
+      "example": "Hide the intestines to compare the slightly staggered dorsal heights of the kidneys and locate the bladder cranial to the pelvis.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-int-integration": {
+      "title": "Clinical Challenge — Intermediate Level",
+      "objective": "Synthesize cardiovascular, respiratory, digestive, and urinary function within a clinical framework.",
+      "prerequisite": "All Intermediate dog modules.",
+      "explanation": "This Intermediate milestone demonstrates how each canine system depends on its neighbors: the great vessels distribute oxygen drawn through the tracheobronchial tree, the liver and pancreas process nutrients absorbed by the small intestine, and the kidneys clear metabolic waste continuously. Failure in one organ—such as kidney failure, tracheal obstruction, or pancreatitis—immediately disrupts systemic balance. You are now ready for Advanced study of detailed osteology, pelvic biomechanics, gastric torsion risk, and male urogenital anatomy.",
+      "terminology": [
+        {
+          "term": "Homeostasis",
+          "definition": "Dynamic internal stability maintained by cooperation across organ systems."
+        }
+      ],
+      "example": "Before starting the Intermediate quiz, locate the trachea, heart and great vessels, liver, pancreas, and both kidneys on the model.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-axial-detail": {
+      "title": "Detailed Axial Osteology",
+      "objective": "Analyze fine osteological features of the skull, C7–T13–L7 spine, and canine atlantoaxial joint.",
+      "prerequisite": "Intermediate level completed.",
+      "explanation": "At fine osteological scale, canine skull morphology varies markedly across breeds (dolichocephalic, mesocephalic, and brachycephalic), altering nasal cavity length and susceptibility to upper airway crowding. Between the atlas and axis (C1–C2), the transverse ligament stabilizes the dens (odontoid process) as the head rotates. Along the back, the anticlinal vertebra (near T11) marks the reversal in spinous process inclination between thoracic and lumbar segments, establishing the mechanical pivot for spinal flexion during galloping.",
+      "terminology": [
+        {
+          "term": "Apparatus hyoideus",
+          "definition": "Chain of small bones suspending the tongue and larynx from the skull."
+        },
+        {
+          "term": "Os sacrum",
+          "definition": "Single wedge-shaped bone formed by fusion of the three sacral vertebrae."
+        }
+      ],
+      "example": "Inspect the cranio-cervical junction, then trace the shifting tilt of dorsal spinous processes near the caudal thorax.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-appendicular-detail": {
+      "title": "Detailed Appendicular Osteology",
+      "objective": "Master key canine limb landmarks including the olecranon fossa, supratrochlear foramen, and tarsal lever.",
+      "prerequisite": "Detailed Axial Osteology.",
+      "explanation": "Every bony contour in the canine forelimb and hindlimb aligns with mechanical load. The distal humerus characteristically features a supratrochlear foramen connecting the radial and olecranon fossae, permitting wide elbow excursion while reducing bone mass. The radius and ulna remain distinct bones joined by an interosseous ligament, allowing modest pronation and supination during paw manipulation. In the hindlimb, the calcaneal tuber of the hock grants a long lever arm to the common calcanean (Achilles) tendon during push-off.",
+      "terminology": [
+        {
+          "term": "Radius / Ulna",
+          "definition": "Two separate forearm bones permitting slight pronation and supination."
+        }
+      ],
+      "example": "Examine the elbow articulation (humerus, radius, ulna) and then locate the caudal projection of the calcaneus at the hock.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-mastication-neck": {
+      "title": "Masticatory Muscles and Thoracic Sling",
+      "objective": "Connect the temporalis, masseter, and serratus ventralis sling to jaw closure and trunk suspension.",
+      "prerequisite": "Detailed Appendicular Osteology.",
+      "explanation": "Canine bite force arises from expansive temporal fossae housing the powerful temporalis muscle, reinforced laterally by the masseter and medially by the pterygoids. In the neck and shoulder, the absence of a functional clavicle is offset by a dynamic muscular sling dominated by the serratus ventralis—an elastic hammock spanning the ribs and caudal cervical vertebrae to the medial face of the scapula. This suspension buffers repeated running impacts while enabling wide scapular rotation.",
+      "terminology": [
+        {
+          "term": "M. temporalis",
+          "definition": "Largest jaw-closing muscle occupying the temporal fossa of the skull."
+        },
+        {
+          "term": "M. serratus ventralis",
+          "definition": "Primary muscular sling suspending the thorax between the forelimbs."
+        }
+      ],
+      "example": "Identify the muscular space between the scapula and cranial ribs where the serratus ventralis suspends the trunk.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-pelvic-biomechanics": {
+      "title": "Pelvic Biomechanics and Running",
+      "objective": "Explain force transfer across the hip, stifle, and hock during the asymmetric canine gallop.",
+      "prerequisite": "Masticatory Muscles and Thoracic Sling.",
+      "explanation": "In a fast carnivore, the gallop combines explosive hindlimb thrust with lumbar flexion and extension. The relatively open stifle angle and long femoral lever let gluteal and hamstring muscles drive the body forcefully forward. Inside the stifle joint, cranial and caudal cruciate ligaments check cranio-caudal tibial translation relative to the femur; cranial cruciate ligament rupture ranks among the most common orthopedic injuries in adult dogs.",
+      "terminology": [
+        {
+          "term": "M. iliopsoas",
+          "definition": "Major deep flexor of the hip joint anchoring the lumbar spine to the femur."
+        }
+      ],
+      "example": "Trace the successive hip–stifle–hock joint angles along the hindlimb to visualize the line of propulsive force.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-great-vessels": {
+      "title": "The Four Great Vessels of the Canine Heart",
+      "objective": "Identify the four primary vessels linked to the canine heart and contrast their operating pressures.",
+      "prerequisite": "Pelvic Biomechanics and Running.",
+      "explanation": "Four complementary vascular trunks organize flow at the dorsal base of the heart. The cranial and caudal venae cavae collect deoxygenated blood from the anterior and posterior body and return it at low pressure to the right atrium. The pulmonary trunk leaves the right ventricle to carry venous blood to the lungs. Finally, the aorta—the body's largest artery—exits the left ventricle under high pressure, forms a dorsal arch, and supplies the head, forelimbs, abdominal viscera, and hindlimbs. Its thick elastic wall dampens each systolic surge.",
+      "terminology": [
+        {
+          "term": "Truncus pulmonalis",
+          "definition": "Great artery conveying deoxygenated blood from the right ventricle to the lungs."
+        },
+        {
+          "term": "Aorta",
+          "definition": "Main elastic artery distributing oxygenated blood to the entire systemic circulation."
+        }
+      ],
+      "example": "Observe the great vessels exiting dorsally above the heart base and follow the aortic arch descending beneath the thoracic spine.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-ventilation-diaphragm": {
+      "title": "Ventilatory Mechanics and the Diaphragm",
+      "objective": "Analyze inspiratory mechanics of the diaphragm and intercostal muscles alongside evaporative panting.",
+      "prerequisite": "The Four Great Vessels of the Canine Heart.",
+      "explanation": "The dome-shaped diaphragm serves as the principal inspiratory muscle: contracting, it flattens caudally to lower intrapleural pressure, drawing air into the lungs while modestly raising abdominal pressure. External intercostal muscles supplement expansion by lifting the ribs outward. Because dogs lack abundant sweat glands across the body, they offload excess heat by rapid, shallow panting that sweeps air over wet oral and nasal surfaces without markedly disturbing alveolar oxygenation.",
+      "terminology": [
+        {
+          "term": "Diaphragma",
+          "definition": "Primary dome-shaped inspiratory muscle separating thorax and abdomen."
+        }
+      ],
+      "example": "Locate the diaphragmatic dome directly cranial to the liver and trace its oblique attachments along the costal arch.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-digestive-gdv": {
+      "title": "Gastric Topography and Volvulus (GDV)",
+      "objective": "Connect the mobile stomach of deep-chested dogs to the pathophysiology of gastric dilatation-volvulus (GDV).",
+      "prerequisite": "Ventilatory Mechanics and the Diaphragm.",
+      "explanation": "Anatomy directly explains one of the most critical emergencies in canine medicine: gastric dilatation-volvulus (GDV). In large, deep-chested breeds, a gas- and food-distended stomach can rotate on its longitudinal axis. Torsion abruptly seals both the cardia (blocking belching) and the pylorus (trapping gas), causing severe tympanic expansion. The ballooning stomach compresses the caudal vena cava and portal vein—collapsing venous return to the heart—while crowding the diaphragm and compromising respiration and splenic blood flow.",
+      "terminology": [
+        {
+          "term": "GDV",
+          "definition": "Gastric dilatation-volvulus, an acute life-threatening veterinary surgical emergency."
+        }
+      ],
+      "example": "Visualize the J-shaped stomach against the diaphragm and liver alongside the left-sided spleen and the path of the caudal vena cava.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-brain-mri": {
+      "title": "MRI Neuroanatomy and Thyroid Gland",
+      "objective": "Orient the main subdivisions of the canine brain (olfactory bulbs, cortex, cerebellum, brainstem) and the cervical thyroid gland.",
+      "prerequisite": "Gastric Topography and Volvulus (GDV).",
+      "explanation": "Advanced study of the head and neck integrates neuroanatomy with endocrine landmarks. From rostral to caudal inside the cranium lie the prominent olfactory bulbs, folded cerebral hemispheres (gyri and sulci), deep diencephalon, ridged cerebellum occupying the caudal fossa, and brainstem continuous with the spinal cord. Ventrally in the neck, the paired separate lobes of the thyroid gland sit laterally against the proximal tracheal rings. Their hormones regulate metabolic rate and directly influence heart rate and muscular vigor.",
+      "terminology": [
+        {
+          "term": "Cerebellum",
+          "definition": "Caudal brain division responsible for fine motor coordination and posture."
+        }
+      ],
+      "example": "Follow the rostro-caudal axis of the brain inside the cranium, then locate the proximal tracheal rings just caudal to the larynx.",
+      "limitationNote": "The twelve pairs of cranial nerves are covered in text alongside the macroscopic brain view.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-urogenital-male": {
+      "title": "Male Urogenital Tract (Prostate and Os Penis)",
+      "objective": "Identify defining traits of the male canine urogenital tract, notably the encircling prostate and os penis.",
+      "prerequisite": "MRI Neuroanatomy and Thyroid Gland.",
+      "explanation": "The male dog's urogenital system exhibits two hallmark features of veterinary medicine. First, the prostate is the sole accessory sex gland in the male dog: it completely encircles the proximal urethra immediately caudal to the bladder neck, so benign enlargement or infection can compress the urethra or adjacent rectum. Second, dogs possess a bony os penis (baculum) grooved ventrally to cradle the urethra, supporting copulation and serving as a key radiographic landmark when locating urinary calculi.",
+      "terminology": [
+        {
+          "term": "Baculum (os penis)",
+          "definition": "Bone present in the male dog, absent in the horse and bull."
+        }
+      ],
+      "example": "Locate the bladder at the pelvic inlet and envision the prostate encircling the urethra directly caudal to the bladder neck.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    },
+    "dog-adv-comparative-synthesis": {
+      "title": "Comparative Synthesis — Advanced Level",
+      "objective": "Contrast core canine adaptations with cats, ungulate herbivores, and aquatic vertebrates.",
+      "prerequisite": "All Advanced dog modules.",
+      "explanation": "Placing Canis lupus familiaris in comparative context sharpens every anatomical trait: relative to cats, dogs feature a longer muzzle, non-retractile claws, an even more vestigial clavicle, and an endurance-runner metabolism; relative to herbivores (cattle and horses), they retain a simple stomach, short intestine, and functional gallbladder (absent in horses); relative to aquatic or amphibian vertebrates, their four-chambered heart and muscular diaphragm cleanly separate pulmonary and systemic flow while driving efficient terrestrial ventilation.",
+      "terminology": [
+        {
+          "term": "Comparative anatomy",
+          "definition": "Study of structural homologies and functional adaptations across vertebrate species."
+        }
+      ],
+      "example": "Summarize three hallmark canine traits (os penis and sole prostate gland, GDV risk in deep-chested breeds, non-retractile digitigrade claws), then start the Advanced quiz.",
+      "references": [
+        "Evans, H. E. & de Lahunta, A. — Miller’s Anatomy of the Dog (Elsevier)",
+        "Barone, R. — Anatomie comparée des mammifères domestiques (Vigot)",
+        "Nomina Anatomica Veterinaria (ICVGAN)"
+      ]
+    }
+  },
+  "quizzes": {
+    "dog-b-q1": {
+      "prompt": "Click the ribcage that shields the heart and lungs.",
+      "correctFeedback": "Correct! The 13 pairs of ribs form a flexible protective shield around the thorax.",
+      "genericWrongFeedback": "Look for the curved bony cage immediately behind the shoulders."
+    },
+    "dog-b-q2": {
+      "prompt": "Click the hindlimb muscles that drive forward propulsion.",
+      "correctFeedback": "Well done! These muscles provide the dog's primary source of thrust.",
+      "genericWrongFeedback": "Select the large muscle masses along the rear legs."
+    },
+    "dog-b-q3": {
+      "prompt": "Click the dog's heart nestled between the lungs.",
+      "correctFeedback": "Perfect! The cardiac notch leaves the canine heart clearly visible on the left side.",
+      "genericWrongFeedback": "Inspect the inside of the thorax from the left lateral side."
+    },
+    "dog-b-q4": {
+      "prompt": "True or false: canine lungs exchange oxygen and CO₂ and assist with thermal regulation.",
+      "correctFeedback": "True! Evaporative panting helps dogs release excess heat.",
+      "genericWrongFeedback": "Dogs sweat very little through the skin and depend heavily on panting for cooling."
+    },
+    "dog-b-q5": {
+      "prompt": "What term describes the dog's stance supported on its toes?",
+      "options": {
+        "digitigrade": "Digitigrade (walking on the toes)",
+        "unguligrade": "Unguligrade (walking on a hoof)",
+        "plantigrade": "Plantigrade (walking on the entire sole)",
+        "aquatic": "Undulatory swimming"
+      },
+      "correctFeedback": "Correct! Both dogs and cats are digitigrade.",
+      "wrongFeedback": {
+        "unguligrade": "Characteristic of ungulates such as horses and cattle.",
+        "plantigrade": "Characteristic of humans and bears.",
+        "aquatic": "Characteristic of fish such as salmon."
+      },
+      "genericWrongFeedback": "Dogs are digitigrade: they bear weight on their toe pads with raised wrists and heels, unlike plantigrade humans."
+    },
+    "dog-b-q6": {
+      "prompt": "Match each canine organ to its primary function.",
+      "pairs": {
+        "heart": {
+          "left": "Heart",
+          "right": "Pumps blood"
+        },
+        "lungs": {
+          "left": "Lungs",
+          "right": "Exchanges O₂ and CO₂"
+        },
+        "liver": {
+          "left": "Liver",
+          "right": "Produces bile and metabolizes nutrients"
+        },
+        "brain": {
+          "left": "Brain",
+          "right": "Coordinates sensation and movement"
+        }
+      },
+      "correctFeedback": "Perfect! Every pairing is accurate.",
+      "genericWrongFeedback": "Pair each organ with its role: heart pumps blood, lungs exchange gases, liver processes nutrients and bile, and brain directs sensation and movement."
+    },
+    "dog-b-q7": {
+      "prompt": "Order the basic canine digestive pathway.",
+      "sequence": {
+        "mouth": "Mouth and esophagus",
+        "stomach": "Simple stomach",
+        "intestines": "Intestines"
+      },
+      "correctFeedback": "Well done! Mouth → Stomach → Intestines.",
+      "genericWrongFeedback": "Follow the physiological transit order: mouth/esophagus → simple stomach → small intestine → large intestine."
+    },
+    "dog-b-q8": {
+      "prompt": "Click the dog's brain inside the cranial vault.",
+      "correctFeedback": "Correct! This brain anatomy is grounded in the Cornell canine MRI atlas.",
+      "genericWrongFeedback": "Look anteriorly inside the bony cranial vault."
+    },
+    "dog-b-q9": {
+      "prompt": "Comparison: what type of stomach does a dog have compared with a cow?",
+      "options": {
+        "singleSimple": "One simple stomach (vs 4 compartments in cattle)",
+        "fourChambers": "Four gastric compartments",
+        "noStomach": "No stomach",
+        "swimBladder": "A swim bladder"
+      },
+      "correctFeedback": "Correct! As a carnivore, the dog has a single simple stomach, unlike the four-chambered ruminant stomach of cattle.",
+      "wrongFeedback": {
+        "fourChambers": "Cattle possess the rumen, reticulum, omasum, and abomasum.",
+        "noStomach": "Incorrect.",
+        "swimBladder": "Found in bony fish, not mammals."
+      },
+      "genericWrongFeedback": "Unlike cattle (four-chambered ruminants), dogs possess a single simple acidic stomach."
+    },
+    "dog-b-q10": {
+      "prompt": "Which paired thoracic organ oxygenates the blood?",
+      "options": {
+        "lungs": "Lungs",
+        "liver": "Liver",
+        "stomach": "Stomach",
+        "pelvis": "Pelvis"
+      },
+      "correctFeedback": "Correct! The lungs are the paired thoracic organs responsible for blood oxygenation and CO₂ removal.",
+      "genericWrongFeedback": "Look for the paired organs framing the heart inside the ribcage: the lungs."
+    },
+    "dog-i-q1": {
+      "prompt": "Click the liver in the dog's cranial abdomen.",
+      "correctFeedback": "Correct! The large canine liver sits directly caudal to the diaphragm.",
+      "genericWrongFeedback": "Look for the large reddish-brown organ immediately cranial to the stomach."
+    },
+    "dog-i-q2": {
+      "prompt": "Click the scapula (shoulder blade) of the forelimb.",
+      "correctFeedback": "Well done! It attaches to the trunk solely through musculature.",
+      "genericWrongFeedback": "Select the flat triangular bone positioned at the shoulder."
+    },
+    "dog-i-q3": {
+      "prompt": "Click the quadriceps femoris group (stifle extensor).",
+      "correctFeedback": "Perfect! The quadriceps runs along the cranial face of the thigh.",
+      "genericWrongFeedback": "Look at the front of the thigh just proximal to the patella."
+    },
+    "dog-i-q4": {
+      "prompt": "What is the pancreas's primary dual function?",
+      "options": {
+        "enzymesInsulin": "Digestive enzymes and insulin",
+        "urineFilter": "Urine filtration",
+        "oxygenPump": "Pumping oxygenated blood",
+        "bileStorageOnly": "Storing bile exclusively"
+      },
+      "correctFeedback": "Correct! The pancreas serves as both an exocrine and an endocrine gland.",
+      "wrongFeedback": {
+        "urineFilter": "That is the role of the kidneys.",
+        "oxygenPump": "That is the role of the heart.",
+        "bileStorageOnly": "That is the role of the gallbladder."
+      },
+      "genericWrongFeedback": "The pancreas is a mixed gland: exocrine cells produce digestive enzymes, while endocrine islets release insulin and glucagon to regulate blood glucose."
+    },
+    "dog-i-q5": {
+      "prompt": "To which vital organ do the great thoracic vessels connect directly?",
+      "options": {
+        "heart": "The heart",
+        "spleen": "The spleen",
+        "kidneys": "The kidneys",
+        "tail": "The tail"
+      },
+      "correctFeedback": "Correct! The aorta, venae cavae, and pulmonary vessels all connect at the heart base.",
+      "genericWrongFeedback": "The great thoracic vessels (aorta, pulmonary trunk, and venae cavae) attach directly to the heart."
+    },
+    "dog-i-q6": {
+      "prompt": "Match each canine digestive segment to its dominant role.",
+      "pairs": {
+        "esophagus": {
+          "left": "Esophagus",
+          "right": "Moves ingesta to the stomach"
+        },
+        "stomach": {
+          "left": "Stomach",
+          "right": "Acidic protein digestion"
+        },
+        "smallIntestine": {
+          "left": "Small intestine",
+          "right": "Major nutrient absorption"
+        },
+        "largeIntestine": {
+          "left": "Large intestine",
+          "right": "Water reabsorption"
+        }
+      },
+      "correctFeedback": "Perfect! You have mastered the canine digestive sequence.",
+      "genericWrongFeedback": "Keep the roles distinct: initial acidic/enzymatic digestion in the stomach, primary absorption in the small intestine, and water reclamation in the large intestine."
+    },
+    "dog-i-q7": {
+      "prompt": "Which tube reinforced by cartilaginous rings conducts air to the lungs?",
+      "options": {
+        "trachea": "Trachea",
+        "esophagus": "Esophagus",
+        "aorta": "Aorta",
+        "ulna": "Ulna"
+      },
+      "correctFeedback": "Well done! C-shaped hyaline cartilage rings keep the trachea open.",
+      "genericWrongFeedback": "The airway kept patent by C-shaped cartilaginous rings leading to the bronchi and lungs is the trachea."
+    },
+    "dog-i-q8": {
+      "prompt": "Comparison: what distinguishes canine claws from feline claws?",
+      "options": {
+        "nonRetractile": "Non-retractile (ground traction)",
+        "fullyRetractile": "Fully retractile",
+        "singleHoof": "A single keratinized hoof",
+        "splitHooves": "Paired cloven hooves"
+      },
+      "correctFeedback": "Correct! Dog claws stay extended for grip, unlike the retractile claws of cats.",
+      "wrongFeedback": {
+        "fullyRetractile": "That is characteristic of cats.",
+        "singleHoof": "That is characteristic of horses.",
+        "splitHooves": "That is characteristic of cattle."
+      },
+      "genericWrongFeedback": "Cats withdraw their claws into protective sheaths; dogs keep them constantly exposed for traction."
+    },
+    "dog-i-q9": {
+      "prompt": "If both kidneys suddenly fail, which vital process stops immediately?",
+      "options": {
+        "filtration": "Blood waste filtration and fluid balance",
+        "fermentation": "Plant fiber fermentation",
+        "hoofGrowth": "Hoof growth",
+        "buoyancy": "Hydrostatic buoyancy"
+      },
+      "correctFeedback": "Correct! Bilateral renal failure halts filtration of nitrogenous waste (urea) and fluid–electrolyte regulation.",
+      "genericWrongFeedback": "The kidneys filter blood, excrete nitrogenous wastes such as urea, and maintain water and electrolyte balance."
+    },
+    "dog-i-q10": {
+      "prompt": "Order the path of inspired air in the dog.",
+      "sequence": {
+        "nasal": "Nasal cavities",
+        "trachea": "Trachea",
+        "bronchi": "Bronchi",
+        "lungs": "Lungs"
+      },
+      "correctFeedback": "Perfect! Air follows: nasal cavities → larynx → trachea → bronchi → pulmonary alveoli.",
+      "genericWrongFeedback": "Trace inspired air anatomically: nasal cavities → larynx → trachea → bronchi → lungs (alveoli)."
+    },
+    "dog-a-q1": {
+      "prompt": "Click the atlas (C1), the first cervical vertebra.",
+      "correctFeedback": "Correct! The atlas articulates directly with the occipital condyles of the skull.",
+      "genericWrongFeedback": "Select the very first vertebra immediately caudal to the skull."
+    },
+    "dog-a-q2": {
+      "prompt": "Click the diaphragm separating thorax and abdomen.",
+      "correctFeedback": "Well done! Its contraction initiates inspiration.",
+      "genericWrongFeedback": "Look for the dome-shaped muscular partition between the lungs and the liver."
+    },
+    "dog-a-q3": {
+      "prompt": "Click the cerebellum at the caudal aspect of the canine brain.",
+      "correctFeedback": "Perfect! The cerebellum coordinates posture and balance.",
+      "genericWrongFeedback": "Look for the ridged structure tucked beneath the caudal cerebrum."
+    },
+    "dog-a-q4": {
+      "prompt": "Click the aorta emerging from the left side of the heart.",
+      "correctFeedback": "Correct! The aorta is the largest systemic artery in the dog.",
+      "genericWrongFeedback": "Follow the prominent vascular arch dorsal to the heart base."
+    },
+    "dog-a-q5": {
+      "prompt": "Order the full cycle of canine double circulation.",
+      "sequence": {
+        "venaeCavae": "Venae cavae",
+        "rightHeart": "Right heart",
+        "pulmonaryTrunk": "Pulmonary trunk",
+        "lungs": "Lungs",
+        "pulmonaryVeins": "Pulmonary veins",
+        "aorta": "Aorta"
+      },
+      "correctFeedback": "Excellent! You have mastered the entire cardiopulmonary loop.",
+      "genericWrongFeedback": "Follow the complete loop: right atrium → right ventricle → pulmonary trunk → lungs → left atrium → left ventricle → aorta."
+    },
+    "dog-a-q6": {
+      "prompt": "Comparison: in which atlas species is an os penis (baculum) normally present?",
+      "options": {
+        "presentDog": "The male dog",
+        "presentHorse": "The male horse",
+        "presentCow": "The bull",
+        "presentSalmon": "The salmon"
+      },
+      "correctFeedback": "Correct! Among the atlas species, an os penis (baculum) is normally present in the male dog.",
+      "genericWrongFeedback": "The os penis (baculum) is a normal anatomical feature of the male domestic dog (Canis lupus familiaris)."
+    },
+    "dog-a-q7": {
+      "prompt": "Which anatomical duct does the prostate completely encircle in the male dog?",
+      "options": {
+        "urethra": "The proximal urethra",
+        "esophagus": "The esophagus",
+        "trachea": "The trachea",
+        "scapulohumeral": "The shoulder joint"
+      },
+      "correctFeedback": "Correct! This explains why prostatic enlargement frequently triggers urinary difficulty.",
+      "genericWrongFeedback": "In male dogs, the prostate fully surrounds the proximal urethra immediately caudal to the bladder neck."
+    },
+    "dog-a-q8": {
+      "prompt": "A large, deep-chested dog develops sudden abdominal tympany and circulatory shock after eating. What is the leading diagnosis?",
+      "options": {
+        "gdv": "Gastric dilatation-volvulus (GDV)",
+        "lda": "Left displaced abomasum",
+        "colicImpaction": "Large colon impaction",
+        "gillHypoxia": "Gill hypoxia"
+      },
+      "correctFeedback": "Correct! GDV is a critical surgical emergency in deep-chested dogs.",
+      "genericWrongFeedback": "Sudden post-meal tympanic abdominal distension in a large, deep-chested dog strongly indicates gastric dilatation-volvulus (GDV)."
+    },
+    "dog-a-q9": {
+      "prompt": "Type the name of the largest canine artery leaving the left ventricle.",
+      "acceptedKeywords": [
+        "aorta",
+        "aorte"
+      ],
+      "sampleAnswer": "Aorta",
+      "correctFeedback": "Correct! The aorta is the body's largest artery, ejecting oxygenated blood from the left ventricle.",
+      "genericWrongFeedback": "Name the primary great artery leaving the left ventricle to supply the systemic circulation: the aorta."
+    },
+    "dog-a-q10": {
+      "prompt": "Which dome-shaped muscle serves as the primary driver of canine inspiration?",
+      "acceptedKeywords": [
+        "diaphragm",
+        "diaphragma",
+        "diaphragme"
+      ],
+      "sampleAnswer": "Diaphragm (Diaphragma)",
+      "correctFeedback": "Well done! Contraction of the dome-shaped diaphragm lowers thoracic pressure and triggers inspiration.",
+      "genericWrongFeedback": "The principal dome-shaped respiratory muscle dividing thorax from abdomen is the diaphragm."
+    }
+  }
+}

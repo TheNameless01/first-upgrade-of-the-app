@@ -1,29 +1,19 @@
 # Anatomia Atlas — Project Overview
 
-## Purpose
-**Anatomia Atlas** is an interactive, multilingual (French and Arabic with full RTL support) 3D educational anatomy platform built for progressive learning of vertebrate and comparative anatomy. Users explore real and morphometric multi-layer 3D specimens across four anatomical systems: **skeleton**, **muscles**, **internal organs (viscera)**, and **external body (integument)**.
+*Updated 2026-12-20 (Session 14 — English Integration & Permanent Memory System).*
 
-## Target Users
-- Veterinary and biology students studying comparative anatomy.
-- Educators demonstrating anatomical systems step by step in French or Arabic.
-- Curious learners progressing from Beginner overviews to Advanced scientific terminology.
+Anatomia Atlas is an interactive, trilingual (`English | Français | العربية`), offline-capable 3D comparative anatomy learning platform built with React, TypeScript, Vite, Tailwind CSS, and Three.js.
 
-## Core Technology Stack
-- **Frontend**: React 19 + TypeScript 7 + Vite 8 + Tailwind CSS v4, with route-level `React.lazy()` code splitting and a dedicated lazy `vendor-three` chunk.
-- **3D Engine**: Three.js (`0.187.0`) with `OrbitControls`, `RoomEnvironment` PMREM lighting, singleton `GLTFLoader` + local offline `DRACOLoader` (`/public/draco/`) + `MeshoptDecoder`, bounded LRU raw GLB cache, and O(1) `structureMeshesMap` indexing.
-- **Icons & Fonts**: `lucide-react`, DM Sans, Outfit, IBM Plex Mono, and IBM Plex Sans Arabic.
-- **Localization**: On-demand lazy JSON FR (`ltr`) and AR (`rtl`) bundles (`common`, `education`, `anatomy`, `human_anatomy`, and 14 per-species `*_learning.json` packs) with precomputed accent/tashkeel-insensitive search indexing.
-- **Persistence**: Browser `localStorage` for exploration progress, completed guided stages, lessons, quiz scores, achievements, language, and decoupled `PerformanceProfile` (`eco` | `balanced` | `high`).
-- **Offline & Desktop Path**: Service worker (`public/sw.js`), Web App Manifest (`public/manifest.webmanifest`), and static `dist/` packaging path for Tauri Windows `.msi`/`.exe` builds.
+## Mission
+Deliver scientifically accurate, progressively layered 3D anatomical exploration and adaptive assessment across **7 vertebrate species** (Dog, Cat, Cow, Horse, Atlantic Salmon, Common Frog, and Human) with zero UI clutter, native LTR/RTL support, and strict quality-preserving resource budgets.
 
-## Current Species (7 Live)
-- **Domestic Dog** (*Canis lupus familiaris*), **Domestic Cat** (*Felis catus*), **Domestic Cow** (*Bos taurus*), **Domestic Horse** (*Equus caballus*) — Real Vet Atlas Meshopt GLBs (4 systems each).
-- **Atlantic Salmon** (*Salmo salar*) & **Common Frog** (*Rana temporaria*) — Sculpted procedural TypeScript builders (`educational-schematic`).
-- **Human** (*Homo sapiens*) — 7 Z-Anatomy Draco GLBs + procedural skin & female reproductive supplements (1,796 hierarchy entries, 13 sub-systems, Male/Female variants, 3 clipping planes).
+## Core Capabilities
+- **7 Interactive 3D Specimens**: 5 GLB-backed species (`dog`, `cat`, `cow`, `horse`, `human` — **23 GLBs, 46.87 MiB**) and 2 procedural TypeScript species (`salmon`, `frog`), plus landmark-aligned procedural supplements for Human skin and female pelvic organs.
+- **3 Learning Levels**: `beginner`, `intermediate`, `advanced` (controls terminology depth and visible structural granularity).
+- **Trilingual First-Class Localization**: Default `'en'` (English, LTR), full `'fr'` (French, LTR), and full `'ar'` (Arabic, RTL) with exact parity across UI, anatomy catalogs, **210 lessons**, and **216 adaptive quizzes** (10 interactive formats).
+- **13 Human Subsystems + Male/Female Variants**: Full Z-Anatomy Draco dataset (`2,827/2,827` raw nodes mapped to `1,643` canonical leaves + `153` macro/supplement specs = **1,796** entries).
+- **Decoupled Performance Controls**: `QualityLevel` (`low|medium|high`) and `PerformanceProfile` (`eco|balanced|high`) operate independently from `LearningLevel`.
 
-## Educational Content Standards
-- All learner-facing text in French (LTR) and Arabic (RTL) follows the academic writing, storytelling, terminology, and zero-technical-leak standards documented in `PROJECT_MEMORY/EDUCATIONAL_CONTENT/` and `PROJECT_SKILLS/EDUCATIONAL_CONTENT/`.
-- Developer/3D provenance (`GLB`, compression, licenses, source repositories) stays strictly separated in `src/anatomy/manifest.ts` and `PROJECT_MEMORY/05_ASSET_PROVENANCE.md`.
-
-## Long-Term Vision
-Expand into a cohesive comparative vertebrate anatomy atlas covering mammals, fish, amphibians, birds, reptiles, and human anatomy while maintaining offline readiness, scientific honesty (accurate provenance & licenses), academic-grade learner-facing writing, and smooth performance on average PCs (8 GB RAM, integrated graphics).
+## Memory System Entry Points
+- New sessions: `PROJECT_MEMORY/QUICK_START_FOR_NEW_SESSIONS.md` → `PROJECT_MEMORY/11_SESSION_HANDOVER.md` → `PROJECT_MEMORY/FILE_INDEX.md`.
+- Deep specialty docs: `PROJECT_MEMORY/PERFORMANCE/` and `PROJECT_MEMORY/EDUCATIONAL_CONTENT/`.
